@@ -1,20 +1,20 @@
 # Thundermail — Flight 8 Live Report · 2026-11-28
 
-_Updated: **2026-11-28 14:12 ET** · refreshes hourly_  
+_Updated: **2026-11-28 15:15 ET** · refreshes hourly_  
 _24h window: 2026-11-27T16:00 → 2026-11-28T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
 
-Flight 8 is **day 111** of rollout — **35,000 invitees**, **1410 tickets** so far (4.0% contact rate). CSAT since launch: **95%**. Top theme: **Aliases**. **19 known problem(s)** being tracked.
+Flight 8 is **day 111** of rollout — **35,000 invitees**, **1411 tickets** so far (4.0% contact rate). CSAT since launch: **95%**. Top theme: **Aliases**. **19 known problem(s)** being tracked.
 
 ## At a glance
 
-- **2** new tickets in last 24h · **10** solved in last 24h
-- **1410** tickets total since launch · contact rate **4%** of 35000 invitees
-- **CSAT (24h)**: 100%  (5 good / 0 bad)
+- **3** new tickets in last 24h · **15** solved in last 24h
+- **1411** tickets total since launch · contact rate **4%** of 35000 invitees
+- **CSAT (24h)**: 100%  (6 good / 0 bad)
 - **CSAT (since launch)**: 95%  (233 good / 12 bad)
 - **New FeatureOS ideas (24h)**: 2 · **since launch**: 100
-- **Median AHT**: 138.3h · mean 177.5h (proxy: updated_at − created_at, 48 solved tickets)
+- **Median AHT**: 138.3h · mean 169.8h (proxy: updated_at − created_at, 50 solved tickets)
 
 ## Known problems — 19 problem(s), 195 incident(s)
 
@@ -172,7 +172,7 @@ Flight 8 is **day 111** of rollout — **35,000 invitees**, **1410 tickets** so 
   - [#11350](https://tbpro.zendesk.com/agent/tickets/11350) · [closed] · 2026-11-15 · _Cancellation And Refund_
   - [#11419](https://tbpro.zendesk.com/agent/tickets/11419) · [closed] · 2026-11-17 · _Refund request: Thunderbird Pro Annual_
   - [#11572](https://tbpro.zendesk.com/agent/tickets/11572) · [pending] · 2026-11-22 · _Account cancellation and refund_
-  - [#11601](https://tbpro.zendesk.com/agent/tickets/11601) · [pending] · 2026-11-22 · _Refund request_
+  - [#11601](https://tbpro.zendesk.com/agent/tickets/11601) · [solved] · 2026-11-22 · _Refund request_
   - [#11824](https://tbpro.zendesk.com/agent/tickets/11824) · [open] · 2026-11-26 · _Cancel Subscription_
   - [#11844](https://tbpro.zendesk.com/agent/tickets/11844) · [pending] · 2026-11-27 · _cancel my subscription for a full refund and Account deletion_
   - [#11847](https://tbpro.zendesk.com/agent/tickets/11847) · [pending] · 2026-11-27 · _Account deletion and refund request_
@@ -256,9 +256,9 @@ Flight 8 is **day 111** of rollout — **35,000 invitees**, **1410 tickets** so 
 - 6 incident(s):
   - [#11530](https://tbpro.zendesk.com/agent/tickets/11530) · [solved] · 2026-11-20 · _Re: [Thundermail] Re: Access through a Bookmark in FIREFOX_
   - [#11551](https://tbpro.zendesk.com/agent/tickets/11551) · [solved] · 2026-11-21 · _Sending from Thunderbird_
-  - [#11561](https://tbpro.zendesk.com/agent/tickets/11561) · [pending] · 2026-11-21 · _Alias stopped forwarding _
+  - [#11561](https://tbpro.zendesk.com/agent/tickets/11561) · [solved] · 2026-11-21 · _Alias stopped forwarding _
   - [#11566](https://tbpro.zendesk.com/agent/tickets/11566) · [solved] · 2026-11-21 · _"Email address does not exist", does exist, sent me an email (I am replying)_
-  - [#11607](https://tbpro.zendesk.com/agent/tickets/11607) · [pending] · 2026-11-23 · _Sending email to Outlook.com_
+  - [#11607](https://tbpro.zendesk.com/agent/tickets/11607) · [solved] · 2026-11-23 · _Sending email to Outlook.com_
   - [#11615](https://tbpro.zendesk.com/agent/tickets/11615) · [solved] · 2026-11-23 · _Cannot email Microsoft accounta_
 
 ### [#11631](https://tbpro.zendesk.com/agent/tickets/11631) · [hold] · [thunderbird-accounts/1513] Adding an alias can result in "You cannot use this email address"
@@ -374,18 +374,18 @@ _(none in last 24h)_
 
 ## Status breakdown (cumulative)
 
-- **closed**: 1253
-- **pending**: 64
-- **solved**: 48
+- **closed**: 1256
+- **pending**: 60
+- **solved**: 50
 - **hold**: 30
-- **open**: 9
-- **new**: 6
+- **open**: 8
+- **new**: 7
 
 ## Service (cumulative)
 
 - **Account Hub**: 772
 - **Thundermail**: 519
-- **Send**: 30
+- **Send**: 31
 - **Appointment**: 18
 
 ## Why × How (cumulative)
@@ -454,6 +454,11 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 
 ## Tickets in last 24h — by theme
 
+### App setup / configuration — 1 tickets
+
+- **[#11892](https://tbpro.zendesk.com/agent/tickets/11892)** · Send later is not working well
+  > I have been testing send later. I use it to send pdf documents. I am operating on a laptop. It is an Inspiron 15 3511 I have set it up to send 5 minutes later. The issues are 1.…
+
 ### Other / uncategorized — 1 tickets
 
 - **[#11883](https://tbpro.zendesk.com/agent/tickets/11883)** · EMAILS
@@ -468,6 +473,7 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 
 - [11879](https://tbpro.zendesk.com/agent/tickets/11879) · [new] · 2026-11-28T03:09 · invitation to Join Account Creation
 - [11883](https://tbpro.zendesk.com/agent/tickets/11883) · [new] · 2026-11-28T08:14 · EMAILS
+- [11892](https://tbpro.zendesk.com/agent/tickets/11892) · [new] · 2026-11-28T19:24 · Send later is not working well
 
 ## Solved — last 24h
 
@@ -481,6 +487,11 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - · [11550](https://tbpro.zendesk.com/agent/tickets/11550) · 2026-11-28T19:07 · Recovery Email Address
 - · [11547](https://tbpro.zendesk.com/agent/tickets/11547) · 2026-11-28T19:09 · Unable to Sign-In on any browser on Windows 11 when using Thundermail
 - · [11513](https://tbpro.zendesk.com/agent/tickets/11513) · 2026-11-28T19:09 · User-configurable Filters
+- · [11561](https://tbpro.zendesk.com/agent/tickets/11561) · 2026-11-28T20:08 · Alias stopped forwarding 
+- · [11579](https://tbpro.zendesk.com/agent/tickets/11579) · 2026-11-28T20:10 · No monthly option
+- · [11601](https://tbpro.zendesk.com/agent/tickets/11601) · 2026-11-28T20:10 · Refund request
+- · [11599](https://tbpro.zendesk.com/agent/tickets/11599) · 2026-11-28T20:10 · Imap not working
+- · [11607](https://tbpro.zendesk.com/agent/tickets/11607) · 2026-11-28T20:10 · Sending email to Outlook.com
 
 ---
 _**Legend:** 🔎 emerging pattern · 🔧 open GitHub issue · ✅ closed GitHub issue · 🔗 linked issue · 👍 positive CSAT · 👎 negative CSAT_
