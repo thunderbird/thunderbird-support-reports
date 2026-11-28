@@ -1,6 +1,6 @@
 # Thundermail — Flight 8 Live Report · 2026-11-28
 
-_Updated: **2026-11-28 13:16 ET** · refreshes hourly_  
+_Updated: **2026-11-28 14:12 ET** · refreshes hourly_  
 _24h window: 2026-11-27T16:00 → 2026-11-28T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
@@ -9,12 +9,12 @@ Flight 8 is **day 111** of rollout — **35,000 invitees**, **1410 tickets** so 
 
 ## At a glance
 
-- **2** new tickets in last 24h · **7** solved in last 24h
+- **2** new tickets in last 24h · **10** solved in last 24h
 - **1410** tickets total since launch · contact rate **4%** of 35000 invitees
 - **CSAT (24h)**: 100%  (5 good / 0 bad)
 - **CSAT (since launch)**: 95%  (233 good / 12 bad)
 - **New FeatureOS ideas (24h)**: 2 · **since launch**: 100
-- **Median AHT**: 133.7h · mean 177.3h (proxy: updated_at − created_at, 45 solved tickets)
+- **Median AHT**: 138.3h · mean 177.5h (proxy: updated_at − created_at, 48 solved tickets)
 
 ## Known problems — 19 problem(s), 195 incident(s)
 
@@ -375,8 +375,8 @@ _(none in last 24h)_
 ## Status breakdown (cumulative)
 
 - **closed**: 1253
-- **pending**: 67
-- **solved**: 45
+- **pending**: 64
+- **solved**: 48
 - **hold**: 30
 - **open**: 9
 - **new**: 6
@@ -478,6 +478,9 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - 👍 [11573](https://tbpro.zendesk.com/agent/tickets/11573) · 2026-11-28T14:15 · Cannot create [email] or a catch-all - "You cannot use this email address", while other aliases on t
 - · [10535](https://tbpro.zendesk.com/agent/tickets/10535) · 2026-11-28T17:02 · Re: Re: Support Feedback: MACOS installer for desktop connection issues?: still need help?
 - · [11039](https://tbpro.zendesk.com/agent/tickets/11039) · 2026-11-28T18:11 · Missing features and questions
+- · [11550](https://tbpro.zendesk.com/agent/tickets/11550) · 2026-11-28T19:07 · Recovery Email Address
+- · [11547](https://tbpro.zendesk.com/agent/tickets/11547) · 2026-11-28T19:09 · Unable to Sign-In on any browser on Windows 11 when using Thundermail
+- · [11513](https://tbpro.zendesk.com/agent/tickets/11513) · 2026-11-28T19:09 · User-configurable Filters
 
 ---
 _**Legend:** 🔎 emerging pattern · 🔧 open GitHub issue · ✅ closed GitHub issue · 🔗 linked issue · 👍 positive CSAT · 👎 negative CSAT_
