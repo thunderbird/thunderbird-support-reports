@@ -1,6 +1,6 @@
 # Thundermail — Flight 8 Live Report · 2026-11-28
 
-_Updated: **2026-11-28 12:12 ET** · refreshes hourly_  
+_Updated: **2026-11-28 13:16 ET** · refreshes hourly_  
 _24h window: 2026-11-27T16:00 → 2026-11-28T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
@@ -9,12 +9,12 @@ Flight 8 is **day 111** of rollout — **35,000 invitees**, **1410 tickets** so 
 
 ## At a glance
 
-- **2** new tickets in last 24h · **6** solved in last 24h
+- **2** new tickets in last 24h · **7** solved in last 24h
 - **1410** tickets total since launch · contact rate **4%** of 35000 invitees
 - **CSAT (24h)**: 100%  (5 good / 0 bad)
 - **CSAT (since launch)**: 95%  (233 good / 12 bad)
 - **New FeatureOS ideas (24h)**: 2 · **since launch**: 100
-- **Median AHT**: 133.7h · mean 177.7h (proxy: updated_at − created_at, 45 solved tickets)
+- **Median AHT**: 133.7h · mean 177.3h (proxy: updated_at − created_at, 45 solved tickets)
 
 ## Known problems — 19 problem(s), 195 incident(s)
 
@@ -250,7 +250,7 @@ Flight 8 is **day 111** of rollout — **35,000 invitees**, **1410 tickets** so 
 ### [#11453](https://tbpro.zendesk.com/agent/tickets/11453) · [hold] · [stormbox/260] Inline picture pastes in Webmail set centre justification
 - 🔧 GitHub: [thunderbird/stormbox#260](https://github.com/thunderbird/stormbox/issues/260) · _Inline picture pastes in Webmail set centre justification_
 - 1 incident(s):
-  - [#11039](https://tbpro.zendesk.com/agent/tickets/11039) · [pending] · 2026-11-10 · _Missing features and questions_
+  - [#11039](https://tbpro.zendesk.com/agent/tickets/11039) · [solved] · 2026-11-10 · _Missing features and questions_
 
 ### [#11626](https://tbpro.zendesk.com/agent/tickets/11626) · [hold] · [Tracking] Can't send emails outside of webmail "Mailbox not found" - Outlook and Yahoo
 - 6 incident(s):
@@ -374,8 +374,8 @@ _(none in last 24h)_
 
 ## Status breakdown (cumulative)
 
-- **closed**: 1252
-- **pending**: 68
+- **closed**: 1253
+- **pending**: 67
 - **solved**: 45
 - **hold**: 30
 - **open**: 9
@@ -477,6 +477,7 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - · [11518](https://tbpro.zendesk.com/agent/tickets/11518) · 2026-11-28T00:01 · Database error
 - 👍 [11573](https://tbpro.zendesk.com/agent/tickets/11573) · 2026-11-28T14:15 · Cannot create [email] or a catch-all - "You cannot use this email address", while other aliases on t
 - · [10535](https://tbpro.zendesk.com/agent/tickets/10535) · 2026-11-28T17:02 · Re: Re: Support Feedback: MACOS installer for desktop connection issues?: still need help?
+- · [11039](https://tbpro.zendesk.com/agent/tickets/11039) · 2026-11-28T18:11 · Missing features and questions
 
 ---
 _**Legend:** 🔎 emerging pattern · 🔧 open GitHub issue · ✅ closed GitHub issue · 🔗 linked issue · 👍 positive CSAT · 👎 negative CSAT_
