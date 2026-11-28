@@ -1,20 +1,20 @@
 # Thundermail — Flight 8 Live Report · 2026-11-28
 
-_Updated: **2026-11-28 15:15 ET** · refreshes hourly_  
+_Updated: **2026-11-28 16:13 ET** · refreshes hourly_  
 _24h window: 2026-11-27T16:00 → 2026-11-28T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
 
-Flight 8 is **day 111** of rollout — **35,000 invitees**, **1411 tickets** so far (4.0% contact rate). CSAT since launch: **95%**. Top theme: **Aliases**. **19 known problem(s)** being tracked.
+Flight 8 is **day 111** of rollout — **35,000 invitees**, **1412 tickets** so far (4.0% contact rate). CSAT since launch: **95%**. Top theme: **Aliases**. **19 known problem(s)** being tracked.
 
 ## At a glance
 
-- **3** new tickets in last 24h · **15** solved in last 24h
-- **1411** tickets total since launch · contact rate **4%** of 35000 invitees
-- **CSAT (24h)**: 100%  (6 good / 0 bad)
+- **4** new tickets in last 24h · **15** solved in last 24h
+- **1412** tickets total since launch · contact rate **4%** of 35000 invitees
+- **CSAT (24h)**: 100%  (7 good / 0 bad)
 - **CSAT (since launch)**: 95%  (233 good / 12 bad)
 - **New FeatureOS ideas (24h)**: 2 · **since launch**: 100
-- **Median AHT**: 138.3h · mean 169.8h (proxy: updated_at − created_at, 50 solved tickets)
+- **Median AHT**: 144.2h · mean 173.1h (proxy: updated_at − created_at, 53 solved tickets)
 
 ## Known problems — 19 problem(s), 195 incident(s)
 
@@ -374,17 +374,17 @@ _(none in last 24h)_
 
 ## Status breakdown (cumulative)
 
-- **closed**: 1256
-- **pending**: 60
-- **solved**: 50
+- **closed**: 1257
+- **pending**: 56
+- **solved**: 53
 - **hold**: 30
-- **open**: 8
+- **open**: 9
 - **new**: 7
 
 ## Service (cumulative)
 
 - **Account Hub**: 772
-- **Thundermail**: 519
+- **Thundermail**: 520
 - **Send**: 31
 - **Appointment**: 18
 
@@ -395,7 +395,7 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - **curious** + **explained**: 261
 - **change request** + **actioned**: 193
 - **blocked** + **explained**: 130
-- **confused** + **explained**: 114
+- **confused** + **explained**: 115
 - **curious** + **informed**: 72
 - **confused** + **redirected**: 71
 - **confused** + **informed**: 67
@@ -454,8 +454,10 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 
 ## Tickets in last 24h — by theme
 
-### App setup / configuration — 1 tickets
+### App setup / configuration — 2 tickets
 
+- **[#11894](https://tbpro.zendesk.com/agent/tickets/11894)** · Re: [Thundermail] Re: set up filter for a folder — why: **confused** · how: **explained**
+  > This is a follow-up to your previous request #11322 "set up filter for a folder" Hi, Monica. Sorry for the delayed response. I went on a trip and wasn't really checking email. I'm…
 - **[#11892](https://tbpro.zendesk.com/agent/tickets/11892)** · Send later is not working well
   > I have been testing send later. I use it to send pdf documents. I am operating on a laptop. It is an Inspiron 15 3511 I have set it up to send 5 minutes later. The issues are 1.…
 
@@ -474,6 +476,7 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - [11879](https://tbpro.zendesk.com/agent/tickets/11879) · [new] · 2026-11-28T03:09 · invitation to Join Account Creation
 - [11883](https://tbpro.zendesk.com/agent/tickets/11883) · [new] · 2026-11-28T08:14 · EMAILS
 - [11892](https://tbpro.zendesk.com/agent/tickets/11892) · [new] · 2026-11-28T19:24 · Send later is not working well
+- [11894](https://tbpro.zendesk.com/agent/tickets/11894) · [open] · 2026-11-28T20:33 · Re: [Thundermail] Re: set up filter for a folder
 
 ## Solved — last 24h
 
