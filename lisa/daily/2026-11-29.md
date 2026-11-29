@@ -1,6 +1,6 @@
 # Thundermail — Flight 8 Live Report · 2026-11-29
 
-_Updated: **2026-11-29 16:13 ET** · refreshes hourly_  
+_Updated: **2026-11-29 17:14 ET** · refreshes hourly_  
 _24h window: 2026-11-28T16:00 → 2026-11-29T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
@@ -9,12 +9,12 @@ Flight 8 is **day 112** of rollout — **35,000 invitees**, **1421 tickets** so 
 
 ## At a glance
 
-- **9** new tickets in last 24h · **16** solved in last 24h
+- **9** new tickets in last 24h · **15** solved in last 24h
 - **1421** tickets total since launch · contact rate **4%** of 35000 invitees
-- **CSAT (24h)**: 100%  (2 good / 0 bad)
+- **CSAT (24h)**: 100%  (1 good / 0 bad)
 - **CSAT (since launch)**: 95%  (235 good / 12 bad)
 - **New FeatureOS ideas (24h)**: 0 · **since launch**: 100
-- **Median AHT**: 147.7h · mean 191.3h (proxy: updated_at − created_at, 57 solved tickets)
+- **Median AHT**: 150.6h · mean 223.8h (proxy: updated_at − created_at, 56 solved tickets)
 
 ## Known problems — 19 problem(s), 195 incident(s)
 
@@ -199,7 +199,7 @@ Flight 8 is **day 112** of rollout — **35,000 invitees**, **1421 tickets** so 
 ### [#9007](https://tbpro.zendesk.com/agent/tickets/9007) · [hold] · [send/1068] Uploading files fails with CORS and POST errors
 - 🔧 GitHub: [thunderbird/tbpro-add-on#1068](https://github.com/thunderbird/tbpro-add-on/issues/1068) · _Thunderbird send: Uplodaing files fails with CORS and POST errors_
 - 3 incident(s):
-  - [#8689](https://tbpro.zendesk.com/agent/tickets/8689) · [pending] · 2026-09-14 · _Slow and failing Send uploads_
+  - [#8689](https://tbpro.zendesk.com/agent/tickets/8689) · [solved] · 2026-09-14 · _Slow and failing Send uploads_
   - [#11053](https://tbpro.zendesk.com/agent/tickets/11053) · [hold] · 2026-11-10 · _Send large files_
   - [#11280](https://tbpro.zendesk.com/agent/tickets/11280) · [closed] · 2026-11-13 · _Thunderbird Sent not uploading from Thunderbird Desktop App_
 
@@ -220,7 +220,7 @@ Flight 8 is **day 112** of rollout — **35,000 invitees**, **1421 tickets** so 
   - [#9638](https://tbpro.zendesk.com/agent/tickets/9638) · [closed] · 2026-10-11 · _Mails coming from Firefox Relax are always marked as Spam_
   - [#10076](https://tbpro.zendesk.com/agent/tickets/10076) · [open] · 2026-10-15 · _Thundermail Spam Filter Not Recognizing Firefox Relay Addresses _
   - [#11584](https://tbpro.zendesk.com/agent/tickets/11584) · [hold] · 2026-11-22 · _Firefox Relay emails to spam_
-  - [#11649](https://tbpro.zendesk.com/agent/tickets/11649) · [pending] · 2026-11-23 · _my relay forwarded emails keep going to junk._
+  - [#11649](https://tbpro.zendesk.com/agent/tickets/11649) · [open] · 2026-11-23 · _my relay forwarded emails keep going to junk._
   - [#11855](https://tbpro.zendesk.com/agent/tickets/11855) · [pending] · 2026-11-27 · _Firefox Relay_
 
 ### [#10009](https://tbpro.zendesk.com/agent/tickets/10009) · [hold] · [mailstrom/265] Apple Contacts ignores vCard 4 contacts over CardDAV
@@ -371,12 +371,12 @@ _(none in last 24h)_
 
 ## Status breakdown (cumulative)
 
-- **closed**: 1266
-- **solved**: 57
-- **pending**: 40
+- **closed**: 1269
+- **solved**: 56
+- **pending**: 37
 - **hold**: 28
 - **new**: 16
-- **open**: 14
+- **open**: 15
 
 ## Service (cumulative)
 
@@ -510,7 +510,6 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - · [11009](https://tbpro.zendesk.com/agent/tickets/11009) · 2026-11-29T02:02 · New ticket request
 - · [11639](https://tbpro.zendesk.com/agent/tickets/11639) · 2026-11-29T16:05 · Appointment seems to be unable to sync to the calendar
 - · [11539](https://tbpro.zendesk.com/agent/tickets/11539) · 2026-11-29T16:09 · Cannot connect using App Password
-- 👍 [11559](https://tbpro.zendesk.com/agent/tickets/11559) · 2026-11-29T17:09 · Email verification
 - · [11630](https://tbpro.zendesk.com/agent/tickets/11630) · 2026-11-29T18:03 · Appointment don't accept thunderbird calendar
 - · [11418](https://tbpro.zendesk.com/agent/tickets/11418) · 2026-11-29T19:03 · Apppintment
 - · [11397](https://tbpro.zendesk.com/agent/tickets/11397) · 2026-11-29T19:03 · Creating new email accounts with a custom domain
