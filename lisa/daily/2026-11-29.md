@@ -1,20 +1,20 @@
 # Thundermail — Flight 8 Live Report · 2026-11-29
 
-_Updated: **2026-11-29 14:12 ET** · refreshes hourly_  
+_Updated: **2026-11-29 15:15 ET** · refreshes hourly_  
 _24h window: 2026-11-28T16:00 → 2026-11-29T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
 
-Flight 8 is **day 112** of rollout — **35,000 invitees**, **1420 tickets** so far (4.1% contact rate). CSAT since launch: **95%**. Top theme: **Aliases**. **19 known problem(s)** being tracked.
+Flight 8 is **day 112** of rollout — **35,000 invitees**, **1421 tickets** so far (4.1% contact rate). CSAT since launch: **95%**. Top theme: **Aliases**. **19 known problem(s)** being tracked.
 
 ## At a glance
 
-- **8** new tickets in last 24h · **16** solved in last 24h
-- **1420** tickets total since launch · contact rate **4%** of 35000 invitees
+- **9** new tickets in last 24h · **16** solved in last 24h
+- **1421** tickets total since launch · contact rate **4%** of 35000 invitees
 - **CSAT (24h)**: 100%  (2 good / 0 bad)
 - **CSAT (since launch)**: 95%  (235 good / 12 bad)
 - **New FeatureOS ideas (24h)**: 0 · **since launch**: 100
-- **Median AHT**: 147.1h · mean 183.0h (proxy: updated_at − created_at, 55 solved tickets)
+- **Median AHT**: 148.1h · mean 183.7h (proxy: updated_at − created_at, 54 solved tickets)
 
 ## Known problems — 19 problem(s), 195 incident(s)
 
@@ -371,17 +371,17 @@ _(none in last 24h)_
 
 ## Status breakdown (cumulative)
 
-- **closed**: 1265
-- **solved**: 55
+- **closed**: 1266
+- **solved**: 54
 - **pending**: 43
 - **hold**: 28
-- **new**: 15
+- **new**: 16
 - **open**: 14
 
 ## Service (cumulative)
 
 - **Account Hub**: 775
-- **Thundermail**: 522
+- **Thundermail**: 523
 - **Send**: 31
 - **Appointment**: 18
 
@@ -464,6 +464,11 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - **[#11898](https://tbpro.zendesk.com/agent/tickets/11898)** · Connect thundermail in Iphone app
   > I been followed all the instructions to include the email to my Mail app but is rejected, tired to try many times. Using the password created for that or using the one in the web.
 
+### App setup / configuration — 1 tickets
+
+- **[#11922](https://tbpro.zendesk.com/agent/tickets/11922)** · Tablet app
+  > Have Thunderbird on my computer but can't install it on my tablet
+
 ### Webmail — 1 tickets
 
 - **[#11919](https://tbpro.zendesk.com/agent/tickets/11919)** · Having copies of sent messages
@@ -489,6 +494,7 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - [11914](https://tbpro.zendesk.com/agent/tickets/11914) · [new] · 2026-11-29T14:35 · comment retouver mot de passe
 - [11918](https://tbpro.zendesk.com/agent/tickets/11918) · [new] · 2026-11-29T16:30 · forgot password
 - [11919](https://tbpro.zendesk.com/agent/tickets/11919) · [new] · 2026-11-29T17:59 · Having copies of sent messages
+- [11922](https://tbpro.zendesk.com/agent/tickets/11922) · [new] · 2026-11-29T19:13 · Tablet app
 
 ## Solved — last 24h
 
