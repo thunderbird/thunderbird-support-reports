@@ -1,16 +1,16 @@
 # Thundermail — Flight 8 Live Report · 2026-11-29
 
-_Updated: **2026-11-29 05:14 ET** · refreshes hourly_  
+_Updated: **2026-11-29 06:13 ET** · refreshes hourly_  
 _24h window: 2026-11-28T16:00 → 2026-11-29T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
 
-Flight 8 is **day 112** of rollout — **35,000 invitees**, **1413 tickets** so far (4.0% contact rate). CSAT since launch: **95%**. Top theme: **Aliases**. **19 known problem(s)** being tracked.
+Flight 8 is **day 112** of rollout — **35,000 invitees**, **1415 tickets** so far (4.0% contact rate). CSAT since launch: **95%**. Top theme: **Aliases**. **19 known problem(s)** being tracked.
 
 ## At a glance
 
-- **1** new tickets in last 24h · **10** solved in last 24h
-- **1413** tickets total since launch · contact rate **4%** of 35000 invitees
+- **3** new tickets in last 24h · **10** solved in last 24h
+- **1415** tickets total since launch · contact rate **4%** of 35000 invitees
 - **CSAT (24h)**: 100%  (1 good / 0 bad)
 - **CSAT (since launch)**: 95%  (234 good / 12 bad)
 - **New FeatureOS ideas (24h)**: 0 · **since launch**: 100
@@ -376,11 +376,11 @@ _(none in last 24h)_
 - **pending**: 49
 - **hold**: 29
 - **open**: 12
-- **new**: 8
+- **new**: 10
 
 ## Service (cumulative)
 
-- **Account Hub**: 772
+- **Account Hub**: 773
 - **Thundermail**: 521
 - **Send**: 31
 - **Appointment**: 18
@@ -451,14 +451,20 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 
 ## Tickets in last 24h — by theme
 
-### Other / uncategorized — 1 tickets
+### Other / uncategorized — 3 tickets
 
+- **[#11907](https://tbpro.zendesk.com/agent/tickets/11907)** · konto öffnen
+  > ich habe ein konto schon seid jahren
+- **[#11906](https://tbpro.zendesk.com/agent/tickets/11906)** · warum kann ich mehr auf mein konto zugreifen
+  > ich kann mein konto nicht mehr öffnen
 - **[#11898](https://tbpro.zendesk.com/agent/tickets/11898)** · Connect thundermail in Iphone app
   > I been followed all the instructions to include the email to my Mail app but is rejected, tired to try many times. Using the password created for that or using the one in the web.
 
 ## New tickets — last 24h
 
 - [11898](https://tbpro.zendesk.com/agent/tickets/11898) · [new] · 2026-11-29T00:20 · Connect thundermail in Iphone app
+- [11906](https://tbpro.zendesk.com/agent/tickets/11906) · [new] · 2026-11-29T10:36 · warum kann ich mehr auf mein konto zugreifen
+- [11907](https://tbpro.zendesk.com/agent/tickets/11907) · [new] · 2026-11-29T10:38 · konto öffnen
 
 ## Solved — last 24h
 
