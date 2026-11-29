@@ -1,19 +1,19 @@
-# Thundermail — Flight 8 Live Report · 2026-11-28
+# Thundermail — Flight 8 Live Report · 2026-11-29
 
-_Updated: **2026-11-28 23:18 ET** · refreshes hourly_  
-_24h window: 2026-11-27T16:00 → 2026-11-28T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
+_Updated: **2026-11-29 00:15 ET** · refreshes hourly_  
+_24h window: 2026-11-28T16:00 → 2026-11-29T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
 
-Flight 8 is **day 111** of rollout — **35,000 invitees**, **1413 tickets** so far (4.0% contact rate). CSAT since launch: **95%**. Top theme: **Aliases**. **19 known problem(s)** being tracked.
+Flight 8 is **day 112** of rollout — **35,000 invitees**, **1413 tickets** so far (4.0% contact rate). CSAT since launch: **95%**. Top theme: **Aliases**. **19 known problem(s)** being tracked.
 
 ## At a glance
 
-- **4** new tickets in last 24h · **15** solved in last 24h
+- **1** new tickets in last 24h · **10** solved in last 24h
 - **1413** tickets total since launch · contact rate **4%** of 35000 invitees
-- **CSAT (24h)**: 100%  (7 good / 0 bad)
+- **CSAT (24h)**: 100%  (1 good / 0 bad)
 - **CSAT (since launch)**: 95%  (234 good / 12 bad)
-- **New FeatureOS ideas (24h)**: 2 · **since launch**: 100
+- **New FeatureOS ideas (24h)**: 0 · **since launch**: 100
 - **Median AHT**: 144.3h · mean 176.8h (proxy: updated_at − created_at, 56 solved tickets)
 
 ## Known problems — 19 problem(s), 195 incident(s)
@@ -365,12 +365,9 @@ _(none in last 24h)_
 
 ## New ideas on FeatureOS
 
-**Last 24h** — 2 new:
+**Last 24h** — 0 new:
 
-- [Configurable subaddress delimiter (_ or - besides +)](https://ideas.tb.pro/p/configurable-subaddress-delimiter-_-or-besides) · 1 votes · _untagged_
-  > What you’d like to see Allow configuring additional subaddress delimiters per account or domain, e.g. "_" or "-" in addition to "+". Why it matters Some websites reject "+" in email addresses. A…
-- [Multiple app passwords, optionally limited to IMAP/SMTP](https://ideas.tb.pro/p/multiple-app-passwords-optionally-limited-to-imap-smtp) · 1 votes · _untagged_
-  > Allow creating several named app passwords that can be revoked individually, optionally restricted by protocol (IMAP, SMTP, JMAP, DAV) Why it matters Right now there is exactly one app password. My…
+- _(none)_
 
 ## Status breakdown (cumulative)
 
@@ -454,47 +451,27 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 
 ## Tickets in last 24h — by theme
 
-### App setup / configuration — 2 tickets
-
-- **[#11894](https://tbpro.zendesk.com/agent/tickets/11894)** · Re: [Thundermail] Re: set up filter for a folder — why: **confused** · how: **explained**
-  > This is a follow-up to your previous request #11322 "set up filter for a folder" Hi, Monica. Sorry for the delayed response. I went on a trip and wasn't really checking email. I'm…
-- **[#11892](https://tbpro.zendesk.com/agent/tickets/11892)** · Send later is not working well
-  > I have been testing send later. I use it to send pdf documents. I am operating on a laptop. It is an Inspiron 15 3511 I have set it up to send 5 minutes later. The issues are 1.…
-
 ### Other / uncategorized — 1 tickets
 
-- **[#11883](https://tbpro.zendesk.com/agent/tickets/11883)** · EMAILS
-  > I am having a nightmare with the whole email scenario and finding it very difficult to see a solution
-
-### Early bird / invite / waitlist — 1 tickets
-
-- **[#11879](https://tbpro.zendesk.com/agent/tickets/11879)** · invitation to Join Account Creation
-  > Hello, I received an email to join Thundermail and in the process of creating the email for the Account details, I keep receiving an error message. Can you please help me create…
+- **[#11898](https://tbpro.zendesk.com/agent/tickets/11898)** · Connect thundermail in Iphone app
+  > I been followed all the instructions to include the email to my Mail app but is rejected, tired to try many times. Using the password created for that or using the one in the web.
 
 ## New tickets — last 24h
 
-- [11879](https://tbpro.zendesk.com/agent/tickets/11879) · [new] · 2026-11-28T03:09 · invitation to Join Account Creation
-- [11883](https://tbpro.zendesk.com/agent/tickets/11883) · [new] · 2026-11-28T08:14 · EMAILS
-- [11892](https://tbpro.zendesk.com/agent/tickets/11892) · [new] · 2026-11-28T19:24 · Send later is not working well
-- [11894](https://tbpro.zendesk.com/agent/tickets/11894) · [open] · 2026-11-28T20:33 · Re: [Thundermail] Re: set up filter for a folder
+- [11898](https://tbpro.zendesk.com/agent/tickets/11898) · [new] · 2026-11-29T00:20 · Connect thundermail in Iphone app
 
 ## Solved — last 24h
 
-- 👍 [11759](https://tbpro.zendesk.com/agent/tickets/11759) · 2026-11-27T21:18 · Calendar Services
-- · [11654](https://tbpro.zendesk.com/agent/tickets/11654) · 2026-11-28T00:01 · Email Loss Due to Forwarding Error
-- · [11567](https://tbpro.zendesk.com/agent/tickets/11567) · 2026-11-28T00:01 · Search doesn't work on mobile.
-- · [11518](https://tbpro.zendesk.com/agent/tickets/11518) · 2026-11-28T00:01 · Database error
-- 👍 [11573](https://tbpro.zendesk.com/agent/tickets/11573) · 2026-11-28T14:15 · Cannot create [email] or a catch-all - "You cannot use this email address", while other aliases on t
-- · [10535](https://tbpro.zendesk.com/agent/tickets/10535) · 2026-11-28T17:02 · Re: Re: Support Feedback: MACOS installer for desktop connection issues?: still need help?
-- · [11039](https://tbpro.zendesk.com/agent/tickets/11039) · 2026-11-28T18:11 · Missing features and questions
-- · [11550](https://tbpro.zendesk.com/agent/tickets/11550) · 2026-11-28T19:07 · Recovery Email Address
-- · [11547](https://tbpro.zendesk.com/agent/tickets/11547) · 2026-11-28T19:09 · Unable to Sign-In on any browser on Windows 11 when using Thundermail
-- · [11513](https://tbpro.zendesk.com/agent/tickets/11513) · 2026-11-28T19:09 · User-configurable Filters
-- · [11561](https://tbpro.zendesk.com/agent/tickets/11561) · 2026-11-28T20:08 · Alias stopped forwarding 
-- · [11579](https://tbpro.zendesk.com/agent/tickets/11579) · 2026-11-28T20:10 · No monthly option
-- · [11601](https://tbpro.zendesk.com/agent/tickets/11601) · 2026-11-28T20:10 · Refund request
-- · [11599](https://tbpro.zendesk.com/agent/tickets/11599) · 2026-11-28T20:10 · Imap not working
-- · [11607](https://tbpro.zendesk.com/agent/tickets/11607) · 2026-11-28T20:10 · Sending email to Outlook.com
+- · [11451](https://tbpro.zendesk.com/agent/tickets/11451) · 2026-11-28T21:11 · My account?  
+- · [11605](https://tbpro.zendesk.com/agent/tickets/11605) · 2026-11-28T21:13 · 454 4.7.0 Temporary authentication failure
+- · [11553](https://tbpro.zendesk.com/agent/tickets/11553) · 2026-11-28T21:13 · Not receiving emails from Microsoft
+- · [11562](https://tbpro.zendesk.com/agent/tickets/11562) · 2026-11-28T21:15 · Subject: 2FA Reset Request: [email]
+- · [11602](https://tbpro.zendesk.com/agent/tickets/11602) · 2026-11-28T22:04 · How to create and synchronize my thundermail calander?
+- · [11592](https://tbpro.zendesk.com/agent/tickets/11592) · 2026-11-28T22:05 · Account email change
+- · [11613](https://tbpro.zendesk.com/agent/tickets/11613) · 2026-11-28T23:06 · Appointment calendars
+- · [11549](https://tbpro.zendesk.com/agent/tickets/11549) · 2026-11-28T23:06 · CalDAV-Synchronisierung fehlerhaft – Thunderbird, DAVx⁵ und Appointment
+- · [11572](https://tbpro.zendesk.com/agent/tickets/11572) · 2026-11-29T00:03 · Account cancellation and refund
+- · [11009](https://tbpro.zendesk.com/agent/tickets/11009) · 2026-11-29T02:02 · New ticket request
 
 ---
 _**Legend:** 🔎 emerging pattern · 🔧 open GitHub issue · ✅ closed GitHub issue · 🔗 linked issue · 👍 positive CSAT · 👎 negative CSAT_
