@@ -1,6 +1,6 @@
 # Thundermail — Flight 8 Live Report · 2026-11-29
 
-_Updated: **2026-11-29 03:18 ET** · refreshes hourly_  
+_Updated: **2026-11-29 04:15 ET** · refreshes hourly_  
 _24h window: 2026-11-28T16:00 → 2026-11-29T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
@@ -264,7 +264,7 @@ Flight 8 is **day 112** of rollout — **35,000 invitees**, **1413 tickets** so 
 ### [#11631](https://tbpro.zendesk.com/agent/tickets/11631) · [hold] · [thunderbird-accounts/1513] Adding an alias can result in "You cannot use this email address"
 - ✅ GitHub: [thunderbird/thunderbird-accounts#1513](https://github.com/thunderbird/thunderbird-accounts/issues/1513) · _Adding an alias can result in ""You cannot use this email address"_
 - 5 incident(s):
-  - [#11511](https://tbpro.zendesk.com/agent/tickets/11511) · [pending] · 2026-11-20 · _cannot send emails with my domain_
+  - [#11511](https://tbpro.zendesk.com/agent/tickets/11511) · [open] · 2026-11-20 · _cannot send emails with my domain_
   - [#11532](https://tbpro.zendesk.com/agent/tickets/11532) · [open] · 2026-11-20 · _Alias on verified custom domain disappeared, cannot be recreated, sending rejected_
   - [#11573](https://tbpro.zendesk.com/agent/tickets/11573) · [solved] · 2026-11-22 · _Cannot create [email] or a catch-all - "You cannot use this email address", while other aliases on the same domain work_
   - [#11662](https://tbpro.zendesk.com/agent/tickets/11662) · [hold] · 2026-11-24 · _Delivered-To headers are inconsistent for custom domain_
@@ -373,9 +373,9 @@ _(none in last 24h)_
 
 - **closed**: 1259
 - **solved**: 56
-- **pending**: 50
+- **pending**: 49
 - **hold**: 29
-- **open**: 11
+- **open**: 12
 - **new**: 8
 
 ## Service (cumulative)
