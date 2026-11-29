@@ -1,6 +1,6 @@
 # Thundermail — Flight 8 Live Report · 2026-11-29
 
-_Updated: **2026-11-29 10:13 ET** · refreshes hourly_  
+_Updated: **2026-11-29 11:15 ET** · refreshes hourly_  
 _24h window: 2026-11-28T16:00 → 2026-11-29T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
@@ -9,12 +9,12 @@ Flight 8 is **day 112** of rollout — **35,000 invitees**, **1418 tickets** so 
 
 ## At a glance
 
-- **6** new tickets in last 24h · **10** solved in last 24h
+- **6** new tickets in last 24h · **12** solved in last 24h
 - **1418** tickets total since launch · contact rate **4%** of 35000 invitees
 - **CSAT (24h)**: 100%  (1 good / 0 bad)
 - **CSAT (since launch)**: 95%  (234 good / 12 bad)
 - **New FeatureOS ideas (24h)**: 0 · **since launch**: 100
-- **Median AHT**: 144.6h · mean 178.7h (proxy: updated_at − created_at, 54 solved tickets)
+- **Median AHT**: 144.6h · mean 178.1h (proxy: updated_at − created_at, 54 solved tickets)
 
 ## Known problems — 19 problem(s), 195 incident(s)
 
@@ -371,9 +371,9 @@ _(none in last 24h)_
 
 ## Status breakdown (cumulative)
 
-- **closed**: 1261
+- **closed**: 1263
 - **solved**: 54
-- **pending**: 49
+- **pending**: 47
 - **hold**: 29
 - **new**: 13
 - **open**: 12
@@ -490,6 +490,8 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - · [11549](https://tbpro.zendesk.com/agent/tickets/11549) · 2026-11-28T23:06 · CalDAV-Synchronisierung fehlerhaft – Thunderbird, DAVx⁵ und Appointment
 - · [11572](https://tbpro.zendesk.com/agent/tickets/11572) · 2026-11-29T00:03 · Account cancellation and refund
 - · [11009](https://tbpro.zendesk.com/agent/tickets/11009) · 2026-11-29T02:02 · New ticket request
+- · [11639](https://tbpro.zendesk.com/agent/tickets/11639) · 2026-11-29T16:05 · Appointment seems to be unable to sync to the calendar
+- · [11539](https://tbpro.zendesk.com/agent/tickets/11539) · 2026-11-29T16:09 · Cannot connect using App Password
 
 ---
 _**Legend:** 🔎 emerging pattern · 🔧 open GitHub issue · ✅ closed GitHub issue · 🔗 linked issue · 👍 positive CSAT · 👎 negative CSAT_
