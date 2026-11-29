@@ -1,20 +1,20 @@
 # Thundermail — Flight 8 Live Report · 2026-11-29
 
-_Updated: **2026-11-29 12:12 ET** · refreshes hourly_  
+_Updated: **2026-11-29 13:17 ET** · refreshes hourly_  
 _24h window: 2026-11-28T16:00 → 2026-11-29T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
 
-Flight 8 is **day 112** of rollout — **35,000 invitees**, **1419 tickets** so far (4.1% contact rate). CSAT since launch: **95%**. Top theme: **Aliases**. **19 known problem(s)** being tracked.
+Flight 8 is **day 112** of rollout — **35,000 invitees**, **1420 tickets** so far (4.1% contact rate). CSAT since launch: **95%**. Top theme: **Aliases**. **19 known problem(s)** being tracked.
 
 ## At a glance
 
-- **7** new tickets in last 24h · **13** solved in last 24h
-- **1419** tickets total since launch · contact rate **4%** of 35000 invitees
+- **8** new tickets in last 24h · **14** solved in last 24h
+- **1420** tickets total since launch · contact rate **4%** of 35000 invitees
 - **CSAT (24h)**: 100%  (2 good / 0 bad)
 - **CSAT (since launch)**: 95%  (235 good / 12 bad)
 - **New FeatureOS ideas (24h)**: 0 · **since launch**: 100
-- **Median AHT**: 145.2h · mean 179.8h (proxy: updated_at − created_at, 54 solved tickets)
+- **Median AHT**: 145.4h · mean 178.7h (proxy: updated_at − created_at, 53 solved tickets)
 
 ## Known problems — 19 problem(s), 195 incident(s)
 
@@ -371,12 +371,12 @@ _(none in last 24h)_
 
 ## Status breakdown (cumulative)
 
-- **closed**: 1263
-- **solved**: 54
-- **pending**: 47
-- **hold**: 29
-- **new**: 14
-- **open**: 12
+- **closed**: 1265
+- **solved**: 53
+- **pending**: 45
+- **hold**: 28
+- **new**: 15
+- **open**: 14
 
 ## Service (cumulative)
 
@@ -464,6 +464,11 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - **[#11898](https://tbpro.zendesk.com/agent/tickets/11898)** · Connect thundermail in Iphone app
   > I been followed all the instructions to include the email to my Mail app but is rejected, tired to try many times. Using the password created for that or using the one in the web.
 
+### Webmail — 1 tickets
+
+- **[#11919](https://tbpro.zendesk.com/agent/tickets/11919)** · Having copies of sent messages
+  > **Thunderbird cannot save sent messages to Thundermail** _Technical summary and troubleshooting record for Thundermail Support_ ## 1. Problem summary Thunderbird successfully…
+
 ### Account access issues — 1 tickets
 
 - **[#11918](https://tbpro.zendesk.com/agent/tickets/11918)** · forgot password
@@ -483,6 +488,7 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - [11910](https://tbpro.zendesk.com/agent/tickets/11910) · [new] · 2026-11-29T12:36 · Ich möchte kein Jahresabo 
 - [11914](https://tbpro.zendesk.com/agent/tickets/11914) · [new] · 2026-11-29T14:35 · comment retouver mot de passe
 - [11918](https://tbpro.zendesk.com/agent/tickets/11918) · [new] · 2026-11-29T16:30 · forgot password
+- [11919](https://tbpro.zendesk.com/agent/tickets/11919) · [new] · 2026-11-29T17:59 · Having copies of sent messages
 
 ## Solved — last 24h
 
@@ -499,6 +505,7 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - · [11639](https://tbpro.zendesk.com/agent/tickets/11639) · 2026-11-29T16:05 · Appointment seems to be unable to sync to the calendar
 - · [11539](https://tbpro.zendesk.com/agent/tickets/11539) · 2026-11-29T16:09 · Cannot connect using App Password
 - 👍 [11559](https://tbpro.zendesk.com/agent/tickets/11559) · 2026-11-29T17:09 · Email verification
+- · [11630](https://tbpro.zendesk.com/agent/tickets/11630) · 2026-11-29T18:03 · Appointment don't accept thunderbird calendar
 
 ---
 _**Legend:** 🔎 emerging pattern · 🔧 open GitHub issue · ✅ closed GitHub issue · 🔗 linked issue · 👍 positive CSAT · 👎 negative CSAT_
