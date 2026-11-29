@@ -1,20 +1,20 @@
 # Thundermail — Flight 8 Live Report · 2026-11-29
 
-_Updated: **2026-11-29 09:14 ET** · refreshes hourly_  
+_Updated: **2026-11-29 10:13 ET** · refreshes hourly_  
 _24h window: 2026-11-28T16:00 → 2026-11-29T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
 
-Flight 8 is **day 112** of rollout — **35,000 invitees**, **1417 tickets** so far (4.0% contact rate). CSAT since launch: **95%**. Top theme: **Aliases**. **19 known problem(s)** being tracked.
+Flight 8 is **day 112** of rollout — **35,000 invitees**, **1418 tickets** so far (4.1% contact rate). CSAT since launch: **95%**. Top theme: **Aliases**. **19 known problem(s)** being tracked.
 
 ## At a glance
 
-- **5** new tickets in last 24h · **10** solved in last 24h
-- **1417** tickets total since launch · contact rate **4%** of 35000 invitees
+- **6** new tickets in last 24h · **10** solved in last 24h
+- **1418** tickets total since launch · contact rate **4%** of 35000 invitees
 - **CSAT (24h)**: 100%  (1 good / 0 bad)
 - **CSAT (since launch)**: 95%  (234 good / 12 bad)
 - **New FeatureOS ideas (24h)**: 0 · **since launch**: 100
-- **Median AHT**: 144.3h · mean 176.8h (proxy: updated_at − created_at, 56 solved tickets)
+- **Median AHT**: 144.6h · mean 178.7h (proxy: updated_at − created_at, 54 solved tickets)
 
 ## Known problems — 19 problem(s), 195 incident(s)
 
@@ -371,16 +371,16 @@ _(none in last 24h)_
 
 ## Status breakdown (cumulative)
 
-- **closed**: 1259
-- **solved**: 56
+- **closed**: 1261
+- **solved**: 54
 - **pending**: 49
 - **hold**: 29
+- **new**: 13
 - **open**: 12
-- **new**: 12
 
 ## Service (cumulative)
 
-- **Account Hub**: 774
+- **Account Hub**: 775
 - **Thundermail**: 521
 - **Send**: 31
 - **Appointment**: 18
@@ -451,8 +451,10 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 
 ## Tickets in last 24h — by theme
 
-### Other / uncategorized — 4 tickets
+### Other / uncategorized — 5 tickets
 
+- **[#11914](https://tbpro.zendesk.com/agent/tickets/11914)** · comment retouver mot de passe
+  > je n'ai plus acces à thunderbird, oubli mot de passe
 - **[#11910](https://tbpro.zendesk.com/agent/tickets/11910)** · Ich möchte kein Jahresabo 
   > 6 Monate Abo soll mit dem Mobilanbieter O2 Telefonica Germany abgerechnet werden.Geht das?
 - **[#11907](https://tbpro.zendesk.com/agent/tickets/11907)** · konto öffnen
@@ -474,6 +476,7 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - [11907](https://tbpro.zendesk.com/agent/tickets/11907) · [new] · 2026-11-29T10:38 · konto öffnen
 - [11908](https://tbpro.zendesk.com/agent/tickets/11908) · [new] · 2026-11-29T12:06 · Expired Waitlist Token?
 - [11910](https://tbpro.zendesk.com/agent/tickets/11910) · [new] · 2026-11-29T12:36 · Ich möchte kein Jahresabo 
+- [11914](https://tbpro.zendesk.com/agent/tickets/11914) · [new] · 2026-11-29T14:35 · comment retouver mot de passe
 
 ## Solved — last 24h
 
