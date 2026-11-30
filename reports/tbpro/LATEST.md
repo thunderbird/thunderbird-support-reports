@@ -1,20 +1,20 @@
-# Thundermail — Flight 8 Live Report · 2026-11-29
+# Thundermail — Flight 8 Live Report · 2026-11-30
 
-_Updated: **2026-11-29 23:19 ET** · refreshes hourly_  
-_24h window: 2026-11-28T16:00 → 2026-11-29T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
+_Updated: **2026-11-30 00:18 ET** · refreshes hourly_  
+_24h window: 2026-11-29T16:00 → 2026-11-30T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
 
-Flight 8 is **day 112** of rollout — **35,000 invitees**, **1424 tickets** so far (4.1% contact rate). CSAT since launch: **95%**. Top theme: **Aliases**. **19 known problem(s)** being tracked.
+Flight 8 is **day 113** of rollout — **35,000 invitees**, **1424 tickets** so far (4.1% contact rate). CSAT since launch: **95%**. Top theme: **Aliases**. **19 known problem(s)** being tracked.
 
 ## At a glance
 
-- **9** new tickets in last 24h · **15** solved in last 24h
+- **3** new tickets in last 24h · **10** solved in last 24h
 - **1424** tickets total since launch · contact rate **4%** of 35000 invitees
-- **CSAT (24h)**: 100%  (1 good / 0 bad)
+- **CSAT (24h)**: 100%  (3 good / 0 bad)
 - **CSAT (since launch)**: 95%  (235 good / 12 bad)
 - **New FeatureOS ideas (24h)**: 0 · **since launch**: 100
-- **Median AHT**: 154.5h · mean 222.3h (proxy: updated_at − created_at, 59 solved tickets)
+- **Median AHT**: 153.3h · mean 220.1h (proxy: updated_at − created_at, 60 solved tickets)
 
 ## Known problems — 19 problem(s), 195 incident(s)
 
@@ -372,11 +372,11 @@ _(none in last 24h)_
 ## Status breakdown (cumulative)
 
 - **closed**: 1270
-- **solved**: 59
-- **pending**: 33
-- **hold**: 27
+- **solved**: 60
+- **pending**: 34
+- **hold**: 28
 - **new**: 19
-- **open**: 16
+- **open**: 13
 
 ## Service (cumulative)
 
@@ -425,8 +425,8 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - **curious** + **n/a**: 3
 - **change request** + **escalated**: 3
 - **change request** + **investigated**: 3
-- **other** + **escalated**: 3
 - **concerned** + **redirected**: 3
+- **other** + **escalated**: 3
 - **telling us** + **—**: 3
 - **curious** + **redirected**: 3
 - **confused** + **n/a**: 3
@@ -451,68 +451,39 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 
 ## Tickets in last 24h — by theme
 
-### Other / uncategorized — 5 tickets
+### Email Protocols (IMAP/SMTP/POP) — 1 tickets
 
-- **[#11914](https://tbpro.zendesk.com/agent/tickets/11914)** · comment retouver mot de passe
-  > je n'ai plus acces à thunderbird, oubli mot de passe
-- **[#11910](https://tbpro.zendesk.com/agent/tickets/11910)** · Ich möchte kein Jahresabo 
-  > 6 Monate Abo soll mit dem Mobilanbieter O2 Telefonica Germany abgerechnet werden.Geht das?
-- **[#11907](https://tbpro.zendesk.com/agent/tickets/11907)** · konto öffnen
-  > ich habe ein konto schon seid jahren
-- **[#11906](https://tbpro.zendesk.com/agent/tickets/11906)** · warum kann ich mehr auf mein konto zugreifen
-  > ich kann mein konto nicht mehr öffnen
-- **[#11898](https://tbpro.zendesk.com/agent/tickets/11898)** · Connect thundermail in Iphone app
-  > I been followed all the instructions to include the email to my Mail app but is rejected, tired to try many times. Using the password created for that or using the one in the web.
+- **[#11927](https://tbpro.zendesk.com/agent/tickets/11927)** · google integration
+  > Hello, I’ve used Thunderbird for years specifically because adding a Google account (email + calendar + contacts) was seamless. That experience has been removed. On a fresh…
 
-### App setup / configuration — 1 tickets
+### Subscription / billing / refund / cancel — 1 tickets
 
-- **[#11922](https://tbpro.zendesk.com/agent/tickets/11922)** · Tablet app
-  > Have Thunderbird on my computer but can't install it on my tablet
-
-### Webmail — 1 tickets
-
-- **[#11919](https://tbpro.zendesk.com/agent/tickets/11919)** · Having copies of sent messages
-  > **Thunderbird cannot save sent messages to Thundermail** _Technical summary and troubleshooting record for Thundermail Support_ ## 1. Problem summary Thunderbird successfully…
-
-### Account access issues — 1 tickets
-
-- **[#11918](https://tbpro.zendesk.com/agent/tickets/11918)** · forgot password
-  > how can we get on
+- **[#11925](https://tbpro.zendesk.com/agent/tickets/11925)** · Thunder mail VAT number and business invoice
+  > Before I activate my account, can you tell me if I am able to use my business VAT number (from Portugal) and get a business invoice?
 
 ### Early bird / invite / waitlist — 1 tickets
 
-- **[#11908](https://tbpro.zendesk.com/agent/tickets/11908)** · Expired Waitlist Token?
-  > I signed up for the waitlist with [email]. I eventually got in, and started the registration process, but never completed it. I lost the email reservation I made since I didn't…
+- **[#11924](https://tbpro.zendesk.com/agent/tickets/11924)** · Request for Expedited Thundermail Early Bird Invitation
+  > Hello [name], I'm writing to express my interest in receiving an expedited invitation to the Thundermail Early Bird program. I'm particularly interested in Thundermail because of…
 
 ## New tickets — last 24h
 
-- [11898](https://tbpro.zendesk.com/agent/tickets/11898) · [new] · 2026-11-29T00:20 · Connect thundermail in Iphone app
-- [11906](https://tbpro.zendesk.com/agent/tickets/11906) · [new] · 2026-11-29T10:36 · warum kann ich mehr auf mein konto zugreifen
-- [11907](https://tbpro.zendesk.com/agent/tickets/11907) · [new] · 2026-11-29T10:38 · konto öffnen
-- [11908](https://tbpro.zendesk.com/agent/tickets/11908) · [new] · 2026-11-29T12:06 · Expired Waitlist Token?
-- [11910](https://tbpro.zendesk.com/agent/tickets/11910) · [new] · 2026-11-29T12:36 · Ich möchte kein Jahresabo 
-- [11914](https://tbpro.zendesk.com/agent/tickets/11914) · [new] · 2026-11-29T14:35 · comment retouver mot de passe
-- [11918](https://tbpro.zendesk.com/agent/tickets/11918) · [new] · 2026-11-29T16:30 · forgot password
-- [11919](https://tbpro.zendesk.com/agent/tickets/11919) · [new] · 2026-11-29T17:59 · Having copies of sent messages
-- [11922](https://tbpro.zendesk.com/agent/tickets/11922) · [new] · 2026-11-29T19:13 · Tablet app
+- [11924](https://tbpro.zendesk.com/agent/tickets/11924) · [new] · 2026-11-29T22:18 · Request for Expedited Thundermail Early Bird Invitation
+- [11925](https://tbpro.zendesk.com/agent/tickets/11925) · [new] · 2026-11-29T23:14 · Thunder mail VAT number and business invoice
+- [11927](https://tbpro.zendesk.com/agent/tickets/11927) · [new] · 2026-11-29T23:39 · google integration
 
 ## Solved — last 24h
 
-- · [11451](https://tbpro.zendesk.com/agent/tickets/11451) · 2026-11-28T21:11 · My account?  
-- · [11605](https://tbpro.zendesk.com/agent/tickets/11605) · 2026-11-28T21:13 · 454 4.7.0 Temporary authentication failure
-- · [11553](https://tbpro.zendesk.com/agent/tickets/11553) · 2026-11-28T21:13 · Not receiving emails from Microsoft
-- · [11562](https://tbpro.zendesk.com/agent/tickets/11562) · 2026-11-28T21:15 · Subject: 2FA Reset Request: [email]
-- · [11602](https://tbpro.zendesk.com/agent/tickets/11602) · 2026-11-28T22:04 · How to create and synchronize my thundermail calander?
-- · [11592](https://tbpro.zendesk.com/agent/tickets/11592) · 2026-11-28T22:05 · Account email change
-- · [11613](https://tbpro.zendesk.com/agent/tickets/11613) · 2026-11-28T23:06 · Appointment calendars
-- · [11549](https://tbpro.zendesk.com/agent/tickets/11549) · 2026-11-28T23:06 · CalDAV-Synchronisierung fehlerhaft – Thunderbird, DAVx⁵ und Appointment
-- · [11572](https://tbpro.zendesk.com/agent/tickets/11572) · 2026-11-29T00:03 · Account cancellation and refund
-- · [11009](https://tbpro.zendesk.com/agent/tickets/11009) · 2026-11-29T02:02 · New ticket request
-- · [11639](https://tbpro.zendesk.com/agent/tickets/11639) · 2026-11-29T16:05 · Appointment seems to be unable to sync to the calendar
-- · [11539](https://tbpro.zendesk.com/agent/tickets/11539) · 2026-11-29T16:09 · Cannot connect using App Password
-- · [11630](https://tbpro.zendesk.com/agent/tickets/11630) · 2026-11-29T18:03 · Appointment don't accept thunderbird calendar
-- · [11418](https://tbpro.zendesk.com/agent/tickets/11418) · 2026-11-29T19:03 · Apppintment
-- · [11397](https://tbpro.zendesk.com/agent/tickets/11397) · 2026-11-29T19:03 · Creating new email accounts with a custom domain
+- · [11640](https://tbpro.zendesk.com/agent/tickets/11640) · 2026-11-29T21:01 · Obter conta 
+- 👍 [10637](https://tbpro.zendesk.com/agent/tickets/10637) · 2026-11-29T21:02 · Re: [Thundermail] Re: Test Email – Delivery Issue with [domain]
+- · [11659](https://tbpro.zendesk.com/agent/tickets/11659) · 2026-11-29T21:03 · Can't remember my Thundermail address after waitlist sign-up
+- · [8689](https://tbpro.zendesk.com/agent/tickets/8689) · 2026-11-29T22:03 · Slow and failing Send uploads
+- · [11473](https://tbpro.zendesk.com/agent/tickets/11473) · 2026-11-29T22:04 · Upload files to "Send" with a CLI tool
+- · [11647](https://tbpro.zendesk.com/agent/tickets/11647) · 2026-11-29T23:05 · Adding family members
+- · [11571](https://tbpro.zendesk.com/agent/tickets/11571) · 2026-11-30T00:10 · Account options
+- · [11554](https://tbpro.zendesk.com/agent/tickets/11554) · 2026-11-30T00:12 · lost my sign in information
+- · [11603](https://tbpro.zendesk.com/agent/tickets/11603) · 2026-11-30T00:12 · Multiple accounts
+- · [11788](https://tbpro.zendesk.com/agent/tickets/11788) · 2026-11-30T04:22 · Custom Domain DNS Records
 
 ---
 _**Legend:** 🔎 emerging pattern · 🔧 open GitHub issue · ✅ closed GitHub issue · 🔗 linked issue · 👍 positive CSAT · 👎 negative CSAT_
