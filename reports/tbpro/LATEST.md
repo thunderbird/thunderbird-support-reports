@@ -1,26 +1,28 @@
 # Thundermail — Flight 8 Live Report · 2026-11-30
 
-_Updated: **2026-11-30 15:16 ET** · refreshes hourly_  
+_Updated: **2026-11-30 16:15 ET** · refreshes hourly_  
 _24h window: 2026-11-29T16:00 → 2026-11-30T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
 
-Flight 8 is **day 113** of rollout — **35,000 invitees**, **1431 tickets** so far (4.1% contact rate). CSAT since launch: **95%**. Top theme: **Aliases**. **19 known problem(s)** being tracked.
+Flight 8 is **day 113** of rollout — **35,000 invitees**, **1440 tickets** so far (4.1% contact rate). CSAT since launch: **95%**. Top theme: **Aliases**. **19 known problem(s)** being tracked.
 
 ## At a glance
 
-- **11** new tickets in last 24h · **51** solved in last 24h
-- **1431** tickets total since launch · contact rate **4%** of 35000 invitees
-- **CSAT (24h)**: 88%  (7 good / 1 bad)
-- **CSAT (since launch)**: 95%  (237 good / 13 bad)
+- **19** new tickets in last 24h · **50** solved in last 24h
+- **1440** tickets total since launch · contact rate **4%** of 35000 invitees
+- **CSAT (24h)**: 90%  (9 good / 1 bad)
+- **CSAT (since launch)**: 95%  (238 good / 13 bad)
 - **New FeatureOS ideas (24h)**: 1 · **since launch**: 100
-- **Median AHT**: 191.0h · mean 239.7h (proxy: updated_at − created_at, 62 solved tickets)
+- **Median AHT**: 190.8h · mean 237.1h (proxy: updated_at − created_at, 63 solved tickets)
 
 ## 🔎 Emerging patterns to investigate
 
 _Phrases appearing in 24h tickets at significantly above-baseline rates. If a row points at multiple new tickets and the phrase doesn't match an existing known problem, it's a candidate for a new one._
 
-- **"recently stalwart complex"** — 2 tickets in 24h (new; baseline 0 cum) — [#11928](https://tbpro.zendesk.com/agent/tickets/11928), [#11954](https://tbpro.zendesk.com/agent/tickets/11954)
+- **"server tested"** — 2 tickets in 24h (new; baseline 0 cum) — [#11928](https://tbpro.zendesk.com/agent/tickets/11928), [#11954](https://tbpro.zendesk.com/agent/tickets/11954)
+- **"payment processed"** — 2 tickets in 24h (112.0× baseline; baseline 2 cum) — [#11961](https://tbpro.zendesk.com/agent/tickets/11961), [#11965](https://tbpro.zendesk.com/agent/tickets/11965)
+- **"refund request"** — 2 tickets in 24h (9.7× baseline; baseline 23 cum) — [#11956](https://tbpro.zendesk.com/agent/tickets/11956), [#11962](https://tbpro.zendesk.com/agent/tickets/11962)
 
 ## Known problems — 19 problem(s), 195 incident(s)
 
@@ -367,10 +369,16 @@ Henning Gerken_
 - 👎 [11549](https://tbpro.zendesk.com/agent/tickets/11549) · _CalDAV-Synchronisierung fehlerhaft – Thunderbird, DAVx⁵ und Appointment_  
   - Reason: **My issue wasn't resolved** · Comment: _musste mir alleine helfen und ein anderem weg nehmen aber das problem wurde nicht gelösst und es hat sich auch keiner gemeldet._
 
-## Refund & cancellation tickets (last 24h) — 1
+## Refund & cancellation tickets (last 24h) — 4
 
 - [11956](https://tbpro.zendesk.com/agent/tickets/11956) · [pending] · _Thundermail annual subscription refund request_
   > after some navigation and further research I have decided Thunder mail is not for me.
+- [11962](https://tbpro.zendesk.com/agent/tickets/11962) · [open] · _refund request_
+  > Since the service was completed too late, I would like a refund.
+- [11967](https://tbpro.zendesk.com/agent/tickets/11967) · [new] · _Cancel Subscription_
+  > Please cancel my subscription
+- [11968](https://tbpro.zendesk.com/agent/tickets/11968) · [new] · _Please cancel my subscription to Thundermail and issue a refund_
+  > Please cancel my subscription to Thundermail and issue a refund
 
 ## New ideas on FeatureOS
 
@@ -381,16 +389,17 @@ Henning Gerken_
 
 ## Status breakdown (cumulative)
 
-- **closed**: 1281
-- **solved**: 62
-- **pending**: 40
+- **closed**: 1284
+- **solved**: 63
+- **pending**: 39
 - **hold**: 28
 - **open**: 20
+- **new**: 6
 
 ## Service (cumulative)
 
-- **Account Hub**: 785
-- **Thundermail**: 526
+- **Account Hub**: 789
+- **Thundermail**: 531
 - **Send**: 30
 - **Appointment**: 18
 
@@ -398,11 +407,11 @@ Henning Gerken_
 
 _How the user arrived (why) and how we resolved it (how) — agent-assigned per ticket._
 
-- **curious** + **explained**: 264
+- **curious** + **explained**: 266
 - **change request** + **actioned**: 194
 - **blocked** + **explained**: 132
 - **confused** + **explained**: 116
-- **confused** + **redirected**: 75
+- **confused** + **redirected**: 76
 - **curious** + **informed**: 72
 - **confused** + **informed**: 68
 - **blocked** + **redirected**: 65
@@ -460,6 +469,17 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 
 ## Tickets in last 24h — by theme
 
+### Subscription / billing / refund / cancel — 4 tickets
+
+- **[#11967](https://tbpro.zendesk.com/agent/tickets/11967)** · Cancel Subscription
+  > Please cancel my subscription
+- **[#11962](https://tbpro.zendesk.com/agent/tickets/11962)** · refund request
+  > Since the service was completed too late, I would like a refund.
+- **[#11960](https://tbpro.zendesk.com/agent/tickets/11960)** · Thunderbird
+  > I got a payment page but it doesn't load...it is like it is trying to load but it doesn't finish.
+- **[#11956](https://tbpro.zendesk.com/agent/tickets/11956)** · Thundermail annual subscription refund request — why: **change request** · how: **actioned**
+  > after some navigation and further research I have decided Thunder mail is not for me.
+
 ### Email Protocols (IMAP/SMTP/POP) — 4 tickets
 
 - **[#11954](https://tbpro.zendesk.com/agent/tickets/11954)** · vandelay import failing - I have about 800 "mailboxes" (IMAP folders)
@@ -471,25 +491,36 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - **[#11927](https://tbpro.zendesk.com/agent/tickets/11927)** · google integration
   > Hello, I’ve used Thunderbird for years specifically because adding a Google account (email + calendar + contacts) was seamless. That experience has been removed. On a fresh…
 
-### Other / uncategorized — 1 tickets
+### Account access issues — 2 tickets
 
+- **[#11966](https://tbpro.zendesk.com/agent/tickets/11966)** · Link activation
+  > Oh my god, i just messed up my thunderbird pro activation. I created [email], but i didn’t file my newly generated password. There is no recovery account installed yet. After…
+- **[#11963](https://tbpro.zendesk.com/agent/tickets/11963)** · Can't access new accoutn
+  > Hello, I received the invite, it asked me to select/create an email I verified my old email I can't login with the thundermail email I created Thanks, [name]
+
+### Early bird / invite / waitlist — 2 tickets
+
+- **[#11965](https://tbpro.zendesk.com/agent/tickets/11965)** · Paid Early Bird account still shows "payment is being processed"
+  > Hi, I signed up for Thundermail Early Bird today (30 November) and the payment has gone through. Paddle has sent a paid invoice, reference 9312-16984, for £55.00. My account still…
+- **[#11961](https://tbpro.zendesk.com/agent/tickets/11961)** · Account setup not completing
+  > My account setup seems to be stuck at "Your payment is being processed." - I have received the receipt from paddle (attached). - I also checked the [domain] link to confirm that…
+
+### Other / uncategorized — 2 tickets
+
+- **[#11964](https://tbpro.zendesk.com/agent/tickets/11964)** · sub
+  > why it is yearly i wanted to pay monthy
 - **[#11959](https://tbpro.zendesk.com/agent/tickets/11959)** · Paddle Subscription Email Update
   > Hi, I'd like my subscription email on the Paddle page updated from "[email]" -> "[email]". Best, Jordan Steinke
-
-### Account access issues — 1 tickets
-
-- **[#11955](https://tbpro.zendesk.com/agent/tickets/11955)** · Can't log in 
-  > Help me log in. Just getting thunderbird for my android.
 
 ### Email sending / receiving / SMTP / IMAP — 1 tickets
 
 - **[#11953](https://tbpro.zendesk.com/agent/tickets/11953)** · not receiving email
   > I have set up our account and had certain emails generated to come to our thunderbird email. There has been no mail coming through. What is going on? HOw do I fix this?
 
-### Subscription / billing / refund / cancel — 1 tickets
+### Account access issues — Account Hub trouble — 1 tickets
 
-- **[#11956](https://tbpro.zendesk.com/agent/tickets/11956)** · Thundermail annual subscription refund request — why: **change request** · how: **actioned**
-  > after some navigation and further research I have decided Thunder mail is not for me.
+- **[#11955](https://tbpro.zendesk.com/agent/tickets/11955)** · Can't log in  — why: **confused** · how: **redirected**
+  > Help me log in. Just getting thunderbird for my android.
 
 ### Pricing — payment issue — 1 tickets
 
@@ -516,9 +547,17 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - [11945](https://tbpro.zendesk.com/agent/tickets/11945) · [pending] · 2026-11-30T13:30 · Account page not loading
 - [11953](https://tbpro.zendesk.com/agent/tickets/11953) · [open] · 2026-11-30T18:34 · not receiving email
 - [11954](https://tbpro.zendesk.com/agent/tickets/11954) · [open] · 2026-11-30T19:05 · vandelay import failing - I have about 800 "mailboxes" (IMAP folders)
-- [11955](https://tbpro.zendesk.com/agent/tickets/11955) · [open] · 2026-11-30T19:05 · Can't log in 
+- [11955](https://tbpro.zendesk.com/agent/tickets/11955) · [pending] · 2026-11-30T19:05 · Can't log in 
 - [11956](https://tbpro.zendesk.com/agent/tickets/11956) · [pending] · 2026-11-30T19:29 · Thundermail annual subscription refund request
 - [11959](https://tbpro.zendesk.com/agent/tickets/11959) · [open] · 2026-11-30T20:05 · Paddle Subscription Email Update
+- [11960](https://tbpro.zendesk.com/agent/tickets/11960) · [open] · 2026-11-30T20:26 · Thunderbird
+- [11961](https://tbpro.zendesk.com/agent/tickets/11961) · [open] · 2026-11-30T20:27 · Account setup not completing
+- [11962](https://tbpro.zendesk.com/agent/tickets/11962) · [open] · 2026-11-30T20:32 · refund request
+- [11963](https://tbpro.zendesk.com/agent/tickets/11963) · [new] · 2026-11-30T20:35 · Can't access new accoutn
+- [11964](https://tbpro.zendesk.com/agent/tickets/11964) · [new] · 2026-11-30T20:42 · sub
+- [11965](https://tbpro.zendesk.com/agent/tickets/11965) · [new] · 2026-11-30T20:43 · Paid Early Bird account still shows "payment is being processed"
+- [11966](https://tbpro.zendesk.com/agent/tickets/11966) · [new] · 2026-11-30T20:44 · Link activation
+- [11967](https://tbpro.zendesk.com/agent/tickets/11967) · [new] · 2026-11-30T20:56 · Cancel Subscription
 
 ## Solved — last 24h
 
@@ -560,10 +599,7 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - · [11547](https://tbpro.zendesk.com/agent/tickets/11547) · 2026-11-30T19:02 · Unable to Sign-In on any browser on Windows 11 when using Thundermail
 - · [11539](https://tbpro.zendesk.com/agent/tickets/11539) · 2026-11-30T19:02 · Cannot connect using App Password
 - · [11513](https://tbpro.zendesk.com/agent/tickets/11513) · 2026-11-30T19:02 · User-configurable Filters
-- · [11508](https://tbpro.zendesk.com/agent/tickets/11508) · 2026-11-30T19:02 · IOS mail app not connecting to Thunderbird (Yes, I reset the app password per your update)
-- · [11504](https://tbpro.zendesk.com/agent/tickets/11504) · 2026-11-30T19:02 · URGENT: I am locked out of my thundermail account 
 - · [11492](https://tbpro.zendesk.com/agent/tickets/11492) · 2026-11-30T19:02 · Name from Email
-- · [11451](https://tbpro.zendesk.com/agent/tickets/11451) · 2026-11-30T19:02 · My account?  
 - · [11039](https://tbpro.zendesk.com/agent/tickets/11039) · 2026-11-30T19:02 · Missing features and questions
 - · [11658](https://tbpro.zendesk.com/agent/tickets/11658) · 2026-11-30T19:02 · Custom domain alias count
 - · [11490](https://tbpro.zendesk.com/agent/tickets/11490) · 2026-11-30T19:18 · Send email not working 
@@ -573,6 +609,8 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - · [11751](https://tbpro.zendesk.com/agent/tickets/11751) · 2026-11-30T20:12 · Feedback - Saving Contacts
 - · [11678](https://tbpro.zendesk.com/agent/tickets/11678) · 2026-11-30T20:12 · After recent maintenance can't send emails from Thunderbird (desktop, Android)
 - · [11346](https://tbpro.zendesk.com/agent/tickets/11346) · 2026-11-30T20:13 · How Can I create a Contact List like for a mailing list for a club?
+- 👍 [11683](https://tbpro.zendesk.com/agent/tickets/11683) · 2026-11-30T20:55 · Migrate 10GB of archived email into my account
+- 👍 [11451](https://tbpro.zendesk.com/agent/tickets/11451) · 2026-11-30T20:59 · My account?  
 
 ---
 _**Legend:** 🔎 emerging pattern · 🔧 open GitHub issue · ✅ closed GitHub issue · 🔗 linked issue · 👍 positive CSAT · 👎 negative CSAT_
