@@ -1,6 +1,6 @@
 # Thundermail — Flight 8 Live Report · 2026-11-30
 
-_Updated: **2026-11-30 11:20 ET** · refreshes hourly_  
+_Updated: **2026-11-30 12:15 ET** · refreshes hourly_  
 _24h window: 2026-11-29T16:00 → 2026-11-30T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
@@ -9,12 +9,12 @@ Flight 8 is **day 113** of rollout — **35,000 invitees**, **1427 tickets** so 
 
 ## At a glance
 
-- **6** new tickets in last 24h · **12** solved in last 24h
+- **6** new tickets in last 24h · **19** solved in last 24h
 - **1427** tickets total since launch · contact rate **4%** of 35000 invitees
 - **CSAT (24h)**: 100%  (5 good / 0 bad)
 - **CSAT (since launch)**: 95%  (235 good / 12 bad)
 - **New FeatureOS ideas (24h)**: 0 · **since launch**: 100
-- **Median AHT**: 155.4h · mean 220.3h (proxy: updated_at − created_at, 61 solved tickets)
+- **Median AHT**: 165.1h · mean 214.4h (proxy: updated_at − created_at, 66 solved tickets)
 
 ## Known problems — 19 problem(s), 194 incident(s)
 
@@ -26,7 +26,7 @@ Flight 8 is **day 113** of rollout — **35,000 invitees**, **1427 tickets** so 
   - [#9295](https://tbpro.zendesk.com/agent/tickets/9295) · [closed] · 2026-09-29 · _I got your Join The Early Bird Beta email but no authentication email received_
   - [#9350](https://tbpro.zendesk.com/agent/tickets/9350) · [closed] · 2026-10-01 · _Subscriptpion stuck a verifying email address_
   - [#10641](https://tbpro.zendesk.com/agent/tickets/10641) · [closed] · 2026-10-31 · _Thundermail acces_
-  - [#10848](https://tbpro.zendesk.com/agent/tickets/10848) · [solved] · 2026-11-05 · _password_
+  - [#10848](https://tbpro.zendesk.com/agent/tickets/10848) · [closed] · 2026-11-05 · _password_
 
 ### [#6905](https://tbpro.zendesk.com/agent/tickets/6905) · [closed] · [stormbox/60] Missing Custom Aliases from 'From' dropdown in Webmail
 - ✅ GitHub: [thunderbird/stormbox#60](https://github.com/thunderbird/stormbox/issues/60) · _Webmail - no mail from own domain_
@@ -245,14 +245,14 @@ Flight 8 is **day 113** of rollout — **35,000 invitees**, **1427 tickets** so 
 - 🔧 GitHub: [thunderbird/tbpro-add-on#1397](https://github.com/thunderbird/tbpro-add-on/issues/1397) · _SEND fails on slow (1.5 Mega bits / second or slower) internet connections for f_
 - 2 incident(s):
   - [#10491](https://tbpro.zendesk.com/agent/tickets/10491) · [closed] · 2026-10-26 · _Bug report on Send file upload_
-  - [#11648](https://tbpro.zendesk.com/agent/tickets/11648) · [open] · 2026-11-23 · _Large files uploaded in Send_
+  - [#11648](https://tbpro.zendesk.com/agent/tickets/11648) · [hold] · 2026-11-23 · _Large files uploaded in Send_
 
 ### [#11453](https://tbpro.zendesk.com/agent/tickets/11453) · [hold] · [stormbox/260] Inline picture pastes in Webmail set centre justification
 - 🔧 GitHub: [thunderbird/stormbox#260](https://github.com/thunderbird/stormbox/issues/260) · _Inline picture pastes in Webmail set centre justification_
 - 1 incident(s):
   - [#11039](https://tbpro.zendesk.com/agent/tickets/11039) · [solved] · 2026-11-10 · _Missing features and questions_
 
-### [#11626](https://tbpro.zendesk.com/agent/tickets/11626) · [hold] · [Tracking] Can't send emails outside of webmail "Mailbox not found" - Outlook and Yahoo
+### [#11626](https://tbpro.zendesk.com/agent/tickets/11626) · [solved] · [Tracking] Can't send emails outside of webmail "Mailbox not found" - Outlook and Yahoo
 - 6 incident(s):
   - [#11530](https://tbpro.zendesk.com/agent/tickets/11530) · [solved] · 2026-11-20 · _Re: [Thundermail] Re: Access through a Bookmark in FIREFOX_
   - [#11551](https://tbpro.zendesk.com/agent/tickets/11551) · [solved] · 2026-11-21 · _Sending from Thunderbird_
@@ -273,14 +273,14 @@ Flight 8 is **day 113** of rollout — **35,000 invitees**, **1427 tickets** so 
 ### [#11632](https://tbpro.zendesk.com/agent/tickets/11632) · [hold] · [thunderbird-accounts/#1507] Cannot create a new catch-all account or see existing catch-all
 - ✅ GitHub: [thunderbird/thunderbird-accounts#1507](https://github.com/thunderbird/thunderbird-accounts/issues/1507) · _Stalwart Upgrade: Adding catch-all fails_
 - 9 incident(s):
-  - [#11521](https://tbpro.zendesk.com/agent/tickets/11521) · [pending] · 2026-11-20 · _can't add my main email address_
-  - [#11537](https://tbpro.zendesk.com/agent/tickets/11537) · [pending] · 2026-11-21 · _Can't create alias?_
-  - [#11560](https://tbpro.zendesk.com/agent/tickets/11560) · [pending] · 2026-11-21 · _can't create catch all alias for custom domain_
-  - [#11577](https://tbpro.zendesk.com/agent/tickets/11577) · [pending] · 2026-11-22 · _SMTP: catch-all addresses can no longer send since the Nov 19 Stalwart 0.16 migration (501 5.5.4)_
+  - [#11521](https://tbpro.zendesk.com/agent/tickets/11521) · [solved] · 2026-11-20 · _can't add my main email address_
+  - [#11537](https://tbpro.zendesk.com/agent/tickets/11537) · [solved] · 2026-11-21 · _Can't create alias?_
+  - [#11560](https://tbpro.zendesk.com/agent/tickets/11560) · [solved] · 2026-11-21 · _can't create catch all alias for custom domain_
+  - [#11577](https://tbpro.zendesk.com/agent/tickets/11577) · [solved] · 2026-11-22 · _SMTP: catch-all addresses can no longer send since the Nov 19 Stalwart 0.16 migration (501 5.5.4)_
   - [#11589](https://tbpro.zendesk.com/agent/tickets/11589) · [solved] · 2026-11-22 · _Cannot create catch all alias for my custom domain._
   - [#11618](https://tbpro.zendesk.com/agent/tickets/11618) · [pending] · 2026-11-23 · _Critical: Catch-all alias disappeared and cannot be recreated – 550 Mailbox does not exist_
-  - [#11619](https://tbpro.zendesk.com/agent/tickets/11619) · [pending] · 2026-11-23 · _Catchall-Aliases for custom domains are gone and can't be re-added_
-  - [#11645](https://tbpro.zendesk.com/agent/tickets/11645) · [pending] · 2026-11-23 · _Cannot add catch-all email address_
+  - [#11619](https://tbpro.zendesk.com/agent/tickets/11619) · [solved] · 2026-11-23 · _Catchall-Aliases for custom domains are gone and can't be re-added_
+  - [#11645](https://tbpro.zendesk.com/agent/tickets/11645) · [solved] · 2026-11-23 · _Cannot add catch-all email address_
   - [#11682](https://tbpro.zendesk.com/agent/tickets/11682) · [solved] · 2026-11-24 · _"You are not allowed to send from this address" + Catch-All Aliases Vanished_
 
 ## Other tickets linked to GitHub — 12 ticket(s) → 13 issue(s)
@@ -370,35 +370,34 @@ _(none in last 24h)_
 
 ## Status breakdown (cumulative)
 
-- **closed**: 1270
-- **solved**: 61
-- **pending**: 42
+- **closed**: 1272
+- **solved**: 66
+- **pending**: 40
 - **hold**: 28
-- **open**: 20
-- **new**: 6
+- **open**: 21
 
 ## Service (cumulative)
 
-- **Account Hub**: 778
-- **Thundermail**: 525
-- **Send**: 31
+- **Account Hub**: 780
+- **Thundermail**: 526
+- **Send**: 30
 - **Appointment**: 18
 
 ## Why × How (cumulative)
 
 _How the user arrived (why) and how we resolved it (how) — agent-assigned per ticket._
 
-- **curious** + **explained**: 262
+- **curious** + **explained**: 264
 - **change request** + **actioned**: 193
 - **blocked** + **explained**: 131
-- **confused** + **explained**: 115
+- **confused** + **explained**: 116
+- **confused** + **redirected**: 73
 - **curious** + **informed**: 72
-- **confused** + **redirected**: 72
 - **confused** + **informed**: 68
 - **blocked** + **redirected**: 65
 - **blocked** + **investigated**: 59
-- **request** + **redirected**: 52
-- **blocked** + **escalated**: 45
+- **request** + **redirected**: 53
+- **blocked** + **escalated**: 46
 - **concerned** + **explained**: 36
 - **blocked** + **informed**: 30
 - **confused** + **—**: 17
@@ -478,7 +477,7 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 
 - [11924](https://tbpro.zendesk.com/agent/tickets/11924) · [pending] · 2026-11-29T22:18 · Request for Expedited Thundermail Early Bird Invitation
 - [11925](https://tbpro.zendesk.com/agent/tickets/11925) · [hold] · 2026-11-29T23:14 · Thunder mail VAT number and business invoice
-- [11927](https://tbpro.zendesk.com/agent/tickets/11927) · [new] · 2026-11-29T23:39 · google integration
+- [11927](https://tbpro.zendesk.com/agent/tickets/11927) · [open] · 2026-11-29T23:39 · google integration
 - [11928](https://tbpro.zendesk.com/agent/tickets/11928) · [open] · 2026-11-30T06:22 · vandelay import failing - I have about 800 "mailboxes" (IMAP folders)
 - [11939](https://tbpro.zendesk.com/agent/tickets/11939) · [open] · 2026-11-30T12:50 · SMTP unauthorised for alias
 - [11945](https://tbpro.zendesk.com/agent/tickets/11945) · [open] · 2026-11-30T13:30 · Account page not loading
@@ -497,6 +496,13 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - · [11788](https://tbpro.zendesk.com/agent/tickets/11788) · 2026-11-30T04:22 · Custom Domain DNS Records
 - 👍 [11590](https://tbpro.zendesk.com/agent/tickets/11590) · 2026-11-30T13:25 · Can no longer get into thunderbird on my desktop
 - · [11601](https://tbpro.zendesk.com/agent/tickets/11601) · 2026-11-30T14:17 · Refund request
+- · [11577](https://tbpro.zendesk.com/agent/tickets/11577) · 2026-11-30T17:01 · SMTP: catch-all addresses can no longer send since the Nov 19 Stalwart 0.16 migration (501 5.5.4)
+- · [11560](https://tbpro.zendesk.com/agent/tickets/11560) · 2026-11-30T17:01 · can't create catch all alias for custom domain
+- · [11537](https://tbpro.zendesk.com/agent/tickets/11537) · 2026-11-30T17:01 · Can't create alias?
+- · [11521](https://tbpro.zendesk.com/agent/tickets/11521) · 2026-11-30T17:01 · can't add my main email address
+- · [11626](https://tbpro.zendesk.com/agent/tickets/11626) · 2026-11-30T17:07 · [Tracking] Can't send emails outside of webmail "Mailbox not found" - Outlook and Yahoo
+- · [11619](https://tbpro.zendesk.com/agent/tickets/11619) · 2026-11-30T17:11 · Catchall-Aliases for custom domains are gone and can't be re-added
+- · [11645](https://tbpro.zendesk.com/agent/tickets/11645) · 2026-11-30T17:11 · Cannot add catch-all email address
 
 ---
 _**Legend:** 🔎 emerging pattern · 🔧 open GitHub issue · ✅ closed GitHub issue · 🔗 linked issue · 👍 positive CSAT · 👎 negative CSAT_
