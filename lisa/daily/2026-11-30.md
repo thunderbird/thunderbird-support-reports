@@ -1,6 +1,6 @@
 # Thundermail — Flight 8 Live Report · 2026-11-30
 
-_Updated: **2026-11-30 10:16 ET** · refreshes hourly_  
+_Updated: **2026-11-30 11:20 ET** · refreshes hourly_  
 _24h window: 2026-11-29T16:00 → 2026-11-30T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
@@ -16,7 +16,7 @@ Flight 8 is **day 113** of rollout — **35,000 invitees**, **1427 tickets** so 
 - **New FeatureOS ideas (24h)**: 0 · **since launch**: 100
 - **Median AHT**: 155.4h · mean 220.3h (proxy: updated_at − created_at, 61 solved tickets)
 
-## Known problems — 19 problem(s), 195 incident(s)
+## Known problems — 19 problem(s), 194 incident(s)
 
 ### [#6712](https://tbpro.zendesk.com/agent/tickets/6712) · [hold] · [Tracker] Who did we have to manually verify email for?
 - 🔧 GitHub: [thunderbird/mailstrom#255](https://github.com/thunderbird/mailstrom/issues/255) · _Reach out to Mailfence to delist our sending IPs_
@@ -219,7 +219,7 @@ Flight 8 is **day 113** of rollout — **35,000 invitees**, **1427 tickets** so 
 - 5 incident(s):
   - [#9638](https://tbpro.zendesk.com/agent/tickets/9638) · [closed] · 2026-10-11 · _Mails coming from Firefox Relax are always marked as Spam_
   - [#10076](https://tbpro.zendesk.com/agent/tickets/10076) · [open] · 2026-10-15 · _Thundermail Spam Filter Not Recognizing Firefox Relay Addresses _
-  - [#11584](https://tbpro.zendesk.com/agent/tickets/11584) · [open] · 2026-11-22 · _Firefox Relay emails to spam_
+  - [#11584](https://tbpro.zendesk.com/agent/tickets/11584) · [hold] · 2026-11-22 · _Firefox Relay emails to spam_
   - [#11649](https://tbpro.zendesk.com/agent/tickets/11649) · [open] · 2026-11-23 · _my relay forwarded emails keep going to junk._
   - [#11855](https://tbpro.zendesk.com/agent/tickets/11855) · [pending] · 2026-11-27 · _Firefox Relay_
 
@@ -272,10 +272,9 @@ Flight 8 is **day 113** of rollout — **35,000 invitees**, **1427 tickets** so 
 
 ### [#11632](https://tbpro.zendesk.com/agent/tickets/11632) · [hold] · [thunderbird-accounts/#1507] Cannot create a new catch-all account or see existing catch-all
 - ✅ GitHub: [thunderbird/thunderbird-accounts#1507](https://github.com/thunderbird/thunderbird-accounts/issues/1507) · _Stalwart Upgrade: Adding catch-all fails_
-- 10 incident(s):
+- 9 incident(s):
   - [#11521](https://tbpro.zendesk.com/agent/tickets/11521) · [pending] · 2026-11-20 · _can't add my main email address_
   - [#11537](https://tbpro.zendesk.com/agent/tickets/11537) · [pending] · 2026-11-21 · _Can't create alias?_
-  - [#11557](https://tbpro.zendesk.com/agent/tickets/11557) · [open] · 2026-11-21 · _Custom domain: How can I create aliases before switching MX records?_
   - [#11560](https://tbpro.zendesk.com/agent/tickets/11560) · [pending] · 2026-11-21 · _can't create catch all alias for custom domain_
   - [#11577](https://tbpro.zendesk.com/agent/tickets/11577) · [pending] · 2026-11-22 · _SMTP: catch-all addresses can no longer send since the Nov 19 Stalwart 0.16 migration (501 5.5.4)_
   - [#11589](https://tbpro.zendesk.com/agent/tickets/11589) · [solved] · 2026-11-22 · _Cannot create catch all alias for my custom domain._
@@ -373,15 +372,15 @@ _(none in last 24h)_
 
 - **closed**: 1270
 - **solved**: 61
-- **pending**: 37
-- **hold**: 26
+- **pending**: 42
+- **hold**: 28
 - **open**: 20
-- **new**: 13
+- **new**: 6
 
 ## Service (cumulative)
 
-- **Account Hub**: 776
-- **Thundermail**: 527
+- **Account Hub**: 778
+- **Thundermail**: 525
 - **Send**: 31
 - **Appointment**: 18
 
@@ -389,19 +388,19 @@ _(none in last 24h)_
 
 _How the user arrived (why) and how we resolved it (how) — agent-assigned per ticket._
 
-- **curious** + **explained**: 261
+- **curious** + **explained**: 262
 - **change request** + **actioned**: 193
 - **blocked** + **explained**: 131
 - **confused** + **explained**: 115
 - **curious** + **informed**: 72
 - **confused** + **redirected**: 72
-- **confused** + **informed**: 67
+- **confused** + **informed**: 68
 - **blocked** + **redirected**: 65
 - **blocked** + **investigated**: 59
 - **request** + **redirected**: 52
-- **blocked** + **escalated**: 46
+- **blocked** + **escalated**: 45
 - **concerned** + **explained**: 36
-- **blocked** + **informed**: 29
+- **blocked** + **informed**: 30
 - **confused** + **—**: 17
 - **change request** + **explained**: 14
 - **blocked** + **—**: 13
@@ -413,15 +412,15 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - **confused** + **investigated**: 9
 - **curious** + **—**: 7
 - **curious** + **actioned**: 6
-- **concerned** + **informed**: 5
+- **concerned** + **informed**: 6
 - **request** + **informed**: 5
 - **curious** + **investigated**: 5
 - **request** + **actioned**: 5
+- **curious** + **escalated**: 4
 - **other** + **n/a**: 4
 - **concerned** + **escalated**: 4
 - **telling us** + **n/a**: 4
 - **change request** + **informed**: 4
-- **curious** + **escalated**: 3
 - **curious** + **n/a**: 3
 - **change request** + **escalated**: 3
 - **change request** + **investigated**: 3
@@ -465,24 +464,24 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - **[#11945](https://tbpro.zendesk.com/agent/tickets/11945)** · Account page not loading
   > After enrolling for the launch of Thundermail, I have tried to access the account I created ([email]). However, I always get a partially loaded screen (see attachment). Could you…
 
-### Subscription / billing / refund / cancel — 1 tickets
+### Pricing — general pricing concern — 1 tickets
 
-- **[#11925](https://tbpro.zendesk.com/agent/tickets/11925)** · Thunder mail VAT number and business invoice
+- **[#11925](https://tbpro.zendesk.com/agent/tickets/11925)** · Thunder mail VAT number and business invoice — why: **curious** · how: **escalated**
   > Before I activate my account, can you tell me if I am able to use my business VAT number (from Portugal) and get a business invoice?
 
-### Early bird / invite / waitlist — 1 tickets
+### Waitlist / onboarding inquiry — 1 tickets
 
-- **[#11924](https://tbpro.zendesk.com/agent/tickets/11924)** · Request for Expedited Thundermail Early Bird Invitation
+- **[#11924](https://tbpro.zendesk.com/agent/tickets/11924)** · Request for Expedited Thundermail Early Bird Invitation — why: **curious** · how: **explained**
   > Hello [name], I'm writing to express my interest in receiving an expedited invitation to the Thundermail Early Bird program. I'm particularly interested in Thundermail because of…
 
 ## New tickets — last 24h
 
-- [11924](https://tbpro.zendesk.com/agent/tickets/11924) · [new] · 2026-11-29T22:18 · Request for Expedited Thundermail Early Bird Invitation
-- [11925](https://tbpro.zendesk.com/agent/tickets/11925) · [new] · 2026-11-29T23:14 · Thunder mail VAT number and business invoice
+- [11924](https://tbpro.zendesk.com/agent/tickets/11924) · [pending] · 2026-11-29T22:18 · Request for Expedited Thundermail Early Bird Invitation
+- [11925](https://tbpro.zendesk.com/agent/tickets/11925) · [hold] · 2026-11-29T23:14 · Thunder mail VAT number and business invoice
 - [11927](https://tbpro.zendesk.com/agent/tickets/11927) · [new] · 2026-11-29T23:39 · google integration
-- [11928](https://tbpro.zendesk.com/agent/tickets/11928) · [new] · 2026-11-30T06:22 · vandelay import failing - I have about 800 "mailboxes" (IMAP folders)
-- [11939](https://tbpro.zendesk.com/agent/tickets/11939) · [new] · 2026-11-30T12:50 · SMTP unauthorised for alias
-- [11945](https://tbpro.zendesk.com/agent/tickets/11945) · [new] · 2026-11-30T13:30 · Account page not loading
+- [11928](https://tbpro.zendesk.com/agent/tickets/11928) · [open] · 2026-11-30T06:22 · vandelay import failing - I have about 800 "mailboxes" (IMAP folders)
+- [11939](https://tbpro.zendesk.com/agent/tickets/11939) · [open] · 2026-11-30T12:50 · SMTP unauthorised for alias
+- [11945](https://tbpro.zendesk.com/agent/tickets/11945) · [open] · 2026-11-30T13:30 · Account page not loading
 
 ## Solved — last 24h
 
