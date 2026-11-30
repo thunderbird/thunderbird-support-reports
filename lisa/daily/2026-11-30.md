@@ -1,20 +1,26 @@
 # Thundermail — Flight 8 Live Report · 2026-11-30
 
-_Updated: **2026-11-30 13:20 ET** · refreshes hourly_  
+_Updated: **2026-11-30 14:14 ET** · refreshes hourly_  
 _24h window: 2026-11-29T16:00 → 2026-11-30T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
 
-Flight 8 is **day 113** of rollout — **35,000 invitees**, **1426 tickets** so far (4.1% contact rate). CSAT since launch: **95%**. Top theme: **Aliases**. **19 known problem(s)** being tracked.
+Flight 8 is **day 113** of rollout — **35,000 invitees**, **1429 tickets** so far (4.1% contact rate). CSAT since launch: **95%**. Top theme: **Aliases**. **19 known problem(s)** being tracked.
 
 ## At a glance
 
-- **6** new tickets in last 24h · **21** solved in last 24h
-- **1426** tickets total since launch · contact rate **4%** of 35000 invitees
+- **9** new tickets in last 24h · **52** solved in last 24h
+- **1429** tickets total since launch · contact rate **4%** of 35000 invitees
 - **CSAT (24h)**: 100%  (5 good / 0 bad)
 - **CSAT (since launch)**: 95%  (235 good / 12 bad)
 - **New FeatureOS ideas (24h)**: 1 · **since launch**: 100
-- **Median AHT**: 163.0h · mean 211.8h (proxy: updated_at − created_at, 67 solved tickets)
+- **Median AHT**: 201.2h · mean 242.4h (proxy: updated_at − created_at, 65 solved tickets)
+
+## 🔎 Emerging patterns to investigate
+
+_Phrases appearing in 24h tickets at significantly above-baseline rates. If a row points at multiple new tickets and the phrase doesn't match an existing known problem, it's a candidate for a new one._
+
+- **"postfix cyrus imap"** — 2 tickets in 24h (new; baseline 0 cum) — [#11928](https://tbpro.zendesk.com/agent/tickets/11928), [#11954](https://tbpro.zendesk.com/agent/tickets/11954)
 
 ## Known problems — 19 problem(s), 194 incident(s)
 
@@ -220,7 +226,7 @@ Flight 8 is **day 113** of rollout — **35,000 invitees**, **1426 tickets** so 
   - [#9638](https://tbpro.zendesk.com/agent/tickets/9638) · [closed] · 2026-10-11 · _Mails coming from Firefox Relax are always marked as Spam_
   - [#10076](https://tbpro.zendesk.com/agent/tickets/10076) · [open] · 2026-10-15 · _Thundermail Spam Filter Not Recognizing Firefox Relay Addresses _
   - [#11584](https://tbpro.zendesk.com/agent/tickets/11584) · [hold] · 2026-11-22 · _Firefox Relay emails to spam_
-  - [#11649](https://tbpro.zendesk.com/agent/tickets/11649) · [open] · 2026-11-23 · _my relay forwarded emails keep going to junk._
+  - [#11649](https://tbpro.zendesk.com/agent/tickets/11649) · [pending] · 2026-11-23 · _my relay forwarded emails keep going to junk._
   - [#11855](https://tbpro.zendesk.com/agent/tickets/11855) · [pending] · 2026-11-27 · _Firefox Relay_
 
 ### [#10009](https://tbpro.zendesk.com/agent/tickets/10009) · [hold] · [mailstrom/265] Apple Contacts ignores vCard 4 contacts over CardDAV
@@ -255,7 +261,7 @@ Flight 8 is **day 113** of rollout — **35,000 invitees**, **1426 tickets** so 
 ### [#11626](https://tbpro.zendesk.com/agent/tickets/11626) · [solved] · [Tracking] Can't send emails outside of webmail "Mailbox not found" - Outlook and Yahoo
 - 6 incident(s):
   - [#11530](https://tbpro.zendesk.com/agent/tickets/11530) · [solved] · 2026-11-20 · _Re: [Thundermail] Re: Access through a Bookmark in FIREFOX_
-  - [#11551](https://tbpro.zendesk.com/agent/tickets/11551) · [solved] · 2026-11-21 · _Sending from Thunderbird_
+  - [#11551](https://tbpro.zendesk.com/agent/tickets/11551) · [closed] · 2026-11-21 · _Sending from Thunderbird_
   - [#11561](https://tbpro.zendesk.com/agent/tickets/11561) · [solved] · 2026-11-21 · _Alias stopped forwarding _
   - [#11566](https://tbpro.zendesk.com/agent/tickets/11566) · [solved] · 2026-11-21 · _"Email address does not exist", does exist, sent me an email (I am replying)_
   - [#11607](https://tbpro.zendesk.com/agent/tickets/11607) · [solved] · 2026-11-23 · _Sending email to Outlook.com_
@@ -281,7 +287,7 @@ Flight 8 is **day 113** of rollout — **35,000 invitees**, **1426 tickets** so 
   - [#11618](https://tbpro.zendesk.com/agent/tickets/11618) · [open] · 2026-11-23 · _Critical: Catch-all alias disappeared and cannot be recreated – 550 Mailbox does not exist_
   - [#11619](https://tbpro.zendesk.com/agent/tickets/11619) · [solved] · 2026-11-23 · _Catchall-Aliases for custom domains are gone and can't be re-added_
   - [#11645](https://tbpro.zendesk.com/agent/tickets/11645) · [solved] · 2026-11-23 · _Cannot add catch-all email address_
-  - [#11682](https://tbpro.zendesk.com/agent/tickets/11682) · [solved] · 2026-11-24 · _"You are not allowed to send from this address" + Catch-All Aliases Vanished_
+  - [#11682](https://tbpro.zendesk.com/agent/tickets/11682) · [closed] · 2026-11-24 · _"You are not allowed to send from this address" + Catch-All Aliases Vanished_
 
 ## Other tickets linked to GitHub — 12 ticket(s) → 13 issue(s)
 
@@ -371,16 +377,17 @@ _(none in last 24h)_
 
 ## Status breakdown (cumulative)
 
-- **closed**: 1273
-- **solved**: 67
-- **pending**: 41
+- **closed**: 1276
+- **solved**: 65
+- **pending**: 39
 - **hold**: 28
-- **open**: 17
+- **open**: 19
+- **new**: 2
 
 ## Service (cumulative)
 
 - **Account Hub**: 782
-- **Thundermail**: 523
+- **Thundermail**: 526
 - **Send**: 30
 - **Appointment**: 18
 
@@ -450,14 +457,26 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 
 ## Tickets in last 24h — by theme
 
-### Email Protocols (IMAP/SMTP/POP) — 3 tickets
+### Email Protocols (IMAP/SMTP/POP) — 4 tickets
 
+- **[#11954](https://tbpro.zendesk.com/agent/tickets/11954)** · vandelay import failing - I have about 800 "mailboxes" (IMAP folders)
+  > Can you please increase the quota of mailboxes allowed on my account? I am trying to move my email to Thundermail's Stalwart server(s) from my own old postfix/cyrus-imap server. I…
 - **[#11939](https://tbpro.zendesk.com/agent/tickets/11939)** · SMTP unauthorised for alias
   > Just from this morning, when a whant to send email with my alias ([email] or [email]) I have this error : Sending of the message failed. An error occurred while sending mail. The…
 - **[#11928](https://tbpro.zendesk.com/agent/tickets/11928)** · vandelay import failing - I have about 800 "mailboxes" (IMAP folders)
   > Can you increase the quota of mailboxes allowed on my account? I am trying to move my email to Thundermail's Stalwart server(s) from my own old postfix/cyrus-imap server. I ran…
 - **[#11927](https://tbpro.zendesk.com/agent/tickets/11927)** · google integration
   > Hello, I’ve used Thunderbird for years specifically because adding a Google account (email + calendar + contacts) was seamless. That experience has been removed. On a fresh…
+
+### Account access issues — 1 tickets
+
+- **[#11955](https://tbpro.zendesk.com/agent/tickets/11955)** · Can't log in 
+  > Help me log in. Just getting thunderbird for my android.
+
+### Email sending / receiving / SMTP / IMAP — 1 tickets
+
+- **[#11953](https://tbpro.zendesk.com/agent/tickets/11953)** · not receiving email
+  > I have set up our account and had certain emails generated to come to our thunderbird email. There has been no mail coming through. What is going on? HOw do I fix this?
 
 ### Pricing — payment issue — 1 tickets
 
@@ -482,6 +501,9 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - [11928](https://tbpro.zendesk.com/agent/tickets/11928) · [open] · 2026-11-30T06:22 · vandelay import failing - I have about 800 "mailboxes" (IMAP folders)
 - [11939](https://tbpro.zendesk.com/agent/tickets/11939) · [open] · 2026-11-30T12:50 · SMTP unauthorised for alias
 - [11945](https://tbpro.zendesk.com/agent/tickets/11945) · [pending] · 2026-11-30T13:30 · Account page not loading
+- [11953](https://tbpro.zendesk.com/agent/tickets/11953) · [open] · 2026-11-30T18:34 · not receiving email
+- [11954](https://tbpro.zendesk.com/agent/tickets/11954) · [new] · 2026-11-30T19:05 · vandelay import failing - I have about 800 "mailboxes" (IMAP folders)
+- [11955](https://tbpro.zendesk.com/agent/tickets/11955) · [new] · 2026-11-30T19:05 · Can't log in 
 
 ## Solved — last 24h
 
@@ -496,7 +518,6 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - · [11603](https://tbpro.zendesk.com/agent/tickets/11603) · 2026-11-30T00:12 · Multiple accounts
 - · [11788](https://tbpro.zendesk.com/agent/tickets/11788) · 2026-11-30T04:22 · Custom Domain DNS Records
 - 👍 [11590](https://tbpro.zendesk.com/agent/tickets/11590) · 2026-11-30T13:25 · Can no longer get into thunderbird on my desktop
-- · [11601](https://tbpro.zendesk.com/agent/tickets/11601) · 2026-11-30T14:17 · Refund request
 - · [11626](https://tbpro.zendesk.com/agent/tickets/11626) · 2026-11-30T17:07 · [Tracking] Can't send emails outside of webmail "Mailbox not found" - Outlook and Yahoo
 - · [11619](https://tbpro.zendesk.com/agent/tickets/11619) · 2026-11-30T17:11 · Catchall-Aliases for custom domains are gone and can't be re-added
 - · [11645](https://tbpro.zendesk.com/agent/tickets/11645) · 2026-11-30T17:11 · Cannot add catch-all email address
@@ -506,6 +527,38 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - · [11537](https://tbpro.zendesk.com/agent/tickets/11537) · 2026-11-30T17:17 · Can't create alias?
 - · [11806](https://tbpro.zendesk.com/agent/tickets/11806) · 2026-11-30T17:48 · TLS handshake failure when sending to acewell.jp
 - · [11557](https://tbpro.zendesk.com/agent/tickets/11557) · 2026-11-30T17:51 · Custom domain: How can I create aliases before switching MX records?
+- · [11639](https://tbpro.zendesk.com/agent/tickets/11639) · 2026-11-30T19:02 · Appointment seems to be unable to sync to the calendar
+- · [11630](https://tbpro.zendesk.com/agent/tickets/11630) · 2026-11-30T19:02 · Appointment don't accept thunderbird calendar
+- · [11613](https://tbpro.zendesk.com/agent/tickets/11613) · 2026-11-30T19:02 · Appointment calendars
+- · [11607](https://tbpro.zendesk.com/agent/tickets/11607) · 2026-11-30T19:02 · Sending email to Outlook.com
+- · [11605](https://tbpro.zendesk.com/agent/tickets/11605) · 2026-11-30T19:02 · 454 4.7.0 Temporary authentication failure
+- · [11602](https://tbpro.zendesk.com/agent/tickets/11602) · 2026-11-30T19:02 · How to create and synchronize my thundermail calander?
+- · [11601](https://tbpro.zendesk.com/agent/tickets/11601) · 2026-11-30T19:02 · Refund request
+- · [11599](https://tbpro.zendesk.com/agent/tickets/11599) · 2026-11-30T19:02 · Imap not working
+- · [11592](https://tbpro.zendesk.com/agent/tickets/11592) · 2026-11-30T19:02 · Account email change
+- · [11579](https://tbpro.zendesk.com/agent/tickets/11579) · 2026-11-30T19:02 · No monthly option
+- · [11572](https://tbpro.zendesk.com/agent/tickets/11572) · 2026-11-30T19:02 · Account cancellation and refund
+- · [11562](https://tbpro.zendesk.com/agent/tickets/11562) · 2026-11-30T19:02 · Subject: 2FA Reset Request: [email]
+- · [11561](https://tbpro.zendesk.com/agent/tickets/11561) · 2026-11-30T19:02 · Alias stopped forwarding 
+- · [11553](https://tbpro.zendesk.com/agent/tickets/11553) · 2026-11-30T19:02 · Not receiving emails from Microsoft
+- · [11550](https://tbpro.zendesk.com/agent/tickets/11550) · 2026-11-30T19:02 · Recovery Email Address
+- · [11549](https://tbpro.zendesk.com/agent/tickets/11549) · 2026-11-30T19:02 · CalDAV-Synchronisierung fehlerhaft – Thunderbird, DAVx⁵ und Appointment
+- · [11547](https://tbpro.zendesk.com/agent/tickets/11547) · 2026-11-30T19:02 · Unable to Sign-In on any browser on Windows 11 when using Thundermail
+- · [11539](https://tbpro.zendesk.com/agent/tickets/11539) · 2026-11-30T19:02 · Cannot connect using App Password
+- · [11513](https://tbpro.zendesk.com/agent/tickets/11513) · 2026-11-30T19:02 · User-configurable Filters
+- · [11510](https://tbpro.zendesk.com/agent/tickets/11510) · 2026-11-30T19:02 · App password is ridiculous along with the process and thundermail system and documentation
+- · [11508](https://tbpro.zendesk.com/agent/tickets/11508) · 2026-11-30T19:02 · IOS mail app not connecting to Thunderbird (Yes, I reset the app password per your update)
+- · [11504](https://tbpro.zendesk.com/agent/tickets/11504) · 2026-11-30T19:02 · URGENT: I am locked out of my thundermail account 
+- · [11499](https://tbpro.zendesk.com/agent/tickets/11499) · 2026-11-30T19:02 · trouver mon mot de passe
+- · [11494](https://tbpro.zendesk.com/agent/tickets/11494) · 2026-11-30T19:02 · Unable to change password on iPhone 
+- · [11492](https://tbpro.zendesk.com/agent/tickets/11492) · 2026-11-30T19:02 · Name from Email
+- · [11489](https://tbpro.zendesk.com/agent/tickets/11489) · 2026-11-30T19:02 · アカウント削除
+- · [11451](https://tbpro.zendesk.com/agent/tickets/11451) · 2026-11-30T19:02 · My account?  
+- · [11447](https://tbpro.zendesk.com/agent/tickets/11447) · 2026-11-30T19:02 · OAUTH is broken on Firefox
+- · [11415](https://tbpro.zendesk.com/agent/tickets/11415) · 2026-11-30T19:02 · password rest
+- · [11039](https://tbpro.zendesk.com/agent/tickets/11039) · 2026-11-30T19:02 · Missing features and questions
+- · [11658](https://tbpro.zendesk.com/agent/tickets/11658) · 2026-11-30T19:02 · Custom domain alias count
+- · [11490](https://tbpro.zendesk.com/agent/tickets/11490) · 2026-11-30T19:02 · Send email not working 
 
 ---
 _**Legend:** 🔎 emerging pattern · 🔧 open GitHub issue · ✅ closed GitHub issue · 🔗 linked issue · 👍 positive CSAT · 👎 negative CSAT_
