@@ -1,16 +1,16 @@
 # Thundermail — Flight 8 Live Report · 2026-11-30
 
-_Updated: **2026-11-30 00:18 ET** · refreshes hourly_  
+_Updated: **2026-11-30 01:34 ET** · refreshes hourly_  
 _24h window: 2026-11-29T16:00 → 2026-11-30T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
 
-Flight 8 is **day 113** of rollout — **35,000 invitees**, **1424 tickets** so far (4.1% contact rate). CSAT since launch: **95%**. Top theme: **Aliases**. **19 known problem(s)** being tracked.
+Flight 8 is **day 113** of rollout — **35,000 invitees**, **1425 tickets** so far (4.1% contact rate). CSAT since launch: **95%**. Top theme: **Aliases**. **19 known problem(s)** being tracked.
 
 ## At a glance
 
-- **3** new tickets in last 24h · **10** solved in last 24h
-- **1424** tickets total since launch · contact rate **4%** of 35000 invitees
+- **4** new tickets in last 24h · **10** solved in last 24h
+- **1425** tickets total since launch · contact rate **4%** of 35000 invitees
 - **CSAT (24h)**: 100%  (3 good / 0 bad)
 - **CSAT (since launch)**: 95%  (235 good / 12 bad)
 - **New FeatureOS ideas (24h)**: 0 · **since launch**: 100
@@ -373,15 +373,15 @@ _(none in last 24h)_
 
 - **closed**: 1270
 - **solved**: 60
-- **pending**: 34
+- **pending**: 33
 - **hold**: 28
-- **new**: 19
-- **open**: 13
+- **new**: 20
+- **open**: 14
 
 ## Service (cumulative)
 
 - **Account Hub**: 775
-- **Thundermail**: 525
+- **Thundermail**: 526
 - **Send**: 31
 - **Appointment**: 18
 
@@ -451,8 +451,10 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 
 ## Tickets in last 24h — by theme
 
-### Email Protocols (IMAP/SMTP/POP) — 1 tickets
+### Email Protocols (IMAP/SMTP/POP) — 2 tickets
 
+- **[#11928](https://tbpro.zendesk.com/agent/tickets/11928)** · vandelay import failing - I have about 800 "mailboxes" (IMAP folders)
+  > Can you increase the quota of mailboxes allowed on my account? I am trying to move my email to Thundermail's Stalwart server(s) from my own old postfix/cyrus-imap server. I ran…
 - **[#11927](https://tbpro.zendesk.com/agent/tickets/11927)** · google integration
   > Hello, I’ve used Thunderbird for years specifically because adding a Google account (email + calendar + contacts) was seamless. That experience has been removed. On a fresh…
 
@@ -471,6 +473,7 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - [11924](https://tbpro.zendesk.com/agent/tickets/11924) · [new] · 2026-11-29T22:18 · Request for Expedited Thundermail Early Bird Invitation
 - [11925](https://tbpro.zendesk.com/agent/tickets/11925) · [new] · 2026-11-29T23:14 · Thunder mail VAT number and business invoice
 - [11927](https://tbpro.zendesk.com/agent/tickets/11927) · [new] · 2026-11-29T23:39 · google integration
+- [11928](https://tbpro.zendesk.com/agent/tickets/11928) · [new] · 2026-11-30T06:22 · vandelay import failing - I have about 800 "mailboxes" (IMAP folders)
 
 ## Solved — last 24h
 
