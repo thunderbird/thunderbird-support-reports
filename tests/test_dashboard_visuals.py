@@ -1,5 +1,6 @@
 import re
 import sys
+import tempfile
 import unittest
 from pathlib import Path
 import xml.etree.ElementTree as ET
@@ -45,7 +46,7 @@ class FrictionBandTests(unittest.TestCase):
         out = viz.friction_bands_html(bands, "October", 13, 9)
         _assert_valid_svg(self, out)
         self.assertIn("n&lt;5", out)
-        self.assertIn("total withheld", out)  # 2 of TB Push is a suppressed band
+        self.assertIn("Totals withheld", out)  # 2 of TB Push is a suppressed band
         self.assertIn("Other themes", out)  # Crash has <5 in both apps
         self.assertNotIn("crash on start", out)
 
@@ -214,6 +215,116 @@ class CsatFunnelTests(unittest.TestCase):
         out = viz.csat_funnel_html("X", 100, c, "s")
         self.assertIn("n&lt;5 ratings", out)
         self.assertNotIn("n=3", out)
+
+
+def _all_markup_clean_of_hatch(testcase, markup):
+    for banned in ("<pattern", "patternFill", "pattern-fill", "url(#", "hatch", "patternTransform"):
+        testcase.assertNotIn(banned, markup)
+
+
+class NoHatchTests(unittest.TestCase):
+    def _friction(self):
+        bands = viz.theme_band_counts(_rows(), {"Push": r"push|sync", "Crash": r"crash"})
+        return viz.friction_bands_html(bands, "October", 13, 9)
+
+    def test_friction_has_no_hatch_pattern(self):
+        _all_markup_clean_of_hatch(self, self._friction())
+
+    def test_csat_funnels_have_no_hatch_pattern(self):
+        small = viz.csat_counts(76.5, None, ["76.5% on 17 ratings (13 Good, 4 Bad; 37% response rate)"])
+        tiny = viz.csat_counts(100, {"rated": 3, "good": 3, "bad": 0}, [])
+        cards = [viz.csat_funnel_html("A", 76.5, small, "s"), viz.csat_funnel_html("B", 100, tiny, "s")]
+        _all_markup_clean_of_hatch(self, viz.csat_funnels_block(cards))
+        _all_markup_clean_of_hatch(self, viz.VIZ_CSS)
+
+    def test_suppressed_cells_use_flat_grey_class(self):
+        out = self._friction()
+        self.assertIn('class="f-supp"', out)
+        self.assertIn(".viz .f-supp{fill:var(--color-text-muted)", viz.VIZ_CSS)
+        # No text is drawn on a grey stub: every n<5 label is a separate text element.
+        self.assertRegex(out, r'class="chip"[^>]*>(?:[^<]*n&lt;5)')
+        small = viz.csat_counts(76.5, None, ["76.5% on 17 ratings (13 Good, 4 Bad; 37% response rate)"])
+        funnel = viz.csat_funnel_html("Donor", 76.5, small, "s")
+        self.assertIn('class="f-supp"', funnel)
+        self.assertIn("Bad: n&lt;5", funnel)
+
+    def test_totals_withheld_note_appears_once_per_theme(self):
+        rows = [{"_app": a, "_rating": r, "_text": "push"} for a, r in
+                [("TB", 1)] * 8 + [("TB", 3)] * 2 + [("K9", 1)] * 8 + [("K9", 5)] * 2]
+        bands = viz.theme_band_counts(rows, {"Push": r"push"})
+        out = viz.friction_bands_html(bands, "October", 10, 10)
+        self.assertEqual(out.count("Totals withheld"), 1)  # both apps withheld, one note
+        self.assertNotIn("total withheld", out)
+
+
+class CsatFunnelSizeTests(unittest.TestCase):
+    def _svg(self, counts_block):
+        c = viz.csat_counts(76.5, counts_block, ["76.5% on 17 ratings (13 Good, 4 Bad; 37% response rate)"] if counts_block is None else [])
+        return _svgs(viz.csat_funnel_html("Donor", 76.5, c, "s"))[0]
+
+    def test_bars_stay_inside_the_viewbox_and_top_bar_is_capped(self):
+        for block in (None, {"rated": 40, "good": 36, "bad": 4}, {"rated": 40, "good": 20, "bad": 20, "surveyed": 90}):
+            svg = self._svg(block)
+            vb = [float(v) for v in re.search(r'viewBox="([^"]+)"', svg).group(1).split()]
+            width = vb[2]
+            rects = [(float(x), float(w)) for x, w in re.findall(r'<rect x="([\d.]+)"[^>]*width="([\d.]+)"', svg)]
+            self.assertTrue(rects)
+            for x, w in rects:
+                self.assertGreaterEqual(x, 0)
+                self.assertLessEqual(x + w, width)
+            self.assertLess(max(w for _, w in rects), width)  # top bar narrower than the card
+            self.assertLessEqual(width, 460)  # no wider than a regular chart panel
+
+    def test_css_caps_funnel_card_and_svg(self):
+        self.assertIn(".viz--csat .viz__card{max-width:460px}", viz.VIZ_CSS)
+        self.assertIn(".viz--csat svg{width:100%;max-width:420px", viz.VIZ_CSS)
+
+    def test_light_and_dark_label_tokens_exist(self):
+        self.assertIn('[data-theme="light"]{--viz-on:#ffffff}', viz.VIZ_CSS)
+        self.assertIn("--viz-on:#0d0c14", viz.VIZ_CSS)
+
+
+class ListingImageTypeTests(unittest.TestCase):
+    PNG = b"\x89PNG\r\n\x1a\n" + b"\x00" * 8
+    JPEG = b"\xff\xd8\xff\xe0" + b"\x00" * 8
+
+    def _write(self, name, data):
+        d = Path(tempfile.mkdtemp())
+        self.addCleanup(lambda: [f.unlink() for f in d.iterdir()] and d.rmdir() if d.exists() else None)
+        path = d / name
+        path.write_bytes(data)
+        return path
+
+    def test_matching_files_pass(self):
+        self.assertIsNone(viz.check_listing_image_type(self._write("a.png", self.PNG)))
+        self.assertIsNone(viz.check_listing_image_type(self._write("b.jpg", self.JPEG)))
+        self.assertIsNone(viz.check_listing_image_type(self._write("c.JPEG", self.JPEG)))
+
+    def test_jpeg_with_png_extension_raises_naming_the_file(self):
+        path = self._write("october-play-console.png", self.JPEG)
+        with self.assertRaises(ValueError) as ctx:
+            viz.check_listing_image_type(path)
+        msg = str(ctx.exception)
+        self.assertIn("october-play-console.png", msg)
+        self.assertIn("JPEG", msg)
+        self.assertIn("re-saved", msg)
+
+    def test_png_with_jpg_extension_raises(self):
+        with self.assertRaises(ValueError):
+            viz.check_listing_image_type(self._write("x.jpg", self.PNG))
+
+    def test_check_does_not_modify_the_file(self):
+        path = self._write("y.png", self.JPEG)
+        before = (path.read_bytes(), path.stat().st_mtime_ns)
+        with self.assertRaises(ValueError):
+            viz.check_listing_image_type(path)
+        self.assertEqual((path.read_bytes(), path.stat().st_mtime_ns), before)
+        self.assertEqual([p.name for p in path.parent.iterdir()], ["y.png"])
+
+    def test_generate_wires_check_with_nov_2026_cutoff(self):
+        gen = TrendPlacementTests.GENERATE
+        self.assertIn("viz.check_listing_image_type(shot_path)", gen)
+        self.assertIn(">= (2026, 11)", gen)
 
 
 if __name__ == "__main__":

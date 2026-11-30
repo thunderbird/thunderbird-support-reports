@@ -18,11 +18,13 @@ Rules every chart follows:
     No customer text is ever read by this module.
   * Every function returns "" when its inputs are missing, so older months still render.
 
-Importable without side effects; no file or network access.
+Importable without side effects; no network access. The only file read is the 8-byte magic-number
+check in check_listing_image_type, and nothing is ever written.
 """
 import html
 import math
 import re
+from pathlib import Path
 
 SUPPRESS_BELOW = 5          # any displayed count under this becomes "n<5"
 SMALL_SAMPLE_BELOW = 30     # CSAT ratings under this get a small-sample caveat
@@ -41,9 +43,10 @@ VIZ_CSS = """
 .viz svg{display:block;width:100%;height:auto}.viz svg text{font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;fill:var(--color-text-base)}.viz svg .mut{fill:var(--color-text-muted)}.viz svg .on{fill:var(--viz-on)}
 .viz .f-pri{fill:var(--color-primary)}.viz .f-bad{fill:var(--color-critical)}.viz .f-good{fill:var(--color-success)}.viz .f-mid{fill:var(--c-rrr)}.viz .f-acc{fill:var(--c-android)}.viz .f-alt{fill:var(--c-k9-forum)}
 .viz .s-pri{stroke:var(--color-primary)}.viz .s-acc{stroke:var(--c-android)}.viz .s-good{stroke:var(--color-success)}.viz .s-alt{stroke:var(--c-k9-forum)}.viz .s-grid{stroke:var(--color-surface-border)}.viz .s-mut{stroke:var(--color-text-muted)}
-.viz .f-raised{fill:var(--color-surface-raised)}.viz .hatch-line{stroke:var(--color-text-muted);stroke-width:2.5}.viz .hatch-box{stroke:var(--color-text-muted);fill-opacity:1}
+.viz .f-supp{fill:var(--color-text-muted);fill-opacity:.4}.viz svg .chip{font-weight:600}
+.viz--csat .viz__pair{grid-template-columns:repeat(auto-fit,minmax(260px,460px))}.viz--csat .viz__card{max-width:460px}.viz--csat svg{width:100%;max-width:420px;margin:0 auto}
 .viz .derived{opacity:.55}.viz .solid{opacity:.92}
-.viz .sw-pri{background:var(--color-primary)}.viz .sw-bad{background:var(--color-critical)}.viz .sw-good{background:var(--color-success)}.viz .sw-mid{background:var(--c-rrr)}.viz .sw-hatch{background:var(--color-text-muted)}.viz .sw-derived{background:var(--color-primary);opacity:.55}
+.viz .sw-pri{background:var(--color-primary)}.viz .sw-bad{background:var(--color-critical)}.viz .sw-good{background:var(--color-success)}.viz .sw-mid{background:var(--c-rrr)}.viz .sw-supp{background:var(--color-text-muted);opacity:.4}.viz .sw-derived{background:var(--color-primary);opacity:.55}
 """
 
 
@@ -55,14 +58,6 @@ def _e(value):
 
 def _is_num(value):
     return isinstance(value, (int, float)) and not isinstance(value, bool)
-
-
-def _hatch_def(uid):
-    return (
-        f'<defs><pattern id="{uid}-hatch" width="6" height="6" patternUnits="userSpaceOnUse" '
-        f'patternTransform="rotate(45)"><rect width="6" height="6" class="f-raised"/>'
-        f'<line x1="0" y1="0" x2="0" y2="6" class="hatch-line"/></pattern></defs>'
-    )
 
 
 def _month_label(key, show_year):
@@ -460,64 +455,68 @@ def friction_bands_html(bands, month_cap, tb_count, k9_count):
         return ""
     # An Other roll-up that itself has <5 total in a row is still shown as n<5 by the cell rule.
 
-    W, ml, rh, rg, tg, top = 960, 250, 26, 6, 20, 14
-    bar_w = 520
+    W, ml, rh, rg, tg, top = 1000, 250, 26, 6, 22, 14
+    bar_w = 470
+    stub_w = 30
     maxtot = max(sum(entry[a].values()) for _, entry in rows for a, _ in apps) or 1
     sc = bar_w / maxtot
     H = top + len(rows) * (2 * rh + rg + tg) + 4
-    uid = "viz-fric"
     svg = (
         f'<svg viewBox="0 0 {W} {H}" role="img" aria-label="Friction themes by rating band, TB and K-9, {_e(month_cap)}">'
-        + _hatch_def(uid)
     )
     y = top
     for theme, entry in rows:
         svg += f'<text x="{ml - 12}" y="{y + rh + rg / 2 + 4:.1f}" font-size="13" font-weight="600" text-anchor="end">{_e(theme)}</text>'
         if theme == "Other themes":
             svg += f'<text class="mut" x="{ml - 12}" y="{y + rh + rg / 2 + 19:.1f}" font-size="10" text-anchor="end">(themes under 5 per app)</text>'
+        withheld = False
         for k, (app, app_label) in enumerate(apps):
             yy = y + k * (rh + rg)
             x = ml + 34
             svg += f'<text class="mut" x="{ml + 28}" y="{yy + rh / 2 + 4:.1f}" font-size="11" font-weight="700" text-anchor="end">{app_label}</text>'
             total = sum(entry[app].values())
-            any_suppressed = False
-            for band, _lab, cls, _sw in BANDS:
+            supp_labels = []
+            for band, lab, cls, _sw in BANDS:
                 n = entry[app][band]
                 if n == 0:
                     continue
                 if n < SUPPRESS_BELOW:
-                    any_suppressed = True
-                    wd = 34
-                    svg += f'<rect x="{x:.1f}" y="{yy}" width="{wd}" height="{rh}" fill="url(#{uid}-hatch)" class="hatch-box"/>'
-                    svg += f'<text class="mut" x="{x + wd / 2:.1f}" y="{yy + rh / 2 + 4:.1f}" font-size="10" text-anchor="middle">n&lt;5</text>'
+                    # Flat muted grey stub, no label on it; the n<5 label sits outside the bar.
+                    supp_labels.append(f"{lab} n&lt;5")
+                    svg += f'<rect x="{x:.1f}" y="{yy}" width="{stub_w}" height="{rh}" class="f-supp"/>'
+                    x += stub_w
                 else:
                     wd = n * sc
                     svg += f'<rect x="{x:.1f}" y="{yy}" width="{wd:.1f}" height="{rh}" class="{cls} solid"/>'
                     svg += f'<text class="on" x="{x + wd / 2:.1f}" y="{yy + rh / 2 + 4:.1f}" font-size="11" font-weight="700" text-anchor="middle">{n}</text>'
-                x += wd
+                    x += wd
+            ty = f'{yy + rh / 2 + 4:.1f}'
             if total == 0:
-                svg += f'<text class="mut" x="{x + 4:.1f}" y="{yy + rh / 2 + 4:.1f}" font-size="11">0 reviews</text>'
+                svg += f'<text class="mut" x="{x + 4:.1f}" y="{ty}" font-size="11">0 reviews</text>'
             elif total < SUPPRESS_BELOW:
-                svg += f'<text class="mut" x="{x + 8:.1f}" y="{yy + rh / 2 + 4:.1f}" font-size="11">n&lt;5</text>'
-            elif any_suppressed:
-                # Total withheld so a suppressed band cannot be recovered by subtraction.
-                svg += f'<text class="mut" x="{x + 8:.1f}" y="{yy + rh / 2 + 4:.1f}" font-size="11">total withheld</text>'
+                svg += f'<text class="chip" x="{x + 8:.1f}" y="{ty}" font-size="11">n&lt;5</text>'
+            elif supp_labels:
+                # Row total is not printed, so a suppressed band cannot be recovered by subtraction.
+                withheld = True
+                svg += f'<text class="chip" x="{x + 8:.1f}" y="{ty}" font-size="11">{" · ".join(supp_labels)}</text>'
             else:
-                svg += f'<text class="mut" x="{x + 8:.1f}" y="{yy + rh / 2 + 4:.1f}" font-size="11">n={total}</text>'
+                svg += f'<text class="mut" x="{x + 8:.1f}" y="{ty}" font-size="11">n={total}</text>'
+        if withheld:
+            svg += f'<text class="mut" x="{ml + 34}" y="{y + 2 * rh + rg + 14}" font-size="10">Totals withheld: a band is under 5.</text>'
         y += 2 * rh + rg + tg
     svg += "</svg>"
 
     legend = (
         '<div class="viz__legend">'
         + "".join(f'<span><i class="{sw}"></i>{lab}</span>' for _, lab, _, sw in BANDS)
-        + '<span><i class="sw-hatch"></i>n&lt;5 suppressed (hatched stub, not to scale)</span></div>'
+        + '<span><i class="sw-supp"></i>n&lt;5 suppressed (flat grey stub, not to scale)</span></div>'
     )
     foot = [
         f"Source: {_e(month_cap)} Play Store CSVs counted by generate.py ({tb_count} TB reviews including beta, {k9_count} K-9 reviews), "
         "using the same theme patterns as the friction table above, on lowercased review text, no date filter; bands come from the star rating. "
         "Review counts only, no review text.",
         "A review can match more than one theme, so themes overlap and rows must not be summed.",
-        "Suppression: any band under 5 shows as n&lt;5 and the row total is then withheld"
+        "Suppression: any band under 5 shows as a grey stub labelled n&lt;5 beside the bar, and the row total is then withheld"
         + (f"; themes under 5 reviews in both apps ({_e(', '.join(rolled))}) are rolled into Other." if rolled else "."),
     ]
     return _wrap(
@@ -582,18 +581,18 @@ def csat_funnel_html(title, csat_pct, counts, source_note):
     """One funnel card: surveyed → rated → Good / Bad. Returns "" when csat_pct is missing."""
     if not _is_num(csat_pct):
         return ""
-    uid = "viz-csat-" + re.sub(r"[^a-z0-9]+", "-", title.lower()).strip("-")
     rated, good, bad = counts["rated"], counts["good"], counts["bad"]
     derived = counts["derived"]
-    W, cx, maxw, bh = 460, 230, 400, 54
+    W, cx, maxw, bh, gap = 420, 210, 380, 44, 8
+    # maxw < W: the widest bar always sits inside the viewBox, and the SVG is capped by .viz--csat CSS.
 
     if rated is None:
         svg = (
-            f'<svg viewBox="0 0 {W} 120" role="img" aria-label="{_e(title)}: {csat_pct:g}% CSAT, sample size not stored">'
-            f'<text x="{cx}" y="20" font-size="15" font-weight="700" text-anchor="middle">{_e(title)}</text>'
-            f'<rect x="{cx - maxw * csat_pct / 200:.1f}" y="40" width="{maxw * csat_pct / 100:.1f}" height="{bh}" rx="4" class="f-pri derived"/>'
-            f'<text class="on" x="{cx}" y="{40 + bh / 2 - 1:.1f}" font-size="14" font-weight="700" text-anchor="middle">{csat_pct:g}% CSAT</text>'
-            f'<text class="on" x="{cx}" y="{40 + bh / 2 + 14:.1f}" font-size="10" text-anchor="middle">n not stored</text></svg>'
+            f'<svg viewBox="0 0 {W} 100" role="img" aria-label="{_e(title)}: {csat_pct:g}% CSAT, sample size not stored">'
+            f'<text x="{cx}" y="18" font-size="14" font-weight="700" text-anchor="middle">{_e(title)}</text>'
+            f'<rect x="{cx - maxw * csat_pct / 200:.1f}" y="30" width="{maxw * csat_pct / 100:.1f}" height="{bh}" rx="4" class="f-pri derived"/>'
+            f'<text class="on" x="{cx}" y="{30 + bh / 2 - 1:.1f}" font-size="14" font-weight="700" text-anchor="middle">{csat_pct:g}% CSAT</text>'
+            f'<text class="on" x="{cx}" y="{30 + bh / 2 + 13:.1f}" font-size="10" text-anchor="middle">n not stored</text></svg>'
         )
         caveat = '<div class="viz__caveat">Sample size (n) is not stored for this month, so a funnel cannot be drawn. Treat the rate as directional.</div>'
         return f'<div class="viz__card">{svg}{caveat}{_foot([source_note])}</div>'
@@ -607,17 +606,17 @@ def csat_funnel_html(title, csat_pct, counts, source_note):
     stages.append(("rated", rated, f"n={rated}",
                    f"Rated ({counts['rate']:g}% response rate)" if _is_num(counts["rate"]) else "Rated"))
     top_n = stages[0][1]
-    height = 40 + len(stages) * (bh + 14) + (bh + 14 if good is not None and bad is not None else 0) + 6
+    has_split = good is not None and bad is not None
+    height = 28 + len(stages) * (bh + gap) + ((bh + gap) if has_split else 0) + 22
     svg = (
         f'<svg viewBox="0 0 {W} {height}" role="img" aria-label="{_e(title)} funnel">'
-        + _hatch_def(uid)
-        + f'<text x="{cx}" y="20" font-size="15" font-weight="700" text-anchor="middle">{_e(title)}</text>'
+        + f'<text x="{cx}" y="18" font-size="14" font-weight="700" text-anchor="middle">{_e(title)}</text>'
     )
-    y = 40
+    y = 28
     if rated < SUPPRESS_BELOW:
         svg += (
-            f'<rect x="{cx - 70}" y="{y}" width="140" height="{bh}" rx="4" fill="url(#{uid}-hatch)" class="hatch-box"/>'
-            f'<text class="mut" x="{cx}" y="{y + bh / 2 + 4:.1f}" font-size="13" font-weight="700" text-anchor="middle">n&lt;5 ratings</text></svg>'
+            f'<rect x="{cx - 70}" y="{y}" width="140" height="{bh}" rx="4" class="f-supp"/>'
+            f'<text class="chip" x="{cx}" y="{y + bh + 16}" font-size="12" text-anchor="middle">n&lt;5 ratings</text></svg>'
         )
         caveat = f'<div class="viz__caveat">Small sample: fewer than 5 ratings, so counts are suppressed. Treat {csat_pct:g}% as directional.</div>'
         return f'<div class="viz__card">{svg}{caveat}{_foot([source_note])}</div>'
@@ -628,30 +627,38 @@ def csat_funnel_html(title, csat_pct, counts, source_note):
         svg += (
             f'<rect x="{cx - ww / 2:.1f}" y="{y}" width="{ww:.1f}" height="{bh}" rx="4" class="{cls}"/>'
             f'<text class="on" x="{cx}" y="{y + bh / 2 - 1:.1f}" font-size="14" font-weight="700" text-anchor="middle">{_e(label_n)}</text>'
-            f'<text class="on" x="{cx}" y="{y + bh / 2 + 14:.1f}" font-size="10" text-anchor="middle">{_e(label)}</text>'
+            f'<text class="on" x="{cx}" y="{y + bh / 2 + 13:.1f}" font-size="10" text-anchor="middle">{_e(label)}</text>'
         )
-        y += bh + 14
-    if good is not None and bad is not None:
+        y += bh + gap
+    if has_split:
         gw = maxw * (rated / top_n)
+        parts = (("Good", good, "f-good", "good"), ("Bad", bad, "f-bad", "bad"))
+        stub_w, join = 28, 4
+        n_supp = sum(1 for _, n, _, _ in parts if n < SUPPRESS_BELOW)
+        scaled_total = sum(n for _, n, _, _ in parts if n >= SUPPRESS_BELOW)
+        avail = gw - n_supp * stub_w - (len(parts) - 1) * join
         x = cx - gw / 2
-        for label, n, cls, key in (("Good", good, "f-good", "good"), ("Bad", bad, "f-bad", "bad")):
+        supp_notes = []
+        for label, n, cls, key in parts:
             suffix = " (derived)" if key in derived else ""
             if n < SUPPRESS_BELOW:
-                ww = 54
-                svg += (
-                    f'<rect x="{x:.1f}" y="{y}" width="{ww}" height="{bh}" rx="4" fill="url(#{uid}-hatch)" class="hatch-box"/>'
-                    f'<text class="mut" x="{x + ww / 2:.1f}" y="{y + bh / 2 - 1:.1f}" font-size="12" font-weight="700" text-anchor="middle">n&lt;5</text>'
-                    f'<text class="mut" x="{x + ww / 2:.1f}" y="{y + bh / 2 + 14:.1f}" font-size="10" text-anchor="middle">{label}{suffix}</text>'
-                )
+                # Flat grey stub, no text on it; the n<5 label is a plain line under the row.
+                supp_notes.append(f"{label}: n&lt;5{suffix}")
+                svg += f'<rect x="{x:.1f}" y="{y}" width="{stub_w}" height="{bh}" rx="4" class="f-supp"/>'
+                x += stub_w + join
             else:
-                ww = gw * (n / rated)
+                ww = avail * (n / scaled_total)
                 op = "derived" if key in derived else "solid"
+                tag = label if ww < 80 else f"{label}{suffix}"
                 svg += (
                     f'<rect x="{x:.1f}" y="{y}" width="{ww:.1f}" height="{bh}" rx="4" class="{cls} {op}"/>'
                     f'<text class="on" x="{x + ww / 2:.1f}" y="{y + bh / 2 - 1:.1f}" font-size="14" font-weight="700" text-anchor="middle">n={n}</text>'
-                    f'<text class="on" x="{x + ww / 2:.1f}" y="{y + bh / 2 + 14:.1f}" font-size="10" text-anchor="middle">{label}{suffix}</text>'
+                    f'<text class="on" x="{x + ww / 2:.1f}" y="{y + bh / 2 + 13:.1f}" font-size="10" text-anchor="middle">{tag}</text>'
                 )
-            x += ww + 4
+                x += ww + join
+        y += bh + gap
+        if supp_notes:
+            svg += f'<text class="chip" x="{cx}" y="{y + 12}" font-size="12" text-anchor="middle">{" · ".join(supp_notes)}</text>'
     svg += "</svg>"
 
     caveat = ""
@@ -665,7 +672,7 @@ def csat_funnel_html(title, csat_pct, counts, source_note):
         pieces = {"surveyed": "surveyed (rated ÷ response rate; the rate is a rounded whole percent, so ± a few)",
                   "good": "Good", "bad": "Bad"}
         notes.append("Derived, not stored: " + ", ".join(pieces[k] for k in ("surveyed", "good", "bad") if k in derived) + ".")
-    notes.append("Hatched bars are suppressed counts under 5 and are not to scale.")
+    notes.append("Flat grey bars are suppressed counts under 5 and are not to scale.")
     return f'<div class="viz__card">{svg}{caveat}{_foot(notes)}</div>'
 
 
@@ -677,7 +684,40 @@ def csat_funnels_block(cards_html, heading="CSAT funnel", legend=True):
     leg = (
         '<div class="viz__legend"><span><i class="sw-derived"></i>Derived (not stored)</span>'
         '<span><i class="sw-pri"></i>Stored</span><span><i class="sw-good"></i>Good</span>'
-        '<span><i class="sw-bad"></i>Bad</span><span><i class="sw-hatch"></i>n&lt;5 suppressed</span></div>'
+        '<span><i class="sw-bad"></i>Bad</span><span><i class="sw-supp"></i>n&lt;5 suppressed</span></div>'
         if legend else ""
     )
     return f'<div class="viz viz--csat"><h3 class="viz__title">{_e(heading)}</h3>{leg}<div class="viz__pair">{"".join(cards)}</div></div>'
+
+
+# ── 5. Play listing screenshot type check ─────────────────────────────────────
+
+_MAGIC = {
+    ".png": (b"\x89PNG", "PNG"),
+    ".jpg": (b"\xff\xd8\xff", "JPEG"),
+    ".jpeg": (b"\xff\xd8\xff", "JPEG"),
+}
+_SNIFF = (("PNG", b"\x89PNG"), ("JPEG", b"\xff\xd8\xff"))
+
+
+def check_listing_image_type(path):
+    """Raise ValueError if a listing screenshot's first bytes do not match its extension.
+
+    PNG starts with 89 50 4E 47, JPEG with FF D8 FF. A JPEG saved as .png makes the browser show
+    the alt text instead of the image. Reads the first 8 bytes only and never writes or renames.
+    .webp and other extensions are not checked. Returns None when the file is fine.
+    """
+    path = Path(path)
+    wanted = _MAGIC.get(path.suffix.lower())
+    if wanted is None:
+        return
+    magic, kind = wanted
+    with open(path, "rb") as fh:
+        head = fh.read(8)
+    if head.startswith(magic):
+        return
+    actual = next((name for name, sig in _SNIFF if head.startswith(sig)), "an unrecognised format")
+    raise ValueError(
+        f"Listing screenshot {path.name} has a {path.suffix} extension but contains {actual} data, "
+        f"so browsers will not show it. It must be re-saved as a real {kind} (or given the matching extension)."
+    )

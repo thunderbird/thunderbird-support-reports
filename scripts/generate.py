@@ -2643,6 +2643,15 @@ def build_dashboard(config, analysis, month_cap, year, today, prev_idea_snapshot
         src = str((fig or {}).get("src") or "").strip()
         if not re.fullmatch(r"[A-Za-z0-9._-]+\.(png|webp|jpe?g)", src):
             continue
+        shot_path = monthly_out_dir(Path(__file__).parent.parent, year) / src
+        if shot_path.is_file():
+            try:
+                viz.check_listing_image_type(shot_path)
+            except ValueError as err:
+                # Abort from November 2026 onward; earlier months (October's JPEG-as-.png files) warn only.
+                if (int(year), int(config["month_num"])) >= (2026, 11):
+                    sys.exit(f"Play listing screenshot check failed: {err}")
+                print(f"  Warning: {err} (warn-only for months before November 2026)")
         caption = safe(fig.get("caption") or "Play Store")
         alt = safe(fig.get("alt") or fig.get("caption") or "Play Store")
         play_shots.append(
