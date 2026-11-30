@@ -2438,7 +2438,7 @@ def build_dashboard(config, analysis, month_cap, year, today, prev_idea_snapshot
         {**p, "appstore_tickets": p.get("appstore_tickets", p.get("replies_to_low_star"))},
         month_cap, str(config.get("prev_month") or "Prior month"),
     )
-    trend_chart = viz.trend_strip_html(viz.build_trend_series(history, month_prefix, {
+    trend_series = viz.build_trend_series(history, month_prefix, {
         ("zendesk", "overall_csat"): z.get("overall_csat"),
         ("zendesk", "donor_csat"): z.get("donor_csat"),
         ("zendesk", "tbpro_csat"): z.get("tbpro_csat"),
@@ -2447,7 +2447,10 @@ def build_dashboard(config, analysis, month_cap, year, today, prev_idea_snapshot
         ("play_store", "k9_avg_rating"): analysis.get("k9_avg_rating"),
         ("sumo", "desktop_solved_rate"): d_sumo.get("overall_solved_rate"),
         ("sumo", "android_solved_rate"): a_sumo.get("overall_solved_rate"),
-    }), month_prefix)
+    })
+    # Top strip: CSAT x3, Zendesk volume, SUMO x2. Play Store rating trends sit in Android Reviews.
+    trend_chart = viz.trend_strip_html(trend_series, month_prefix, group="top")
+    rating_trend_chart = viz.trend_strip_html(trend_series, month_prefix, group="android")
 
     thundermail_body = cards([
         ("Thundermail CSAT", f'{safe(z.get("tbpro_csat"))}%', pts_delta(z.get("tbpro_csat"), p.get("tbpro_csat")), ""),
@@ -2650,6 +2653,7 @@ def build_dashboard(config, analysis, month_cap, year, today, prev_idea_snapshot
     if play_shots:
         android_body += f'<div class="two-col play-shots">{"".join(play_shots)}</div>'
     android_body += '<div class="two-col"><figure class="figure"><div class="figure__frame"><div class="chart-wrap"><canvas id="tbStarChart"></canvas></div></div><figcaption class="figure__caption">Thunderbird star distribution.</figcaption></figure><figure class="figure"><div class="figure__frame"><div class="chart-wrap"><canvas id="k9StarChart"></canvas></div></div><figcaption class="figure__caption">K-9 star distribution.</figcaption></figure></div>'
+    android_body += rating_trend_chart
     android_body += drill("android-friction", "Top friction points · ranked by negative mentions", '<div class="friction">' + "".join(friction_rows) + "</div>" + friction_bands_chart, "5 themes", True)
     if methodology_notes:
         android_body += drill(

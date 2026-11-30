@@ -97,7 +97,47 @@ class TrendStripTests(unittest.TestCase):
         out = viz.trend_strip_html(series, "2026-10")
         _assert_valid_svg(self, out)
         self.assertIn("Dashed line = June 2026 export break", out)
-        self.assertEqual(out.count("<svg"), 8)
+        self.assertEqual(out.count("<svg"), 8)  # group="all" keeps the original eight panels
+
+    def test_top_group_has_six_panels_and_no_play_store(self):
+        series = viz.build_trend_series(self.HISTORY, "2026-10")
+        out = viz.trend_strip_html(series, "2026-10", group="top")
+        _assert_valid_svg(self, out)
+        self.assertEqual(out.count("<svg"), 6)
+        for title in ("Overall CSAT", "Donor CSAT", "Thundermail CSAT", "Zendesk ticket volume",
+                      "SUMO solved rate: Desktop", "SUMO solved rate: Android"):
+            self.assertIn(title, out)
+        self.assertNotIn("Play Store rating", " ".join(_svgs(out)))  # no rating panel (the legend may mention Play Store)
+        self.assertIn("Dashed line = June 2026", out)
+
+    def test_android_group_has_only_tb_and_k9_rating_panels_with_break(self):
+        series = viz.build_trend_series(self.HISTORY, "2026-10")
+        out = viz.trend_strip_html(series, "2026-10", group="android")
+        _assert_valid_svg(self, out)
+        self.assertEqual(out.count("<svg"), 2)
+        self.assertIn("TB Play Store rating", out)
+        self.assertIn("K-9 Play Store rating", out)
+        self.assertIn("Dashed line = June 2026 export break", out)
+        self.assertIn('id="viz-trend-android"', out)
+        self.assertNotIn("CSAT", out)
+        self.assertNotIn("SUMO", out)
+
+    def test_android_group_without_play_store_history_renders_nothing(self):
+        history = {k: {"zendesk": v["zendesk"], "sumo": v["sumo"]} for k, v in self.HISTORY.items()}
+        series = viz.build_trend_series(history, "2026-10")
+        self.assertEqual(viz.trend_strip_html(series, "2026-10", group="android"), "")
+        self.assertEqual(viz.trend_strip_html(viz.build_trend_series({}, "2026-10"), "2026-10", group="android"), "")
+        self.assertEqual(viz.trend_strip_html(series, "2026-10", group="top").count("<svg"), 6)
+
+    def test_android_group_uses_live_current_month_values(self):
+        series = viz.build_trend_series(
+            {}, "2026-10", {("play_store", "tb_avg_rating"): 4.01, ("play_store", "k9_avg_rating"): 3.2})
+        # One month only: not enough to draw a trend, and must not crash.
+        self.assertEqual(viz.trend_strip_html(series, "2026-10", group="android"), "")
+
+    def test_unknown_group_is_rejected(self):
+        with self.assertRaises(ValueError):
+            viz.trend_strip_html(viz.build_trend_series(self.HISTORY, "2026-10"), "2026-10", group="bottom")
 
     def test_month_missing_from_history_uses_live_values(self):
         series = viz.build_trend_series(self.HISTORY, "2026-11", {("zendesk", "total_tickets"): 777})
@@ -110,6 +150,30 @@ class TrendStripTests(unittest.TestCase):
 
     def test_sparse_history_does_not_crash(self):
         self.assertEqual(viz.trend_strip_html(viz.build_trend_series({}, "2026-10"), "2026-10"), "")
+
+
+class TrendPlacementTests(unittest.TestCase):
+    """generate.py wiring: Play Store rating panels live in the Android section, not the top strip."""
+
+    GENERATE = (Path(__file__).parents[1] / "scripts" / "generate.py").read_text(encoding="utf-8")
+
+    def test_generate_requests_top_and_android_groups(self):
+        self.assertIn('viz.trend_strip_html(trend_series, month_prefix, group="top")', self.GENERATE)
+        self.assertIn('viz.trend_strip_html(trend_series, month_prefix, group="android")', self.GENERATE)
+        self.assertIn("android_body += rating_trend_chart", self.GENERATE)
+
+    def test_rendered_page_layout(self):
+        # Rebuild the two fragments the way generate.py does and check where each lands.
+        series = viz.build_trend_series(TrendStripTests.HISTORY, "2026-10")
+        top = viz.trend_strip_html(series, "2026-10", group="top")
+        android = viz.trend_strip_html(series, "2026-10", group="android")
+        page = f'<section id="ribbon">{top}</section><section id="android">{android}</section>'
+        ribbon, android_section = page.split('<section id="android">')
+        self.assertNotIn("Play Store rating", " ".join(_svgs(ribbon)))
+        self.assertEqual(ribbon.count("<svg"), 6)
+        self.assertIn("TB Play Store rating", android_section)
+        self.assertIn("K-9 Play Store rating", android_section)
+        self.assertNotIn("Overall CSAT", android_section)
 
 
 class CsatFunnelTests(unittest.TestCase):

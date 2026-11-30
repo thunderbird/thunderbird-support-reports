@@ -3,7 +3,9 @@ Inline-SVG visuals for the monthly dashboard (scripts/generate.py).
 
 Four charts, all computed from data generate.py already reads:
 
-  trend_strip_html      six-month CSAT / rating / volume / SUMO strip (data/history.json)
+  trend_strip_html      six-month sparklines from data/history.json. group="top" is the CSAT / volume /
+                        SUMO strip at the top of the dashboard; group="android" is the TB and K-9 Play Store
+                        rating pair that lives inside the Android Reviews section; group="all" is both.
   volume_waterfall_html month-over-month Zendesk volume change by brand (YAML zendesk + prev)
   friction_bands_html   friction themes by rating band, TB (incl. beta) vs K-9 (Play Store CSVs)
   csat_funnel_html      surveyed -> rated -> Good / Bad for one CSAT (donor or Thundermail)
@@ -95,6 +97,16 @@ TREND_PANELS = [
 ]
 
 
+# Which panels render where. Panels whose history section is play_store belong to the Android
+# Reviews section; everything else stays in the top strip.
+TREND_GROUPS = ("all", "top", "android")
+
+
+def _panel_in_group(path, group):
+    is_android = path[0] == "play_store"
+    return group == "all" or (group == "android") == is_android
+
+
 def build_trend_series(history, month_prefix, live=None, months=6):
     """Last `months` monthly records ending at month_prefix, from history.json.
 
@@ -122,8 +134,16 @@ def build_trend_series(history, month_prefix, live=None, months=6):
     return series
 
 
-def trend_strip_html(series, month_prefix):
-    """Eight small-multiple sparklines. Dashed marker where the GCS export begins."""
+def trend_strip_html(series, month_prefix, group="all"):
+    """Small-multiple sparklines. Dashed marker where the GCS export begins.
+
+    group="top"     the six non-Play-Store panels (CSAT x3, Zendesk volume, SUMO x2)
+    group="android" the two Play Store rating panels (TB, K-9), for the Android Reviews section
+    group="all"     all eight (previous behaviour)
+    Returns "" when there is too little history to draw anything.
+    """
+    if group not in TREND_GROUPS:
+        raise ValueError(f"group must be one of {TREND_GROUPS}, got {group!r}")
     if not series or len(series) < 2:
         return ""
     keys = [k for k, _ in series]
@@ -138,6 +158,8 @@ def trend_strip_html(series, month_prefix):
     cells = []
     drawn = 0
     for title, path, unit, dec, fill_c, stroke_c in TREND_PANELS:
+        if not _panel_in_group(path, group):
+            continue
         vals = [v.get(path) for _, v in series]
         pts = [(i, float(v)) for i, v in enumerate(vals) if _is_num(v)]
 
@@ -197,16 +219,36 @@ def trend_strip_html(series, month_prefix):
 
     legend = ""
     if has_break:
-        legend = (
-            '<div class="viz__legend"><span>Dashed line = June 2026 export break: Play Store data moved from '
-            "manual Play Console downloads (Jan–May) to GCS bucket exports (June onward).</span></div>"
+        legend_txt = (
+            "Dashed line = June 2026, when Play Store data moved from manual Play Console downloads (Jan–May) "
+            "to GCS bucket exports. It is a shared time reference here; the Play Store rating trends are in the Android Reviews section."
+            if group == "top" else
+            "Dashed line = June 2026 export break: Play Store data moved from manual Play Console "
+            "downloads (Jan–May) to GCS bucket exports (June onward)."
+        )
+        legend = f'<div class="viz__legend"><span>{legend_txt}</span></div>'
+    if group == "android":
+        foot = [
+            f"Source: data/history.json (monthly Play Store averages calculated from the CSV exports, {_e(labels[0])} to {_e(labels[-1])}); "
+            "the current month uses the values generate.py just calculated. Each panel has its own y-scale, so compare shapes, not heights. "
+            f"Change is latest vs {_e(labels[0])}.",
+        ]
+        if has_break:
+            foot.append(
+                "The GCS vs manual export change mainly affects these panels: review counts and averages may differ across the dashed line."
+            )
+        return _wrap(
+            "Six-month Play Store rating trend",
+            "Where are the monthly average ratings for Thunderbird for Android and K-9 Mail heading?",
+            f'{legend}<div class="viz__grid">{"".join(cells)}</div>',
+            foot, "viz-trend-android",
         )
     foot = [
-        f"Source: data/history.json (monthly zendesk, play_store and sumo values, {_e(labels[0])} to {_e(labels[-1])}); "
+        f"Source: data/history.json (monthly zendesk and sumo values, {_e(labels[0])} to {_e(labels[-1])}); "
         "the current month uses the values generate.py just read. Each panel has its own y-scale, so compare shapes, not heights. "
         f"Change is latest vs {_e(labels[0])}.",
     ]
-    if has_break:
+    if has_break and group == "all":
         foot.append(
             "The GCS vs manual export change mainly affects the Play Store rating panels; review counts and averages may "
             "differ across the dashed line. CSAT, volume and SUMO panels share the marker as a common time reference."
@@ -217,7 +259,8 @@ def trend_strip_html(series, month_prefix):
     )
     return _wrap(
         "Six-month trend",
-        "Where are CSAT, ratings, volume and SUMO solved rate heading?",
+        "Where are CSAT, volume and SUMO solved rate heading?" if group == "top"
+        else "Where are CSAT, ratings, volume and SUMO solved rate heading?",
         f'{legend}<div class="viz__grid">{"".join(cells)}</div>',
         foot, "viz-trend",
     )
