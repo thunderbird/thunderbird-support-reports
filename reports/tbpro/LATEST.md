@@ -1,6 +1,6 @@
 # Thundermail — Flight 8 Live Report · 2026-11-29
 
-_Updated: **2026-11-29 22:21 ET** · refreshes hourly_  
+_Updated: **2026-11-29 23:19 ET** · refreshes hourly_  
 _24h window: 2026-11-28T16:00 → 2026-11-29T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
@@ -267,7 +267,7 @@ Flight 8 is **day 112** of rollout — **35,000 invitees**, **1424 tickets** so 
   - [#11511](https://tbpro.zendesk.com/agent/tickets/11511) · [open] · 2026-11-20 · _cannot send emails with my domain_
   - [#11532](https://tbpro.zendesk.com/agent/tickets/11532) · [open] · 2026-11-20 · _Alias on verified custom domain disappeared, cannot be recreated, sending rejected_
   - [#11573](https://tbpro.zendesk.com/agent/tickets/11573) · [solved] · 2026-11-22 · _Cannot create [email] or a catch-all - "You cannot use this email address", while other aliases on the same domain work_
-  - [#11662](https://tbpro.zendesk.com/agent/tickets/11662) · [hold] · 2026-11-24 · _Delivered-To headers are inconsistent for custom domain_
+  - [#11662](https://tbpro.zendesk.com/agent/tickets/11662) · [pending] · 2026-11-24 · _Delivered-To headers are inconsistent for custom domain_
   - [#11678](https://tbpro.zendesk.com/agent/tickets/11678) · [pending] · 2026-11-24 · _After recent maintenance can't send emails from Thunderbird (desktop, Android)_
 
 ### [#11632](https://tbpro.zendesk.com/agent/tickets/11632) · [hold] · [thunderbird-accounts/#1507] Cannot create a new catch-all account or see existing catch-all
@@ -373,10 +373,10 @@ _(none in last 24h)_
 
 - **closed**: 1270
 - **solved**: 59
-- **pending**: 31
-- **hold**: 28
+- **pending**: 33
+- **hold**: 27
 - **new**: 19
-- **open**: 17
+- **open**: 16
 
 ## Service (cumulative)
 
