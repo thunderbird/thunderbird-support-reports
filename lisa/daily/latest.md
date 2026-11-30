@@ -1,6 +1,6 @@
 # Thundermail — Flight 8 Live Report · 2026-11-30
 
-_Updated: **2026-11-30 09:18 ET** · refreshes hourly_  
+_Updated: **2026-11-30 10:16 ET** · refreshes hourly_  
 _24h window: 2026-11-29T16:00 → 2026-11-30T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
@@ -9,12 +9,12 @@ Flight 8 is **day 113** of rollout — **35,000 invitees**, **1427 tickets** so 
 
 ## At a glance
 
-- **6** new tickets in last 24h · **11** solved in last 24h
+- **6** new tickets in last 24h · **12** solved in last 24h
 - **1427** tickets total since launch · contact rate **4%** of 35000 invitees
-- **CSAT (24h)**: 100%  (4 good / 0 bad)
+- **CSAT (24h)**: 100%  (5 good / 0 bad)
 - **CSAT (since launch)**: 95%  (235 good / 12 bad)
 - **New FeatureOS ideas (24h)**: 0 · **since launch**: 100
-- **Median AHT**: 154.5h · mean 219.7h (proxy: updated_at − created_at, 61 solved tickets)
+- **Median AHT**: 155.4h · mean 220.3h (proxy: updated_at − created_at, 61 solved tickets)
 
 ## Known problems — 19 problem(s), 195 incident(s)
 
@@ -264,8 +264,8 @@ Flight 8 is **day 113** of rollout — **35,000 invitees**, **1427 tickets** so 
 ### [#11631](https://tbpro.zendesk.com/agent/tickets/11631) · [hold] · [thunderbird-accounts/1513] Adding an alias can result in "You cannot use this email address"
 - ✅ GitHub: [thunderbird/thunderbird-accounts#1513](https://github.com/thunderbird/thunderbird-accounts/issues/1513) · _Adding an alias can result in ""You cannot use this email address"_
 - 5 incident(s):
-  - [#11511](https://tbpro.zendesk.com/agent/tickets/11511) · [open] · 2026-11-20 · _cannot send emails with my domain_
-  - [#11532](https://tbpro.zendesk.com/agent/tickets/11532) · [open] · 2026-11-20 · _Alias on verified custom domain disappeared, cannot be recreated, sending rejected_
+  - [#11511](https://tbpro.zendesk.com/agent/tickets/11511) · [pending] · 2026-11-20 · _cannot send emails with my domain_
+  - [#11532](https://tbpro.zendesk.com/agent/tickets/11532) · [pending] · 2026-11-20 · _Alias on verified custom domain disappeared, cannot be recreated, sending rejected_
   - [#11573](https://tbpro.zendesk.com/agent/tickets/11573) · [solved] · 2026-11-22 · _Cannot create [email] or a catch-all - "You cannot use this email address", while other aliases on the same domain work_
   - [#11662](https://tbpro.zendesk.com/agent/tickets/11662) · [pending] · 2026-11-24 · _Delivered-To headers are inconsistent for custom domain_
   - [#11678](https://tbpro.zendesk.com/agent/tickets/11678) · [pending] · 2026-11-24 · _After recent maintenance can't send emails from Thunderbird (desktop, Android)_
@@ -373,15 +373,15 @@ _(none in last 24h)_
 
 - **closed**: 1270
 - **solved**: 61
-- **pending**: 32
+- **pending**: 37
 - **hold**: 26
-- **new**: 22
-- **open**: 16
+- **open**: 20
+- **new**: 13
 
 ## Service (cumulative)
 
-- **Account Hub**: 775
-- **Thundermail**: 528
+- **Account Hub**: 776
+- **Thundermail**: 527
 - **Send**: 31
 - **Appointment**: 18
 
@@ -391,13 +391,13 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 
 - **curious** + **explained**: 261
 - **change request** + **actioned**: 193
-- **blocked** + **explained**: 130
+- **blocked** + **explained**: 131
 - **confused** + **explained**: 115
 - **curious** + **informed**: 72
-- **confused** + **redirected**: 71
+- **confused** + **redirected**: 72
 - **confused** + **informed**: 67
 - **blocked** + **redirected**: 65
-- **blocked** + **investigated**: 58
+- **blocked** + **investigated**: 59
 - **request** + **redirected**: 52
 - **blocked** + **escalated**: 46
 - **concerned** + **explained**: 36
@@ -497,6 +497,7 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - · [11603](https://tbpro.zendesk.com/agent/tickets/11603) · 2026-11-30T00:12 · Multiple accounts
 - · [11788](https://tbpro.zendesk.com/agent/tickets/11788) · 2026-11-30T04:22 · Custom Domain DNS Records
 - 👍 [11590](https://tbpro.zendesk.com/agent/tickets/11590) · 2026-11-30T13:25 · Can no longer get into thunderbird on my desktop
+- · [11601](https://tbpro.zendesk.com/agent/tickets/11601) · 2026-11-30T14:17 · Refund request
 
 ---
 _**Legend:** 🔎 emerging pattern · 🔧 open GitHub issue · ✅ closed GitHub issue · 🔗 linked issue · 👍 positive CSAT · 👎 negative CSAT_
