@@ -1,20 +1,20 @@
 # Thundermail — Flight 8 Live Report · 2026-11-30
 
-_Updated: **2026-11-30 08:18 ET** · refreshes hourly_  
+_Updated: **2026-11-30 09:18 ET** · refreshes hourly_  
 _24h window: 2026-11-29T16:00 → 2026-11-30T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
 
-Flight 8 is **day 113** of rollout — **35,000 invitees**, **1426 tickets** so far (4.1% contact rate). CSAT since launch: **95%**. Top theme: **Aliases**. **19 known problem(s)** being tracked.
+Flight 8 is **day 113** of rollout — **35,000 invitees**, **1427 tickets** so far (4.1% contact rate). CSAT since launch: **95%**. Top theme: **Aliases**. **19 known problem(s)** being tracked.
 
 ## At a glance
 
-- **5** new tickets in last 24h · **10** solved in last 24h
-- **1426** tickets total since launch · contact rate **4%** of 35000 invitees
-- **CSAT (24h)**: 100%  (3 good / 0 bad)
+- **6** new tickets in last 24h · **11** solved in last 24h
+- **1427** tickets total since launch · contact rate **4%** of 35000 invitees
+- **CSAT (24h)**: 100%  (4 good / 0 bad)
 - **CSAT (since launch)**: 95%  (235 good / 12 bad)
 - **New FeatureOS ideas (24h)**: 0 · **since launch**: 100
-- **Median AHT**: 153.3h · mean 220.1h (proxy: updated_at − created_at, 60 solved tickets)
+- **Median AHT**: 154.5h · mean 219.7h (proxy: updated_at − created_at, 61 solved tickets)
 
 ## Known problems — 19 problem(s), 195 incident(s)
 
@@ -372,16 +372,16 @@ _(none in last 24h)_
 ## Status breakdown (cumulative)
 
 - **closed**: 1270
-- **solved**: 60
+- **solved**: 61
 - **pending**: 32
 - **hold**: 26
-- **new**: 21
-- **open**: 17
+- **new**: 22
+- **open**: 16
 
 ## Service (cumulative)
 
 - **Account Hub**: 775
-- **Thundermail**: 527
+- **Thundermail**: 528
 - **Send**: 31
 - **Appointment**: 18
 
@@ -460,6 +460,11 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - **[#11927](https://tbpro.zendesk.com/agent/tickets/11927)** · google integration
   > Hello, I’ve used Thunderbird for years specifically because adding a Google account (email + calendar + contacts) was seamless. That experience has been removed. On a fresh…
 
+### Other / uncategorized — 1 tickets
+
+- **[#11945](https://tbpro.zendesk.com/agent/tickets/11945)** · Account page not loading
+  > After enrolling for the launch of Thundermail, I have tried to access the account I created ([email]). However, I always get a partially loaded screen (see attachment). Could you…
+
 ### Subscription / billing / refund / cancel — 1 tickets
 
 - **[#11925](https://tbpro.zendesk.com/agent/tickets/11925)** · Thunder mail VAT number and business invoice
@@ -477,6 +482,7 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - [11927](https://tbpro.zendesk.com/agent/tickets/11927) · [new] · 2026-11-29T23:39 · google integration
 - [11928](https://tbpro.zendesk.com/agent/tickets/11928) · [new] · 2026-11-30T06:22 · vandelay import failing - I have about 800 "mailboxes" (IMAP folders)
 - [11939](https://tbpro.zendesk.com/agent/tickets/11939) · [new] · 2026-11-30T12:50 · SMTP unauthorised for alias
+- [11945](https://tbpro.zendesk.com/agent/tickets/11945) · [new] · 2026-11-30T13:30 · Account page not loading
 
 ## Solved — last 24h
 
@@ -490,6 +496,7 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - · [11554](https://tbpro.zendesk.com/agent/tickets/11554) · 2026-11-30T00:12 · lost my sign in information
 - · [11603](https://tbpro.zendesk.com/agent/tickets/11603) · 2026-11-30T00:12 · Multiple accounts
 - · [11788](https://tbpro.zendesk.com/agent/tickets/11788) · 2026-11-30T04:22 · Custom Domain DNS Records
+- 👍 [11590](https://tbpro.zendesk.com/agent/tickets/11590) · 2026-11-30T13:25 · Can no longer get into thunderbird on my desktop
 
 ---
 _**Legend:** 🔎 emerging pattern · 🔧 open GitHub issue · ✅ closed GitHub issue · 🔗 linked issue · 👍 positive CSAT · 👎 negative CSAT_
