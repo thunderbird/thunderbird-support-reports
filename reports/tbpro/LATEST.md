@@ -1,6 +1,6 @@
 # Thundermail — Flight 8 Live Report · 2026-12-01
 
-_Updated: **2026-12-01 07:29 ET** · refreshes hourly_  
+_Updated: **2026-12-01 08:22 ET** · refreshes hourly_  
 _24h window: 2026-11-30T16:00 → 2026-12-01T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
@@ -9,12 +9,12 @@ Flight 8 is **day 114** of rollout — **35,000 invitees**, **1457 tickets** so 
 
 ## At a glance
 
-- **18** new tickets in last 24h · **14** solved in last 24h
+- **18** new tickets in last 24h · **15** solved in last 24h
 - **1457** tickets total since launch · contact rate **4%** of 35000 invitees
 - **CSAT (24h)**: 100%  (4 good / 0 bad)
 - **CSAT (since launch)**: 95%  (240 good / 13 bad)
 - **New FeatureOS ideas (24h)**: 2 · **since launch**: 100
-- **Median AHT**: 191.0h · mean 239.8h (proxy: updated_at − created_at, 60 solved tickets)
+- **Median AHT**: 190.9h · mean 236.2h (proxy: updated_at − created_at, 61 solved tickets)
 
 ## 🔎 Emerging patterns to investigate
 
@@ -295,8 +295,8 @@ _Phrases appearing in 24h tickets at significantly above-baseline rates. If a ro
 
 ### [#11979](https://tbpro.zendesk.com/agent/tickets/11979) · [hold] · Paid Early Bird account still shows "payment is being processed"
 - 5 incident(s):
-  - [#11961](https://tbpro.zendesk.com/agent/tickets/11961) · [open] · 2026-11-30 · _Account setup not completing_
-  - [#11965](https://tbpro.zendesk.com/agent/tickets/11965) · [open] · 2026-11-30 · _Paid Early Bird account still shows "payment is being processed"_
+  - [#11961](https://tbpro.zendesk.com/agent/tickets/11961) · [solved] · 2026-11-30 · _Account setup not completing_
+  - [#11965](https://tbpro.zendesk.com/agent/tickets/11965) · [pending] · 2026-11-30 · _Paid Early Bird account still shows "payment is being processed"_
   - [#11969](https://tbpro.zendesk.com/agent/tickets/11969) · [pending] · 2026-11-30 · _Stuck on payment processing screen_
   - [#11975](https://tbpro.zendesk.com/agent/tickets/11975) · [solved] · 2026-11-30 · _"Your payment is being processed."_
   - [#11978](https://tbpro.zendesk.com/agent/tickets/11978) · [pending] · 2026-11-30 · _Email Reminder_
@@ -394,10 +394,10 @@ _(none in last 24h)_
 ## Status breakdown (cumulative)
 
 - **closed**: 1288
-- **solved**: 60
+- **solved**: 61
 - **pending**: 49
 - **hold**: 28
-- **open**: 27
+- **open**: 26
 - **new**: 5
 
 ## Service (cumulative)
@@ -506,8 +506,8 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 
 - **[#11973](https://tbpro.zendesk.com/agent/tickets/11973)** · thundermail says this name is taken !,, this is my thunderbird name,.. can you fix this ?,,[email] is my current e-mail handled by thunderbird...HELP PLEASE.
   > help,.. my e-mail name is “bentley” ,..try to subscribe to ‘thundermail’…indicates 'this name is taken . How can this be? it is my name ! Please help so i can subscribe. …I have…
-- **[#12002](https://tbpro.zendesk.com/agent/tickets/12002)** · esqueci a password
-  > recuperar password
+- **[#12004](https://tbpro.zendesk.com/agent/tickets/12004)** · esqueci a password
+  > recuperar a password
 
 ### Account creation / signup confusion — 1 tickets
 
@@ -558,7 +558,7 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - [11987](https://tbpro.zendesk.com/agent/tickets/11987) · [open] · 2026-12-01T06:17 · Custom Domain Alias Inquiry
 - [12000](https://tbpro.zendesk.com/agent/tickets/12000) · [new] · 2026-12-01T11:50 · Custom Domain Verification
 - [12001](https://tbpro.zendesk.com/agent/tickets/12001) · [open] · 2026-12-01T12:24 · Tbird spawns a browser tab for account that has been wiped
-- [12002](https://tbpro.zendesk.com/agent/tickets/12002) · [new] · 2026-12-01T12:28 · esqueci a password
+- [12004](https://tbpro.zendesk.com/agent/tickets/12004) · [new] · 2026-12-01T12:31 · esqueci a password
 
 ## Solved — last 24h
 
@@ -576,6 +576,7 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - · [11571](https://tbpro.zendesk.com/agent/tickets/11571) · 2026-12-01T01:01 · Account options
 - · [11554](https://tbpro.zendesk.com/agent/tickets/11554) · 2026-12-01T01:01 · lost my sign in information
 - 👍 [11788](https://tbpro.zendesk.com/agent/tickets/11788) · 2026-12-01T08:13 · Custom Domain DNS Records
+- · [11961](https://tbpro.zendesk.com/agent/tickets/11961) · 2026-12-01T13:16 · Account setup not completing
 
 ---
 _**Legend:** 🔎 emerging pattern · 🔧 open GitHub issue · ✅ closed GitHub issue · 🔗 linked issue · 👍 positive CSAT · 👎 negative CSAT_
