@@ -1,16 +1,16 @@
 # Thundermail — Flight 8 Live Report · 2026-11-30
 
-_Updated: **2026-11-30 20:29 ET** · refreshes hourly_  
+_Updated: **2026-11-30 21:28 ET** · refreshes hourly_  
 _24h window: 2026-11-29T16:00 → 2026-11-30T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
 
-Flight 8 is **day 113** of rollout — **35,000 invitees**, **1450 tickets** so far (4.1% contact rate). CSAT since launch: **95%**. Top theme: **Aliases**. **20 known problem(s)** being tracked.
+Flight 8 is **day 113** of rollout — **35,000 invitees**, **1451 tickets** so far (4.1% contact rate). CSAT since launch: **95%**. Top theme: **Aliases**. **20 known problem(s)** being tracked.
 
 ## At a glance
 
 - **19** new tickets in last 24h · **39** solved in last 24h
-- **1450** tickets total since launch · contact rate **4%** of 35000 invitees
+- **1451** tickets total since launch · contact rate **4%** of 35000 invitees
 - **CSAT (24h)**: 89%  (8 good / 1 bad)
 - **CSAT (since launch)**: 95%  (239 good / 13 bad)
 - **New FeatureOS ideas (24h)**: 1 · **since launch**: 100
@@ -20,7 +20,7 @@ Flight 8 is **day 113** of rollout — **35,000 invitees**, **1450 tickets** so 
 
 _Phrases appearing in 24h tickets at significantly above-baseline rates. If a row points at multiple new tickets and the phrase doesn't match an existing known problem, it's a candidate for a new one._
 
-- **"server same"** — 2 tickets in 24h (new; baseline 0 cum) — [#11928](https://tbpro.zendesk.com/agent/tickets/11928), [#11954](https://tbpro.zendesk.com/agent/tickets/11954)
+- **"hence move"** — 2 tickets in 24h (new; baseline 0 cum) — [#11928](https://tbpro.zendesk.com/agent/tickets/11928), [#11954](https://tbpro.zendesk.com/agent/tickets/11954)
 - **"payment processed"** — 2 tickets in 24h (56.0× baseline; baseline 4 cum) — [#11961](https://tbpro.zendesk.com/agent/tickets/11961), [#11965](https://tbpro.zendesk.com/agent/tickets/11965)
 - **"refund request"** — 2 tickets in 24h (9.7× baseline; baseline 23 cum) — [#11956](https://tbpro.zendesk.com/agent/tickets/11956), [#11962](https://tbpro.zendesk.com/agent/tickets/11962)
 
@@ -289,7 +289,7 @@ _Phrases appearing in 24h tickets at significantly above-baseline rates. If a ro
   - [#11560](https://tbpro.zendesk.com/agent/tickets/11560) · [solved] · 2026-11-21 · _can't create catch all alias for custom domain_
   - [#11577](https://tbpro.zendesk.com/agent/tickets/11577) · [solved] · 2026-11-22 · _SMTP: catch-all addresses can no longer send since the Nov 19 Stalwart 0.16 migration (501 5.5.4)_
   - [#11589](https://tbpro.zendesk.com/agent/tickets/11589) · [closed] · 2026-11-22 · _Cannot create catch all alias for my custom domain._
-  - [#11618](https://tbpro.zendesk.com/agent/tickets/11618) · [pending] · 2026-11-23 · _Critical: Catch-all alias disappeared and cannot be recreated – 550 Mailbox does not exist_
+  - [#11618](https://tbpro.zendesk.com/agent/tickets/11618) · [open] · 2026-11-23 · _Critical: Catch-all alias disappeared and cannot be recreated – 550 Mailbox does not exist_
   - [#11619](https://tbpro.zendesk.com/agent/tickets/11619) · [solved] · 2026-11-23 · _Catchall-Aliases for custom domains are gone and can't be re-added_
   - [#11645](https://tbpro.zendesk.com/agent/tickets/11645) · [solved] · 2026-11-23 · _Cannot add catch-all email address_
   - [#11682](https://tbpro.zendesk.com/agent/tickets/11682) · [closed] · 2026-11-24 · _"You are not allowed to send from this address" + Catch-All Aliases Vanished_
@@ -403,14 +403,14 @@ Henning Gerken_
 
 - **closed**: 1288
 - **solved**: 60
-- **pending**: 54
+- **pending**: 52
 - **hold**: 29
-- **open**: 16
-- **new**: 3
+- **open**: 18
+- **new**: 4
 
 ## Service (cumulative)
 
-- **Account Hub**: 802
+- **Account Hub**: 803
 - **Thundermail**: 530
 - **Send**: 30
 - **Appointment**: 19
