@@ -1,6 +1,6 @@
 # Thundermail — Flight 8 Live Report · 2026-11-30
 
-_Updated: **2026-11-30 22:25 ET** · refreshes hourly_  
+_Updated: **2026-11-30 23:24 ET** · refreshes hourly_  
 _24h window: 2026-11-29T16:00 → 2026-11-30T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
@@ -20,7 +20,7 @@ Flight 8 is **day 113** of rollout — **35,000 invitees**, **1451 tickets** so 
 
 _Phrases appearing in 24h tickets at significantly above-baseline rates. If a row points at multiple new tickets and the phrase doesn't match an existing known problem, it's a candidate for a new one._
 
-- **"mailboxes imap"** — 2 tickets in 24h (new; baseline 0 cum) — [#11928](https://tbpro.zendesk.com/agent/tickets/11928), [#11954](https://tbpro.zendesk.com/agent/tickets/11954)
+- **"complex hence move"** — 2 tickets in 24h (new; baseline 0 cum) — [#11928](https://tbpro.zendesk.com/agent/tickets/11928), [#11954](https://tbpro.zendesk.com/agent/tickets/11954)
 - **"payment processed"** — 2 tickets in 24h (56.0× baseline; baseline 4 cum) — [#11961](https://tbpro.zendesk.com/agent/tickets/11961), [#11965](https://tbpro.zendesk.com/agent/tickets/11965)
 - **"refund request"** — 2 tickets in 24h (9.7× baseline; baseline 23 cum) — [#11956](https://tbpro.zendesk.com/agent/tickets/11956), [#11962](https://tbpro.zendesk.com/agent/tickets/11962)
 
@@ -403,9 +403,9 @@ Henning Gerken_
 
 - **closed**: 1288
 - **solved**: 60
-- **pending**: 52
+- **pending**: 51
 - **hold**: 28
-- **open**: 19
+- **open**: 20
 - **new**: 4
 
 ## Service (cumulative)
@@ -510,6 +510,11 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - **[#11956](https://tbpro.zendesk.com/agent/tickets/11956)** · Thundermail annual subscription refund request — why: **change request** · how: **actioned**
   > after some navigation and further research I have decided Thunder mail is not for me.
 
+### Spam / Junk Filtering — 1 tickets
+
+- **[#11953](https://tbpro.zendesk.com/agent/tickets/11953)** · not receiving email — why: **concerned** · how: **investigated**
+  > I have set up our account and had certain emails generated to come to our thunderbird email. There has been no mail coming through. What is going on? HOw do I fix this?
+
 ### Refund / Cancel — unpaid — 1 tickets
 
 - **[#11967](https://tbpro.zendesk.com/agent/tickets/11967)** · Cancel Subscription — why: **change request** · how: **informed**
@@ -529,11 +534,6 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 
 - **[#11954](https://tbpro.zendesk.com/agent/tickets/11954)** · vandelay import failing - I have about 800 "mailboxes" (IMAP folders) — why: **blocked** · how: **escalated**
   > Can you please increase the quota of mailboxes allowed on my account? I am trying to move my email to Thundermail's Stalwart server(s) from my own old postfix/cyrus-imap server. I…
-
-### Spam / Junk Filtering — 1 tickets
-
-- **[#11953](https://tbpro.zendesk.com/agent/tickets/11953)** · not receiving email — why: **concerned** · how: **investigated**
-  > I have set up our account and had certain emails generated to come to our thunderbird email. There has been no mail coming through. What is going on? HOw do I fix this?
 
 ### Aliases — 1 tickets
 
@@ -563,7 +563,7 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - [11928](https://tbpro.zendesk.com/agent/tickets/11928) · [pending] · 2026-11-30T06:22 · vandelay import failing - I have about 800 "mailboxes" (IMAP folders)
 - [11939](https://tbpro.zendesk.com/agent/tickets/11939) · [pending] · 2026-11-30T12:50 · SMTP unauthorised for alias
 - [11945](https://tbpro.zendesk.com/agent/tickets/11945) · [pending] · 2026-11-30T13:30 · Account page not loading
-- [11953](https://tbpro.zendesk.com/agent/tickets/11953) · [pending] · 2026-11-30T18:34 · not receiving email
+- [11953](https://tbpro.zendesk.com/agent/tickets/11953) · [open] · 2026-11-30T18:34 · not receiving email
 - [11954](https://tbpro.zendesk.com/agent/tickets/11954) · [hold] · 2026-11-30T19:05 · vandelay import failing - I have about 800 "mailboxes" (IMAP folders)
 - [11955](https://tbpro.zendesk.com/agent/tickets/11955) · [pending] · 2026-11-30T19:05 · Can't log in 
 - [11956](https://tbpro.zendesk.com/agent/tickets/11956) · [pending] · 2026-11-30T19:29 · Thundermail annual subscription refund request
