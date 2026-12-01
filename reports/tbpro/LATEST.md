@@ -1,16 +1,16 @@
 # Thundermail — Flight 8 Live Report · 2026-12-01
 
-_Updated: **2026-12-01 09:20 ET** · refreshes hourly_  
+_Updated: **2026-12-01 10:26 ET** · refreshes hourly_  
 _24h window: 2026-11-30T16:00 → 2026-12-01T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
 
-Flight 8 is **day 114** of rollout — **35,000 invitees**, **1461 tickets** so far (4.2% contact rate). CSAT since launch: **95%**. Top theme: **Aliases**. **20 known problem(s)** being tracked.
+Flight 8 is **day 114** of rollout — **35,000 invitees**, **1464 tickets** so far (4.2% contact rate). CSAT since launch: **95%**. Top theme: **Aliases**. **20 known problem(s)** being tracked.
 
 ## At a glance
 
-- **22** new tickets in last 24h · **15** solved in last 24h
-- **1461** tickets total since launch · contact rate **4%** of 35000 invitees
+- **25** new tickets in last 24h · **15** solved in last 24h
+- **1464** tickets total since launch · contact rate **4%** of 35000 invitees
 - **CSAT (24h)**: 100%  (4 good / 0 bad)
 - **CSAT (since launch)**: 95%  (240 good / 13 bad)
 - **New FeatureOS ideas (24h)**: 2 · **since launch**: 100
@@ -24,7 +24,7 @@ _Phrases appearing in 24h tickets at significantly above-baseline rates. If a ro
 - **"signed paid"** — 2 tickets in 24h (113.0× baseline; baseline 2 cum) — [#11975](https://tbpro.zendesk.com/agent/tickets/11975), [#11978](https://tbpro.zendesk.com/agent/tickets/11978)
 - **"payment processed"** — 2 tickets in 24h (56.5× baseline; baseline 4 cum) — [#11975](https://tbpro.zendesk.com/agent/tickets/11975), [#11979](https://tbpro.zendesk.com/agent/tickets/11979)
 
-## Known problems — 20 problem(s), 202 incident(s)
+## Known problems — 20 problem(s), 203 incident(s)
 
 ### [#6712](https://tbpro.zendesk.com/agent/tickets/6712) · [hold] · [Tracker] Who did we have to manually verify email for?
 - 🔧 GitHub: [thunderbird/mailstrom#255](https://github.com/thunderbird/mailstrom/issues/255) · _Reach out to Mailfence to delist our sending IPs_
@@ -209,9 +209,10 @@ _Phrases appearing in 24h tickets at significantly above-baseline rates. If a ro
 
 ### [#9007](https://tbpro.zendesk.com/agent/tickets/9007) · [hold] · [send/1068] Uploading files fails with CORS and POST errors
 - 🔧 GitHub: [thunderbird/tbpro-add-on#1068](https://github.com/thunderbird/tbpro-add-on/issues/1068) · _Thunderbird send: Uplodaing files fails with CORS and POST errors_
-- 3 incident(s):
+- 4 incident(s):
   - [#8689](https://tbpro.zendesk.com/agent/tickets/8689) · [solved] · 2026-09-14 · _Slow and failing Send uploads_
   - [#11053](https://tbpro.zendesk.com/agent/tickets/11053) · [hold] · 2026-11-10 · _Send large files_
+  - [#11137](https://tbpro.zendesk.com/agent/tickets/11137) · [hold] · 2026-11-11 · _Thundermail Send_
   - [#11280](https://tbpro.zendesk.com/agent/tickets/11280) · [closed] · 2026-11-13 · _Thunderbird Sent not uploading from Thunderbird Desktop App_
 
 ### [#9298](https://tbpro.zendesk.com/agent/tickets/9298) · [closed] · [stormbox/202] Stars misaligned in message list with blank message body
@@ -229,7 +230,7 @@ _Phrases appearing in 24h tickets at significantly above-baseline rates. If a ro
 - 🔧 GitHub: [thunderbird/stormbox#208](https://github.com/thunderbird/stormbox/issues/208) · _Thundermail Spam Filter Does Not Recognize Emails Forwarded Through Firefox Rela_
 - 5 incident(s):
   - [#9638](https://tbpro.zendesk.com/agent/tickets/9638) · [closed] · 2026-10-11 · _Mails coming from Firefox Relax are always marked as Spam_
-  - [#10076](https://tbpro.zendesk.com/agent/tickets/10076) · [open] · 2026-10-15 · _Thundermail Spam Filter Not Recognizing Firefox Relay Addresses _
+  - [#10076](https://tbpro.zendesk.com/agent/tickets/10076) · [hold] · 2026-10-15 · _Thundermail Spam Filter Not Recognizing Firefox Relay Addresses _
   - [#11584](https://tbpro.zendesk.com/agent/tickets/11584) · [hold] · 2026-11-22 · _Firefox Relay emails to spam_
   - [#11649](https://tbpro.zendesk.com/agent/tickets/11649) · [pending] · 2026-11-23 · _my relay forwarded emails keep going to junk._
   - [#11855](https://tbpro.zendesk.com/agent/tickets/11855) · [pending] · 2026-11-27 · _Firefox Relay_
@@ -396,17 +397,17 @@ _(none in last 24h)_
 
 - **closed**: 1288
 - **solved**: 61
-- **pending**: 47
-- **hold**: 29
+- **pending**: 46
+- **hold**: 31
 - **open**: 27
-- **new**: 9
+- **new**: 11
 
 ## Service (cumulative)
 
 - **Account Hub**: 805
 - **Thundermail**: 538
-- **Send**: 30
-- **Appointment**: 19
+- **Send**: 32
+- **Appointment**: 20
 
 ## Why × How (cumulative)
 
@@ -474,6 +475,32 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 
 ## Tickets in last 24h — by theme
 
+### Subscription / billing / refund / cancel — 5 tickets
+
+- **[#11974](https://tbpro.zendesk.com/agent/tickets/11974)** · [domain]
+  > Hi, before I pay - just checking I will be able to select [email] once I have paid? When signing up, it wouldn't let me choose anything other than *@[domain]. Thanks
+- **[#11972](https://tbpro.zendesk.com/agent/tickets/11972)** · Cancellation & Refund
+  > Hi team I subscribed today (literally 60 mins ago) and I thought there was an iOS app too, but there’s not at the moment. Can I please get a refund? I’ve cancelled my…
+- **[#11968](https://tbpro.zendesk.com/agent/tickets/11968)** · Please cancel my subscription to Thundermail and issue a refund — why: **change request** · how: **actioned**
+  > Please cancel my subscription to Thundermail and issue a refund
+- **[#12013](https://tbpro.zendesk.com/agent/tickets/12013)** · Thunder
+  > I think thunderbird should have a calender in the android app. I was hoping thunderbird plus therndermail would replace gmail/outlook apps, but there is no native calendar. It was…
+- **[#12011](https://tbpro.zendesk.com/agent/tickets/12011)** · Monthly Payment
+  > Could you please offer a monthly payment subscription. I'd love to use thundermail but paying 72 Euros at once isn't possible for me.
+
+### Other / uncategorized — 5 tickets
+
+- **[#11973](https://tbpro.zendesk.com/agent/tickets/11973)** · thundermail says this name is taken !,, this is my thunderbird name,.. can you fix this ?,,[email] is my current e-mail handled by thunderbird...HELP PLEASE.
+  > help,.. my e-mail name is “bentley” ,..try to subscribe to ‘thundermail’…indicates 'this name is taken . How can this be? it is my name ! Please help so i can subscribe. …I have…
+- **[#12014](https://tbpro.zendesk.com/agent/tickets/12014)** · File Uploads
+  > I'm not able to upload any files to send... this defeats the purpose of the feature. I'm using omarchy linux and chrome browser right now.
+- **[#12009](https://tbpro.zendesk.com/agent/tickets/12009)** · Didn't have a choice between [domain] and [domain]
+  > Your welcome email says I can choose between [domain] and [domain] email addresses, but there was no such option. I only saw [domain].
+- **[#12008](https://tbpro.zendesk.com/agent/tickets/12008)** · kan niet inloggen in thunderbird heb thunderbird al opnieuw geïnstalleerd
+  > oplossen
+- **[#12004](https://tbpro.zendesk.com/agent/tickets/12004)** · esqueci a password
+  > recuperar a password
+
 ### Early bird / invite / waitlist — 4 tickets
 
 - **[#11984](https://tbpro.zendesk.com/agent/tickets/11984)** · US-based - data from Canada transferred to US
@@ -484,28 +511,6 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
   > Hi there, I'm getting in-touch following having been invited to Thundermail early access. I was excited to hear about the project and was eager to get involved as an early adopter…
 - **[#11979](https://tbpro.zendesk.com/agent/tickets/11979)** · Paid Early Bird account still shows "payment is being processed" — why: **concerned** · how: **escalated**
   > After this wave of 10,500 we have some folks reporting Payment is being processes. Their plan shows in Django, and payment is not awaiting verification.
-
-### Subscription / billing / refund / cancel — 4 tickets
-
-- **[#11974](https://tbpro.zendesk.com/agent/tickets/11974)** · [domain]
-  > Hi, before I pay - just checking I will be able to select [email] once I have paid? When signing up, it wouldn't let me choose anything other than *@[domain]. Thanks
-- **[#11972](https://tbpro.zendesk.com/agent/tickets/11972)** · Cancellation & Refund
-  > Hi team I subscribed today (literally 60 mins ago) and I thought there was an iOS app too, but there’s not at the moment. Can I please get a refund? I’ve cancelled my…
-- **[#11968](https://tbpro.zendesk.com/agent/tickets/11968)** · Please cancel my subscription to Thundermail and issue a refund — why: **change request** · how: **actioned**
-  > Please cancel my subscription to Thundermail and issue a refund
-- **[#12011](https://tbpro.zendesk.com/agent/tickets/12011)** · Monthly Payment
-  > Could you please offer a monthly payment subscription. I'd love to use thundermail but paying 72 Euros at once isn't possible for me.
-
-### Other / uncategorized — 4 tickets
-
-- **[#11973](https://tbpro.zendesk.com/agent/tickets/11973)** · thundermail says this name is taken !,, this is my thunderbird name,.. can you fix this ?,,[email] is my current e-mail handled by thunderbird...HELP PLEASE.
-  > help,.. my e-mail name is “bentley” ,..try to subscribe to ‘thundermail’…indicates 'this name is taken . How can this be? it is my name ! Please help so i can subscribe. …I have…
-- **[#12009](https://tbpro.zendesk.com/agent/tickets/12009)** · Didn't have a choice between [domain] and [domain]
-  > Your welcome email says I can choose between [domain] and [domain] email addresses, but there was no such option. I only saw [domain].
-- **[#12008](https://tbpro.zendesk.com/agent/tickets/12008)** · kan niet inloggen in thunderbird heb thunderbird al opnieuw geïnstalleerd
-  > oplossen
-- **[#12004](https://tbpro.zendesk.com/agent/tickets/12004)** · esqueci a password
-  > recuperar a password
 
 ### Pricing — payment issue — 3 tickets
 
@@ -532,6 +537,11 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 
 - **[#11977](https://tbpro.zendesk.com/agent/tickets/11977)** · [PE-Routing/36] Update mailboxes to 1000/10000 — why: **blocked** · how: **escalated**
   > **summary:** Thundermail will not allow users to create/import more than 250 folders, which is a disadvantage compared to competitors who can have 10,000 folders or unlimited…
+
+### Email sending / receiving / SMTP / IMAP — 1 tickets
+
+- **[#12015](https://tbpro.zendesk.com/agent/tickets/12015)** · ios send mail
+  > i get sender address was invalid error message when test sending email to one of my other accounts via mail app on ios.
 
 ### Appointment / calendar — 1 tickets
 
@@ -565,13 +575,16 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - [11984](https://tbpro.zendesk.com/agent/tickets/11984) · [new] · 2026-12-01T04:29 · US-based - data from Canada transferred to US
 - [11986](https://tbpro.zendesk.com/agent/tickets/11986) · [open] · 2026-12-01T05:45 · how do I set up my current email address  
 - [11987](https://tbpro.zendesk.com/agent/tickets/11987) · [open] · 2026-12-01T06:17 · Custom Domain Alias Inquiry
-- [12000](https://tbpro.zendesk.com/agent/tickets/12000) · [new] · 2026-12-01T11:50 · Custom Domain Verification
+- [12000](https://tbpro.zendesk.com/agent/tickets/12000) · [open] · 2026-12-01T11:50 · Custom Domain Verification
 - [12001](https://tbpro.zendesk.com/agent/tickets/12001) · [open] · 2026-12-01T12:24 · Tbird spawns a browser tab for account that has been wiped
 - [12004](https://tbpro.zendesk.com/agent/tickets/12004) · [new] · 2026-12-01T12:31 · esqueci a password
 - [12008](https://tbpro.zendesk.com/agent/tickets/12008) · [new] · 2026-12-01T13:30 · kan niet inloggen in thunderbird heb thunderbird al opnieuw geïnstalleerd
 - [12009](https://tbpro.zendesk.com/agent/tickets/12009) · [new] · 2026-12-01T13:32 · Didn't have a choice between [domain] and [domain]
 - [12011](https://tbpro.zendesk.com/agent/tickets/12011) · [new] · 2026-12-01T13:39 · Monthly Payment
 - [12012](https://tbpro.zendesk.com/agent/tickets/12012) · [new] · 2026-12-01T13:42 · Early Bird Evaluation & Architecture Questions
+- [12013](https://tbpro.zendesk.com/agent/tickets/12013) · [new] · 2026-12-01T14:30 · Thunder
+- [12014](https://tbpro.zendesk.com/agent/tickets/12014) · [new] · 2026-12-01T14:49 · File Uploads
+- [12015](https://tbpro.zendesk.com/agent/tickets/12015) · [new] · 2026-12-01T14:56 · ios send mail
 
 ## Solved — last 24h
 
