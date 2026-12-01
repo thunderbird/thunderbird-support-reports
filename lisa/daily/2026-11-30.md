@@ -1,6 +1,6 @@
 # Thundermail — Flight 8 Live Report · 2026-11-30
 
-_Updated: **2026-11-30 19:51 ET** · refreshes hourly_  
+_Updated: **2026-11-30 20:29 ET** · refreshes hourly_  
 _24h window: 2026-11-29T16:00 → 2026-11-30T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
@@ -9,18 +9,18 @@ Flight 8 is **day 113** of rollout — **35,000 invitees**, **1450 tickets** so 
 
 ## At a glance
 
-- **19** new tickets in last 24h · **42** solved in last 24h
+- **19** new tickets in last 24h · **39** solved in last 24h
 - **1450** tickets total since launch · contact rate **4%** of 35000 invitees
 - **CSAT (24h)**: 89%  (8 good / 1 bad)
 - **CSAT (since launch)**: 95%  (239 good / 13 bad)
 - **New FeatureOS ideas (24h)**: 1 · **since launch**: 100
-- **Median AHT**: 189.9h · mean 236.9h (proxy: updated_at − created_at, 61 solved tickets)
+- **Median AHT**: 191.0h · mean 239.4h (proxy: updated_at − created_at, 60 solved tickets)
 
 ## 🔎 Emerging patterns to investigate
 
 _Phrases appearing in 24h tickets at significantly above-baseline rates. If a row points at multiple new tickets and the phrase doesn't match an existing known problem, it's a candidate for a new one._
 
-- **"imap server same"** — 2 tickets in 24h (new; baseline 0 cum) — [#11928](https://tbpro.zendesk.com/agent/tickets/11928), [#11954](https://tbpro.zendesk.com/agent/tickets/11954)
+- **"server same"** — 2 tickets in 24h (new; baseline 0 cum) — [#11928](https://tbpro.zendesk.com/agent/tickets/11928), [#11954](https://tbpro.zendesk.com/agent/tickets/11954)
 - **"payment processed"** — 2 tickets in 24h (56.0× baseline; baseline 4 cum) — [#11961](https://tbpro.zendesk.com/agent/tickets/11961), [#11965](https://tbpro.zendesk.com/agent/tickets/11965)
 - **"refund request"** — 2 tickets in 24h (9.7× baseline; baseline 23 cum) — [#11956](https://tbpro.zendesk.com/agent/tickets/11956), [#11962](https://tbpro.zendesk.com/agent/tickets/11962)
 
@@ -402,10 +402,10 @@ Henning Gerken_
 ## Status breakdown (cumulative)
 
 - **closed**: 1288
-- **solved**: 61
-- **pending**: 55
+- **solved**: 60
+- **pending**: 54
 - **hold**: 29
-- **open**: 14
+- **open**: 16
 - **new**: 3
 
 ## Service (cumulative)
@@ -580,9 +580,6 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 ## Solved — last 24h
 
 - 👍 [10637](https://tbpro.zendesk.com/agent/tickets/10637) · 2026-11-29T21:02 · Re: [Thundermail] Re: Test Email – Delivery Issue with [domain]
-- · [11571](https://tbpro.zendesk.com/agent/tickets/11571) · 2026-11-30T00:10 · Account options
-- · [11554](https://tbpro.zendesk.com/agent/tickets/11554) · 2026-11-30T00:12 · lost my sign in information
-- · [11603](https://tbpro.zendesk.com/agent/tickets/11603) · 2026-11-30T00:12 · Multiple accounts
 - · [11788](https://tbpro.zendesk.com/agent/tickets/11788) · 2026-11-30T04:22 · Custom Domain DNS Records
 - 👍 [11590](https://tbpro.zendesk.com/agent/tickets/11590) · 2026-11-30T13:25 · Can no longer get into thunderbird on my desktop
 - · [11626](https://tbpro.zendesk.com/agent/tickets/11626) · 2026-11-30T17:07 · [Tracking] Can't send emails outside of webmail "Mailbox not found" - Outlook and Yahoo
