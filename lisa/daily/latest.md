@@ -1,16 +1,16 @@
 # Thundermail — Flight 8 Live Report · 2026-12-01
 
-_Updated: **2026-12-01 06:20 ET** · refreshes hourly_  
+_Updated: **2026-12-01 07:29 ET** · refreshes hourly_  
 _24h window: 2026-11-30T16:00 → 2026-12-01T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
 
-Flight 8 is **day 114** of rollout — **35,000 invitees**, **1454 tickets** so far (4.2% contact rate). CSAT since launch: **95%**. Top theme: **Aliases**. **20 known problem(s)** being tracked.
+Flight 8 is **day 114** of rollout — **35,000 invitees**, **1457 tickets** so far (4.2% contact rate). CSAT since launch: **95%**. Top theme: **Aliases**. **20 known problem(s)** being tracked.
 
 ## At a glance
 
-- **15** new tickets in last 24h · **14** solved in last 24h
-- **1454** tickets total since launch · contact rate **4%** of 35000 invitees
+- **18** new tickets in last 24h · **14** solved in last 24h
+- **1457** tickets total since launch · contact rate **4%** of 35000 invitees
 - **CSAT (24h)**: 100%  (4 good / 0 bad)
 - **CSAT (since launch)**: 95%  (240 good / 13 bad)
 - **New FeatureOS ideas (24h)**: 2 · **since launch**: 100
@@ -397,13 +397,13 @@ _(none in last 24h)_
 - **solved**: 60
 - **pending**: 49
 - **hold**: 28
-- **open**: 26
-- **new**: 3
+- **open**: 27
+- **new**: 5
 
 ## Service (cumulative)
 
 - **Account Hub**: 804
-- **Thundermail**: 532
+- **Thundermail**: 535
 - **Send**: 30
 - **Appointment**: 19
 
@@ -437,8 +437,8 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - **curious** + **—**: 7
 - **curious** + **actioned**: 6
 - **concerned** + **informed**: 6
+- **request** + **informed**: 6
 - **request** + **actioned**: 6
-- **request** + **informed**: 5
 - **curious** + **investigated**: 5
 - **change request** + **informed**: 5
 - **curious** + **escalated**: 4
@@ -502,6 +502,13 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - **[#11969](https://tbpro.zendesk.com/agent/tickets/11969)** · Stuck on payment processing screen — why: **concerned** · how: **escalated**
   > My payment has been proceessed for the beta signup - it shows on my card and I received the receipt - but I can't access my new account yet. It just says payment processing and to…
 
+### Other / uncategorized — 2 tickets
+
+- **[#11973](https://tbpro.zendesk.com/agent/tickets/11973)** · thundermail says this name is taken !,, this is my thunderbird name,.. can you fix this ?,,[email] is my current e-mail handled by thunderbird...HELP PLEASE.
+  > help,.. my e-mail name is “bentley” ,..try to subscribe to ‘thundermail’…indicates 'this name is taken . How can this be? it is my name ! Please help so i can subscribe. …I have…
+- **[#12002](https://tbpro.zendesk.com/agent/tickets/12002)** · esqueci a password
+  > recuperar password
+
 ### Account creation / signup confusion — 1 tickets
 
 - **[#11980](https://tbpro.zendesk.com/agent/tickets/11980)** · email and video
@@ -512,10 +519,15 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - **[#11977](https://tbpro.zendesk.com/agent/tickets/11977)** · [PE-Routing/36] Update mailboxes to 1000/10000 — why: **blocked** · how: **escalated**
   > **summary:** Thundermail will not allow users to create/import more than 250 folders, which is a disadvantage compared to competitors who can have 10,000 folders or unlimited…
 
-### Other / uncategorized — 1 tickets
+### Appointment / calendar — 1 tickets
 
-- **[#11973](https://tbpro.zendesk.com/agent/tickets/11973)** · thundermail says this name is taken !,, this is my thunderbird name,.. can you fix this ?,,[email] is my current e-mail handled by thunderbird...HELP PLEASE.
-  > help,.. my e-mail name is “bentley” ,..try to subscribe to ‘thundermail’…indicates 'this name is taken . How can this be? it is my name ! Please help so i can subscribe. …I have…
+- **[#12001](https://tbpro.zendesk.com/agent/tickets/12001)** · Tbird spawns a browser tab for account that has been wiped — why: **request** · how: **informed**
+  > This is a follow-up to your previous request #9601 "Adding a TM calendar to TB ..." Hello [name]. I started down the road of using Tmail as my CARD/CAL Dav server for all my…
+
+### Custom domain / DKIM / DNS — 1 tickets
+
+- **[#12000](https://tbpro.zendesk.com/agent/tickets/12000)** · Custom Domain Verification
+  > I have added my domain name as a custom domain, however some of the SRV records are showing as 'missing'. I am using 'Name Cheap' for my registrar.
 
 ### Aliases — 1 tickets
 
@@ -544,6 +556,9 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - [11984](https://tbpro.zendesk.com/agent/tickets/11984) · [new] · 2026-12-01T04:29 · US-based - data from Canada transferred to US
 - [11986](https://tbpro.zendesk.com/agent/tickets/11986) · [open] · 2026-12-01T05:45 · how do I set up my current email address  
 - [11987](https://tbpro.zendesk.com/agent/tickets/11987) · [open] · 2026-12-01T06:17 · Custom Domain Alias Inquiry
+- [12000](https://tbpro.zendesk.com/agent/tickets/12000) · [new] · 2026-12-01T11:50 · Custom Domain Verification
+- [12001](https://tbpro.zendesk.com/agent/tickets/12001) · [open] · 2026-12-01T12:24 · Tbird spawns a browser tab for account that has been wiped
+- [12002](https://tbpro.zendesk.com/agent/tickets/12002) · [new] · 2026-12-01T12:28 · esqueci a password
 
 ## Solved — last 24h
 
