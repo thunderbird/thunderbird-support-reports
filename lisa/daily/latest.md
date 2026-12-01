@@ -1,6 +1,6 @@
 # Thundermail — Flight 8 Live Report · 2026-12-01
 
-_Updated: **2026-12-01 02:27 ET** · refreshes hourly_  
+_Updated: **2026-12-01 03:27 ET** · refreshes hourly_  
 _24h window: 2026-11-30T16:00 → 2026-12-01T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
@@ -11,8 +11,8 @@ Flight 8 is **day 114** of rollout — **35,000 invitees**, **1454 tickets** so 
 
 - **15** new tickets in last 24h · **14** solved in last 24h
 - **1454** tickets total since launch · contact rate **4%** of 35000 invitees
-- **CSAT (24h)**: 100%  (3 good / 0 bad)
-- **CSAT (since launch)**: 95%  (239 good / 13 bad)
+- **CSAT (24h)**: 100%  (4 good / 0 bad)
+- **CSAT (since launch)**: 95%  (240 good / 13 bad)
 - **New FeatureOS ideas (24h)**: 2 · **since launch**: 100
 - **Median AHT**: 191.0h · mean 239.8h (proxy: updated_at − created_at, 60 solved tickets)
 
@@ -296,7 +296,7 @@ _Phrases appearing in 24h tickets at significantly above-baseline rates. If a ro
 ### [#11979](https://tbpro.zendesk.com/agent/tickets/11979) · [hold] · Paid Early Bird account still shows "payment is being processed"
 - 5 incident(s):
   - [#11961](https://tbpro.zendesk.com/agent/tickets/11961) · [open] · 2026-11-30 · _Account setup not completing_
-  - [#11965](https://tbpro.zendesk.com/agent/tickets/11965) · [pending] · 2026-11-30 · _Paid Early Bird account still shows "payment is being processed"_
+  - [#11965](https://tbpro.zendesk.com/agent/tickets/11965) · [open] · 2026-11-30 · _Paid Early Bird account still shows "payment is being processed"_
   - [#11969](https://tbpro.zendesk.com/agent/tickets/11969) · [pending] · 2026-11-30 · _Stuck on payment processing screen_
   - [#11975](https://tbpro.zendesk.com/agent/tickets/11975) · [solved] · 2026-11-30 · _"Your payment is being processed."_
   - [#11978](https://tbpro.zendesk.com/agent/tickets/11978) · [pending] · 2026-11-30 · _Email Reminder_
@@ -395,10 +395,10 @@ _(none in last 24h)_
 
 - **closed**: 1288
 - **solved**: 60
-- **pending**: 51
+- **pending**: 49
 - **hold**: 28
-- **open**: 20
-- **new**: 7
+- **open**: 26
+- **new**: 3
 
 ## Service (cumulative)
 
@@ -535,15 +535,15 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - [11973](https://tbpro.zendesk.com/agent/tickets/11973) · [open] · 2026-11-30T21:58 · thundermail says this name is taken !,, this is my thunderbird name,.. can you fix this ?,,[email] i
 - [11974](https://tbpro.zendesk.com/agent/tickets/11974) · [new] · 2026-11-30T22:30 · [domain]
 - [11975](https://tbpro.zendesk.com/agent/tickets/11975) · [solved] · 2026-11-30T23:02 · "Your payment is being processed."
-- [11976](https://tbpro.zendesk.com/agent/tickets/11976) · [new] · 2026-11-30T23:13 · Request regarding subscription cost(s)
+- [11976](https://tbpro.zendesk.com/agent/tickets/11976) · [open] · 2026-11-30T23:13 · Request regarding subscription cost(s)
 - [11977](https://tbpro.zendesk.com/agent/tickets/11977) · [open] · 2026-11-30T23:25 · [PE-Routing/36] Update mailboxes to 1000/10000
 - [11978](https://tbpro.zendesk.com/agent/tickets/11978) · [pending] · 2026-11-30T23:33 · Email Reminder
 - [11979](https://tbpro.zendesk.com/agent/tickets/11979) · [hold] · 2026-11-30T23:42 · Paid Early Bird account still shows "payment is being processed"
-- [11980](https://tbpro.zendesk.com/agent/tickets/11980) · [new] · 2026-12-01T00:11 · email and video
+- [11980](https://tbpro.zendesk.com/agent/tickets/11980) · [open] · 2026-12-01T00:11 · email and video
 - [11982](https://tbpro.zendesk.com/agent/tickets/11982) · [new] · 2026-12-01T01:34 · Recovery email change/removal
 - [11984](https://tbpro.zendesk.com/agent/tickets/11984) · [new] · 2026-12-01T04:29 · US-based - data from Canada transferred to US
-- [11986](https://tbpro.zendesk.com/agent/tickets/11986) · [new] · 2026-12-01T05:45 · how do I set up my current email address  
-- [11987](https://tbpro.zendesk.com/agent/tickets/11987) · [new] · 2026-12-01T06:17 · Custom Domain Alias Inquiry
+- [11986](https://tbpro.zendesk.com/agent/tickets/11986) · [open] · 2026-12-01T05:45 · how do I set up my current email address  
+- [11987](https://tbpro.zendesk.com/agent/tickets/11987) · [open] · 2026-12-01T06:17 · Custom Domain Alias Inquiry
 
 ## Solved — last 24h
 
@@ -560,7 +560,7 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - · [11603](https://tbpro.zendesk.com/agent/tickets/11603) · 2026-12-01T01:01 · Multiple accounts
 - · [11571](https://tbpro.zendesk.com/agent/tickets/11571) · 2026-12-01T01:01 · Account options
 - · [11554](https://tbpro.zendesk.com/agent/tickets/11554) · 2026-12-01T01:01 · lost my sign in information
-- · [11788](https://tbpro.zendesk.com/agent/tickets/11788) · 2026-12-01T05:01 · Custom Domain DNS Records
+- 👍 [11788](https://tbpro.zendesk.com/agent/tickets/11788) · 2026-12-01T08:13 · Custom Domain DNS Records
 
 ---
 _**Legend:** 🔎 emerging pattern · 🔧 open GitHub issue · ✅ closed GitHub issue · 🔗 linked issue · 👍 positive CSAT · 👎 negative CSAT_
