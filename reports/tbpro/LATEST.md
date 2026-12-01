@@ -1,27 +1,27 @@
 # Thundermail — Flight 8 Live Report · 2026-12-01
 
-_Updated: **2026-12-01 15:21 ET** · refreshes hourly_  
+_Updated: **2026-12-01 16:20 ET** · refreshes hourly_  
 _24h window: 2026-11-30T16:00 → 2026-12-01T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
 
-Flight 8 is **day 114** of rollout — **35,000 invitees**, **1467 tickets** so far (4.2% contact rate). CSAT since launch: **95%**. Top theme: **Aliases**. **21 known problem(s)** being tracked.
+Flight 8 is **day 114** of rollout — **35,000 invitees**, **1468 tickets** so far (4.2% contact rate). CSAT since launch: **95%**. Top theme: **Aliases**. **21 known problem(s)** being tracked.
 
 ## At a glance
 
-- **28** new tickets in last 24h · **27** solved in last 24h
-- **1467** tickets total since launch · contact rate **4%** of 35000 invitees
+- **29** new tickets in last 24h · **27** solved in last 24h
+- **1468** tickets total since launch · contact rate **4%** of 35000 invitees
 - **CSAT (24h)**: 100%  (6 good / 0 bad)
 - **CSAT (since launch)**: 95%  (240 good / 13 bad)
 - **New FeatureOS ideas (24h)**: 3 · **since launch**: 100
-- **Median AHT**: 193.0h · mean 239.8h (proxy: updated_at − created_at, 60 solved tickets)
+- **Median AHT**: 193.0h · mean 241.0h (proxy: updated_at − created_at, 60 solved tickets)
 
 ## 🔎 Emerging patterns to investigate
 
 _Phrases appearing in 24h tickets at significantly above-baseline rates. If a row points at multiple new tickets and the phrase doesn't match an existing known problem, it's a candidate for a new one._
 
 - **"early bird"** — 4 tickets in 24h (4.0× baseline; baseline 112 cum) — [#11979](https://tbpro.zendesk.com/agent/tickets/11979), [#11984](https://tbpro.zendesk.com/agent/tickets/11984), [#12012](https://tbpro.zendesk.com/agent/tickets/12012), [#12031](https://tbpro.zendesk.com/agent/tickets/12031)
-- **"bentley kmts"** — 2 tickets in 24h (new; baseline 0 cum) — [#11973](https://tbpro.zendesk.com/agent/tickets/11973), [#12017](https://tbpro.zendesk.com/agent/tickets/12017)
+- **"says name"** — 2 tickets in 24h (new; baseline 0 cum) — [#11973](https://tbpro.zendesk.com/agent/tickets/11973), [#12017](https://tbpro.zendesk.com/agent/tickets/12017)
 - **"signed paid"** — 2 tickets in 24h (113.0× baseline; baseline 2 cum) — [#11975](https://tbpro.zendesk.com/agent/tickets/11975), [#11978](https://tbpro.zendesk.com/agent/tickets/11978)
 - **"payment processed"** — 2 tickets in 24h (56.5× baseline; baseline 4 cum) — [#11975](https://tbpro.zendesk.com/agent/tickets/11975), [#11979](https://tbpro.zendesk.com/agent/tickets/11979)
 
@@ -386,9 +386,10 @@ Henning Gerken_
 - 👎 [11549](https://tbpro.zendesk.com/agent/tickets/11549) · _CalDAV-Synchronisierung fehlerhaft – Thunderbird, DAVx⁵ und Appointment_  
   - Reason: **My issue wasn't resolved** · Comment: _musste mir alleine helfen und ein anderem weg nehmen aber das problem wurde nicht gelösst und es hat sich auch keiner gemeldet._
 
-## Refund & cancellation tickets (last 24h) — 0
+## Refund & cancellation tickets (last 24h) — 1
 
-_(none in last 24h)_
+- [12034](https://tbpro.zendesk.com/agent/tickets/12034) · [open] · _Cancel account, refund_
+  > I created my account this morning, and have been testing out Thundermail with Thunderbird for the last few hours, and find that it isn't going to meet my needs. The issue is that the "15 email addresses" are only…
 
 ## New ideas on FeatureOS
 
@@ -404,15 +405,14 @@ _(none in last 24h)_
 ## Status breakdown (cumulative)
 
 - **closed**: 1291
-- **pending**: 62
+- **pending**: 67
 - **solved**: 60
-- **hold**: 28
-- **open**: 25
-- **new**: 1
+- **hold**: 27
+- **open**: 23
 
 ## Service (cumulative)
 
-- **Account Hub**: 813
+- **Account Hub**: 814
 - **Thundermail**: 534
 - **Send**: 32
 - **Appointment**: 19
@@ -428,7 +428,7 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - **confused** + **redirected**: 79
 - **curious** + **informed**: 73
 - **confused** + **informed**: 69
-- **blocked** + **redirected**: 65
+- **blocked** + **redirected**: 66
 - **blocked** + **investigated**: 59
 - **request** + **redirected**: 53
 - **blocked** + **escalated**: 49
@@ -447,9 +447,9 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - **curious** + **—**: 7
 - **curious** + **actioned**: 6
 - **concerned** + **informed**: 6
-- **request** + **informed**: 6
 - **curious** + **investigated**: 6
 - **request** + **actioned**: 6
+- **request** + **informed**: 5
 - **change request** + **informed**: 5
 - **curious** + **escalated**: 4
 - **other** + **n/a**: 4
@@ -483,12 +483,14 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 
 ## Tickets in last 24h — by theme
 
-### Aliases — 5 tickets
+### Aliases — 6 tickets
 
 - **[#11980](https://tbpro.zendesk.com/agent/tickets/11980)** · email and video — why: **curious** · how: **explained**
   > Hi, I just signed up and I am so thrilled you are offering this. 1. I was wondering if its easy to switch my generic email to my business one in a few days here. We have to do…
 - **[#11974](https://tbpro.zendesk.com/agent/tickets/11974)** · [domain] — why: **curious** · how: **n/a**
   > Hi, before I pay - just checking I will be able to select [email] once I have paid? When signing up, it wouldn't let me choose anything other than *@[domain]. Thanks
+- **[#12034](https://tbpro.zendesk.com/agent/tickets/12034)** · Cancel account, refund
+  > I created my account this morning, and have been testing out Thundermail with Thunderbird for the last few hours, and find that it isn't going to meet my needs. The issue is that…
 - **[#12031](https://tbpro.zendesk.com/agent/tickets/12031)** · Catch-all SMTP sending fails
   > Hello, I recently subscribed to Thundermail Early Bird and configured my custom domain, [domain]. When attempting to send an email from an arbitrary address using Thunderbird's…
 - **[#12009](https://tbpro.zendesk.com/agent/tickets/12009)** · Didn't have a choice between [domain] and [domain] — why: **curious** · how: **explained**
@@ -558,11 +560,6 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - **[#12015](https://tbpro.zendesk.com/agent/tickets/12015)** · ios send mail
   > i get sender address was invalid error message when test sending email to one of my other accounts via mail app on ios.
 
-### Appointment / calendar — 1 tickets
-
-- **[#12001](https://tbpro.zendesk.com/agent/tickets/12001)** · Tbird spawns a browser tab for account that has been wiped — why: **request** · how: **informed**
-  > This is a follow-up to your previous request #9601 "Adding a TM calendar to TB ..." Hello [name]. I started down the road of using Tmail as my CARD/CAL Dav server for all my…
-
 ### App setup / configuration — 1 tickets
 
 - **[#11986](https://tbpro.zendesk.com/agent/tickets/11986)** · how do I set up my current email address  
@@ -572,6 +569,11 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 
 - **[#12012](https://tbpro.zendesk.com/agent/tickets/12012)** · Early Bird Evaluation & Architecture Questions — why: **curious** · how: **investigated**
   > Hello [name], I recently received an Early Bird invitation for Thundermail and am evaluating whether it could become part of my long-term business infrastructure. I've reviewed…
+
+### Account access issues — wrong product, redirected to SUMO — 1 tickets
+
+- **[#12001](https://tbpro.zendesk.com/agent/tickets/12001)** · Tbird spawns a browser tab for account that has been wiped — why: **blocked** · how: **redirected**
+  > This is a follow-up to your previous request #9601 "Adding a TM calendar to TB ..." Hello [name]. I started down the road of using Tmail as my CARD/CAL Dav server for all my…
 
 ### Custom domain / DKIM / DNS — 1 tickets
 
@@ -596,7 +598,7 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - [11986](https://tbpro.zendesk.com/agent/tickets/11986) · [open] · 2026-12-01T05:45 · how do I set up my current email address  
 - [11987](https://tbpro.zendesk.com/agent/tickets/11987) · [pending] · 2026-12-01T06:17 · Custom Domain Alias Inquiry
 - [12000](https://tbpro.zendesk.com/agent/tickets/12000) · [pending] · 2026-12-01T11:50 · Custom Domain Verification
-- [12001](https://tbpro.zendesk.com/agent/tickets/12001) · [open] · 2026-12-01T12:24 · Tbird spawns a browser tab for account that has been wiped
+- [12001](https://tbpro.zendesk.com/agent/tickets/12001) · [pending] · 2026-12-01T12:24 · Tbird spawns a browser tab for account that has been wiped
 - [12004](https://tbpro.zendesk.com/agent/tickets/12004) · [pending] · 2026-12-01T12:31 · esqueci a password
 - [12008](https://tbpro.zendesk.com/agent/tickets/12008) · [pending] · 2026-12-01T13:30 · kan niet inloggen in thunderbird heb thunderbird al opnieuw geïnstalleerd
 - [12009](https://tbpro.zendesk.com/agent/tickets/12009) · [pending] · 2026-12-01T13:32 · Didn't have a choice between [domain] and [domain]
@@ -607,7 +609,8 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - [12015](https://tbpro.zendesk.com/agent/tickets/12015) · [open] · 2026-12-01T14:56 · ios send mail
 - [12017](https://tbpro.zendesk.com/agent/tickets/12017) · [pending] · 2026-12-01T16:41 · username not available?
 - [12025](https://tbpro.zendesk.com/agent/tickets/12025) · [open] · 2026-12-01T19:21 · Thundermail accont verification
-- [12031](https://tbpro.zendesk.com/agent/tickets/12031) · [new] · 2026-12-01T20:08 · Catch-all SMTP sending fails
+- [12031](https://tbpro.zendesk.com/agent/tickets/12031) · [open] · 2026-12-01T20:08 · Catch-all SMTP sending fails
+- [12034](https://tbpro.zendesk.com/agent/tickets/12034) · [open] · 2026-12-01T20:33 · Cancel account, refund
 
 ## Solved — last 24h
 
