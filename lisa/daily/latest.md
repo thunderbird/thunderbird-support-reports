@@ -1,16 +1,16 @@
 # Thundermail — Flight 8 Live Report · 2026-12-01
 
-_Updated: **2026-12-01 00:22 ET** · refreshes hourly_  
+_Updated: **2026-12-01 01:34 ET** · refreshes hourly_  
 _24h window: 2026-11-30T16:00 → 2026-12-01T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
 
-Flight 8 is **day 114** of rollout — **35,000 invitees**, **1452 tickets** so far (4.1% contact rate). CSAT since launch: **95%**. Top theme: **Aliases**. **20 known problem(s)** being tracked.
+Flight 8 is **day 114** of rollout — **35,000 invitees**, **1454 tickets** so far (4.2% contact rate). CSAT since launch: **95%**. Top theme: **Aliases**. **20 known problem(s)** being tracked.
 
 ## At a glance
 
-- **13** new tickets in last 24h · **14** solved in last 24h
-- **1452** tickets total since launch · contact rate **4%** of 35000 invitees
+- **15** new tickets in last 24h · **14** solved in last 24h
+- **1454** tickets total since launch · contact rate **4%** of 35000 invitees
 - **CSAT (24h)**: 100%  (3 good / 0 bad)
 - **CSAT (since launch)**: 95%  (239 good / 13 bad)
 - **New FeatureOS ideas (24h)**: 2 · **since launch**: 100
@@ -295,7 +295,7 @@ _Phrases appearing in 24h tickets at significantly above-baseline rates. If a ro
 
 ### [#11979](https://tbpro.zendesk.com/agent/tickets/11979) · [hold] · Paid Early Bird account still shows "payment is being processed"
 - 5 incident(s):
-  - [#11961](https://tbpro.zendesk.com/agent/tickets/11961) · [pending] · 2026-11-30 · _Account setup not completing_
+  - [#11961](https://tbpro.zendesk.com/agent/tickets/11961) · [open] · 2026-11-30 · _Account setup not completing_
   - [#11965](https://tbpro.zendesk.com/agent/tickets/11965) · [pending] · 2026-11-30 · _Paid Early Bird account still shows "payment is being processed"_
   - [#11969](https://tbpro.zendesk.com/agent/tickets/11969) · [pending] · 2026-11-30 · _Stuck on payment processing screen_
   - [#11975](https://tbpro.zendesk.com/agent/tickets/11975) · [solved] · 2026-11-30 · _"Your payment is being processed."_
@@ -395,15 +395,15 @@ _(none in last 24h)_
 
 - **closed**: 1288
 - **solved**: 60
-- **pending**: 51
+- **pending**: 52
 - **hold**: 28
-- **open**: 20
-- **new**: 5
+- **open**: 19
+- **new**: 7
 
 ## Service (cumulative)
 
-- **Account Hub**: 803
-- **Thundermail**: 531
+- **Account Hub**: 804
+- **Thundermail**: 532
 - **Send**: 30
 - **Appointment**: 19
 
@@ -517,6 +517,16 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - **[#11973](https://tbpro.zendesk.com/agent/tickets/11973)** · thundermail says this name is taken !,, this is my thunderbird name,.. can you fix this ?,,[email] is my current e-mail handled by thunderbird...HELP PLEASE.
   > help,.. my e-mail name is “bentley” ,..try to subscribe to ‘thundermail’…indicates 'this name is taken . How can this be? it is my name ! Please help so i can subscribe. …I have…
 
+### Aliases — 1 tickets
+
+- **[#11987](https://tbpro.zendesk.com/agent/tickets/11987)** · Custom Domain Alias Inquiry
+  > My brother and I are both using the same custom domain (etero.dev) and both signed up for thundermail. This is leaving one of us unable to access our custom domain inbox. Is there…
+
+### App setup / configuration — 1 tickets
+
+- **[#11986](https://tbpro.zendesk.com/agent/tickets/11986)** · how do I set up my current email address  
+  > [email] How do I add it to Thunder Mail Home
+
 ## New tickets — last 24h
 
 - [11968](https://tbpro.zendesk.com/agent/tickets/11968) · [pending] · 2026-11-30T21:07 · Please cancel my subscription to Thundermail and issue a refund
@@ -532,6 +542,8 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - [11980](https://tbpro.zendesk.com/agent/tickets/11980) · [new] · 2026-12-01T00:11 · email and video
 - [11982](https://tbpro.zendesk.com/agent/tickets/11982) · [new] · 2026-12-01T01:34 · Recovery email change/removal
 - [11984](https://tbpro.zendesk.com/agent/tickets/11984) · [new] · 2026-12-01T04:29 · US-based - data from Canada transferred to US
+- [11986](https://tbpro.zendesk.com/agent/tickets/11986) · [new] · 2026-12-01T05:45 · how do I set up my current email address  
+- [11987](https://tbpro.zendesk.com/agent/tickets/11987) · [new] · 2026-12-01T06:17 · Custom Domain Alias Inquiry
 
 ## Solved — last 24h
 
