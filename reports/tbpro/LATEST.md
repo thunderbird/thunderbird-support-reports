@@ -1,6 +1,6 @@
 # Thundermail — Flight 8 Live Report · 2026-12-01
 
-_Updated: **2026-12-01 12:22 ET** · refreshes hourly_  
+_Updated: **2026-12-01 13:25 ET** · refreshes hourly_  
 _24h window: 2026-11-30T16:00 → 2026-12-01T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
@@ -9,19 +9,19 @@ Flight 8 is **day 114** of rollout — **35,000 invitees**, **1465 tickets** so 
 
 ## At a glance
 
-- **26** new tickets in last 24h · **16** solved in last 24h
+- **26** new tickets in last 24h · **25** solved in last 24h
 - **1465** tickets total since launch · contact rate **4%** of 35000 invitees
 - **CSAT (24h)**: 100%  (4 good / 0 bad)
 - **CSAT (since launch)**: 95%  (240 good / 13 bad)
 - **New FeatureOS ideas (24h)**: 2 · **since launch**: 100
-- **Median AHT**: 190.4h · mean 232.7h (proxy: updated_at − created_at, 62 solved tickets)
+- **Median AHT**: 191.1h · mean 232.4h (proxy: updated_at − created_at, 63 solved tickets)
 
 ## 🔎 Emerging patterns to investigate
 
 _Phrases appearing in 24h tickets at significantly above-baseline rates. If a row points at multiple new tickets and the phrase doesn't match an existing known problem, it's a candidate for a new one._
 
 - **"early bird"** — 3 tickets in 24h (3.0× baseline; baseline 112 cum) — [#11979](https://tbpro.zendesk.com/agent/tickets/11979), [#11984](https://tbpro.zendesk.com/agent/tickets/11984), [#12012](https://tbpro.zendesk.com/agent/tickets/12012)
-- **"says name"** — 2 tickets in 24h (new; baseline 0 cum) — [#11973](https://tbpro.zendesk.com/agent/tickets/11973), [#12017](https://tbpro.zendesk.com/agent/tickets/12017)
+- **"name bentley"** — 2 tickets in 24h (new; baseline 0 cum) — [#11973](https://tbpro.zendesk.com/agent/tickets/11973), [#12017](https://tbpro.zendesk.com/agent/tickets/12017)
 - **"signed paid"** — 2 tickets in 24h (113.0× baseline; baseline 2 cum) — [#11975](https://tbpro.zendesk.com/agent/tickets/11975), [#11978](https://tbpro.zendesk.com/agent/tickets/11978)
 - **"payment processed"** — 2 tickets in 24h (56.5× baseline; baseline 4 cum) — [#11975](https://tbpro.zendesk.com/agent/tickets/11975), [#11979](https://tbpro.zendesk.com/agent/tickets/11979)
 
@@ -232,7 +232,7 @@ _Phrases appearing in 24h tickets at significantly above-baseline rates. If a ro
 - 🔧 GitHub: [thunderbird/stormbox#208](https://github.com/thunderbird/stormbox/issues/208) · _Thundermail Spam Filter Does Not Recognize Emails Forwarded Through Firefox Rela_
 - 5 incident(s):
   - [#9638](https://tbpro.zendesk.com/agent/tickets/9638) · [closed] · 2026-10-11 · _Mails coming from Firefox Relax are always marked as Spam_
-  - [#10076](https://tbpro.zendesk.com/agent/tickets/10076) · [hold] · 2026-10-15 · _Thundermail Spam Filter Not Recognizing Firefox Relay Addresses _
+  - [#10076](https://tbpro.zendesk.com/agent/tickets/10076) · [open] · 2026-10-15 · _Thundermail Spam Filter Not Recognizing Firefox Relay Addresses _
   - [#11584](https://tbpro.zendesk.com/agent/tickets/11584) · [hold] · 2026-11-22 · _Firefox Relay emails to spam_
   - [#11649](https://tbpro.zendesk.com/agent/tickets/11649) · [pending] · 2026-11-23 · _my relay forwarded emails keep going to junk._
   - [#11855](https://tbpro.zendesk.com/agent/tickets/11855) · [pending] · 2026-11-27 · _Firefox Relay_
@@ -292,7 +292,7 @@ _Phrases appearing in 24h tickets at significantly above-baseline rates. If a ro
   - [#11560](https://tbpro.zendesk.com/agent/tickets/11560) · [solved] · 2026-11-21 · _can't create catch all alias for custom domain_
   - [#11577](https://tbpro.zendesk.com/agent/tickets/11577) · [solved] · 2026-11-22 · _SMTP: catch-all addresses can no longer send since the Nov 19 Stalwart 0.16 migration (501 5.5.4)_
   - [#11589](https://tbpro.zendesk.com/agent/tickets/11589) · [closed] · 2026-11-22 · _Cannot create catch all alias for my custom domain._
-  - [#11618](https://tbpro.zendesk.com/agent/tickets/11618) · [open] · 2026-11-23 · _Critical: Catch-all alias disappeared and cannot be recreated – 550 Mailbox does not exist_
+  - [#11618](https://tbpro.zendesk.com/agent/tickets/11618) · [pending] · 2026-11-23 · _Critical: Catch-all alias disappeared and cannot be recreated – 550 Mailbox does not exist_
   - [#11619](https://tbpro.zendesk.com/agent/tickets/11619) · [solved] · 2026-11-23 · _Catchall-Aliases for custom domains are gone and can't be re-added_
   - [#11645](https://tbpro.zendesk.com/agent/tickets/11645) · [solved] · 2026-11-23 · _Cannot add catch-all email address_
   - [#11682](https://tbpro.zendesk.com/agent/tickets/11682) · [closed] · 2026-11-24 · _"You are not allowed to send from this address" + Catch-All Aliases Vanished_
@@ -402,24 +402,24 @@ _(none in last 24h)_
 ## Status breakdown (cumulative)
 
 - **closed**: 1288
-- **solved**: 62
-- **pending**: 54
+- **solved**: 63
+- **pending**: 57
 - **hold**: 29
-- **open**: 27
-- **new**: 5
+- **open**: 26
+- **new**: 2
 
 ## Service (cumulative)
 
-- **Account Hub**: 808
+- **Account Hub**: 809
 - **Thundermail**: 536
 - **Send**: 32
-- **Appointment**: 20
+- **Appointment**: 19
 
 ## Why × How (cumulative)
 
 _How the user arrived (why) and how we resolved it (how) — agent-assigned per ticket._
 
-- **curious** + **explained**: 270
+- **curious** + **explained**: 271
 - **change request** + **actioned**: 198
 - **blocked** + **explained**: 133
 - **confused** + **explained**: 117
@@ -446,13 +446,13 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - **curious** + **actioned**: 6
 - **concerned** + **informed**: 6
 - **request** + **informed**: 6
+- **curious** + **investigated**: 6
 - **request** + **actioned**: 6
-- **curious** + **investigated**: 5
 - **change request** + **informed**: 5
 - **curious** + **escalated**: 4
 - **other** + **n/a**: 4
+- **curious** + **n/a**: 4
 - **telling us** + **n/a**: 4
-- **curious** + **n/a**: 3
 - **change request** + **escalated**: 3
 - **change request** + **investigated**: 3
 - **concerned** + **redirected**: 3
@@ -481,19 +481,6 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 
 ## Tickets in last 24h — by theme
 
-### Subscription / billing / refund / cancel — 5 tickets
-
-- **[#11974](https://tbpro.zendesk.com/agent/tickets/11974)** · [domain]
-  > Hi, before I pay - just checking I will be able to select [email] once I have paid? When signing up, it wouldn't let me choose anything other than *@[domain]. Thanks
-- **[#11972](https://tbpro.zendesk.com/agent/tickets/11972)** · Cancellation & Refund — why: **change request** · how: **actioned**
-  > Hi team I subscribed today (literally 60 mins ago) and I thought there was an iOS app too, but there’s not at the moment. Can I please get a refund? I’ve cancelled my…
-- **[#11968](https://tbpro.zendesk.com/agent/tickets/11968)** · Please cancel my subscription to Thundermail and issue a refund — why: **change request** · how: **actioned**
-  > Please cancel my subscription to Thundermail and issue a refund
-- **[#12013](https://tbpro.zendesk.com/agent/tickets/12013)** · Thunder
-  > I think thunderbird should have a calender in the android app. I was hoping thunderbird plus therndermail would replace gmail/outlook apps, but there is no native calendar. It was…
-- **[#12011](https://tbpro.zendesk.com/agent/tickets/12011)** · Monthly Payment
-  > Could you please offer a monthly payment subscription. I'd love to use thundermail but paying 72 Euros at once isn't possible for me.
-
 ### Other / uncategorized — 5 tickets
 
 - **[#11973](https://tbpro.zendesk.com/agent/tickets/11973)** · thundermail says this name is taken !,, this is my thunderbird name,.. can you fix this ?,,[email] is my current e-mail handled by thunderbird...HELP PLEASE. — why: **curious** · how: **explained**
@@ -518,6 +505,28 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - **[#11979](https://tbpro.zendesk.com/agent/tickets/11979)** · Paid Early Bird account still shows "payment is being processed" — why: **concerned** · how: **escalated**
   > After this wave of 10,500 we have some folks reporting Payment is being processes. Their plan shows in Django, and payment is not awaiting verification.
 
+### Aliases — 4 tickets
+
+- **[#11980](https://tbpro.zendesk.com/agent/tickets/11980)** · email and video — why: **curious** · how: **explained**
+  > Hi, I just signed up and I am so thrilled you are offering this. 1. I was wondering if its easy to switch my generic email to my business one in a few days here. We have to do…
+- **[#11974](https://tbpro.zendesk.com/agent/tickets/11974)** · [domain] — why: **curious** · how: **n/a**
+  > Hi, before I pay - just checking I will be able to select [email] once I have paid? When signing up, it wouldn't let me choose anything other than *@[domain]. Thanks
+- **[#11987](https://tbpro.zendesk.com/agent/tickets/11987)** · Custom Domain Alias Inquiry
+  > My brother and I are both using the same custom domain (etero.dev) and both signed up for thundermail. This is leaving one of us unable to access our custom domain inbox. Is there…
+- **[#12009](https://tbpro.zendesk.com/agent/tickets/12009)** · Didn't have a choice between [domain] and [domain] — why: **curious** · how: **explained**
+  > Your welcome email says I can choose between [domain] and [domain] email addresses, but there was no such option. I only saw [domain].
+
+### Subscription / billing / refund / cancel — 4 tickets
+
+- **[#11972](https://tbpro.zendesk.com/agent/tickets/11972)** · Cancellation & Refund — why: **change request** · how: **actioned**
+  > Hi team I subscribed today (literally 60 mins ago) and I thought there was an iOS app too, but there’s not at the moment. Can I please get a refund? I’ve cancelled my…
+- **[#11968](https://tbpro.zendesk.com/agent/tickets/11968)** · Please cancel my subscription to Thundermail and issue a refund — why: **change request** · how: **actioned**
+  > Please cancel my subscription to Thundermail and issue a refund
+- **[#12013](https://tbpro.zendesk.com/agent/tickets/12013)** · Thunder
+  > I think thunderbird should have a calender in the android app. I was hoping thunderbird plus therndermail would replace gmail/outlook apps, but there is no native calendar. It was…
+- **[#12011](https://tbpro.zendesk.com/agent/tickets/12011)** · Monthly Payment
+  > Could you please offer a monthly payment subscription. I'd love to use thundermail but paying 72 Euros at once isn't possible for me.
+
 ### Pricing — payment issue — 3 tickets
 
 - **[#11978](https://tbpro.zendesk.com/agent/tickets/11978)** · Email Reminder — why: **concerned** · how: **escalated**
@@ -526,20 +535,6 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
   > Hi, I just signed up and paid but get "Your payment is being processed." despite having received a payment confirmation email.
 - **[#11969](https://tbpro.zendesk.com/agent/tickets/11969)** · Stuck on payment processing screen — why: **concerned** · how: **escalated**
   > My payment has been proceessed for the beta signup - it shows on my card and I received the receipt - but I can't access my new account yet. It just says payment processing and to…
-
-### Aliases — 3 tickets
-
-- **[#12012](https://tbpro.zendesk.com/agent/tickets/12012)** · Early Bird Evaluation & Architecture Questions
-  > Hello [name], I recently received an Early Bird invitation for Thundermail and am evaluating whether it could become part of my long-term business infrastructure. I've reviewed…
-- **[#11987](https://tbpro.zendesk.com/agent/tickets/11987)** · Custom Domain Alias Inquiry
-  > My brother and I are both using the same custom domain (etero.dev) and both signed up for thundermail. This is leaving one of us unable to access our custom domain inbox. Is there…
-- **[#12009](https://tbpro.zendesk.com/agent/tickets/12009)** · Didn't have a choice between [domain] and [domain] — why: **curious** · how: **explained**
-  > Your welcome email says I can choose between [domain] and [domain] email addresses, but there was no such option. I only saw [domain].
-
-### Account creation / signup confusion — 1 tickets
-
-- **[#11980](https://tbpro.zendesk.com/agent/tickets/11980)** · email and video
-  > Hi, I just signed up and I am so thrilled you are offering this. 1. I was wondering if its easy to switch my generic email to my business one in a few days here. We have to do…
 
 ### Webmail — 1 tickets
 
@@ -561,6 +556,11 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - **[#11986](https://tbpro.zendesk.com/agent/tickets/11986)** · how do I set up my current email address  
   > [email] How do I add it to Thunder Mail Home
 
+### Early bird signup — 1 tickets
+
+- **[#12012](https://tbpro.zendesk.com/agent/tickets/12012)** · Early Bird Evaluation & Architecture Questions — why: **curious** · how: **investigated**
+  > Hello [name], I recently received an Early Bird invitation for Thundermail and am evaluating whether it could become part of my long-term business infrastructure. I've reviewed…
+
 ### Custom domain / DKIM / DNS — 1 tickets
 
 - **[#12000](https://tbpro.zendesk.com/agent/tickets/12000)** · Custom Domain Verification — why: **confused** · how: **explained**
@@ -572,13 +572,13 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - [11969](https://tbpro.zendesk.com/agent/tickets/11969) · [pending] · 2026-11-30T21:46 · Stuck on payment processing screen
 - [11972](https://tbpro.zendesk.com/agent/tickets/11972) · [pending] · 2026-11-30T21:53 · Cancellation & Refund
 - [11973](https://tbpro.zendesk.com/agent/tickets/11973) · [pending] · 2026-11-30T21:58 · thundermail says this name is taken !,, this is my thunderbird name,.. can you fix this ?,,[email] i
-- [11974](https://tbpro.zendesk.com/agent/tickets/11974) · [open] · 2026-11-30T22:30 · [domain]
+- [11974](https://tbpro.zendesk.com/agent/tickets/11974) · [solved] · 2026-11-30T22:30 · [domain]
 - [11975](https://tbpro.zendesk.com/agent/tickets/11975) · [solved] · 2026-11-30T23:02 · "Your payment is being processed."
 - [11976](https://tbpro.zendesk.com/agent/tickets/11976) · [open] · 2026-11-30T23:13 · Request regarding subscription cost(s)
 - [11977](https://tbpro.zendesk.com/agent/tickets/11977) · [open] · 2026-11-30T23:25 · [PE-Routing/36] Update mailboxes to 1000/10000
 - [11978](https://tbpro.zendesk.com/agent/tickets/11978) · [pending] · 2026-11-30T23:33 · Email Reminder
 - [11979](https://tbpro.zendesk.com/agent/tickets/11979) · [hold] · 2026-11-30T23:42 · Paid Early Bird account still shows "payment is being processed"
-- [11980](https://tbpro.zendesk.com/agent/tickets/11980) · [open] · 2026-12-01T00:11 · email and video
+- [11980](https://tbpro.zendesk.com/agent/tickets/11980) · [pending] · 2026-12-01T00:11 · email and video
 - [11982](https://tbpro.zendesk.com/agent/tickets/11982) · [open] · 2026-12-01T01:34 · Recovery email change/removal
 - [11984](https://tbpro.zendesk.com/agent/tickets/11984) · [pending] · 2026-12-01T04:29 · US-based - data from Canada transferred to US
 - [11986](https://tbpro.zendesk.com/agent/tickets/11986) · [open] · 2026-12-01T05:45 · how do I set up my current email address  
@@ -589,11 +589,11 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - [12008](https://tbpro.zendesk.com/agent/tickets/12008) · [new] · 2026-12-01T13:30 · kan niet inloggen in thunderbird heb thunderbird al opnieuw geïnstalleerd
 - [12009](https://tbpro.zendesk.com/agent/tickets/12009) · [pending] · 2026-12-01T13:32 · Didn't have a choice between [domain] and [domain]
 - [12011](https://tbpro.zendesk.com/agent/tickets/12011) · [open] · 2026-12-01T13:39 · Monthly Payment
-- [12012](https://tbpro.zendesk.com/agent/tickets/12012) · [new] · 2026-12-01T13:42 · Early Bird Evaluation & Architecture Questions
-- [12013](https://tbpro.zendesk.com/agent/tickets/12013) · [new] · 2026-12-01T14:30 · Thunder
+- [12012](https://tbpro.zendesk.com/agent/tickets/12012) · [hold] · 2026-12-01T13:42 · Early Bird Evaluation & Architecture Questions
+- [12013](https://tbpro.zendesk.com/agent/tickets/12013) · [open] · 2026-12-01T14:30 · Thunder
 - [12014](https://tbpro.zendesk.com/agent/tickets/12014) · [open] · 2026-12-01T14:49 · File Uploads
 - [12015](https://tbpro.zendesk.com/agent/tickets/12015) · [open] · 2026-12-01T14:56 · ios send mail
-- [12017](https://tbpro.zendesk.com/agent/tickets/12017) · [new] · 2026-12-01T16:41 · username not available?
+- [12017](https://tbpro.zendesk.com/agent/tickets/12017) · [open] · 2026-12-01T16:41 · username not available?
 
 ## Solved — last 24h
 
@@ -613,6 +613,15 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - 👍 [11788](https://tbpro.zendesk.com/agent/tickets/11788) · 2026-12-01T08:13 · Custom Domain DNS Records
 - · [11961](https://tbpro.zendesk.com/agent/tickets/11961) · 2026-12-01T13:24 · Account setup not completing
 - · [11960](https://tbpro.zendesk.com/agent/tickets/11960) · 2026-12-01T17:00 · Thunderbird
+- · [11974](https://tbpro.zendesk.com/agent/tickets/11974) · 2026-12-01T17:56 · [domain]
+- · [11806](https://tbpro.zendesk.com/agent/tickets/11806) · 2026-12-01T18:02 · TLS handshake failure when sending to acewell.jp
+- · [11645](https://tbpro.zendesk.com/agent/tickets/11645) · 2026-12-01T18:02 · Cannot add catch-all email address
+- · [11619](https://tbpro.zendesk.com/agent/tickets/11619) · 2026-12-01T18:02 · Catchall-Aliases for custom domains are gone and can't be re-added
+- · [11577](https://tbpro.zendesk.com/agent/tickets/11577) · 2026-12-01T18:02 · SMTP: catch-all addresses can no longer send since the Nov 19 Stalwart 0.16 migration (501 5.5.4)
+- · [11560](https://tbpro.zendesk.com/agent/tickets/11560) · 2026-12-01T18:02 · can't create catch all alias for custom domain
+- · [11557](https://tbpro.zendesk.com/agent/tickets/11557) · 2026-12-01T18:02 · Custom domain: How can I create aliases before switching MX records?
+- · [11537](https://tbpro.zendesk.com/agent/tickets/11537) · 2026-12-01T18:02 · Can't create alias?
+- · [11521](https://tbpro.zendesk.com/agent/tickets/11521) · 2026-12-01T18:02 · can't add my main email address
 
 ---
 _**Legend:** 🔎 emerging pattern · 🔧 open GitHub issue · ✅ closed GitHub issue · 🔗 linked issue · 👍 positive CSAT · 👎 negative CSAT_
