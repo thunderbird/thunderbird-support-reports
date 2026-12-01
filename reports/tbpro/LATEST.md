@@ -1,27 +1,27 @@
 # Thundermail — Flight 8 Live Report · 2026-12-01
 
-_Updated: **2026-12-01 14:18 ET** · refreshes hourly_  
+_Updated: **2026-12-01 15:21 ET** · refreshes hourly_  
 _24h window: 2026-11-30T16:00 → 2026-12-01T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
 
-Flight 8 is **day 114** of rollout — **35,000 invitees**, **1465 tickets** so far (4.2% contact rate). CSAT since launch: **95%**. Top theme: **Aliases**. **21 known problem(s)** being tracked.
+Flight 8 is **day 114** of rollout — **35,000 invitees**, **1467 tickets** so far (4.2% contact rate). CSAT since launch: **95%**. Top theme: **Aliases**. **21 known problem(s)** being tracked.
 
 ## At a glance
 
-- **26** new tickets in last 24h · **25** solved in last 24h
-- **1465** tickets total since launch · contact rate **4%** of 35000 invitees
-- **CSAT (24h)**: 100%  (5 good / 0 bad)
+- **28** new tickets in last 24h · **27** solved in last 24h
+- **1467** tickets total since launch · contact rate **4%** of 35000 invitees
+- **CSAT (24h)**: 100%  (6 good / 0 bad)
 - **CSAT (since launch)**: 95%  (240 good / 13 bad)
-- **New FeatureOS ideas (24h)**: 2 · **since launch**: 100
-- **Median AHT**: 192.0h · mean 235.8h (proxy: updated_at − created_at, 61 solved tickets)
+- **New FeatureOS ideas (24h)**: 3 · **since launch**: 100
+- **Median AHT**: 193.0h · mean 239.8h (proxy: updated_at − created_at, 60 solved tickets)
 
 ## 🔎 Emerging patterns to investigate
 
 _Phrases appearing in 24h tickets at significantly above-baseline rates. If a row points at multiple new tickets and the phrase doesn't match an existing known problem, it's a candidate for a new one._
 
-- **"early bird"** — 3 tickets in 24h (3.0× baseline; baseline 112 cum) — [#11979](https://tbpro.zendesk.com/agent/tickets/11979), [#11984](https://tbpro.zendesk.com/agent/tickets/11984), [#12012](https://tbpro.zendesk.com/agent/tickets/12012)
-- **"says name"** — 2 tickets in 24h (new; baseline 0 cum) — [#11973](https://tbpro.zendesk.com/agent/tickets/11973), [#12017](https://tbpro.zendesk.com/agent/tickets/12017)
+- **"early bird"** — 4 tickets in 24h (4.0× baseline; baseline 112 cum) — [#11979](https://tbpro.zendesk.com/agent/tickets/11979), [#11984](https://tbpro.zendesk.com/agent/tickets/11984), [#12012](https://tbpro.zendesk.com/agent/tickets/12012), [#12031](https://tbpro.zendesk.com/agent/tickets/12031)
+- **"bentley kmts"** — 2 tickets in 24h (new; baseline 0 cum) — [#11973](https://tbpro.zendesk.com/agent/tickets/11973), [#12017](https://tbpro.zendesk.com/agent/tickets/12017)
 - **"signed paid"** — 2 tickets in 24h (113.0× baseline; baseline 2 cum) — [#11975](https://tbpro.zendesk.com/agent/tickets/11975), [#11978](https://tbpro.zendesk.com/agent/tickets/11978)
 - **"payment processed"** — 2 tickets in 24h (56.5× baseline; baseline 4 cum) — [#11975](https://tbpro.zendesk.com/agent/tickets/11975), [#11979](https://tbpro.zendesk.com/agent/tickets/11979)
 
@@ -392,8 +392,10 @@ _(none in last 24h)_
 
 ## New ideas on FeatureOS
 
-**Last 24h** — 2 new:
+**Last 24h** — 3 new:
 
+- [Auto-Register Alias for other Domain](https://ideas.tb.pro/p/auto-register-alias-for-other-domain) · 1 votes · _Thundermail, Improvement_
+  > What you’d like to see Because thundermail has two official domains (thundermail.com and tb.pro) please automatically register an email alias between both domains. E.g. if I register…
 - [Either implement filters in TM or explain how to do it another way](https://ideas.tb.pro/p/either-implement-filters-in-tm-or-explain-how-to-do-it-another-way) · 1 votes · _Thundermail, Community, Improvement_
   > What you’d like to see TM has tags which could function as a way to organize my mail. But I want filters to tag email automatically. I also need a way to delete email that matches certain addresses…
 - [Feature/Billing Request: Localized Pricing (BRL) and Pix Payment Support for Thunderbird Email Services in Brazil](https://ideas.tb.pro/p/feature-billing-request-localized-pricing-brl-and-pix-payment-support-for-thunderbird-email-services-in-brazil) · 1 votes · _Accounts & Subscriptions, Pricing Signals, Community_
@@ -401,16 +403,17 @@ _(none in last 24h)_
 
 ## Status breakdown (cumulative)
 
-- **closed**: 1290
+- **closed**: 1291
 - **pending**: 62
-- **solved**: 61
+- **solved**: 60
 - **hold**: 28
-- **open**: 24
+- **open**: 25
+- **new**: 1
 
 ## Service (cumulative)
 
-- **Account Hub**: 812
-- **Thundermail**: 533
+- **Account Hub**: 813
+- **Thundermail**: 534
 - **Send**: 32
 - **Appointment**: 19
 
@@ -480,6 +483,19 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 
 ## Tickets in last 24h — by theme
 
+### Aliases — 5 tickets
+
+- **[#11980](https://tbpro.zendesk.com/agent/tickets/11980)** · email and video — why: **curious** · how: **explained**
+  > Hi, I just signed up and I am so thrilled you are offering this. 1. I was wondering if its easy to switch my generic email to my business one in a few days here. We have to do…
+- **[#11974](https://tbpro.zendesk.com/agent/tickets/11974)** · [domain] — why: **curious** · how: **n/a**
+  > Hi, before I pay - just checking I will be able to select [email] once I have paid? When signing up, it wouldn't let me choose anything other than *@[domain]. Thanks
+- **[#12031](https://tbpro.zendesk.com/agent/tickets/12031)** · Catch-all SMTP sending fails
+  > Hello, I recently subscribed to Thundermail Early Bird and configured my custom domain, [domain]. When attempting to send an email from an arbitrary address using Thunderbird's…
+- **[#12009](https://tbpro.zendesk.com/agent/tickets/12009)** · Didn't have a choice between [domain] and [domain] — why: **curious** · how: **explained**
+  > Your welcome email says I can choose between [domain] and [domain] email addresses, but there was no such option. I only saw [domain].
+- **[#11987](https://tbpro.zendesk.com/agent/tickets/11987)** · Custom Domain Alias Inquiry — why: **curious** · how: **informed**
+  > My brother and I are both using the same custom domain (etero.dev) and both signed up for thundermail. This is leaving one of us unable to access our custom domain inbox. Is there…
+
 ### Early bird / invite / waitlist — 4 tickets
 
 - **[#11982](https://tbpro.zendesk.com/agent/tickets/11982)** · Recovery email change/removal — why: **change request** · how: **actioned**
@@ -490,17 +506,6 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
   > Was very interested in the Early Bird access to the Thundermail, however reading through the Privacy Policy I see that you are US based and my data as a Canadian could be…
 - **[#11979](https://tbpro.zendesk.com/agent/tickets/11979)** · Paid Early Bird account still shows "payment is being processed" — why: **concerned** · how: **escalated**
   > After this wave of 10,500 we have some folks reporting Payment is being processes. Their plan shows in Django, and payment is not awaiting verification.
-
-### Aliases — 4 tickets
-
-- **[#11980](https://tbpro.zendesk.com/agent/tickets/11980)** · email and video — why: **curious** · how: **explained**
-  > Hi, I just signed up and I am so thrilled you are offering this. 1. I was wondering if its easy to switch my generic email to my business one in a few days here. We have to do…
-- **[#11974](https://tbpro.zendesk.com/agent/tickets/11974)** · [domain] — why: **curious** · how: **n/a**
-  > Hi, before I pay - just checking I will be able to select [email] once I have paid? When signing up, it wouldn't let me choose anything other than *@[domain]. Thanks
-- **[#12009](https://tbpro.zendesk.com/agent/tickets/12009)** · Didn't have a choice between [domain] and [domain] — why: **curious** · how: **explained**
-  > Your welcome email says I can choose between [domain] and [domain] email addresses, but there was no such option. I only saw [domain].
-- **[#11987](https://tbpro.zendesk.com/agent/tickets/11987)** · Custom Domain Alias Inquiry — why: **curious** · how: **informed**
-  > My brother and I are both using the same custom domain (etero.dev) and both signed up for thundermail. This is leaving one of us unable to access our custom domain inbox. Is there…
 
 ### Subscription / billing / refund / cancel — 4 tickets
 
@@ -542,6 +547,11 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 
 - **[#11977](https://tbpro.zendesk.com/agent/tickets/11977)** · [PE-Routing/36] Update mailboxes to 1000/10000 — why: **blocked** · how: **escalated**
   > **summary:** Thundermail will not allow users to create/import more than 250 folders, which is a disadvantage compared to competitors who can have 10,000 folders or unlimited…
+
+### Account access issues — 1 tickets
+
+- **[#12025](https://tbpro.zendesk.com/agent/tickets/12025)** · Thundermail accont verification
+  > My Thundermail email verification links are expiring before the verification email arrives. This is for a new Thundermail account - [email]
 
 ### Email sending / receiving / SMTP / IMAP — 1 tickets
 
@@ -596,6 +606,8 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - [12014](https://tbpro.zendesk.com/agent/tickets/12014) · [open] · 2026-12-01T14:49 · File Uploads
 - [12015](https://tbpro.zendesk.com/agent/tickets/12015) · [open] · 2026-12-01T14:56 · ios send mail
 - [12017](https://tbpro.zendesk.com/agent/tickets/12017) · [pending] · 2026-12-01T16:41 · username not available?
+- [12025](https://tbpro.zendesk.com/agent/tickets/12025) · [open] · 2026-12-01T19:21 · Thundermail accont verification
+- [12031](https://tbpro.zendesk.com/agent/tickets/12031) · [new] · 2026-12-01T20:08 · Catch-all SMTP sending fails
 
 ## Solved — last 24h
 
@@ -624,6 +636,8 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - · [11557](https://tbpro.zendesk.com/agent/tickets/11557) · 2026-12-01T18:02 · Custom domain: How can I create aliases before switching MX records?
 - · [11537](https://tbpro.zendesk.com/agent/tickets/11537) · 2026-12-01T18:02 · Can't create alias?
 - · [11521](https://tbpro.zendesk.com/agent/tickets/11521) · 2026-12-01T18:02 · can't add my main email address
+- · [11658](https://tbpro.zendesk.com/agent/tickets/11658) · 2026-12-01T20:02 · Custom domain alias count
+- · [11490](https://tbpro.zendesk.com/agent/tickets/11490) · 2026-12-01T20:02 · Send email not working 
 
 ---
 _**Legend:** 🔎 emerging pattern · 🔧 open GitHub issue · ✅ closed GitHub issue · 🔗 linked issue · 👍 positive CSAT · 👎 negative CSAT_
