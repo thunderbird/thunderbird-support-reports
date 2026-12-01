@@ -1,6 +1,6 @@
 # Thundermail — Flight 8 Live Report · 2026-11-30
 
-_Updated: **2026-11-30 21:28 ET** · refreshes hourly_  
+_Updated: **2026-11-30 22:25 ET** · refreshes hourly_  
 _24h window: 2026-11-29T16:00 → 2026-11-30T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
@@ -20,7 +20,7 @@ Flight 8 is **day 113** of rollout — **35,000 invitees**, **1451 tickets** so 
 
 _Phrases appearing in 24h tickets at significantly above-baseline rates. If a row points at multiple new tickets and the phrase doesn't match an existing known problem, it's a candidate for a new one._
 
-- **"hence move"** — 2 tickets in 24h (new; baseline 0 cum) — [#11928](https://tbpro.zendesk.com/agent/tickets/11928), [#11954](https://tbpro.zendesk.com/agent/tickets/11954)
+- **"mailboxes imap"** — 2 tickets in 24h (new; baseline 0 cum) — [#11928](https://tbpro.zendesk.com/agent/tickets/11928), [#11954](https://tbpro.zendesk.com/agent/tickets/11954)
 - **"payment processed"** — 2 tickets in 24h (56.0× baseline; baseline 4 cum) — [#11961](https://tbpro.zendesk.com/agent/tickets/11961), [#11965](https://tbpro.zendesk.com/agent/tickets/11965)
 - **"refund request"** — 2 tickets in 24h (9.7× baseline; baseline 23 cum) — [#11956](https://tbpro.zendesk.com/agent/tickets/11956), [#11962](https://tbpro.zendesk.com/agent/tickets/11962)
 
@@ -404,8 +404,8 @@ Henning Gerken_
 - **closed**: 1288
 - **solved**: 60
 - **pending**: 52
-- **hold**: 29
-- **open**: 18
+- **hold**: 28
+- **open**: 19
 - **new**: 4
 
 ## Service (cumulative)
