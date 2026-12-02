@@ -1,6 +1,6 @@
 # Thundermail — Flight 8 Live Report · 2026-12-02
 
-_Updated: **2026-12-02 00:22 ET** · refreshes hourly_  
+_Updated: **2026-12-02 01:33 ET** · refreshes hourly_  
 _24h window: 2026-12-01T16:00 → 2026-12-02T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
@@ -9,12 +9,12 @@ Flight 8 is **day 115** of rollout — **35,000 invitees**, **1473 tickets** so 
 
 ## At a glance
 
-- **6** new tickets in last 24h · **7** solved in last 24h
+- **6** new tickets in last 24h · **8** solved in last 24h
 - **1473** tickets total since launch · contact rate **4%** of 35000 invitees
-- **CSAT (24h)**: 75%  (3 good / 1 bad)
-- **CSAT (since launch)**: 95%  (242 good / 14 bad)
+- **CSAT (24h)**: 80%  (4 good / 1 bad)
+- **CSAT (since launch)**: 95%  (243 good / 14 bad)
 - **New FeatureOS ideas (24h)**: 2 · **since launch**: 100
-- **Median AHT**: 197.1h · mean 248.7h (proxy: updated_at − created_at, 54 solved tickets)
+- **Median AHT**: 201.2h · mean 249.4h (proxy: updated_at − created_at, 54 solved tickets)
 
 ## Known problems — 21 problem(s), 208 incident(s)
 
@@ -398,7 +398,7 @@ Herb Lippe
 
 ## Refund & cancellation tickets (last 24h) — 1
 
-- [12049](https://tbpro.zendesk.com/agent/tickets/12049) · [new] · _Cancel Subscription_
+- [12049](https://tbpro.zendesk.com/agent/tickets/12049) · [open] · _Cancel Subscription_
   > I want to cancel my subscription and get a refund
 
 ## New ideas on FeatureOS
@@ -416,8 +416,8 @@ Herb Lippe
 - **pending**: 77
 - **solved**: 54
 - **hold**: 28
-- **open**: 15
-- **new**: 4
+- **open**: 16
+- **new**: 3
 
 ## Service (cumulative)
 
@@ -526,7 +526,7 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - [12045](https://tbpro.zendesk.com/agent/tickets/12045) · [new] · 2026-12-02T01:22 · Discount Request – Testing and Promoting Your New Email Service
 - [12046](https://tbpro.zendesk.com/agent/tickets/12046) · [new] · 2026-12-02T01:40 · [domain] autoconfig: [domain] fails TLS, .well-known returns a generic password-only config, no SRV 
 - [12048](https://tbpro.zendesk.com/agent/tickets/12048) · [new] · 2026-12-02T03:59 · forgot my recovery email and password for my thundermail account
-- [12049](https://tbpro.zendesk.com/agent/tickets/12049) · [new] · 2026-12-02T04:04 · Cancel Subscription
+- [12049](https://tbpro.zendesk.com/agent/tickets/12049) · [open] · 2026-12-02T04:04 · Cancel Subscription
 
 ## Solved — last 24h
 
@@ -537,6 +537,7 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - · [11975](https://tbpro.zendesk.com/agent/tickets/11975) · 2026-12-02T01:01 · "Your payment is being processed."
 - 👍 [11806](https://tbpro.zendesk.com/agent/tickets/11806) · 2026-12-02T02:46 · TLS handshake failure when sending to acewell.jp
 - 👍 [11758](https://tbpro.zendesk.com/agent/tickets/11758) · 2026-12-02T02:48 · inloggen weigerd
+- 👍 [11602](https://tbpro.zendesk.com/agent/tickets/11602) · 2026-12-02T06:28 · How to create and synchronize my thundermail calander?
 
 ---
 _**Legend:** 🔎 emerging pattern · 🔧 open GitHub issue · ✅ closed GitHub issue · 🔗 linked issue · 👍 positive CSAT · 👎 negative CSAT_
