@@ -1,6 +1,6 @@
 # Thundermail — Flight 8 Live Report · 2026-12-02
 
-_Updated: **2026-12-02 17:19 ET** · refreshes hourly_  
+_Updated: **2026-12-02 18:19 ET** · refreshes hourly_  
 _24h window: 2026-12-01T16:00 → 2026-12-02T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
@@ -440,15 +440,15 @@ Herb Lippe
 ## Status breakdown (cumulative)
 
 - **closed**: 1296
-- **pending**: 83
+- **pending**: 84
 - **solved**: 64
 - **hold**: 33
-- **open**: 23
+- **open**: 22
 
 ## Service (cumulative)
 
-- **Account Hub**: 825
-- **Thundermail**: 554
+- **Account Hub**: 826
+- **Thundermail**: 553
 - **Send**: 32
 - **Appointment**: 18
 
@@ -456,7 +456,7 @@ Herb Lippe
 
 _How the user arrived (why) and how we resolved it (how) — agent-assigned per ticket._
 
-- **curious** + **explained**: 279
+- **curious** + **explained**: 281
 - **change request** + **actioned**: 199
 - **blocked** + **explained**: 133
 - **confused** + **explained**: 124
@@ -518,14 +518,12 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 
 ## Tickets in last 24h — by theme
 
-### Other / uncategorized — 7 tickets
+### Other / uncategorized — 6 tickets
 
 - **[#12094](https://tbpro.zendesk.com/agent/tickets/12094)** · can't sign 
   > Please find my password and account
 - **[#12091](https://tbpro.zendesk.com/agent/tickets/12091)** · Informational: Samsung does not support @[domain] addresses
   > Howdy, I'm switching over all my accounts to thundermail and ran into an issue where Samsung would not accept an @[domain] email address. They did accept @[domain] so there's no…
-- **[#12051](https://tbpro.zendesk.com/agent/tickets/12051)** · About the Thundermail account
-  > Dear [name], I am considering purchasing an annual Thundermail subscription. Before subscribing, I would like to clarify what happens to my @[domain] email address if I decide not…
 - **[#12083](https://tbpro.zendesk.com/agent/tickets/12083)** · Personal Domain — why: **confused** · how: **informed**
   > How do I create the personal domain that was advertised? I'd like to have an email at [email]. It was a primary reason for me to subscribe.
 - **[#12068](https://tbpro.zendesk.com/agent/tickets/12068)** · With out check  — why: **curious** · how: **informed**
@@ -550,6 +548,17 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - **[#12078](https://tbpro.zendesk.com/agent/tickets/12078)** · just registered! glad to be here.  question .... — why: **curious** · how: **explained**
   > does [email] = [email] ? I am curious if by registering the thundermail , if [domain] is an option for setting my account address. if there is an option, I would like [email]…
 
+### Pricing — general pricing concern — 4 tickets
+
+- **[#12067](https://tbpro.zendesk.com/agent/tickets/12067)** · What happens if I end up closing my subscription? — why: **curious** · how: **explained**
+  > Hi there. I was wondering what happens if I end up closing my subscription? Will the primary email and aliases still function as email-forwarding (similar to how @[domain] works),…
+- **[#12051](https://tbpro.zendesk.com/agent/tickets/12051)** · About the Thundermail account — why: **curious** · how: **explained**
+  > Dear [name], I am considering purchasing an annual Thundermail subscription. Before subscribing, I would like to clarify what happens to my @[domain] email address if I decide not…
+- **[#12082](https://tbpro.zendesk.com/agent/tickets/12082)** · Thundermail Account  — why: **curious** · how: **explained**
+  > Hello. I only want to use the service if it's free. If it's only accessible with a paid subscription, I want to unsubscribe. How do I unsubscribe? I don't want any charges.
+- **[#12045](https://tbpro.zendesk.com/agent/tickets/12045)** · Discount Request – Testing and Promoting Your New Email Service — why: **curious** · how: **explained**
+  > Hello! I would love to test and use your new email provider, but the price is quite expensive for Brazilians, as the US dollar is approximately five times more expensive than our…
+
 ### Custom domain / DKIM / DNS — 2 tickets
 
 - **[#12092](https://tbpro.zendesk.com/agent/tickets/12092)** · DKIM keys missing for saidani.tn
@@ -564,13 +573,6 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - **[#12049](https://tbpro.zendesk.com/agent/tickets/12049)** · Cancel Subscription — why: **confused** · how: **explained**
   > I want to cancel my subscription and get a refund
 
-### Pricing — general pricing concern — 2 tickets
-
-- **[#12082](https://tbpro.zendesk.com/agent/tickets/12082)** · Thundermail Account  — why: **curious** · how: **explained**
-  > Hello. I only want to use the service if it's free. If it's only accessible with a paid subscription, I want to unsubscribe. How do I unsubscribe? I don't want any charges.
-- **[#12045](https://tbpro.zendesk.com/agent/tickets/12045)** · Discount Request – Testing and Promoting Your New Email Service — why: **curious** · how: **explained**
-  > Hello! I would love to test and use your new email provider, but the price is quite expensive for Brazilians, as the US dollar is approximately five times more expensive than our…
-
 ### Early bird signup — 2 tickets
 
 - **[#12077](https://tbpro.zendesk.com/agent/tickets/12077)** · Thundermail Set-up — why: **blocked** · how: **investigated**
@@ -582,11 +584,6 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 
 - **[#12085](https://tbpro.zendesk.com/agent/tickets/12085)** · Unable to upload items with Send
   > I am unable to use Send at all. When attempting to upload an item, it simply refuses to upload. I have followed all of the configurations in the “Why are my uploads or downloads…
-
-### Account access issues — 1 tickets
-
-- **[#12067](https://tbpro.zendesk.com/agent/tickets/12067)** · What happens if I end up closing my subscription?
-  > Hi there. I was wondering what happens if I end up closing my subscription? Will the primary email and aliases still function as email-forwarding (similar to how @[domain] works),…
 
 ### Spam / Junk Filtering — 1 tickets
 
