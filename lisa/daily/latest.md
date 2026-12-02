@@ -1,31 +1,31 @@
 # Thundermail — Flight 8 Live Report · 2026-12-01
 
-_Updated: **2026-12-01 19:46 ET** · refreshes hourly_  
+_Updated: **2026-12-01 20:27 ET** · refreshes hourly_  
 _24h window: 2026-11-30T16:00 → 2026-12-01T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
 
-Flight 8 is **day 114** of rollout — **35,000 invitees**, **1470 tickets** so far (4.2% contact rate). CSAT since launch: **95%**. Top theme: **Aliases**. **21 known problem(s)** being tracked.
+Flight 8 is **day 114** of rollout — **35,000 invitees**, **1471 tickets** so far (4.2% contact rate). CSAT since launch: **95%**. Top theme: **Aliases**. **21 known problem(s)** being tracked.
 
 ## At a glance
 
-- **29** new tickets in last 24h · **23** solved in last 24h
-- **1470** tickets total since launch · contact rate **4%** of 35000 invitees
+- **29** new tickets in last 24h · **22** solved in last 24h
+- **1471** tickets total since launch · contact rate **4%** of 35000 invitees
 - **CSAT (24h)**: 100%  (6 good / 0 bad)
 - **CSAT (since launch)**: 95%  (242 good / 14 bad)
 - **New FeatureOS ideas (24h)**: 3 · **since launch**: 100
-- **Median AHT**: 200.2h · mean 251.3h (proxy: updated_at − created_at, 53 solved tickets)
+- **Median AHT**: 200.2h · mean 251.8h (proxy: updated_at − created_at, 53 solved tickets)
 
 ## 🔎 Emerging patterns to investigate
 
 _Phrases appearing in 24h tickets at significantly above-baseline rates. If a row points at multiple new tickets and the phrase doesn't match an existing known problem, it's a candidate for a new one._
 
 - **"early bird"** — 4 tickets in 24h (4.0× baseline; baseline 112 cum) — [#11979](https://tbpro.zendesk.com/agent/tickets/11979), [#11984](https://tbpro.zendesk.com/agent/tickets/11984), [#12012](https://tbpro.zendesk.com/agent/tickets/12012), [#12031](https://tbpro.zendesk.com/agent/tickets/12031)
-- **"name bentley"** — 2 tickets in 24h (new; baseline 0 cum) — [#11973](https://tbpro.zendesk.com/agent/tickets/11973), [#12017](https://tbpro.zendesk.com/agent/tickets/12017)
+- **"bentley kmts"** — 2 tickets in 24h (new; baseline 0 cum) — [#11973](https://tbpro.zendesk.com/agent/tickets/11973), [#12017](https://tbpro.zendesk.com/agent/tickets/12017)
 - **"signed paid"** — 2 tickets in 24h (113.0× baseline; baseline 2 cum) — [#11975](https://tbpro.zendesk.com/agent/tickets/11975), [#11978](https://tbpro.zendesk.com/agent/tickets/11978)
 - **"payment processed"** — 2 tickets in 24h (56.5× baseline; baseline 4 cum) — [#11975](https://tbpro.zendesk.com/agent/tickets/11975), [#11979](https://tbpro.zendesk.com/agent/tickets/11979)
 
-## Known problems — 21 problem(s), 207 incident(s)
+## Known problems — 21 problem(s), 208 incident(s)
 
 ### [#6712](https://tbpro.zendesk.com/agent/tickets/6712) · [hold] · [Tracker] Who did we have to manually verify email for?
 - 🔧 GitHub: [thunderbird/mailstrom#255](https://github.com/thunderbird/mailstrom/issues/255) · _Reach out to Mailfence to delist our sending IPs_
@@ -299,7 +299,8 @@ _Phrases appearing in 24h tickets at significantly above-baseline rates. If a ro
   - [#11682](https://tbpro.zendesk.com/agent/tickets/11682) · [closed] · 2026-11-24 · _"You are not allowed to send from this address" + Catch-All Aliases Vanished_
 
 ### [#11977](https://tbpro.zendesk.com/agent/tickets/11977) · [open] · [PE-Routing/36] Update mailboxes to 1000/10000
-- 2 incident(s):
+- 3 incident(s):
+  - [#11637](https://tbpro.zendesk.com/agent/tickets/11637) · [pending] · 2026-11-23 · _'Too many mailboxes'?_
   - [#11928](https://tbpro.zendesk.com/agent/tickets/11928) · [pending] · 2026-11-30 · _vandelay import failing - I have about 800 "mailboxes" (IMAP folders)_
   - [#11954](https://tbpro.zendesk.com/agent/tickets/11954) · [pending] · 2026-11-30 · _vandelay import failing - I have about 800 "mailboxes" (IMAP folders)_
 
@@ -423,14 +424,15 @@ Herb Lippe
 ## Status breakdown (cumulative)
 
 - **closed**: 1295
-- **pending**: 76
+- **pending**: 78
 - **solved**: 53
 - **hold**: 28
-- **open**: 18
+- **open**: 16
+- **new**: 1
 
 ## Service (cumulative)
 
-- **Account Hub**: 814
+- **Account Hub**: 815
 - **Thundermail**: 538
 - **Send**: 31
 - **Appointment**: 18
@@ -644,7 +646,6 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - · [8689](https://tbpro.zendesk.com/agent/tickets/8689) · 2026-11-30T23:01 · Slow and failing Send uploads
 - · [11473](https://tbpro.zendesk.com/agent/tickets/11473) · 2026-11-30T23:01 · Upload files to "Send" with a CLI tool
 - · [11647](https://tbpro.zendesk.com/agent/tickets/11647) · 2026-12-01T00:01 · Adding family members
-- · [11975](https://tbpro.zendesk.com/agent/tickets/11975) · 2026-12-01T00:46 · "Your payment is being processed."
 - · [11603](https://tbpro.zendesk.com/agent/tickets/11603) · 2026-12-01T01:01 · Multiple accounts
 - · [11571](https://tbpro.zendesk.com/agent/tickets/11571) · 2026-12-01T01:01 · Account options
 - · [11554](https://tbpro.zendesk.com/agent/tickets/11554) · 2026-12-01T01:01 · lost my sign in information
