@@ -1,16 +1,16 @@
 # Thundermail — Flight 8 Live Report · 2026-12-02
 
-_Updated: **2026-12-02 04:22 ET** · refreshes hourly_  
+_Updated: **2026-12-02 05:21 ET** · refreshes hourly_  
 _24h window: 2026-12-01T16:00 → 2026-12-02T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
 
-Flight 8 is **day 115** of rollout — **35,000 invitees**, **1475 tickets** so far (4.2% contact rate). CSAT since launch: **95%**. Top theme: **Aliases**. **21 known problem(s)** being tracked.
+Flight 8 is **day 115** of rollout — **35,000 invitees**, **1476 tickets** so far (4.2% contact rate). CSAT since launch: **95%**. Top theme: **Aliases**. **21 known problem(s)** being tracked.
 
 ## At a glance
 
-- **8** new tickets in last 24h · **8** solved in last 24h
-- **1475** tickets total since launch · contact rate **4%** of 35000 invitees
+- **9** new tickets in last 24h · **8** solved in last 24h
+- **1476** tickets total since launch · contact rate **4%** of 35000 invitees
 - **CSAT (24h)**: 80%  (4 good / 1 bad)
 - **CSAT (since launch)**: 95%  (243 good / 14 bad)
 - **New FeatureOS ideas (24h)**: 4 · **since launch**: 100
@@ -298,7 +298,7 @@ Flight 8 is **day 115** of rollout — **35,000 invitees**, **1475 tickets** so 
 ### [#11979](https://tbpro.zendesk.com/agent/tickets/11979) · [hold] · Paid Early Bird account still shows "payment is being processed"
 - 5 incident(s):
   - [#11961](https://tbpro.zendesk.com/agent/tickets/11961) · [solved] · 2026-11-30 · _Account setup not completing_
-  - [#11965](https://tbpro.zendesk.com/agent/tickets/11965) · [pending] · 2026-11-30 · _Paid Early Bird account still shows "payment is being processed"_
+  - [#11965](https://tbpro.zendesk.com/agent/tickets/11965) · [open] · 2026-11-30 · _Paid Early Bird account still shows "payment is being processed"_
   - [#11969](https://tbpro.zendesk.com/agent/tickets/11969) · [pending] · 2026-11-30 · _Stuck on payment processing screen_
   - [#11975](https://tbpro.zendesk.com/agent/tickets/11975) · [solved] · 2026-11-30 · _"Your payment is being processed."_
   - [#11978](https://tbpro.zendesk.com/agent/tickets/11978) · [pending] · 2026-11-30 · _Email Reminder_
@@ -417,16 +417,16 @@ Herb Lippe
 ## Status breakdown (cumulative)
 
 - **closed**: 1295
-- **pending**: 75
+- **pending**: 73
 - **solved**: 54
 - **hold**: 28
-- **open**: 18
-- **new**: 5
+- **open**: 20
+- **new**: 6
 
 ## Service (cumulative)
 
 - **Account Hub**: 817
-- **Thundermail**: 540
+- **Thundermail**: 541
 - **Send**: 31
 - **Appointment**: 18
 
@@ -496,8 +496,10 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 
 ## Tickets in last 24h — by theme
 
-### Other / uncategorized — 2 tickets
+### Other / uncategorized — 3 tickets
 
+- **[#12056](https://tbpro.zendesk.com/agent/tickets/12056)** · forgotten username
+  > Pleased that my thundermail address is listed although forgotten can this be corrected
 - **[#12054](https://tbpro.zendesk.com/agent/tickets/12054)** · invalid password error
   > address and password are ok but ...
 - **[#12051](https://tbpro.zendesk.com/agent/tickets/12051)** · About the Thundermail account
@@ -540,6 +542,7 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - [12049](https://tbpro.zendesk.com/agent/tickets/12049) · [open] · 2026-12-02T04:04 · Cancel Subscription
 - [12051](https://tbpro.zendesk.com/agent/tickets/12051) · [new] · 2026-12-02T06:58 · About the Thundermail account
 - [12054](https://tbpro.zendesk.com/agent/tickets/12054) · [new] · 2026-12-02T09:01 · invalid password error
+- [12056](https://tbpro.zendesk.com/agent/tickets/12056) · [new] · 2026-12-02T10:03 · forgotten username
 
 ## Solved — last 24h
 
