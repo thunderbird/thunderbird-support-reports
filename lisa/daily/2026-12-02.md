@@ -1,16 +1,16 @@
 # Thundermail — Flight 8 Live Report · 2026-12-02
 
-_Updated: **2026-12-02 07:29 ET** · refreshes hourly_  
+_Updated: **2026-12-02 08:22 ET** · refreshes hourly_  
 _24h window: 2026-12-01T16:00 → 2026-12-02T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
 
-Flight 8 is **day 115** of rollout — **35,000 invitees**, **1478 tickets** so far (4.2% contact rate). CSAT since launch: **95%**. Top theme: **Aliases**. **21 known problem(s)** being tracked.
+Flight 8 is **day 115** of rollout — **35,000 invitees**, **1480 tickets** so far (4.2% contact rate). CSAT since launch: **95%**. Top theme: **Aliases**. **21 known problem(s)** being tracked.
 
 ## At a glance
 
-- **11** new tickets in last 24h · **7** solved in last 24h
-- **1478** tickets total since launch · contact rate **4%** of 35000 invitees
+- **13** new tickets in last 24h · **7** solved in last 24h
+- **1480** tickets total since launch · contact rate **4%** of 35000 invitees
 - **CSAT (24h)**: 83%  (5 good / 1 bad)
 - **CSAT (since launch)**: 95%  (244 good / 14 bad)
 - **New FeatureOS ideas (24h)**: 4 · **since launch**: 100
@@ -421,12 +421,12 @@ Herb Lippe
 - **solved**: 53
 - **hold**: 28
 - **open**: 22
-- **new**: 8
+- **new**: 10
 
 ## Service (cumulative)
 
 - **Account Hub**: 817
-- **Thundermail**: 543
+- **Thundermail**: 545
 - **Send**: 31
 - **Appointment**: 18
 
@@ -505,6 +505,13 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - **[#12051](https://tbpro.zendesk.com/agent/tickets/12051)** · About the Thundermail account
   > Dear [name], I am considering purchasing an annual Thundermail subscription. Before subscribing, I would like to clarify what happens to my @[domain] email address if I decide not…
 
+### Account access issues — 2 tickets
+
+- **[#12067](https://tbpro.zendesk.com/agent/tickets/12067)** · What happens if I end up closing my subscription?
+  > Hi there. I was wondering what happens if I end up closing my subscription? Will the primary email and aliases still function as email-forwarding (similar to how @[domain] works),…
+- **[#12048](https://tbpro.zendesk.com/agent/tickets/12048)** · forgot my recovery email and password for my thundermail account
+  > i can't remember my password to my thundermail account and i requested a reset password twice and never received anything.
+
 ### Custom domain / DKIM / DNS — 2 tickets
 
 - **[#12064](https://tbpro.zendesk.com/agent/tickets/12064)** · Help with domain report from google
@@ -519,15 +526,15 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - **[#12045](https://tbpro.zendesk.com/agent/tickets/12045)** · Discount Request – Testing and Promoting Your New Email Service
   > Hello! I would love to test and use your new email provider, but the price is quite expensive for Brazilians, as the US dollar is approximately five times more expensive than our…
 
+### Webmail — 1 tickets
+
+- **[#12066](https://tbpro.zendesk.com/agent/tickets/12066)** · Privacy / security issue
+  > I have second thundermail account and when i login in webmail i see both accounts while i did not login for a while on the first. and when i logout the second and login the first…
+
 ### Email sending / receiving / SMTP / IMAP — 1 tickets
 
 - **[#12060](https://tbpro.zendesk.com/agent/tickets/12060)** · IP blocked
   > Hi [name], our server (Oracle Cloud instance, egress IP [ip]) cannot connect to [domain] on ports 465 and 993 — the TLS handshake is silently dropped before any authentication…
-
-### Account access issues — 1 tickets
-
-- **[#12048](https://tbpro.zendesk.com/agent/tickets/12048)** · forgot my recovery email and password for my thundermail account
-  > i can't remember my password to my thundermail account and i requested a reset password twice and never received anything.
 
 ### Spam / Junk Filtering — 1 tickets
 
@@ -552,6 +559,8 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - [12056](https://tbpro.zendesk.com/agent/tickets/12056) · [new] · 2026-12-02T10:03 · forgotten username
 - [12060](https://tbpro.zendesk.com/agent/tickets/12060) · [new] · 2026-12-02T10:54 · IP blocked
 - [12064](https://tbpro.zendesk.com/agent/tickets/12064) · [new] · 2026-12-02T12:20 · Help with domain report from google
+- [12066](https://tbpro.zendesk.com/agent/tickets/12066) · [new] · 2026-12-02T12:37 · Privacy / security issue
+- [12067](https://tbpro.zendesk.com/agent/tickets/12067) · [new] · 2026-12-02T13:09 · What happens if I end up closing my subscription?
 
 ## Solved — last 24h
 
