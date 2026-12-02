@@ -1,6 +1,6 @@
 # Thundermail — Flight 8 Live Report · 2026-12-02
 
-_Updated: **2026-12-02 09:22 ET** · refreshes hourly_  
+_Updated: **2026-12-02 10:18 ET** · refreshes hourly_  
 _24h window: 2026-12-01T16:00 → 2026-12-02T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
@@ -206,7 +206,7 @@ Flight 8 is **day 115** of rollout — **35,000 invitees**, **1481 tickets** so 
 - 4 incident(s):
   - [#8689](https://tbpro.zendesk.com/agent/tickets/8689) · [solved] · 2026-09-14 · _Slow and failing Send uploads_
   - [#11053](https://tbpro.zendesk.com/agent/tickets/11053) · [hold] · 2026-11-10 · _Send large files_
-  - [#11137](https://tbpro.zendesk.com/agent/tickets/11137) · [hold] · 2026-11-11 · _Thundermail Send_
+  - [#11137](https://tbpro.zendesk.com/agent/tickets/11137) · [open] · 2026-11-11 · _Thundermail Send_
   - [#11280](https://tbpro.zendesk.com/agent/tickets/11280) · [closed] · 2026-11-13 · _Thunderbird Sent not uploading from Thunderbird Desktop App_
 
 ### [#9298](https://tbpro.zendesk.com/agent/tickets/9298) · [closed] · [stormbox/202] Stars misaligned in message list with blank message body
@@ -417,10 +417,10 @@ Herb Lippe
 ## Status breakdown (cumulative)
 
 - **closed**: 1295
-- **pending**: 72
+- **pending**: 71
 - **solved**: 54
-- **hold**: 28
-- **open**: 22
+- **hold**: 27
+- **open**: 24
 - **new**: 10
 
 ## Service (cumulative)
