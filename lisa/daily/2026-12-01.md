@@ -1,27 +1,27 @@
 # Thundermail — Flight 8 Live Report · 2026-12-01
 
-_Updated: **2026-12-01 20:27 ET** · refreshes hourly_  
+_Updated: **2026-12-01 21:28 ET** · refreshes hourly_  
 _24h window: 2026-11-30T16:00 → 2026-12-01T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
 
-Flight 8 is **day 114** of rollout — **35,000 invitees**, **1471 tickets** so far (4.2% contact rate). CSAT since launch: **95%**. Top theme: **Aliases**. **21 known problem(s)** being tracked.
+Flight 8 is **day 114** of rollout — **35,000 invitees**, **1472 tickets** so far (4.2% contact rate). CSAT since launch: **95%**. Top theme: **Aliases**. **21 known problem(s)** being tracked.
 
 ## At a glance
 
-- **29** new tickets in last 24h · **22** solved in last 24h
-- **1471** tickets total since launch · contact rate **4%** of 35000 invitees
+- **29** new tickets in last 24h · **21** solved in last 24h
+- **1472** tickets total since launch · contact rate **4%** of 35000 invitees
 - **CSAT (24h)**: 100%  (6 good / 0 bad)
 - **CSAT (since launch)**: 95%  (242 good / 14 bad)
 - **New FeatureOS ideas (24h)**: 3 · **since launch**: 100
-- **Median AHT**: 200.2h · mean 251.8h (proxy: updated_at − created_at, 53 solved tickets)
+- **Median AHT**: 201.2h · mean 252.9h (proxy: updated_at − created_at, 52 solved tickets)
 
 ## 🔎 Emerging patterns to investigate
 
 _Phrases appearing in 24h tickets at significantly above-baseline rates. If a row points at multiple new tickets and the phrase doesn't match an existing known problem, it's a candidate for a new one._
 
 - **"early bird"** — 4 tickets in 24h (4.0× baseline; baseline 112 cum) — [#11979](https://tbpro.zendesk.com/agent/tickets/11979), [#11984](https://tbpro.zendesk.com/agent/tickets/11984), [#12012](https://tbpro.zendesk.com/agent/tickets/12012), [#12031](https://tbpro.zendesk.com/agent/tickets/12031)
-- **"bentley kmts"** — 2 tickets in 24h (new; baseline 0 cum) — [#11973](https://tbpro.zendesk.com/agent/tickets/11973), [#12017](https://tbpro.zendesk.com/agent/tickets/12017)
+- **"name bentley"** — 2 tickets in 24h (new; baseline 0 cum) — [#11973](https://tbpro.zendesk.com/agent/tickets/11973), [#12017](https://tbpro.zendesk.com/agent/tickets/12017)
 - **"signed paid"** — 2 tickets in 24h (113.0× baseline; baseline 2 cum) — [#11975](https://tbpro.zendesk.com/agent/tickets/11975), [#11978](https://tbpro.zendesk.com/agent/tickets/11978)
 - **"payment processed"** — 2 tickets in 24h (56.5× baseline; baseline 4 cum) — [#11975](https://tbpro.zendesk.com/agent/tickets/11975), [#11979](https://tbpro.zendesk.com/agent/tickets/11979)
 
@@ -424,16 +424,16 @@ Herb Lippe
 ## Status breakdown (cumulative)
 
 - **closed**: 1295
-- **pending**: 78
-- **solved**: 53
+- **pending**: 77
+- **solved**: 52
 - **hold**: 28
-- **open**: 16
-- **new**: 1
+- **open**: 18
+- **new**: 2
 
 ## Service (cumulative)
 
 - **Account Hub**: 815
-- **Thundermail**: 538
+- **Thundermail**: 539
 - **Send**: 31
 - **Appointment**: 18
 
@@ -518,12 +518,12 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 
 ### Early bird / invite / waitlist — 4 tickets
 
+- **[#11982](https://tbpro.zendesk.com/agent/tickets/11982)** · Recovery email change/removal — why: **change request** · how: **actioned**
+  > Hi, I am currently using another provider ([domain]) and I had given that email as the email where I would recieve thundermail's invite. When I got the invite, I immediately…
 - **[#11976](https://tbpro.zendesk.com/agent/tickets/11976)** · Request regarding subscription cost(s)
   > Hi there, I'm getting in-touch following having been invited to Thundermail early access. I was excited to hear about the project and was eager to get involved as an early adopter…
 - **[#11984](https://tbpro.zendesk.com/agent/tickets/11984)** · US-based - data from Canada transferred to US — why: **curious** · how: **explained**
   > Was very interested in the Early Bird access to the Thundermail, however reading through the Privacy Policy I see that you are US based and my data as a Canadian could be…
-- **[#11982](https://tbpro.zendesk.com/agent/tickets/11982)** · Recovery email change/removal — why: **change request** · how: **actioned**
-  > Hi, I am currently using another provider ([domain]) and I had given that email as the email where I would recieve thundermail's invite. When I got the invite, I immediately…
 - **[#11979](https://tbpro.zendesk.com/agent/tickets/11979)** · Paid Early Bird account still shows "payment is being processed" — why: **concerned** · how: **escalated**
   > After this wave of 10,500 we have some folks reporting Payment is being processes. Their plan shows in Django, and payment is not awaiting verification.
 
@@ -619,7 +619,7 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - [11978](https://tbpro.zendesk.com/agent/tickets/11978) · [pending] · 2026-11-30T23:33 · Email Reminder
 - [11979](https://tbpro.zendesk.com/agent/tickets/11979) · [hold] · 2026-11-30T23:42 · Paid Early Bird account still shows "payment is being processed"
 - [11980](https://tbpro.zendesk.com/agent/tickets/11980) · [pending] · 2026-12-01T00:11 · email and video
-- [11982](https://tbpro.zendesk.com/agent/tickets/11982) · [pending] · 2026-12-01T01:34 · Recovery email change/removal
+- [11982](https://tbpro.zendesk.com/agent/tickets/11982) · [open] · 2026-12-01T01:34 · Recovery email change/removal
 - [11984](https://tbpro.zendesk.com/agent/tickets/11984) · [pending] · 2026-12-01T04:29 · US-based - data from Canada transferred to US
 - [11986](https://tbpro.zendesk.com/agent/tickets/11986) · [pending] · 2026-12-01T05:45 · how do I set up my current email address  
 - [11987](https://tbpro.zendesk.com/agent/tickets/11987) · [pending] · 2026-12-01T06:17 · Custom Domain Alias Inquiry
@@ -646,7 +646,6 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - · [8689](https://tbpro.zendesk.com/agent/tickets/8689) · 2026-11-30T23:01 · Slow and failing Send uploads
 - · [11473](https://tbpro.zendesk.com/agent/tickets/11473) · 2026-11-30T23:01 · Upload files to "Send" with a CLI tool
 - · [11647](https://tbpro.zendesk.com/agent/tickets/11647) · 2026-12-01T00:01 · Adding family members
-- · [11603](https://tbpro.zendesk.com/agent/tickets/11603) · 2026-12-01T01:01 · Multiple accounts
 - · [11571](https://tbpro.zendesk.com/agent/tickets/11571) · 2026-12-01T01:01 · Account options
 - · [11554](https://tbpro.zendesk.com/agent/tickets/11554) · 2026-12-01T01:01 · lost my sign in information
 - 👍 [11788](https://tbpro.zendesk.com/agent/tickets/11788) · 2026-12-01T08:13 · Custom Domain DNS Records
