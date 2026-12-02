@@ -1,16 +1,16 @@
 # Thundermail — Flight 8 Live Report · 2026-12-01
 
-_Updated: **2026-12-01 22:24 ET** · refreshes hourly_  
+_Updated: **2026-12-01 23:23 ET** · refreshes hourly_  
 _24h window: 2026-11-30T16:00 → 2026-12-01T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
 
-Flight 8 is **day 114** of rollout — **35,000 invitees**, **1472 tickets** so far (4.2% contact rate). CSAT since launch: **95%**. Top theme: **Aliases**. **21 known problem(s)** being tracked.
+Flight 8 is **day 114** of rollout — **35,000 invitees**, **1474 tickets** so far (4.2% contact rate). CSAT since launch: **95%**. Top theme: **Aliases**. **21 known problem(s)** being tracked.
 
 ## At a glance
 
 - **29** new tickets in last 24h · **21** solved in last 24h
-- **1472** tickets total since launch · contact rate **4%** of 35000 invitees
+- **1474** tickets total since launch · contact rate **4%** of 35000 invitees
 - **CSAT (24h)**: 100%  (6 good / 0 bad)
 - **CSAT (since launch)**: 95%  (242 good / 14 bad)
 - **New FeatureOS ideas (24h)**: 3 · **since launch**: 100
@@ -21,7 +21,7 @@ Flight 8 is **day 114** of rollout — **35,000 invitees**, **1472 tickets** so 
 _Phrases appearing in 24h tickets at significantly above-baseline rates. If a row points at multiple new tickets and the phrase doesn't match an existing known problem, it's a candidate for a new one._
 
 - **"early bird"** — 4 tickets in 24h (4.0× baseline; baseline 112 cum) — [#11979](https://tbpro.zendesk.com/agent/tickets/11979), [#11984](https://tbpro.zendesk.com/agent/tickets/11984), [#12012](https://tbpro.zendesk.com/agent/tickets/12012), [#12031](https://tbpro.zendesk.com/agent/tickets/12031)
-- **"name bentley"** — 2 tickets in 24h (new; baseline 0 cum) — [#11973](https://tbpro.zendesk.com/agent/tickets/11973), [#12017](https://tbpro.zendesk.com/agent/tickets/12017)
+- **"says name"** — 2 tickets in 24h (new; baseline 0 cum) — [#11973](https://tbpro.zendesk.com/agent/tickets/11973), [#12017](https://tbpro.zendesk.com/agent/tickets/12017)
 - **"signed paid"** — 2 tickets in 24h (113.0× baseline; baseline 2 cum) — [#11975](https://tbpro.zendesk.com/agent/tickets/11975), [#11978](https://tbpro.zendesk.com/agent/tickets/11978)
 - **"payment processed"** — 2 tickets in 24h (56.5× baseline; baseline 4 cum) — [#11975](https://tbpro.zendesk.com/agent/tickets/11975), [#11979](https://tbpro.zendesk.com/agent/tickets/11979)
 
@@ -428,12 +428,12 @@ Herb Lippe
 - **solved**: 54
 - **hold**: 28
 - **open**: 16
-- **new**: 2
+- **new**: 4
 
 ## Service (cumulative)
 
-- **Account Hub**: 815
-- **Thundermail**: 539
+- **Account Hub**: 816
+- **Thundermail**: 540
 - **Send**: 31
 - **Appointment**: 18
 
