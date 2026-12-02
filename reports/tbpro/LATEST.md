@@ -1,18 +1,18 @@
 # Thundermail — Flight 8 Live Report · 2026-12-02
 
-_Updated: **2026-12-02 15:21 ET** · refreshes hourly_  
+_Updated: **2026-12-02 16:21 ET** · refreshes hourly_  
 _24h window: 2026-12-01T16:00 → 2026-12-02T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
 
-Flight 8 is **day 115** of rollout — **35,000 invitees**, **1496 tickets** so far (4.3% contact rate). CSAT since launch: **95%**. Top theme: **Aliases**. **22 known problem(s)** being tracked.
+Flight 8 is **day 115** of rollout — **35,000 invitees**, **1498 tickets** so far (4.3% contact rate). CSAT since launch: **95%**. Top theme: **Aliases**. **23 known problem(s)** being tracked.
 
 ## At a glance
 
 - **30** new tickets in last 24h · **18** solved in last 24h
-- **1496** tickets total since launch · contact rate **4%** of 35000 invitees
-- **CSAT (24h)**: 75%  (6 good / 2 bad)
-- **CSAT (since launch)**: 95%  (244 good / 14 bad)
+- **1498** tickets total since launch · contact rate **4%** of 35000 invitees
+- **CSAT (24h)**: 78%  (7 good / 2 bad)
+- **CSAT (since launch)**: 95%  (245 good / 14 bad)
 - **New FeatureOS ideas (24h)**: 5 · **since launch**: 100
 - **Median AHT**: 192.0h · mean 231.2h (proxy: updated_at − created_at, 59 solved tickets)
 
@@ -24,7 +24,7 @@ _Phrases appearing in 24h tickets at significantly above-baseline rates. If a ro
 - **"check whether"** — 2 tickets in 24h (45.6× baseline; baseline 5 cum) — [#12060](https://tbpro.zendesk.com/agent/tickets/12060), [#12092](https://tbpro.zendesk.com/agent/tickets/12092)
 - **"primary address"** — 2 tickets in 24h (10.9× baseline; baseline 21 cum) — [#12079](https://tbpro.zendesk.com/agent/tickets/12079), [#12093](https://tbpro.zendesk.com/agent/tickets/12093)
 
-## Known problems — 22 problem(s), 209 incident(s)
+## Known problems — 23 problem(s), 210 incident(s)
 
 ### [#6712](https://tbpro.zendesk.com/agent/tickets/6712) · [hold] · [Tracker] Who did we have to manually verify email for?
 - 🔧 GitHub: [thunderbird/mailstrom#255](https://github.com/thunderbird/mailstrom/issues/255) · _Reach out to Mailfence to delist our sending IPs_
@@ -316,6 +316,11 @@ _Phrases appearing in 24h tickets at significantly above-baseline rates. If a ro
 - 1 incident(s):
   - [#12031](https://tbpro.zendesk.com/agent/tickets/12031) · [hold] · 2026-12-01 · _Catch-all SMTP sending fails_
 
+### [#12102](https://tbpro.zendesk.com/agent/tickets/12102) · [hold] · [stormbox/81] Webmail users can 'see' previously logged in Thundermail account
+- 🔧 GitHub: [thunderbird/stormbox#81](https://github.com/thunderbird/stormbox/issues/81) · _Use an independent browser database per signed-in user_
+- 1 incident(s):
+  - [#12066](https://tbpro.zendesk.com/agent/tickets/12066) · [hold] · 2026-12-02 · _Privacy / security issue_
+
 ## Other tickets linked to GitHub — 12 ticket(s) → 13 issue(s)
 
 - 🔧 [zd #11502](https://tbpro.zendesk.com/agent/tickets/11502) → [thunderbird/stormbox#268](https://github.com/thunderbird/stormbox/issues/268) · _Mails display_
@@ -434,15 +439,16 @@ Herb Lippe
 ## Status breakdown (cumulative)
 
 - **closed**: 1296
-- **pending**: 75
+- **pending**: 80
 - **solved**: 59
-- **open**: 34
-- **hold**: 32
+- **hold**: 33
+- **open**: 29
+- **new**: 1
 
 ## Service (cumulative)
 
-- **Account Hub**: 821
-- **Thundermail**: 554
+- **Account Hub**: 823
+- **Thundermail**: 555
 - **Send**: 32
 - **Appointment**: 18
 
@@ -450,18 +456,18 @@ Herb Lippe
 
 _How the user arrived (why) and how we resolved it (how) — agent-assigned per ticket._
 
-- **curious** + **explained**: 275
+- **curious** + **explained**: 276
 - **change request** + **actioned**: 199
 - **blocked** + **explained**: 133
-- **confused** + **explained**: 123
+- **confused** + **explained**: 124
 - **confused** + **redirected**: 79
 - **curious** + **informed**: 74
 - **confused** + **informed**: 69
 - **blocked** + **redirected**: 67
-- **blocked** + **investigated**: 59
-- **request** + **redirected**: 53
+- **blocked** + **investigated**: 60
+- **request** + **redirected**: 54
 - **blocked** + **escalated**: 51
-- **concerned** + **explained**: 37
+- **concerned** + **explained**: 38
 - **blocked** + **informed**: 32
 - **confused** + **—**: 18
 - **change request** + **explained**: 14
@@ -500,6 +506,7 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - **blocked** + **n/a**: 2
 - **concerned** + **n/a**: 2
 - **change request** + **—**: 2
+- **change request** + **redirected**: 2
 - **telling us** + **informed**: 1
 - **request** + **—**: 1
 - **other** + **actioned**: 1
@@ -507,15 +514,12 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - **other** + **investigated**: 1
 - **request** + **n/a**: 1
 - **telling us** + **investigated**: 1
-- **change request** + **redirected**: 1
 - **telling us** + **actioned**: 1
 
 ## Tickets in last 24h — by theme
 
-### Other / uncategorized — 10 tickets
+### Other / uncategorized — 9 tickets
 
-- **[#12095](https://tbpro.zendesk.com/agent/tickets/12095)** · Adding my Comcast email account. 
-  > Please advise how to add my Comcast email to my Thundermail account. If you can, please advise the Comcast email settings.
 - **[#12094](https://tbpro.zendesk.com/agent/tickets/12094)** · can't sign 
   > Please find my password and account
 - **[#12091](https://tbpro.zendesk.com/agent/tickets/12091)** · Informational: Samsung does not support @[domain] addresses
@@ -528,19 +532,19 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
   > does [email] = [email] ? I am curious if by registering the thundermail , if [domain] is an option for setting my account address. if there is an option, I would like [email]…
 - **[#12068](https://tbpro.zendesk.com/agent/tickets/12068)** · With out check 
   > We frist see,what is going on there,than we decide.
-- **[#12054](https://tbpro.zendesk.com/agent/tickets/12054)** · invalid password error
-  > address and password are ok but ...
 - **[#12051](https://tbpro.zendesk.com/agent/tickets/12051)** · About the Thundermail account
   > Dear [name], I am considering purchasing an annual Thundermail subscription. Before subscribing, I would like to clarify what happens to my @[domain] email address if I decide not…
 - **[#12056](https://tbpro.zendesk.com/agent/tickets/12056)** · forgotten username — why: **confused** · how: **explained**
   > Pleased that my thundermail address is listed although forgotten can this be corrected
+- **[#12054](https://tbpro.zendesk.com/agent/tickets/12054)** · invalid password error — why: **confused** · how: **explained**
+  > address and password are ok but ...
 
 ### Aliases — 3 tickets
 
-- **[#12093](https://tbpro.zendesk.com/agent/tickets/12093)** · changing primary email
-  > Hello, I am currently a thundermail user. My thundermail address is [email]. I have an email alias, [email]. I want to change my primary email address to the @[domain] domain. It…
 - **[#12079](https://tbpro.zendesk.com/agent/tickets/12079)** · following up to my email just now...
   > Either way, is all good. I appreciate the email address and am glad to be here. I see I can create alias addresses. Follow-up question: can an alias be converted to being the…
+- **[#12093](https://tbpro.zendesk.com/agent/tickets/12093)** · changing primary email — why: **change request** · how: **redirected**
+  > Hello, I am currently a thundermail user. My thundermail address is [email]. I have an email alias, [email]. I want to change my primary email address to the @[domain] domain. It…
 - **[#12087](https://tbpro.zendesk.com/agent/tickets/12087)** · [thunderbird-accounts/1542] Fix sending from addresses covered by a catchall/wildcard — why: **blocked** · how: **escalated** · 🔗 [thunderbird/thunderbird-accounts#1517](https://github.com/thunderbird/thunderbird-accounts/issues/1517)
   > **Issue:** Sending from arbitrary custom domain addresses is not working without an explicitly created alias after the Stalwart .15 -> .16 migration on 11/19/26
 
@@ -558,20 +562,6 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - **[#12089](https://tbpro.zendesk.com/agent/tickets/12089)** · Domain name with new Thundermail
   > If I sign up for the new Thundermail, can I retain my same email address: “[email]”?
 
-### Early bird / invite / waitlist — 2 tickets
-
-- **[#12077](https://tbpro.zendesk.com/agent/tickets/12077)** · Thundermail Set-up
-  > Good Morning, On Monday, I received the email that my Thundermail Early Access is ready. Today I tried to set up/subscribe but can only get as far as creating a password and name.…
-- **[#12036](https://tbpro.zendesk.com/agent/tickets/12036)** · Payment account email — why: **curious** · how: **explained**
-  > The subscription management appears to use Paddle, which the account is linked to the email initially used when joining the waitlist. I'm currently evaluating Thundermail to…
-
-### Account access issues — 2 tickets
-
-- **[#12067](https://tbpro.zendesk.com/agent/tickets/12067)** · What happens if I end up closing my subscription?
-  > Hi there. I was wondering what happens if I end up closing my subscription? Will the primary email and aliases still function as email-forwarding (similar to how @[domain] works),…
-- **[#12048](https://tbpro.zendesk.com/agent/tickets/12048)** · forgot my recovery email and password for my thundermail account
-  > i can't remember my password to my thundermail account and i requested a reset password twice and never received anything.
-
 ### Subscription / billing / refund / cancel — 2 tickets
 
 - **[#12088](https://tbpro.zendesk.com/agent/tickets/12088)** · Cancel Account  — why: **change request** · how: **actioned**
@@ -586,15 +576,37 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - **[#12045](https://tbpro.zendesk.com/agent/tickets/12045)** · Discount Request – Testing and Promoting Your New Email Service — why: **curious** · how: **explained**
   > Hello! I would love to test and use your new email provider, but the price is quite expensive for Brazilians, as the US dollar is approximately five times more expensive than our…
 
+### Early bird signup — 2 tickets
+
+- **[#12077](https://tbpro.zendesk.com/agent/tickets/12077)** · Thundermail Set-up — why: **blocked** · how: **investigated**
+  > Good Morning, On Monday, I received the email that my Thundermail Early Access is ready. Today I tried to set up/subscribe but can only get as far as creating a password and name.…
+- **[#12048](https://tbpro.zendesk.com/agent/tickets/12048)** · forgot my recovery email and password for my thundermail account — why: **curious** · how: **explained**
+  > i can't remember my password to my thundermail account and i requested a reset password twice and never received anything.
+
 ### Send (file sharing) — 1 tickets
 
 - **[#12085](https://tbpro.zendesk.com/agent/tickets/12085)** · Unable to upload items with Send
   > I am unable to use Send at all. When attempting to upload an item, it simply refuses to upload. I have followed all of the configurations in the “Why are my uploads or downloads…
 
+### Account access issues — 1 tickets
+
+- **[#12067](https://tbpro.zendesk.com/agent/tickets/12067)** · What happens if I end up closing my subscription?
+  > Hi there. I was wondering what happens if I end up closing my subscription? Will the primary email and aliases still function as email-forwarding (similar to how @[domain] works),…
+
 ### Spam / Junk Filtering — 1 tickets
 
 - **[#12042](https://tbpro.zendesk.com/agent/tickets/12042)** · Not receiving forgotten password emails (nothing in spam) — why: **confused** · how: **explained**
   > Having been invited from the wait list, I am using the email address [email] as specified in your email to me on November 30th to sign up but have forgotten the password, and I am…
+
+### Early bird / invite / waitlist — 1 tickets
+
+- **[#12036](https://tbpro.zendesk.com/agent/tickets/12036)** · Payment account email — why: **curious** · how: **explained**
+  > The subscription management appears to use Paddle, which the account is linked to the email initially used when joining the waitlist. I'm currently evaluating Thundermail to…
+
+### Request or complaint — 1 tickets
+
+- **[#12095](https://tbpro.zendesk.com/agent/tickets/12095)** · Adding my Comcast email account.  — why: **request** · how: **redirected**
+  > Please advise how to add my Comcast email to my Thundermail account. If you can, please advise the Comcast email settings.
 
 ### Webmail — 1 tickets
 
@@ -617,17 +629,17 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - [12042](https://tbpro.zendesk.com/agent/tickets/12042) · [open] · 2026-12-01T23:07 · Not receiving forgotten password emails (nothing in spam)
 - [12045](https://tbpro.zendesk.com/agent/tickets/12045) · [pending] · 2026-12-02T01:22 · Discount Request – Testing and Promoting Your New Email Service
 - [12046](https://tbpro.zendesk.com/agent/tickets/12046) · [pending] · 2026-12-02T01:40 · [domain] autoconfig: [domain] fails TLS, .well-known returns a generic password-only config, no SRV 
-- [12048](https://tbpro.zendesk.com/agent/tickets/12048) · [open] · 2026-12-02T03:59 · forgot my recovery email and password for my thundermail account
+- [12048](https://tbpro.zendesk.com/agent/tickets/12048) · [pending] · 2026-12-02T03:59 · forgot my recovery email and password for my thundermail account
 - [12049](https://tbpro.zendesk.com/agent/tickets/12049) · [pending] · 2026-12-02T04:04 · Cancel Subscription
 - [12051](https://tbpro.zendesk.com/agent/tickets/12051) · [open] · 2026-12-02T06:58 · About the Thundermail account
-- [12054](https://tbpro.zendesk.com/agent/tickets/12054) · [open] · 2026-12-02T09:01 · invalid password error
+- [12054](https://tbpro.zendesk.com/agent/tickets/12054) · [pending] · 2026-12-02T09:01 · invalid password error
 - [12056](https://tbpro.zendesk.com/agent/tickets/12056) · [pending] · 2026-12-02T10:03 · forgotten username
 - [12060](https://tbpro.zendesk.com/agent/tickets/12060) · [pending] · 2026-12-02T10:54 · IP blocked
 - [12064](https://tbpro.zendesk.com/agent/tickets/12064) · [pending] · 2026-12-02T12:20 · Help with domain report from google
 - [12066](https://tbpro.zendesk.com/agent/tickets/12066) · [hold] · 2026-12-02T12:37 · Privacy / security issue
 - [12067](https://tbpro.zendesk.com/agent/tickets/12067) · [open] · 2026-12-02T13:09 · What happens if I end up closing my subscription?
 - [12068](https://tbpro.zendesk.com/agent/tickets/12068) · [open] · 2026-12-02T13:36 · With out check 
-- [12077](https://tbpro.zendesk.com/agent/tickets/12077) · [open] · 2026-12-02T15:41 · Thundermail Set-up
+- [12077](https://tbpro.zendesk.com/agent/tickets/12077) · [pending] · 2026-12-02T15:41 · Thundermail Set-up
 - [12078](https://tbpro.zendesk.com/agent/tickets/12078) · [open] · 2026-12-02T16:08 · just registered! glad to be here.  question ....
 - [12079](https://tbpro.zendesk.com/agent/tickets/12079) · [open] · 2026-12-02T16:13 · following up to my email just now...
 - [12080](https://tbpro.zendesk.com/agent/tickets/12080) · [open] · 2026-12-02T16:17 · question about the use of . and _ in email addresses
@@ -640,9 +652,9 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - [12090](https://tbpro.zendesk.com/agent/tickets/12090) · [open] · 2026-12-02T18:38 · Additional E-mails not working
 - [12091](https://tbpro.zendesk.com/agent/tickets/12091) · [open] · 2026-12-02T18:56 · Informational: Samsung does not support @[domain] addresses
 - [12092](https://tbpro.zendesk.com/agent/tickets/12092) · [open] · 2026-12-02T18:59 · DKIM keys missing for saidani.tn
-- [12093](https://tbpro.zendesk.com/agent/tickets/12093) · [open] · 2026-12-02T19:03 · changing primary email
+- [12093](https://tbpro.zendesk.com/agent/tickets/12093) · [pending] · 2026-12-02T19:03 · changing primary email
 - [12094](https://tbpro.zendesk.com/agent/tickets/12094) · [open] · 2026-12-02T19:07 · can't sign 
-- [12095](https://tbpro.zendesk.com/agent/tickets/12095) · [open] · 2026-12-02T19:28 · Adding my Comcast email account. 
+- [12095](https://tbpro.zendesk.com/agent/tickets/12095) · [pending] · 2026-12-02T19:28 · Adding my Comcast email account. 
 
 ## Solved — last 24h
 
@@ -657,13 +669,13 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - 👍 [11683](https://tbpro.zendesk.com/agent/tickets/11683) · 2026-12-02T15:44 · Migrate 10GB of archived email into my account
 - · [11982](https://tbpro.zendesk.com/agent/tickets/11982) · 2026-12-02T16:26 · Recovery email change/removal
 - · [11871](https://tbpro.zendesk.com/agent/tickets/11871) · 2026-12-02T16:59 · Can't set up thundermail account on Samsung email app 
-- · [11960](https://tbpro.zendesk.com/agent/tickets/11960) · 2026-12-02T17:02 · Thunderbird
 - · [11643](https://tbpro.zendesk.com/agent/tickets/11643) · 2026-12-02T17:43 · [email]
 - · [11974](https://tbpro.zendesk.com/agent/tickets/11974) · 2026-12-02T18:02 · [domain]
 - · [11839](https://tbpro.zendesk.com/agent/tickets/11839) · 2026-12-02T19:08 · Einloggen in Thunderbird nicht möglich
 - · [11833](https://tbpro.zendesk.com/agent/tickets/11833) · 2026-12-02T19:10 · パスワードの件
 - · [11821](https://tbpro.zendesk.com/agent/tickets/11821) · 2026-12-02T19:10 · Signing in
 - · [11841](https://tbpro.zendesk.com/agent/tickets/11841) · 2026-12-02T19:13 · Lost access to my thundermail account
+- 👍 [11960](https://tbpro.zendesk.com/agent/tickets/11960) · 2026-12-02T20:59 · Thunderbird
 
 ---
 _**Legend:** 🔎 emerging pattern · 🔧 open GitHub issue · ✅ closed GitHub issue · 🔗 linked issue · 👍 positive CSAT · 👎 negative CSAT_
