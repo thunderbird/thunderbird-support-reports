@@ -1,19 +1,19 @@
 # Thundermail — Flight 8 Live Report · 2026-12-02
 
-_Updated: **2026-12-02 03:26 ET** · refreshes hourly_  
+_Updated: **2026-12-02 04:22 ET** · refreshes hourly_  
 _24h window: 2026-12-01T16:00 → 2026-12-02T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
 
-Flight 8 is **day 115** of rollout — **35,000 invitees**, **1474 tickets** so far (4.2% contact rate). CSAT since launch: **95%**. Top theme: **Aliases**. **21 known problem(s)** being tracked.
+Flight 8 is **day 115** of rollout — **35,000 invitees**, **1475 tickets** so far (4.2% contact rate). CSAT since launch: **95%**. Top theme: **Aliases**. **21 known problem(s)** being tracked.
 
 ## At a glance
 
-- **7** new tickets in last 24h · **8** solved in last 24h
-- **1474** tickets total since launch · contact rate **4%** of 35000 invitees
+- **8** new tickets in last 24h · **8** solved in last 24h
+- **1475** tickets total since launch · contact rate **4%** of 35000 invitees
 - **CSAT (24h)**: 80%  (4 good / 1 bad)
 - **CSAT (since launch)**: 95%  (243 good / 14 bad)
-- **New FeatureOS ideas (24h)**: 2 · **since launch**: 100
+- **New FeatureOS ideas (24h)**: 4 · **since launch**: 100
 - **Median AHT**: 201.2h · mean 249.4h (proxy: updated_at − created_at, 54 solved tickets)
 
 ## Known problems — 21 problem(s), 208 incident(s)
@@ -403,8 +403,12 @@ Herb Lippe
 
 ## New ideas on FeatureOS
 
-**Last 24h** — 2 new:
+**Last 24h** — 4 new:
 
+- [RSS Feed Server-side Sync](https://ideas.tb.pro/p/rss-feed-server-side-sync) · 1 votes · _untagged_
+  > What you’d like to see Thunderbird (mercifully) includes a built-in RSS feed reader. It’d be nice if these could be synchronized server-side to TB Pro users. If I’m dreaming here, if people had NNTP…
+- [Recommended Calendar Setup/App on Android](https://ideas.tb.pro/p/recommended-calendar-setup-app-on-android) · 1 votes · _untagged_
+  > What you’d like to see Those coming from Google’s or Microsoft’s ecosystems would benefit from a clear migration path on smartphones until Thunderbird for Android has its own calendar, even if it’s…
 - [Unlimited Aliases for more than just people who use custom domains](https://ideas.tb.pro/p/unlimited-aliases-for-more-than-just-people-who-use-custom-domains) · 1 votes · _Thundermail, Accounts & Subscriptions, Improvement_
   > What you’d like to see For unlimited aliases to be improved to include regular thundermail addresses for people using the early bird plan Why it matters It solves the one problem I have with…
 - [Be able to use external email servers in web client](https://ideas.tb.pro/p/be-able-to-use-external-email-servers-in-web-client) · 1 votes · _untagged_
@@ -413,15 +417,15 @@ Herb Lippe
 ## Status breakdown (cumulative)
 
 - **closed**: 1295
-- **pending**: 77
+- **pending**: 75
 - **solved**: 54
 - **hold**: 28
-- **open**: 16
-- **new**: 4
+- **open**: 18
+- **new**: 5
 
 ## Service (cumulative)
 
-- **Account Hub**: 816
+- **Account Hub**: 817
 - **Thundermail**: 540
 - **Send**: 31
 - **Appointment**: 18
@@ -492,17 +496,19 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 
 ## Tickets in last 24h — by theme
 
+### Other / uncategorized — 2 tickets
+
+- **[#12054](https://tbpro.zendesk.com/agent/tickets/12054)** · invalid password error
+  > address and password are ok but ...
+- **[#12051](https://tbpro.zendesk.com/agent/tickets/12051)** · About the Thundermail account
+  > Dear [name], I am considering purchasing an annual Thundermail subscription. Before subscribing, I would like to clarify what happens to my @[domain] email address if I decide not…
+
 ### Subscription / billing / refund / cancel — 2 tickets
 
 - **[#12049](https://tbpro.zendesk.com/agent/tickets/12049)** · Cancel Subscription
   > I want to cancel my subscription and get a refund
 - **[#12045](https://tbpro.zendesk.com/agent/tickets/12045)** · Discount Request – Testing and Promoting Your New Email Service
   > Hello! I would love to test and use your new email provider, but the price is quite expensive for Brazilians, as the US dollar is approximately five times more expensive than our…
-
-### Other / uncategorized — 1 tickets
-
-- **[#12051](https://tbpro.zendesk.com/agent/tickets/12051)** · About the Thundermail account
-  > Dear [name], I am considering purchasing an annual Thundermail subscription. Before subscribing, I would like to clarify what happens to my @[domain] email address if I decide not…
 
 ### Account access issues — 1 tickets
 
@@ -533,6 +539,7 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - [12048](https://tbpro.zendesk.com/agent/tickets/12048) · [new] · 2026-12-02T03:59 · forgot my recovery email and password for my thundermail account
 - [12049](https://tbpro.zendesk.com/agent/tickets/12049) · [open] · 2026-12-02T04:04 · Cancel Subscription
 - [12051](https://tbpro.zendesk.com/agent/tickets/12051) · [new] · 2026-12-02T06:58 · About the Thundermail account
+- [12054](https://tbpro.zendesk.com/agent/tickets/12054) · [new] · 2026-12-02T09:01 · invalid password error
 
 ## Solved — last 24h
 
