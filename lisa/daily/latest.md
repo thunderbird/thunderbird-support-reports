@@ -1,20 +1,20 @@
 # Thundermail — Flight 8 Live Report · 2026-12-02
 
-_Updated: **2026-12-02 05:21 ET** · refreshes hourly_  
+_Updated: **2026-12-02 06:21 ET** · refreshes hourly_  
 _24h window: 2026-12-01T16:00 → 2026-12-02T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
 
-Flight 8 is **day 115** of rollout — **35,000 invitees**, **1476 tickets** so far (4.2% contact rate). CSAT since launch: **95%**. Top theme: **Aliases**. **21 known problem(s)** being tracked.
+Flight 8 is **day 115** of rollout — **35,000 invitees**, **1477 tickets** so far (4.2% contact rate). CSAT since launch: **95%**. Top theme: **Aliases**. **21 known problem(s)** being tracked.
 
 ## At a glance
 
-- **9** new tickets in last 24h · **8** solved in last 24h
-- **1476** tickets total since launch · contact rate **4%** of 35000 invitees
-- **CSAT (24h)**: 80%  (4 good / 1 bad)
-- **CSAT (since launch)**: 95%  (243 good / 14 bad)
+- **10** new tickets in last 24h · **7** solved in last 24h
+- **1477** tickets total since launch · contact rate **4%** of 35000 invitees
+- **CSAT (24h)**: 83%  (5 good / 1 bad)
+- **CSAT (since launch)**: 95%  (244 good / 14 bad)
 - **New FeatureOS ideas (24h)**: 4 · **since launch**: 100
-- **Median AHT**: 201.2h · mean 249.4h (proxy: updated_at − created_at, 54 solved tickets)
+- **Median AHT**: 202.2h · mean 253.6h (proxy: updated_at − created_at, 53 solved tickets)
 
 ## Known problems — 21 problem(s), 208 incident(s)
 
@@ -300,7 +300,7 @@ Flight 8 is **day 115** of rollout — **35,000 invitees**, **1476 tickets** so 
   - [#11961](https://tbpro.zendesk.com/agent/tickets/11961) · [solved] · 2026-11-30 · _Account setup not completing_
   - [#11965](https://tbpro.zendesk.com/agent/tickets/11965) · [open] · 2026-11-30 · _Paid Early Bird account still shows "payment is being processed"_
   - [#11969](https://tbpro.zendesk.com/agent/tickets/11969) · [pending] · 2026-11-30 · _Stuck on payment processing screen_
-  - [#11975](https://tbpro.zendesk.com/agent/tickets/11975) · [solved] · 2026-11-30 · _"Your payment is being processed."_
+  - [#11975](https://tbpro.zendesk.com/agent/tickets/11975) · [open] · 2026-11-30 · _"Your payment is being processed."_
   - [#11978](https://tbpro.zendesk.com/agent/tickets/11978) · [pending] · 2026-11-30 · _Email Reminder_
 
 ## Other tickets linked to GitHub — 12 ticket(s) → 13 issue(s)
@@ -418,15 +418,15 @@ Herb Lippe
 
 - **closed**: 1295
 - **pending**: 73
-- **solved**: 54
+- **solved**: 53
 - **hold**: 28
-- **open**: 20
-- **new**: 6
+- **open**: 21
+- **new**: 7
 
 ## Service (cumulative)
 
 - **Account Hub**: 817
-- **Thundermail**: 541
+- **Thundermail**: 542
 - **Send**: 31
 - **Appointment**: 18
 
@@ -512,6 +512,11 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - **[#12045](https://tbpro.zendesk.com/agent/tickets/12045)** · Discount Request – Testing and Promoting Your New Email Service
   > Hello! I would love to test and use your new email provider, but the price is quite expensive for Brazilians, as the US dollar is approximately five times more expensive than our…
 
+### Email sending / receiving / SMTP / IMAP — 1 tickets
+
+- **[#12060](https://tbpro.zendesk.com/agent/tickets/12060)** · IP blocked
+  > Hi [name], our server (Oracle Cloud instance, egress IP [ip]) cannot connect to [domain] on ports 465 and 993 — the TLS handshake is silently dropped before any authentication…
+
 ### Account access issues — 1 tickets
 
 - **[#12048](https://tbpro.zendesk.com/agent/tickets/12048)** · forgot my recovery email and password for my thundermail account
@@ -543,6 +548,7 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - [12051](https://tbpro.zendesk.com/agent/tickets/12051) · [new] · 2026-12-02T06:58 · About the Thundermail account
 - [12054](https://tbpro.zendesk.com/agent/tickets/12054) · [new] · 2026-12-02T09:01 · invalid password error
 - [12056](https://tbpro.zendesk.com/agent/tickets/12056) · [new] · 2026-12-02T10:03 · forgotten username
+- [12060](https://tbpro.zendesk.com/agent/tickets/12060) · [new] · 2026-12-02T10:54 · IP blocked
 
 ## Solved — last 24h
 
@@ -550,7 +556,6 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - · [11678](https://tbpro.zendesk.com/agent/tickets/11678) · 2026-12-01T21:02 · After recent maintenance can't send emails from Thunderbird (desktop, Android)
 - · [11665](https://tbpro.zendesk.com/agent/tickets/11665) · 2026-12-01T22:01 · Does this operate the same as Windows Thunderbird?
 - · [11491](https://tbpro.zendesk.com/agent/tickets/11491) · 2026-12-01T22:01 · encrypted send via Thunderbird on windows
-- · [11975](https://tbpro.zendesk.com/agent/tickets/11975) · 2026-12-02T01:01 · "Your payment is being processed."
 - 👍 [11806](https://tbpro.zendesk.com/agent/tickets/11806) · 2026-12-02T02:46 · TLS handshake failure when sending to acewell.jp
 - 👍 [11758](https://tbpro.zendesk.com/agent/tickets/11758) · 2026-12-02T02:48 · inloggen weigerd
 - 👍 [11602](https://tbpro.zendesk.com/agent/tickets/11602) · 2026-12-02T06:28 · How to create and synchronize my thundermail calander?
