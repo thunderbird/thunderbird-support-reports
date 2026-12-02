@@ -1,16 +1,16 @@
 # Thundermail — Flight 8 Live Report · 2026-12-02
 
-_Updated: **2026-12-02 06:21 ET** · refreshes hourly_  
+_Updated: **2026-12-02 07:29 ET** · refreshes hourly_  
 _24h window: 2026-12-01T16:00 → 2026-12-02T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
 
-Flight 8 is **day 115** of rollout — **35,000 invitees**, **1477 tickets** so far (4.2% contact rate). CSAT since launch: **95%**. Top theme: **Aliases**. **21 known problem(s)** being tracked.
+Flight 8 is **day 115** of rollout — **35,000 invitees**, **1478 tickets** so far (4.2% contact rate). CSAT since launch: **95%**. Top theme: **Aliases**. **21 known problem(s)** being tracked.
 
 ## At a glance
 
-- **10** new tickets in last 24h · **7** solved in last 24h
-- **1477** tickets total since launch · contact rate **4%** of 35000 invitees
+- **11** new tickets in last 24h · **7** solved in last 24h
+- **1478** tickets total since launch · contact rate **4%** of 35000 invitees
 - **CSAT (24h)**: 83%  (5 good / 1 bad)
 - **CSAT (since launch)**: 95%  (244 good / 14 bad)
 - **New FeatureOS ideas (24h)**: 4 · **since launch**: 100
@@ -417,16 +417,16 @@ Herb Lippe
 ## Status breakdown (cumulative)
 
 - **closed**: 1295
-- **pending**: 73
+- **pending**: 72
 - **solved**: 53
 - **hold**: 28
-- **open**: 21
-- **new**: 7
+- **open**: 22
+- **new**: 8
 
 ## Service (cumulative)
 
 - **Account Hub**: 817
-- **Thundermail**: 542
+- **Thundermail**: 543
 - **Send**: 31
 - **Appointment**: 18
 
@@ -505,6 +505,13 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - **[#12051](https://tbpro.zendesk.com/agent/tickets/12051)** · About the Thundermail account
   > Dear [name], I am considering purchasing an annual Thundermail subscription. Before subscribing, I would like to clarify what happens to my @[domain] email address if I decide not…
 
+### Custom domain / DKIM / DNS — 2 tickets
+
+- **[#12064](https://tbpro.zendesk.com/agent/tickets/12064)** · Help with domain report from google
+  > Hello, I received a technical email from google which I don't understand. It is related to my custom domain that I use in thundermail and wanted to know if it is cause for…
+- **[#12046](https://tbpro.zendesk.com/agent/tickets/12046)** · [domain] autoconfig: [domain] fails TLS, .well-known returns a generic password-only config, no SRV records
+  > Hello, We run Emails.help, a reference site for email provider settings, and noticed that the automatic setup records for @[domain] addresses differ from those for @[domain].…
+
 ### Subscription / billing / refund / cancel — 2 tickets
 
 - **[#12049](https://tbpro.zendesk.com/agent/tickets/12049)** · Cancel Subscription
@@ -521,11 +528,6 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 
 - **[#12048](https://tbpro.zendesk.com/agent/tickets/12048)** · forgot my recovery email and password for my thundermail account
   > i can't remember my password to my thundermail account and i requested a reset password twice and never received anything.
-
-### Custom domain / DKIM / DNS — 1 tickets
-
-- **[#12046](https://tbpro.zendesk.com/agent/tickets/12046)** · [domain] autoconfig: [domain] fails TLS, .well-known returns a generic password-only config, no SRV records
-  > Hello, We run Emails.help, a reference site for email provider settings, and noticed that the automatic setup records for @[domain] addresses differ from those for @[domain].…
 
 ### Spam / Junk Filtering — 1 tickets
 
@@ -549,6 +551,7 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - [12054](https://tbpro.zendesk.com/agent/tickets/12054) · [new] · 2026-12-02T09:01 · invalid password error
 - [12056](https://tbpro.zendesk.com/agent/tickets/12056) · [new] · 2026-12-02T10:03 · forgotten username
 - [12060](https://tbpro.zendesk.com/agent/tickets/12060) · [new] · 2026-12-02T10:54 · IP blocked
+- [12064](https://tbpro.zendesk.com/agent/tickets/12064) · [new] · 2026-12-02T12:20 · Help with domain report from google
 
 ## Solved — last 24h
 
