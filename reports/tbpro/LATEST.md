@@ -1,6 +1,6 @@
 # Thundermail — Flight 8 Live Report · 2026-12-03
 
-_Updated: **2026-12-03 08:22 ET** · refreshes hourly_  
+_Updated: **2026-12-03 09:22 ET** · refreshes hourly_  
 _24h window: 2026-12-02T16:00 → 2026-12-03T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
@@ -13,7 +13,7 @@ Flight 8 is **day 116** of rollout — **35,000 invitees**, **1507 tickets** so 
 - **1507** tickets total since launch · contact rate **4%** of 35000 invitees
 - **CSAT (24h)**: 0%  (0 good / 1 bad)
 - **CSAT (since launch)**: 95%  (245 good / 14 bad)
-- **New FeatureOS ideas (24h)**: 1 · **since launch**: 100
+- **New FeatureOS ideas (24h)**: 2 · **since launch**: 100
 - **Median AHT**: 190.4h · mean 217.1h (proxy: updated_at − created_at, 70 solved tickets)
 
 ## 🔎 Emerging patterns to investigate
@@ -419,8 +419,10 @@ _(none in last 24h)_
 
 ## New ideas on FeatureOS
 
-**Last 24h** — 1 new:
+**Last 24h** — 2 new:
 
+- [Multiple E-mail addresses - not aliases.](https://ideas.tb.pro/p/multiple-e-mail-addresses-not-aliases) · 1 votes · _untagged_
+  > On the web page details of the service it says “15 E-mail addresses”, but it seems what it actually means is 15 E-mail aliases. This is a shame. I would have liked to see a method where the admin of…
 - [No limits reasonably ](https://ideas.tb.pro/p/no-limits-reasonably) · 1 votes · _untagged_
   > No limit on attachments , need to send stuff Why it matters - productivity What problem does this solve, or what benefit does it bring? project productivity and production value Your use case - stops…
 
