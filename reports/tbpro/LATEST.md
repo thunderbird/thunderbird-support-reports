@@ -1,6 +1,6 @@
 # Thundermail — Flight 8 Live Report · 2026-12-02
 
-_Updated: **2026-12-02 21:29 ET** · refreshes hourly_  
+_Updated: **2026-12-02 22:25 ET** · refreshes hourly_  
 _24h window: 2026-12-01T16:00 → 2026-12-02T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
@@ -14,7 +14,7 @@ Flight 8 is **day 115** of rollout — **35,000 invitees**, **1503 tickets** so 
 - **CSAT (24h)**: 78%  (7 good / 2 bad)
 - **CSAT (since launch)**: 95%  (245 good / 14 bad)
 - **New FeatureOS ideas (24h)**: 5 · **since launch**: 100
-- **Median AHT**: 191.5h · mean 221.3h (proxy: updated_at − created_at, 66 solved tickets)
+- **Median AHT**: 190.9h · mean 218.3h (proxy: updated_at − created_at, 69 solved tickets)
 
 ## 🔎 Emerging patterns to investigate
 
@@ -183,7 +183,7 @@ _Phrases appearing in 24h tickets at significantly above-baseline rates. If a ro
   - [#11572](https://tbpro.zendesk.com/agent/tickets/11572) · [solved] · 2026-11-22 · _Account cancellation and refund_
   - [#11601](https://tbpro.zendesk.com/agent/tickets/11601) · [solved] · 2026-11-22 · _Refund request_
   - [#11844](https://tbpro.zendesk.com/agent/tickets/11844) · [solved] · 2026-11-27 · _cancel my subscription for a full refund and Account deletion_
-  - [#11847](https://tbpro.zendesk.com/agent/tickets/11847) · [pending] · 2026-11-27 · _Account deletion and refund request_
+  - [#11847](https://tbpro.zendesk.com/agent/tickets/11847) · [solved] · 2026-11-27 · _Account deletion and refund request_
   - [#11956](https://tbpro.zendesk.com/agent/tickets/11956) · [pending] · 2026-11-30 · _Thundermail annual subscription refund request_
   - [#11962](https://tbpro.zendesk.com/agent/tickets/11962) · [pending] · 2026-11-30 · _refund request_
   - [#11968](https://tbpro.zendesk.com/agent/tickets/11968) · [open] · 2026-11-30 · _Please cancel my subscription to Thundermail and issue a refund_
@@ -440,10 +440,10 @@ Herb Lippe
 ## Status breakdown (cumulative)
 
 - **closed**: 1296
-- **pending**: 81
-- **solved**: 66
+- **pending**: 82
+- **solved**: 69
 - **hold**: 33
-- **open**: 23
+- **open**: 19
 - **new**: 4
 
 ## Service (cumulative)
@@ -460,7 +460,7 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - **curious** + **explained**: 281
 - **change request** + **actioned**: 199
 - **blocked** + **explained**: 133
-- **confused** + **explained**: 124
+- **confused** + **explained**: 125
 - **confused** + **redirected**: 79
 - **curious** + **informed**: 76
 - **confused** + **informed**: 71
@@ -586,16 +586,6 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - **[#12085](https://tbpro.zendesk.com/agent/tickets/12085)** · Unable to upload items with Send
   > I am unable to use Send at all. When attempting to upload an item, it simply refuses to upload. I have followed all of the configurations in the “Why are my uploads or downloads…
 
-### Spam / Junk Filtering — 1 tickets
-
-- **[#12042](https://tbpro.zendesk.com/agent/tickets/12042)** · Not receiving forgotten password emails (nothing in spam) — why: **confused** · how: **explained**
-  > Having been invited from the wait list, I am using the email address [email] as specified in your email to me on November 30th to sign up but have forgotten the password, and I am…
-
-### Early bird / invite / waitlist — 1 tickets
-
-- **[#12036](https://tbpro.zendesk.com/agent/tickets/12036)** · Payment account email — why: **curious** · how: **explained**
-  > The subscription management appears to use Paddle, which the account is linked to the email initially used when joining the waitlist. I'm currently evaluating Thundermail to…
-
 ### Request or complaint — 1 tickets
 
 - **[#12095](https://tbpro.zendesk.com/agent/tickets/12095)** · Adding my Comcast email account.  — why: **request** · how: **redirected**
@@ -621,10 +611,20 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - **[#12060](https://tbpro.zendesk.com/agent/tickets/12060)** · IP blocked — why: **blocked** · how: **escalated**
   > Hi [name], our server (Oracle Cloud instance, egress IP [ip]) cannot connect to [domain] on ports 465 and 993 — the TLS handshake is silently dropped before any authentication…
 
+### Spam / Junk Filtering — 1 tickets
+
+- **[#12042](https://tbpro.zendesk.com/agent/tickets/12042)** · Not receiving forgotten password emails (nothing in spam) — why: **confused** · how: **explained**
+  > Having been invited from the wait list, I am using the email address [email] as specified in your email to me on November 30th to sign up but have forgotten the password, and I am…
+
+### Early bird / invite / waitlist — 1 tickets
+
+- **[#12036](https://tbpro.zendesk.com/agent/tickets/12036)** · Payment account email — why: **curious** · how: **explained**
+  > The subscription management appears to use Paddle, which the account is linked to the email initially used when joining the waitlist. I'm currently evaluating Thundermail to…
+
 ## New tickets — last 24h
 
-- [12036](https://tbpro.zendesk.com/agent/tickets/12036) · [open] · 2026-12-01T21:58 · Payment account email
-- [12042](https://tbpro.zendesk.com/agent/tickets/12042) · [open] · 2026-12-01T23:07 · Not receiving forgotten password emails (nothing in spam)
+- [12036](https://tbpro.zendesk.com/agent/tickets/12036) · [pending] · 2026-12-01T21:58 · Payment account email
+- [12042](https://tbpro.zendesk.com/agent/tickets/12042) · [pending] · 2026-12-01T23:07 · Not receiving forgotten password emails (nothing in spam)
 - [12045](https://tbpro.zendesk.com/agent/tickets/12045) · [pending] · 2026-12-02T01:22 · Discount Request – Testing and Promoting Your New Email Service
 - [12046](https://tbpro.zendesk.com/agent/tickets/12046) · [pending] · 2026-12-02T01:40 · [domain] autoconfig: [domain] fails TLS, .well-known returns a generic password-only config, no SRV 
 - [12048](https://tbpro.zendesk.com/agent/tickets/12048) · [pending] · 2026-12-02T03:59 · forgot my recovery email and password for my thundermail account
