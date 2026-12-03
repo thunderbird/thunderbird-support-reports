@@ -1,16 +1,16 @@
 # Thundermail — Flight 8 Live Report · 2026-12-03
 
-_Updated: **2026-12-03 04:23 ET** · refreshes hourly_  
+_Updated: **2026-12-03 05:21 ET** · refreshes hourly_  
 _24h window: 2026-12-02T16:00 → 2026-12-03T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
 
-Flight 8 is **day 116** of rollout — **35,000 invitees**, **1506 tickets** so far (4.3% contact rate). CSAT since launch: **95%**. Top theme: **Aliases**. **23 known problem(s)** being tracked.
+Flight 8 is **day 116** of rollout — **35,000 invitees**, **1507 tickets** so far (4.3% contact rate). CSAT since launch: **95%**. Top theme: **Aliases**. **23 known problem(s)** being tracked.
 
 ## At a glance
 
-- **10** new tickets in last 24h · **11** solved in last 24h
-- **1506** tickets total since launch · contact rate **4%** of 35000 invitees
+- **11** new tickets in last 24h · **11** solved in last 24h
+- **1507** tickets total since launch · contact rate **4%** of 35000 invitees
 - **CSAT (24h)**: 0%  (0 good / 1 bad)
 - **CSAT (since launch)**: 95%  (245 good / 14 bad)
 - **New FeatureOS ideas (24h)**: 1 · **since launch**: 100
@@ -305,7 +305,7 @@ _Phrases appearing in 24h tickets at significantly above-baseline rates. If a ro
 ### [#11979](https://tbpro.zendesk.com/agent/tickets/11979) · [hold] · Paid Early Bird account still shows "payment is being processed"
 - 5 incident(s):
   - [#11961](https://tbpro.zendesk.com/agent/tickets/11961) · [solved] · 2026-11-30 · _Account setup not completing_
-  - [#11965](https://tbpro.zendesk.com/agent/tickets/11965) · [pending] · 2026-11-30 · _Paid Early Bird account still shows "payment is being processed"_
+  - [#11965](https://tbpro.zendesk.com/agent/tickets/11965) · [open] · 2026-11-30 · _Paid Early Bird account still shows "payment is being processed"_
   - [#11969](https://tbpro.zendesk.com/agent/tickets/11969) · [pending] · 2026-11-30 · _Stuck on payment processing screen_
   - [#11975](https://tbpro.zendesk.com/agent/tickets/11975) · [solved] · 2026-11-30 · _"Your payment is being processed."_
   - [#11978](https://tbpro.zendesk.com/agent/tickets/11978) · [pending] · 2026-11-30 · _Email Reminder_
@@ -427,16 +427,16 @@ _(none in last 24h)_
 ## Status breakdown (cumulative)
 
 - **closed**: 1296
-- **pending**: 82
+- **pending**: 81
 - **solved**: 70
 - **hold**: 31
-- **open**: 21
-- **new**: 6
+- **open**: 22
+- **new**: 7
 
 ## Service (cumulative)
 
 - **Account Hub**: 826
-- **Thundermail**: 560
+- **Thundermail**: 561
 - **Send**: 32
 - **Appointment**: 18
 
@@ -515,6 +515,13 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - **[#12103](https://tbpro.zendesk.com/agent/tickets/12103)** · How do I verify my account — why: **blocked** · how: **actioned**
   > I have tried to open an account. I have filled in name and password, and then it says I need to verify my account. How am I supposed to do this? I don't seem to have any means of…
 
+### Custom domain / DKIM / DNS — 2 tickets
+
+- **[#12126](https://tbpro.zendesk.com/agent/tickets/12126)** · Custom domain DKIM authentication failure. Public keys unavailable ([domain])
+  > Hi [name], I recently subscribed to Thundermail and configured my custom domain, [domain], on 2 December 2026. My domain registrar and DNS hosting provider are both NameSilo.…
+- **[#12100](https://tbpro.zendesk.com/agent/tickets/12100)** · Custom Domains — why: **confused** · how: **explained**
+  > I LOVE the ability to use Custom Domains with Thundermail. But I am having some difficulty. I have domains purchased through [domain]: I own [domain] and [domain] that I would…
+
 ### Email Protocols (IMAP/SMTP/POP) — 1 tickets
 
 - **[#12119](https://tbpro.zendesk.com/agent/tickets/12119)** · Re: [Thundermail] Re: Servers and support — why: **curious** · how: **informed**
@@ -545,11 +552,6 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - **[#12102](https://tbpro.zendesk.com/agent/tickets/12102)** · [stormbox/81] Webmail users can 'see' previously logged in Thundermail account — why: **concerned** · how: **explained** · 🔗 [thunderbird/stormbox#81](https://github.com/thunderbird/stormbox/issues/81)
   > **summary:** Where users have more than one Thundermail address, or computers where more than one person has a Thundermail and uses webmail to access it, users can see the inbox…
 
-### Custom domain / DKIM / DNS — 1 tickets
-
-- **[#12100](https://tbpro.zendesk.com/agent/tickets/12100)** · Custom Domains — why: **confused** · how: **explained**
-  > I LOVE the ability to use Custom Domains with Thundermail. But I am having some difficulty. I have domains purchased through [domain]: I own [domain] and [domain] that I would…
-
 ## New tickets — last 24h
 
 - [12100](https://tbpro.zendesk.com/agent/tickets/12100) · [pending] · 2026-12-02T21:05 · Custom Domains
@@ -562,6 +564,7 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - [12111](https://tbpro.zendesk.com/agent/tickets/12111) · [new] · 2026-12-03T03:39 · Contact Sync iOS
 - [12112](https://tbpro.zendesk.com/agent/tickets/12112) · [new] · 2026-12-03T06:29 · Thundermail Subscription
 - [12119](https://tbpro.zendesk.com/agent/tickets/12119) · [open] · 2026-12-03T08:42 · Re: [Thundermail] Re: Servers and support
+- [12126](https://tbpro.zendesk.com/agent/tickets/12126) · [new] · 2026-12-03T10:14 · Custom domain DKIM authentication failure. Public keys unavailable ([domain])
 
 ## Solved — last 24h
 
