@@ -1,29 +1,31 @@
 # Thundermail — Flight 8 Live Report · 2026-12-03
 
-_Updated: **2026-12-03 13:23 ET** · refreshes hourly_  
+_Updated: **2026-12-03 14:17 ET** · refreshes hourly_  
 _24h window: 2026-12-02T16:00 → 2026-12-03T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
 
-Flight 8 is **day 116** of rollout — **35,000 invitees**, **1513 tickets** so far (4.3% contact rate). CSAT since launch: **95%**. Top theme: **Aliases**. **23 known problem(s)** being tracked.
+Flight 8 is **day 116** of rollout — **35,000 invitees**, **1515 tickets** so far (4.3% contact rate). CSAT since launch: **95%**. Top theme: **Aliases**. **24 known problem(s)** being tracked.
 
 ## At a glance
 
-- **17** new tickets in last 24h · **14** solved in last 24h
-- **1513** tickets total since launch · contact rate **4%** of 35000 invitees
+- **19** new tickets in last 24h · **14** solved in last 24h
+- **1515** tickets total since launch · contact rate **4%** of 35000 invitees
 - **CSAT (24h)**: 67%  (2 good / 1 bad)
 - **CSAT (since launch)**: 95%  (247 good / 14 bad)
 - **New FeatureOS ideas (24h)**: 4 · **since launch**: 100
-- **Median AHT**: 190.4h · mean 218.2h (proxy: updated_at − created_at, 70 solved tickets)
+- **Median AHT**: 189.9h · mean 214.3h (proxy: updated_at − created_at, 69 solved tickets)
 
 ## 🔎 Emerging patterns to investigate
 
 _Phrases appearing in 24h tickets at significantly above-baseline rates. If a row points at multiple new tickets and the phrase doesn't match an existing known problem, it's a candidate for a new one._
 
+- **"custom domains"** — 3 tickets in 24h (5.2× baseline; baseline 66 cum) — [#12100](https://tbpro.zendesk.com/agent/tickets/12100), [#12110](https://tbpro.zendesk.com/agent/tickets/12110), [#12142](https://tbpro.zendesk.com/agent/tickets/12142)
+- **"dkim permerror signature"** — 2 tickets in 24h (new; baseline 0 cum) — [#12126](https://tbpro.zendesk.com/agent/tickets/12126), [#12142](https://tbpro.zendesk.com/agent/tickets/12142)
+- **"received invitation"** — 2 tickets in 24h (17.7× baseline; baseline 13 cum) — [#12139](https://tbpro.zendesk.com/agent/tickets/12139), [#12141](https://tbpro.zendesk.com/agent/tickets/12141)
 - **"previous request"** — 2 tickets in 24h (9.2× baseline; baseline 25 cum) — [#12119](https://tbpro.zendesk.com/agent/tickets/12119), [#12138](https://tbpro.zendesk.com/agent/tickets/12138)
-- **"custom domains"** — 2 tickets in 24h (3.5× baseline; baseline 66 cum) — [#12100](https://tbpro.zendesk.com/agent/tickets/12100), [#12110](https://tbpro.zendesk.com/agent/tickets/12110)
 
-## Known problems — 23 problem(s), 211 incident(s)
+## Known problems — 24 problem(s), 213 incident(s)
 
 ### [#6712](https://tbpro.zendesk.com/agent/tickets/6712) · [hold] · [Tracker] Who did we have to manually verify email for?
 - 🔧 GitHub: [thunderbird/mailstrom#255](https://github.com/thunderbird/mailstrom/issues/255) · _Reach out to Mailfence to delist our sending IPs_
@@ -264,7 +266,7 @@ _Phrases appearing in 24h tickets at significantly above-baseline rates. If a ro
 ### [#11453](https://tbpro.zendesk.com/agent/tickets/11453) · [hold] · [stormbox/260] Inline picture pastes in Webmail set centre justification
 - 🔧 GitHub: [thunderbird/stormbox#260](https://github.com/thunderbird/stormbox/issues/260) · _Inline picture pastes in Webmail set centre justification_
 - 1 incident(s):
-  - [#11039](https://tbpro.zendesk.com/agent/tickets/11039) · [solved] · 2026-11-10 · _Missing features and questions_
+  - [#11039](https://tbpro.zendesk.com/agent/tickets/11039) · [closed] · 2026-11-10 · _Missing features and questions_
 
 ### [#11626](https://tbpro.zendesk.com/agent/tickets/11626) · [solved] · [Tracking] Can't send emails outside of webmail "Mailbox not found" - Outlook and Yahoo
 - 6 incident(s):
@@ -306,7 +308,7 @@ _Phrases appearing in 24h tickets at significantly above-baseline rates. If a ro
 ### [#11979](https://tbpro.zendesk.com/agent/tickets/11979) · [hold] · Paid Early Bird account still shows "payment is being processed"
 - 5 incident(s):
   - [#11961](https://tbpro.zendesk.com/agent/tickets/11961) · [solved] · 2026-11-30 · _Account setup not completing_
-  - [#11965](https://tbpro.zendesk.com/agent/tickets/11965) · [pending] · 2026-11-30 · _Paid Early Bird account still shows "payment is being processed"_
+  - [#11965](https://tbpro.zendesk.com/agent/tickets/11965) · [open] · 2026-11-30 · _Paid Early Bird account still shows "payment is being processed"_
   - [#11969](https://tbpro.zendesk.com/agent/tickets/11969) · [pending] · 2026-11-30 · _Stuck on payment processing screen_
   - [#11975](https://tbpro.zendesk.com/agent/tickets/11975) · [solved] · 2026-11-30 · _"Your payment is being processed."_
   - [#11978](https://tbpro.zendesk.com/agent/tickets/11978) · [pending] · 2026-11-30 · _Email Reminder_
@@ -320,6 +322,11 @@ _Phrases appearing in 24h tickets at significantly above-baseline rates. If a ro
 - 🔧 GitHub: [thunderbird/stormbox#81](https://github.com/thunderbird/stormbox/issues/81) · _Use an independent browser database per signed-in user_
 - 1 incident(s):
   - [#12066](https://tbpro.zendesk.com/agent/tickets/12066) · [hold] · 2026-12-02 · _Privacy / security issue_
+
+### [#12142](https://tbpro.zendesk.com/agent/tickets/12142) · [hold] · [Tracker] Custom Domain DKIM Public Keys Not Provisioned on `[domain]`
+- 2 incident(s):
+  - [#12092](https://tbpro.zendesk.com/agent/tickets/12092) · [hold] · 2026-12-02 · _DKIM keys missing for saidani.tn_
+  - [#12126](https://tbpro.zendesk.com/agent/tickets/12126) · [hold] · 2026-12-03 · _Custom domain DKIM authentication failure. Public keys unavailable ([domain])_
 
 ## Other tickets linked to GitHub — 12 ticket(s) → 13 issue(s)
 
@@ -433,17 +440,17 @@ _(none in last 24h)_
 
 ## Status breakdown (cumulative)
 
-- **closed**: 1296
+- **closed**: 1297
 - **pending**: 93
-- **solved**: 70
-- **hold**: 34
+- **solved**: 69
+- **hold**: 35
 - **open**: 19
-- **new**: 1
+- **new**: 2
 
 ## Service (cumulative)
 
 - **Account Hub**: 831
-- **Thundermail**: 561
+- **Thundermail**: 563
 - **Send**: 32
 - **Appointment**: 19
 
@@ -459,9 +466,9 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - **curious** + **informed**: 78
 - **confused** + **informed**: 71
 - **blocked** + **redirected**: 66
-- **blocked** + **investigated**: 61
+- **blocked** + **investigated**: 62
+- **blocked** + **escalated**: 55
 - **request** + **redirected**: 54
-- **blocked** + **escalated**: 53
 - **concerned** + **explained**: 38
 - **blocked** + **informed**: 32
 - **confused** + **—**: 18
@@ -513,6 +520,22 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 
 ## Tickets in last 24h — by theme
 
+### Custom domain / DKIM / DNS — 3 tickets
+
+- **[#12142](https://tbpro.zendesk.com/agent/tickets/12142)** · [Tracker] Custom Domain DKIM Public Keys Not Provisioned on `[domain]` — why: **blocked** · how: **escalated**
+  > **Summary** Some custom domains verified on or around Dec 2, 2026 are signing outbound mail with `tm1` and `tm2` selectors, but the corresponding public key `TXT` records are…
+- **[#12126](https://tbpro.zendesk.com/agent/tickets/12126)** · Custom domain DKIM authentication failure. Public keys unavailable ([domain]) — why: **blocked** · how: **escalated**
+  > Hi [name], I recently subscribed to Thundermail and configured my custom domain, [domain], on 2 December 2026. My domain registrar and DNS hosting provider are both NameSilo.…
+- **[#12100](https://tbpro.zendesk.com/agent/tickets/12100)** · Custom Domains — why: **confused** · how: **explained**
+  > I LOVE the ability to use Custom Domains with Thundermail. But I am having some difficulty. I have domains purchased through [domain]: I own [domain] and [domain] that I would…
+
+### Early bird / invite / waitlist — 2 tickets
+
+- **[#12141](https://tbpro.zendesk.com/agent/tickets/12141)** · Cannot Subscribe
+  > Greetings. I received an invitation to subscribe but I am not seeing any way to log in since I don't have a thundermail account yet. I have tried resetting the password. I have…
+- **[#12139](https://tbpro.zendesk.com/agent/tickets/12139)** · difficulties signing up with discount
+  > Hello - i received an invitation from the waitlist to sign up for Thundermail, however when I went through the sign up process, I did not see an opportunity to enter my email…
+
 ### Email Protocols (IMAP/SMTP/POP) — 2 tickets
 
 - **[#12138](https://tbpro.zendesk.com/agent/tickets/12138)** · Re: [Thundermail] — why: **blocked** · how: **escalated**
@@ -527,24 +550,12 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - **[#12107](https://tbpro.zendesk.com/agent/tickets/12107)** · App info — why: **curious** · how: **informed**
   > If i purchase the thundermail, will i get the app access? For ios
 
-### Custom domain / DKIM / DNS — 2 tickets
-
-- **[#12126](https://tbpro.zendesk.com/agent/tickets/12126)** · Custom domain DKIM authentication failure. Public keys unavailable ([domain])
-  > Hi [name], I recently subscribed to Thundermail and configured my custom domain, [domain], on 2 December 2026. My domain registrar and DNS hosting provider are both NameSilo.…
-- **[#12100](https://tbpro.zendesk.com/agent/tickets/12100)** · Custom Domains — why: **confused** · how: **explained**
-  > I LOVE the ability to use Custom Domains with Thundermail. But I am having some difficulty. I have domains purchased through [domain]: I own [domain] and [domain] that I would…
-
 ### Account access issues — 2 tickets
 
 - **[#12112](https://tbpro.zendesk.com/agent/tickets/12112)** · Thundermail Subscription
   > Hello! Interested in divesting from Google and Microsoft, and looking into Thundermail as an option and Proton isn't doing it for me. Two questions: 1. If one day I can't afford…
 - **[#12103](https://tbpro.zendesk.com/agent/tickets/12103)** · How do I verify my account — why: **blocked** · how: **actioned**
   > I have tried to open an account. I have filled in name and password, and then it says I need to verify my account. How am I supposed to do this? I don't seem to have any means of…
-
-### Early bird / invite / waitlist — 1 tickets
-
-- **[#12139](https://tbpro.zendesk.com/agent/tickets/12139)** · difficulties signing up with discount
-  > Hello - i received an invitation from the waitlist to sign up for Thundermail, however when I went through the sign up process, I did not see an opportunity to enter my email…
 
 ### Appointment / calendar — 1 tickets
 
@@ -598,13 +609,15 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - [12111](https://tbpro.zendesk.com/agent/tickets/12111) · [open] · 2026-12-03T03:39 · Contact Sync iOS
 - [12112](https://tbpro.zendesk.com/agent/tickets/12112) · [open] · 2026-12-03T06:29 · Thundermail Subscription
 - [12119](https://tbpro.zendesk.com/agent/tickets/12119) · [open] · 2026-12-03T08:42 · Re: [Thundermail] Re: Servers and support
-- [12126](https://tbpro.zendesk.com/agent/tickets/12126) · [open] · 2026-12-03T10:14 · Custom domain DKIM authentication failure. Public keys unavailable ([domain])
+- [12126](https://tbpro.zendesk.com/agent/tickets/12126) · [hold] · 2026-12-03T10:14 · Custom domain DKIM authentication failure. Public keys unavailable ([domain])
 - [12128](https://tbpro.zendesk.com/agent/tickets/12128) · [pending] · 2026-12-03T14:45 · invite link expired 
 - [12130](https://tbpro.zendesk.com/agent/tickets/12130) · [open] · 2026-12-03T15:04 · Verificación de correo
 - [12131](https://tbpro.zendesk.com/agent/tickets/12131) · [pending] · 2026-12-03T15:08 · [email]
 - [12133](https://tbpro.zendesk.com/agent/tickets/12133) · [open] · 2026-12-03T15:21 · Changing appointments
 - [12138](https://tbpro.zendesk.com/agent/tickets/12138) · [open] · 2026-12-03T17:33 · Re: [Thundermail]
 - [12139](https://tbpro.zendesk.com/agent/tickets/12139) · [new] · 2026-12-03T18:17 · difficulties signing up with discount
+- [12141](https://tbpro.zendesk.com/agent/tickets/12141) · [new] · 2026-12-03T18:26 · Cannot Subscribe
+- [12142](https://tbpro.zendesk.com/agent/tickets/12142) · [hold] · 2026-12-03T18:34 · [Tracker] Custom Domain DKIM Public Keys Not Provisioned on `[domain]`
 
 ## Solved — last 24h
 
