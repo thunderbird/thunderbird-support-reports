@@ -1,20 +1,20 @@
 # Thundermail — Flight 8 Live Report · 2026-12-02
 
-_Updated: **2026-12-02 19:48 ET** · refreshes hourly_  
+_Updated: **2026-12-02 20:30 ET** · refreshes hourly_  
 _24h window: 2026-12-01T16:00 → 2026-12-02T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
 
-Flight 8 is **day 115** of rollout — **35,000 invitees**, **1500 tickets** so far (4.3% contact rate). CSAT since launch: **95%**. Top theme: **Aliases**. **23 known problem(s)** being tracked.
+Flight 8 is **day 115** of rollout — **35,000 invitees**, **1501 tickets** so far (4.3% contact rate). CSAT since launch: **95%**. Top theme: **Aliases**. **23 known problem(s)** being tracked.
 
 ## At a glance
 
 - **30** new tickets in last 24h · **18** solved in last 24h
-- **1500** tickets total since launch · contact rate **4%** of 35000 invitees
+- **1501** tickets total since launch · contact rate **4%** of 35000 invitees
 - **CSAT (24h)**: 78%  (7 good / 2 bad)
 - **CSAT (since launch)**: 95%  (245 good / 14 bad)
 - **New FeatureOS ideas (24h)**: 5 · **since launch**: 100
-- **Median AHT**: 191.5h · mean 222.4h (proxy: updated_at − created_at, 64 solved tickets)
+- **Median AHT**: 191.5h · mean 221.3h (proxy: updated_at − created_at, 66 solved tickets)
 
 ## 🔎 Emerging patterns to investigate
 
@@ -182,7 +182,7 @@ _Phrases appearing in 24h tickets at significantly above-baseline rates. If a ro
   - [#11419](https://tbpro.zendesk.com/agent/tickets/11419) · [closed] · 2026-11-17 · _Refund request: Thunderbird Pro Annual_
   - [#11572](https://tbpro.zendesk.com/agent/tickets/11572) · [solved] · 2026-11-22 · _Account cancellation and refund_
   - [#11601](https://tbpro.zendesk.com/agent/tickets/11601) · [solved] · 2026-11-22 · _Refund request_
-  - [#11844](https://tbpro.zendesk.com/agent/tickets/11844) · [pending] · 2026-11-27 · _cancel my subscription for a full refund and Account deletion_
+  - [#11844](https://tbpro.zendesk.com/agent/tickets/11844) · [solved] · 2026-11-27 · _cancel my subscription for a full refund and Account deletion_
   - [#11847](https://tbpro.zendesk.com/agent/tickets/11847) · [pending] · 2026-11-27 · _Account deletion and refund request_
   - [#11956](https://tbpro.zendesk.com/agent/tickets/11956) · [pending] · 2026-11-30 · _Thundermail annual subscription refund request_
   - [#11962](https://tbpro.zendesk.com/agent/tickets/11962) · [pending] · 2026-11-30 · _refund request_
@@ -440,16 +440,16 @@ Herb Lippe
 ## Status breakdown (cumulative)
 
 - **closed**: 1296
-- **pending**: 83
-- **solved**: 64
+- **pending**: 80
+- **solved**: 66
 - **hold**: 33
-- **open**: 23
-- **new**: 1
+- **open**: 24
+- **new**: 2
 
 ## Service (cumulative)
 
 - **Account Hub**: 826
-- **Thundermail**: 554
+- **Thundermail**: 555
 - **Send**: 32
 - **Appointment**: 18
 
