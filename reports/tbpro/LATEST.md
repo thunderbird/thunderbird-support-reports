@@ -1,16 +1,16 @@
 # Thundermail — Flight 8 Live Report · 2026-12-03
 
-_Updated: **2026-12-03 10:21 ET** · refreshes hourly_  
+_Updated: **2026-12-03 11:24 ET** · refreshes hourly_  
 _24h window: 2026-12-02T16:00 → 2026-12-03T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
 
-Flight 8 is **day 116** of rollout — **35,000 invitees**, **1511 tickets** so far (4.3% contact rate). CSAT since launch: **95%**. Top theme: **Aliases**. **23 known problem(s)** being tracked.
+Flight 8 is **day 116** of rollout — **35,000 invitees**, **1512 tickets** so far (4.3% contact rate). CSAT since launch: **95%**. Top theme: **Aliases**. **23 known problem(s)** being tracked.
 
 ## At a glance
 
-- **15** new tickets in last 24h · **11** solved in last 24h
-- **1511** tickets total since launch · contact rate **4%** of 35000 invitees
+- **16** new tickets in last 24h · **11** solved in last 24h
+- **1512** tickets total since launch · contact rate **4%** of 35000 invitees
 - **CSAT (24h)**: 0%  (0 good / 1 bad)
 - **CSAT (since launch)**: 95%  (245 good / 14 bad)
 - **New FeatureOS ideas (24h)**: 2 · **since launch**: 100
@@ -430,18 +430,18 @@ _(none in last 24h)_
 ## Status breakdown (cumulative)
 
 - **closed**: 1296
-- **pending**: 82
+- **pending**: 83
 - **solved**: 70
 - **hold**: 32
-- **open**: 20
-- **new**: 11
+- **open**: 19
+- **new**: 12
 
 ## Service (cumulative)
 
 - **Account Hub**: 826
 - **Thundermail**: 565
 - **Send**: 32
-- **Appointment**: 18
+- **Appointment**: 19
 
 ## Why × How (cumulative)
 
@@ -539,6 +539,11 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - **[#12100](https://tbpro.zendesk.com/agent/tickets/12100)** · Custom Domains — why: **confused** · how: **explained**
   > I LOVE the ability to use Custom Domains with Thundermail. But I am having some difficulty. I have domains purchased through [domain]: I own [domain] and [domain] that I would…
 
+### Appointment / calendar — 1 tickets
+
+- **[#12133](https://tbpro.zendesk.com/agent/tickets/12133)** · Changing appointments
+  > I can only deny a booking but can't suggest a new time. This makes it awkward when I need to deny a request and then email a booking to reschedule it on my calendar when we…
+
 ### Early bird / invite / waitlist — 1 tickets
 
 - **[#12128](https://tbpro.zendesk.com/agent/tickets/12128)** · invite link expired 
@@ -586,6 +591,7 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - [12130](https://tbpro.zendesk.com/agent/tickets/12130) · [new] · 2026-12-03T15:04 · Verificación de correo
 - [12131](https://tbpro.zendesk.com/agent/tickets/12131) · [new] · 2026-12-03T15:08 · [email]
 - [12132](https://tbpro.zendesk.com/agent/tickets/12132) · [new] · 2026-12-03T15:11 · [email]
+- [12133](https://tbpro.zendesk.com/agent/tickets/12133) · [new] · 2026-12-03T15:21 · Changing appointments
 
 ## Solved — last 24h
 
