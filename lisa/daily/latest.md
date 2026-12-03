@@ -1,16 +1,16 @@
 # Thundermail — Flight 8 Live Report · 2026-12-03
 
-_Updated: **2026-12-03 03:27 ET** · refreshes hourly_  
+_Updated: **2026-12-03 04:23 ET** · refreshes hourly_  
 _24h window: 2026-12-02T16:00 → 2026-12-03T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
 
-Flight 8 is **day 116** of rollout — **35,000 invitees**, **1505 tickets** so far (4.3% contact rate). CSAT since launch: **95%**. Top theme: **Aliases**. **23 known problem(s)** being tracked.
+Flight 8 is **day 116** of rollout — **35,000 invitees**, **1506 tickets** so far (4.3% contact rate). CSAT since launch: **95%**. Top theme: **Aliases**. **23 known problem(s)** being tracked.
 
 ## At a glance
 
-- **9** new tickets in last 24h · **11** solved in last 24h
-- **1505** tickets total since launch · contact rate **4%** of 35000 invitees
+- **10** new tickets in last 24h · **11** solved in last 24h
+- **1506** tickets total since launch · contact rate **4%** of 35000 invitees
 - **CSAT (24h)**: 0%  (0 good / 1 bad)
 - **CSAT (since launch)**: 95%  (245 good / 14 bad)
 - **New FeatureOS ideas (24h)**: 1 · **since launch**: 100
@@ -430,13 +430,13 @@ _(none in last 24h)_
 - **pending**: 82
 - **solved**: 70
 - **hold**: 31
-- **open**: 20
+- **open**: 21
 - **new**: 6
 
 ## Service (cumulative)
 
 - **Account Hub**: 826
-- **Thundermail**: 559
+- **Thundermail**: 560
 - **Send**: 32
 - **Appointment**: 18
 
@@ -449,7 +449,7 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - **blocked** + **explained**: 133
 - **confused** + **explained**: 126
 - **confused** + **redirected**: 79
-- **curious** + **informed**: 76
+- **curious** + **informed**: 77
 - **confused** + **informed**: 71
 - **blocked** + **redirected**: 67
 - **blocked** + **investigated**: 60
@@ -515,6 +515,11 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - **[#12103](https://tbpro.zendesk.com/agent/tickets/12103)** · How do I verify my account — why: **blocked** · how: **actioned**
   > I have tried to open an account. I have filled in name and password, and then it says I need to verify my account. How am I supposed to do this? I don't seem to have any means of…
 
+### Email Protocols (IMAP/SMTP/POP) — 1 tickets
+
+- **[#12119](https://tbpro.zendesk.com/agent/tickets/12119)** · Re: [Thundermail] Re: Servers and support — why: **curious** · how: **informed**
+  > This is a follow-up to your previous request #9320 "Servers and support" Hello [name]... Remember me?? I have not been using Thundermail since our last discussion and…
+
 ### App setup / configuration — 1 tickets
 
 - **[#12111](https://tbpro.zendesk.com/agent/tickets/12111)** · Contact Sync iOS
@@ -556,6 +561,7 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - [12110](https://tbpro.zendesk.com/agent/tickets/12110) · [new] · 2026-12-03T02:20 · setting it up on iOS
 - [12111](https://tbpro.zendesk.com/agent/tickets/12111) · [new] · 2026-12-03T03:39 · Contact Sync iOS
 - [12112](https://tbpro.zendesk.com/agent/tickets/12112) · [new] · 2026-12-03T06:29 · Thundermail Subscription
+- [12119](https://tbpro.zendesk.com/agent/tickets/12119) · [open] · 2026-12-03T08:42 · Re: [Thundermail] Re: Servers and support
 
 ## Solved — last 24h
 
