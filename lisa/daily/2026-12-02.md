@@ -1,20 +1,20 @@
 # Thundermail — Flight 8 Live Report · 2026-12-02
 
-_Updated: **2026-12-02 22:25 ET** · refreshes hourly_  
+_Updated: **2026-12-02 23:23 ET** · refreshes hourly_  
 _24h window: 2026-12-01T16:00 → 2026-12-02T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
 
-Flight 8 is **day 115** of rollout — **35,000 invitees**, **1503 tickets** so far (4.3% contact rate). CSAT since launch: **95%**. Top theme: **Aliases**. **23 known problem(s)** being tracked.
+Flight 8 is **day 115** of rollout — **35,000 invitees**, **1504 tickets** so far (4.3% contact rate). CSAT since launch: **95%**. Top theme: **Aliases**. **23 known problem(s)** being tracked.
 
 ## At a glance
 
 - **30** new tickets in last 24h · **18** solved in last 24h
-- **1503** tickets total since launch · contact rate **4%** of 35000 invitees
-- **CSAT (24h)**: 78%  (7 good / 2 bad)
+- **1504** tickets total since launch · contact rate **4%** of 35000 invitees
+- **CSAT (24h)**: 88%  (7 good / 1 bad)
 - **CSAT (since launch)**: 95%  (245 good / 14 bad)
 - **New FeatureOS ideas (24h)**: 5 · **since launch**: 100
-- **Median AHT**: 190.9h · mean 218.3h (proxy: updated_at − created_at, 69 solved tickets)
+- **Median AHT**: 190.4h · mean 217.1h (proxy: updated_at − created_at, 70 solved tickets)
 
 ## 🔎 Emerging patterns to investigate
 
@@ -236,7 +236,7 @@ _Phrases appearing in 24h tickets at significantly above-baseline rates. If a ro
   - [#10076](https://tbpro.zendesk.com/agent/tickets/10076) · [hold] · 2026-10-15 · _Thundermail Spam Filter Not Recognizing Firefox Relay Addresses _
   - [#11584](https://tbpro.zendesk.com/agent/tickets/11584) · [hold] · 2026-11-22 · _Firefox Relay emails to spam_
   - [#11649](https://tbpro.zendesk.com/agent/tickets/11649) · [pending] · 2026-11-23 · _my relay forwarded emails keep going to junk._
-  - [#11855](https://tbpro.zendesk.com/agent/tickets/11855) · [pending] · 2026-11-27 · _Firefox Relay_
+  - [#11855](https://tbpro.zendesk.com/agent/tickets/11855) · [solved] · 2026-11-27 · _Firefox Relay_
 
 ### [#10009](https://tbpro.zendesk.com/agent/tickets/10009) · [hold] · [mailstrom/265] Apple Contacts ignores vCard 4 contacts over CardDAV
 - 🔧 GitHub: [thunderbird/mailstrom#265](https://github.com/thunderbird/mailstrom/issues/265) · _Apple contacts (and FritzBox)  fails to sync contacts (blocked on Stalwart v0.16_
@@ -396,6 +396,8 @@ Wenn ich da das gleiche Passwort verwenden, wie bei Thunderbird auf dem Mac-PC, 
 Danke für Ihr Hilfe. 
 Mfg
 Henning Gerken_
+- 👎 [11549](https://tbpro.zendesk.com/agent/tickets/11549) · _CalDAV-Synchronisierung fehlerhaft – Thunderbird, DAVx⁵ und Appointment_  
+  - Reason: **My issue wasn't resolved** · Comment: _musste mir alleine helfen und ein anderem weg nehmen aber das problem wurde nicht gelösst und es hat sich auch keiner gemeldet._
 - 👎 [11346](https://tbpro.zendesk.com/agent/tickets/11346) · _How Can I create a Contact List like for a mailing list for a club?_  
   - Reason: **The answer I got was unclear or unhelpful** · Comment: _Here is a copy of the message I was trying to send you. =Originally, I had 2 .jpg clips but I cannot get them to you from here.
  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -412,8 +414,6 @@ Finally, I have been using FireFox for years because I love the browser.
 
 Herb Lippe
  still need help? …_
-- 👎 [11549](https://tbpro.zendesk.com/agent/tickets/11549) · _CalDAV-Synchronisierung fehlerhaft – Thunderbird, DAVx⁵ und Appointment_  
-  - Reason: **My issue wasn't resolved** · Comment: _musste mir alleine helfen und ein anderem weg nehmen aber das problem wurde nicht gelösst und es hat sich auch keiner gemeldet._
 
 ## Refund & cancellation tickets (last 24h) — 2
 
@@ -440,16 +440,16 @@ Herb Lippe
 ## Status breakdown (cumulative)
 
 - **closed**: 1296
-- **pending**: 82
-- **solved**: 69
+- **pending**: 83
+- **solved**: 70
 - **hold**: 33
-- **open**: 19
-- **new**: 4
+- **open**: 17
+- **new**: 5
 
 ## Service (cumulative)
 
 - **Account Hub**: 826
-- **Thundermail**: 557
+- **Thundermail**: 558
 - **Send**: 32
 - **Appointment**: 18
 
@@ -460,7 +460,7 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - **curious** + **explained**: 281
 - **change request** + **actioned**: 199
 - **blocked** + **explained**: 133
-- **confused** + **explained**: 125
+- **confused** + **explained**: 126
 - **confused** + **redirected**: 79
 - **curious** + **informed**: 76
 - **confused** + **informed**: 71
@@ -521,10 +521,10 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 
 ### Other / uncategorized — 6 tickets
 
-- **[#12094](https://tbpro.zendesk.com/agent/tickets/12094)** · can't sign 
-  > Please find my password and account
 - **[#12091](https://tbpro.zendesk.com/agent/tickets/12091)** · Informational: Samsung does not support @[domain] addresses
   > Howdy, I'm switching over all my accounts to thundermail and ran into an issue where Samsung would not accept an @[domain] email address. They did accept @[domain] so there's no…
+- **[#12094](https://tbpro.zendesk.com/agent/tickets/12094)** · can't sign  — why: **confused** · how: **explained**
+  > Please find my password and account
 - **[#12083](https://tbpro.zendesk.com/agent/tickets/12083)** · Personal Domain — why: **confused** · how: **informed**
   > How do I create the personal domain that was advertised? I'd like to have an email at [email]. It was a primary reason for me to subscribe.
 - **[#12068](https://tbpro.zendesk.com/agent/tickets/12068)** · With out check  — why: **curious** · how: **informed**
@@ -651,7 +651,7 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - [12091](https://tbpro.zendesk.com/agent/tickets/12091) · [open] · 2026-12-02T18:56 · Informational: Samsung does not support @[domain] addresses
 - [12092](https://tbpro.zendesk.com/agent/tickets/12092) · [open] · 2026-12-02T18:59 · DKIM keys missing for saidani.tn
 - [12093](https://tbpro.zendesk.com/agent/tickets/12093) · [pending] · 2026-12-02T19:03 · changing primary email
-- [12094](https://tbpro.zendesk.com/agent/tickets/12094) · [open] · 2026-12-02T19:07 · can't sign 
+- [12094](https://tbpro.zendesk.com/agent/tickets/12094) · [pending] · 2026-12-02T19:07 · can't sign 
 - [12095](https://tbpro.zendesk.com/agent/tickets/12095) · [pending] · 2026-12-02T19:28 · Adding my Comcast email account. 
 
 ## Solved — last 24h
