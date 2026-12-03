@@ -1,16 +1,16 @@
 # Thundermail — Flight 8 Live Report · 2026-12-03
 
-_Updated: **2026-12-03 00:22 ET** · refreshes hourly_  
+_Updated: **2026-12-03 01:35 ET** · refreshes hourly_  
 _24h window: 2026-12-02T16:00 → 2026-12-03T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
 
-Flight 8 is **day 116** of rollout — **35,000 invitees**, **1504 tickets** so far (4.3% contact rate). CSAT since launch: **95%**. Top theme: **Aliases**. **23 known problem(s)** being tracked.
+Flight 8 is **day 116** of rollout — **35,000 invitees**, **1505 tickets** so far (4.3% contact rate). CSAT since launch: **95%**. Top theme: **Aliases**. **23 known problem(s)** being tracked.
 
 ## At a glance
 
-- **8** new tickets in last 24h · **11** solved in last 24h
-- **1504** tickets total since launch · contact rate **4%** of 35000 invitees
+- **9** new tickets in last 24h · **11** solved in last 24h
+- **1505** tickets total since launch · contact rate **4%** of 35000 invitees
 - **CSAT (24h)**: 0%  (0 good / 1 bad)
 - **CSAT (since launch)**: 95%  (245 good / 14 bad)
 - **New FeatureOS ideas (24h)**: 1 · **since launch**: 100
@@ -189,10 +189,10 @@ _Phrases appearing in 24h tickets at significantly above-baseline rates. If a ro
   - [#12034](https://tbpro.zendesk.com/agent/tickets/12034) · [pending] · 2026-12-01 · _Cancel account, refund_
   - [#12088](https://tbpro.zendesk.com/agent/tickets/12088) · [pending] · 2026-12-02 · _Cancel Account _
 
-### [#8686](https://tbpro.zendesk.com/agent/tickets/8686) · [hold] · [stormbox/131] Aliases are not tied to JMAP identities
-- 🔧 GitHub: [thunderbird/stormbox#131](https://github.com/thunderbird/stormbox/issues/131) · _Aliases are not tied to JMAP identities_
+### [#8686](https://tbpro.zendesk.com/agent/tickets/8686) · [open] · [stormbox/131] Aliases are not tied to JMAP identities
+- ✅ GitHub: [thunderbird/stormbox#131](https://github.com/thunderbird/stormbox/issues/131) · _Aliases are not tied to JMAP identities_
 - 1 incident(s):
-  - [#8399](https://tbpro.zendesk.com/agent/tickets/8399) · [hold] · 2026-09-05 · _Alias and Pro Email Address_
+  - [#8399](https://tbpro.zendesk.com/agent/tickets/8399) · [open] · 2026-09-05 · _Alias and Pro Email Address_
 
 ### [#8715](https://tbpro.zendesk.com/agent/tickets/8715) · [closed] · [private-issue-tracking/54] Unsubscribed users can access Thundermail via Thunderbird
 - 2 incident(s):
@@ -427,16 +427,16 @@ _(none in last 24h)_
 ## Status breakdown (cumulative)
 
 - **closed**: 1296
-- **pending**: 83
+- **pending**: 82
 - **solved**: 70
-- **hold**: 33
-- **open**: 17
-- **new**: 5
+- **hold**: 31
+- **open**: 20
+- **new**: 6
 
 ## Service (cumulative)
 
 - **Account Hub**: 826
-- **Thundermail**: 558
+- **Thundermail**: 559
 - **Send**: 32
 - **Appointment**: 18
 
@@ -478,10 +478,10 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - **other** + **n/a**: 4
 - **curious** + **n/a**: 4
 - **telling us** + **n/a**: 4
+- **other** + **escalated**: 3
 - **change request** + **escalated**: 3
 - **change request** + **investigated**: 3
 - **concerned** + **redirected**: 3
-- **other** + **escalated**: 3
 - **telling us** + **—**: 3
 - **curious** + **redirected**: 3
 - **confused** + **n/a**: 3
@@ -506,8 +506,10 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 
 ## Tickets in last 24h — by theme
 
-### Account access issues — 2 tickets
+### Account access issues — 3 tickets
 
+- **[#12112](https://tbpro.zendesk.com/agent/tickets/12112)** · Thundermail Subscription
+  > Hello! Interested in divesting from Google and Microsoft, and looking into Thundermail as an option and Proton isn't doing it for me. Two questions: 1. If one day I can't afford…
 - **[#12108](https://tbpro.zendesk.com/agent/tickets/12108)** · Email verification step
   > I got the invitation to sign and register, first thing was create a login using a [domain] for which I did ([email]). Told to check for the email to verify the address, only one I…
 - **[#12103](https://tbpro.zendesk.com/agent/tickets/12103)** · How do I verify my account — why: **blocked** · how: **actioned**
@@ -553,6 +555,7 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - [12108](https://tbpro.zendesk.com/agent/tickets/12108) · [new] · 2026-12-03T01:57 · Email verification step
 - [12110](https://tbpro.zendesk.com/agent/tickets/12110) · [new] · 2026-12-03T02:20 · setting it up on iOS
 - [12111](https://tbpro.zendesk.com/agent/tickets/12111) · [new] · 2026-12-03T03:39 · Contact Sync iOS
+- [12112](https://tbpro.zendesk.com/agent/tickets/12112) · [new] · 2026-12-03T06:29 · Thundermail Subscription
 
 ## Solved — last 24h
 
