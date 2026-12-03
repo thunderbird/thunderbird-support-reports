@@ -1,16 +1,16 @@
 # Thundermail — Flight 8 Live Report · 2026-12-02
 
-_Updated: **2026-12-02 20:30 ET** · refreshes hourly_  
+_Updated: **2026-12-02 21:29 ET** · refreshes hourly_  
 _24h window: 2026-12-01T16:00 → 2026-12-02T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
 
-Flight 8 is **day 115** of rollout — **35,000 invitees**, **1501 tickets** so far (4.3% contact rate). CSAT since launch: **95%**. Top theme: **Aliases**. **23 known problem(s)** being tracked.
+Flight 8 is **day 115** of rollout — **35,000 invitees**, **1503 tickets** so far (4.3% contact rate). CSAT since launch: **95%**. Top theme: **Aliases**. **23 known problem(s)** being tracked.
 
 ## At a glance
 
 - **30** new tickets in last 24h · **18** solved in last 24h
-- **1501** tickets total since launch · contact rate **4%** of 35000 invitees
+- **1503** tickets total since launch · contact rate **4%** of 35000 invitees
 - **CSAT (24h)**: 78%  (7 good / 2 bad)
 - **CSAT (since launch)**: 95%  (245 good / 14 bad)
 - **New FeatureOS ideas (24h)**: 5 · **since launch**: 100
@@ -440,16 +440,16 @@ Herb Lippe
 ## Status breakdown (cumulative)
 
 - **closed**: 1296
-- **pending**: 80
+- **pending**: 81
 - **solved**: 66
 - **hold**: 33
-- **open**: 24
-- **new**: 2
+- **open**: 23
+- **new**: 4
 
 ## Service (cumulative)
 
 - **Account Hub**: 826
-- **Thundermail**: 555
+- **Thundermail**: 557
 - **Send**: 32
 - **Appointment**: 18
 
@@ -462,7 +462,7 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - **blocked** + **explained**: 133
 - **confused** + **explained**: 124
 - **confused** + **redirected**: 79
-- **curious** + **informed**: 75
+- **curious** + **informed**: 76
 - **confused** + **informed**: 71
 - **blocked** + **redirected**: 67
 - **blocked** + **investigated**: 60
@@ -536,8 +536,6 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 
 ### Aliases — 6 tickets
 
-- **[#12079](https://tbpro.zendesk.com/agent/tickets/12079)** · following up to my email just now...
-  > Either way, is all good. I appreciate the email address and am glad to be here. I see I can create alias addresses. Follow-up question: can an alias be converted to being the…
 - **[#12093](https://tbpro.zendesk.com/agent/tickets/12093)** · changing primary email — why: **change request** · how: **redirected**
   > Hello, I am currently a thundermail user. My thundermail address is [email]. I have an email alias, [email]. I want to change my primary email address to the @[domain] domain. It…
 - **[#12090](https://tbpro.zendesk.com/agent/tickets/12090)** · Additional E-mails not working — why: **confused** · how: **informed**
@@ -546,6 +544,8 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
   > **Issue:** Sending from arbitrary custom domain addresses is not working without an explicitly created alias after the Stalwart .15 -> .16 migration on 11/19/26
 - **[#12080](https://tbpro.zendesk.com/agent/tickets/12080)** · question about the use of . and _ in email addresses — why: **curious** · how: **explained**
   > one more question. does my email address also include variation where a period is used. so for example my email is [email], but if written [email] would that also reach me?
+- **[#12079](https://tbpro.zendesk.com/agent/tickets/12079)** · following up to my email just now... — why: **curious** · how: **informed**
+  > Either way, is all good. I appreciate the email address and am glad to be here. I see I can create alias addresses. Follow-up question: can an alias be converted to being the…
 - **[#12078](https://tbpro.zendesk.com/agent/tickets/12078)** · just registered! glad to be here.  question .... — why: **curious** · how: **explained**
   > does [email] = [email] ? I am curious if by registering the thundermail , if [domain] is an option for setting my account address. if there is an option, I would like [email]…
 
@@ -639,7 +639,7 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - [12068](https://tbpro.zendesk.com/agent/tickets/12068) · [pending] · 2026-12-02T13:36 · With out check 
 - [12077](https://tbpro.zendesk.com/agent/tickets/12077) · [pending] · 2026-12-02T15:41 · Thundermail Set-up
 - [12078](https://tbpro.zendesk.com/agent/tickets/12078) · [pending] · 2026-12-02T16:08 · just registered! glad to be here.  question ....
-- [12079](https://tbpro.zendesk.com/agent/tickets/12079) · [open] · 2026-12-02T16:13 · following up to my email just now...
+- [12079](https://tbpro.zendesk.com/agent/tickets/12079) · [pending] · 2026-12-02T16:13 · following up to my email just now...
 - [12080](https://tbpro.zendesk.com/agent/tickets/12080) · [pending] · 2026-12-02T16:17 · question about the use of . and _ in email addresses
 - [12082](https://tbpro.zendesk.com/agent/tickets/12082) · [pending] · 2026-12-02T16:43 · Thundermail Account 
 - [12083](https://tbpro.zendesk.com/agent/tickets/12083) · [pending] · 2026-12-02T16:55 · Personal Domain
