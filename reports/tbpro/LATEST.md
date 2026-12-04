@@ -1,6 +1,6 @@
 # Thundermail — Flight 8 Live Report · 2026-12-04
 
-_Updated: **2026-12-04 16:14 ET** · refreshes hourly_  
+_Updated: **2026-12-04 17:14 ET** · refreshes hourly_  
 _24h window: 2026-12-03T16:00 → 2026-12-04T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
@@ -13,8 +13,8 @@ Flight 8 is **day 117** of rollout — **35,000 invitees**, **1534 tickets** so 
 - **1534** tickets total since launch · contact rate **4%** of 35000 invitees
 - **CSAT (24h)**: 80%  (4 good / 1 bad)
 - **CSAT (since launch)**: 95%  (249 good / 14 bad)
-- **New FeatureOS ideas (24h)**: 6 · **since launch**: 100
-- **Median AHT**: 182.0h · mean 220.1h (proxy: updated_at − created_at, 51 solved tickets)
+- **New FeatureOS ideas (24h)**: 5 · **since launch**: 100
+- **Median AHT**: 182.6h · mean 212.2h (proxy: updated_at − created_at, 48 solved tickets)
 
 ## Known problems — 24 problem(s), 218 incident(s)
 
@@ -424,14 +424,12 @@ Herb Lippe
 
 ## New ideas on FeatureOS
 
-**Last 24h** — 6 new:
+**Last 24h** — 5 new:
 
-- [Commitment to sustainability and renewable energy sourcing](https://ideas.tb.pro/p/commitment-to-sustainability-and-renewable-energy-sourcing) · 1 votes · _untagged_
+- [Commitment to sustainability and renewable energy sourcing](https://ideas.tb.pro/p/commitment-to-sustainability-and-renewable-energy-sourcing) · 3 votes · _Thundermail, Appointment, Send, Community, Improvement_
   > What you’d like to see An organization-level commitment to using renewable energy for Thundermail infrastructure, similar to the certification achieved by green-focused providers like Mailbox.org.…
-- [Please provide mm/dd/yyyy format when adding dates in my address book.](https://ideas.tb.pro/p/please-provide-mm-dd-yyyy-format-when-adding-dates-in-my-address-book) · 1 votes · _untagged_
+- [Please provide mm/dd/yyyy format when adding dates in my address book.](https://ideas.tb.pro/p/please-provide-mm-dd-yyyy-format-when-adding-dates-in-my-address-book) · 1 votes · _Thundermail, Community, Improvement_
   > What you’d like to see Briefly describe the feature or improvement. When adding a contact in Thundermail, allow for dates to be input as mm/dd/yyyy Why it matters What problem does this solve, or…
-- [Support Sieve email filtering language](https://ideas.tb.pro/p/support-sieve-email-filtering-language) · 1 votes · _untagged_
-  > What you’d like to see Briefly describe the feature or improvement. I hope that Thundermail will support Sieve, as defined in RFC5228. Why it matters Sieve is a language to implement safe server-side…
 - [Work towards long-term improvement of email privacy standards/interoperability](https://ideas.tb.pro/p/work-towards-long-term-improvement-of-email-privacy-standards-interoperability) · 1 votes · _untagged_
   > This suggestion’s a little aspirational and not concrete - apologies if this isn’t the correct place to post it. What you’d like to see As a user of Proton Mail and developer interested in end-to-end…
 - [Mirror my existing email addresses](https://ideas.tb.pro/p/mirror-my-existing-email-addresses) · 1 votes · _untagged_
@@ -441,16 +439,16 @@ Herb Lippe
 
 ## Status breakdown (cumulative)
 
-- **closed**: 1317
+- **closed**: 1320
 - **pending**: 122
-- **solved**: 51
-- **hold**: 33
-- **open**: 11
+- **solved**: 48
+- **hold**: 34
+- **open**: 10
 
 ## Service (cumulative)
 
-- **Account Hub**: 845
-- **Thundermail**: 567
+- **Account Hub**: 846
+- **Thundermail**: 566
 - **Send**: 32
 - **Appointment**: 20
 
@@ -505,6 +503,7 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - **request** + **escalated**: 2
 - **other** + **—**: 2
 - **other** + **explained**: 2
+- **concerned** + **actioned**: 2
 - **telling us** + **escalated**: 2
 - **blocked** + **n/a**: 2
 - **concerned** + **n/a**: 2
@@ -512,7 +511,6 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - **telling us** + **informed**: 1
 - **request** + **—**: 1
 - **other** + **actioned**: 1
-- **concerned** + **actioned**: 1
 - **other** + **investigated**: 1
 - **request** + **n/a**: 1
 - **telling us** + **investigated**: 1
@@ -550,7 +548,7 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 
 ### Privacy / data / jurisdiction concerns — 1 tickets
 
-- **[#12180](https://tbpro.zendesk.com/agent/tickets/12180)** · Please remove my name from your waiting list
+- **[#12180](https://tbpro.zendesk.com/agent/tickets/12180)** · Please remove my name from your waiting list — why: **concerned** · how: **actioned**
   > Having read your legal document I have decided that Thundermail is not for me so please remove my name from the waiting list. My concern is that the service is subject to US law,…
 
 ### Subscription / billing / refund / cancel — 1 tickets
@@ -599,7 +597,7 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - [12173](https://tbpro.zendesk.com/agent/tickets/12173) · [pending] · 2026-12-04T14:45 · About the plans and subscription.
 - [12175](https://tbpro.zendesk.com/agent/tickets/12175) · [open] · 2026-12-04T15:48 · Synchronisation of calenders
 - [12176](https://tbpro.zendesk.com/agent/tickets/12176) · [pending] · 2026-12-04T16:13 · Custom domain instructions don't work for Cloudflare
-- [12180](https://tbpro.zendesk.com/agent/tickets/12180) · [open] · 2026-12-04T19:08 · Please remove my name from your waiting list
+- [12180](https://tbpro.zendesk.com/agent/tickets/12180) · [pending] · 2026-12-04T19:08 · Please remove my name from your waiting list
 
 ## Solved — last 24h
 
