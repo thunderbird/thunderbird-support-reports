@@ -26,6 +26,18 @@ def _esc(s):
     return html.escape(str(s), quote=True)
 
 
+def _mentions_label(neg, total):
+    """Overlap-table Play Store value, e.g. '25 negative · 40 mentions' ('1 mention' when singular)."""
+    neg, total = int(neg or 0), int(total or 0)
+    return f"{neg} negative · {total} {'mention' if total == 1 else 'mentions'}"
+
+
+def _normalize_mentions_text(text):
+    """Apply the same wording to hand-written overlap rows: 'neg ·' -> 'negative ·', '1 mentions' -> '1 mention'."""
+    text = re.sub(r"\bneg\b(?=\s*·)", "negative", str(text))
+    return re.sub(r"\b1 mentions\b", "1 mention", text)
+
+
 def lede_parts(lede):
     """Split a lede into a headline sentence and scan lines.
 
@@ -100,8 +112,8 @@ def validate_newsletter_config(config, strict=True):
         'narrative.masthead_highlights': narrative.get('masthead_highlights'),
         'narrative.donor_context': narrative.get('donor_context') or (narrative.get('esr_framing') or {}).get('donor_context'),
         'narrative.overlap_notes': narrative.get('overlap_notes'),
-        'narrative.roland_desktop': narrative.get('roland_desktop') or narrative.get('sumo_desktop_signal'),
-        'narrative.roland_android': narrative.get('roland_android') or narrative.get('sumo_android_signal'),
+        'narrative.roland_desktop': narrative.get('roland_desktop') or (narrative.get('sumo_desktop_signal') or narrative.get('roland_desktop')),
+        'narrative.roland_android': narrative.get('roland_android') or (narrative.get('sumo_android_signal') or narrative.get('roland_android')),
         'narrative.github_alignment': narrative.get('github_alignment'),
         'methodology_notes': config.get('methodology_notes'),
     }
@@ -116,6 +128,23 @@ def validate_newsletter_config(config, strict=True):
     if strict:
         sys.exit(message)
     print("  Preview warning: " + message.replace("\n", "\n  "))
+
+
+def donor_appeal_roundup(narrative):
+    """Return (title, basis, items) for the optional Donor Care roundup note.
+
+    Aggregate counts only. Months without narrative.donor_appeal_roundup return
+    ("", "", []) so other months render exactly as before.
+    """
+    block = (narrative or {}).get('donor_appeal_roundup') or {}
+    items = []
+    for entry in block.get('items') or []:
+        if isinstance(entry, dict) and entry.get('theme'):
+            items.append(entry)
+    if not items:
+        return "", "", []
+    return (block.get('title') or 'Donor appeal roundup',
+            str(block.get('basis') or '').strip(), items)
 
 
 def monthly_out_dir(base, year):
@@ -393,6 +422,30 @@ def fetch_k9_discourse(month_prefix):
     }
 
 
+def resolve_k9_discourse(history, month_prefix, month_cap, year):
+    """Live K-9 Discourse data, else cached history.json value; fatal if neither exists."""
+    k9 = fetch_k9_discourse(month_prefix)
+    if k9:
+        print(f"  K-9 Forum: {k9['total_topics']} topics · {k9['solved_pct']}% resolved · {k9['unanswered_pct']}% unanswered")
+        return k9
+    cached = (history or {}).get(month_prefix, {}).get('k9_discourse')
+    if cached and cached.get('total_topics'):
+        print(f"  K-9 Forum: using cached data from history.json ({cached['total_topics']} topics)")
+        return {
+            'total_topics':     cached['total_topics'],
+            'solved':           round(cached['total_topics'] * cached.get('solved_pct', 0) / 100),
+            'solved_pct':       cached.get('solved_pct', 0),
+            'unanswered':       round(cached['total_topics'] * cached.get('unanswered_pct', 0) / 100),
+            'unanswered_pct':   cached.get('unanswered_pct', 0),
+            'top_themes':       list(cached.get('themes', {}).items()),
+            'top_contributors': [],
+        }
+    sys.exit(
+        f"K-9 Discourse fetch failed for {month_cap} {year} ({month_prefix}) and no cached "
+        "value exists in data/history.json; K-9 forum data is required, so the report cannot be generated."
+    )
+
+
 # ── History ───────────────────────────────────────────────────────────────────
 
 def load_history(base):
@@ -520,7 +573,100 @@ def build_kb_articles_html(articles):
     items = ''.join(_item(a) for a in rows)
     notes = list(dict.fromkeys(a['note'] for a in rows if a.get('note')))
     foot = ''.join(f'<p class="footnote">*{_esc(n)}</p>' for n in notes)
-    return f'<div class="panel"><ul class="scan-list">{items}</ul>{foot}</div>'
+    return f'<div class="panel"><div class="panel__title">Articles</div><ul class="scan-list">{items}</ul>{foot}</div>'
+
+
+def _knowledge_rows(entries):
+    """Titles from a list of strings or {title, url} dicts. Blank rows are dropped."""
+    rows = []
+    for entry in entries or []:
+        if isinstance(entry, str):
+            title, url = entry.strip(), ''
+        elif isinstance(entry, dict):
+            title = str(entry.get('title') or '').strip()
+            url = str(entry.get('url') or '').strip()
+        else:
+            continue
+        if title:
+            rows.append((title, url))
+    return rows
+
+
+_RECAP_CSS = (
+    '.recap-list{list-style:none;margin:0;padding:0;counter-reset:recap;'
+    'display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px}'
+    '.recap-list li{counter-increment:recap;position:relative;background:var(--color-surface-base);'
+    'border:1px solid var(--color-surface-border);border-radius:var(--radius-md);'
+    'padding:14px 16px 14px 48px;line-height:1.5}'
+    '.recap-list li::before{content:counter(recap,decimal-leading-zero);position:absolute;left:14px;top:14px;'
+    'font-family:var(--font-mono);font-size:.8rem;color:var(--color-primary);font-weight:700}'
+)
+
+
+def build_recap_section(element_id, heading, items):
+    """Recap chapter (What's new / What's coming next) as numbered cards. Items are plain text, escaped."""
+    cards = "".join(f"<li>{_esc(item)}</li>" for item in items)
+    return (
+        f'<section class="chapter" id="{_esc(element_id)}" data-filter-target="all">'
+        f'<style>{_RECAP_CSS}</style>'
+        '<div class="panel">'
+        f'<h2 class="chapter__title">{_esc(heading)}</h2>'
+        f'<ol class="recap-list">{cards}</ol>'
+        '</div></section>'
+    )
+
+
+def build_macros_html(macros, articles=None):
+    """Thundermail New knowledge: help articles, then macro titles by product."""
+    kb_html = build_kb_articles_html(articles or [])
+    groups = ()
+    if isinstance(macros, dict):
+        groups = (
+            ('Thundermail', macros.get('thundermail') or []),
+            ('Thunderbird', macros.get('thunderbird') or []),
+        )
+    blocks = []
+    for label, titles in groups:
+        items = [title for title, _url in _knowledge_rows(titles)]
+        if not items:
+            continue
+        lis = ''.join(f'<li>{_esc(title)}</li>' for title in items)
+        blocks.append(
+            f'<div class="muted" style="font-weight:600;margin-top:.5rem">{_esc(label)}</div><ul class="scan-list">{lis}</ul>'
+        )
+    macro_html = (
+        f'<div class="panel"><div class="panel__title">Macros</div>{"".join(blocks)}</div>' if blocks else ''
+    )
+    if not kb_html and not macro_html:
+        return ''
+    intro = (
+        '<p class="muted">The content we\'re building comes from what we learn in tickets and community '
+        'iteration, to improve the Thunderbird experience across the ecosystem.</p>'
+    )
+    return (
+        '<h3 class="tm-subhead" id="tm-knowledge">New knowledge</h3>'
+        + intro
+        + kb_html
+        + macro_html
+    )
+
+
+def build_sumo_knowledge_html(entries, element_id, platform="Thunderbird"):
+    """Desktop or mobile SUMO articles. An empty list is an explicit empty line, not invented rows."""
+    rows = _knowledge_rows(entries)
+    if rows:
+        lis = ''.join(
+            f'<li><a href="{_esc(url)}" target="_blank" rel="noopener">{_esc(title)}</a></li>'
+            if url else f'<li>{_esc(title)}</li>'
+            for title, url in rows
+        )
+        body = f'<ul class="scan-list">{lis}</ul>'
+    else:
+        body = f'<ul class="scan-list"><li>No {_esc(platform)} articles were new or substantially rewritten this month</li></ul>'
+    return (
+        f'<h3 class="tm-subhead" id="{_esc(element_id)}">New knowledge</h3>'
+        f'<div class="panel">{body}</div>'
+    )
 
 
 def build_quarterly_review_html(quarterly_review):
@@ -625,6 +771,17 @@ def build_shipped_ideas_html(ideas):
 </div>
 '''
 
+def csat_basis(z, key):
+    """Raw Zendesk figure. Month-over-month change and history use this, so both months are on the same basis."""
+    raw = z.get(f"{key}_raw")
+    return raw if raw is not None else z.get(key)
+
+
+def csat_raw_note(z, key):
+    raw = z.get(f"{key}_raw")
+    return f" (raw {raw}%)" if raw is not None else ""
+
+
 def append_to_history(base, month_prefix, month_cap, year, analysis, config):
     path = base / 'data' / 'history.json'
     history = json.loads(path.read_text()) if path.exists() else {}
@@ -644,9 +801,9 @@ def append_to_history(base, month_prefix, month_cap, year, analysis, config):
         },
         'friction_neg': {t: s['negative'] for t, s in analysis['friction'].items()},
         'zendesk': {
-            'overall_csat':  z.get('overall_csat'),
+            'overall_csat':  csat_basis(z, 'overall_csat'),
             'donor_csat':    z.get('donor_csat'),
-            'tbpro_csat':    z.get('tbpro_csat'),
+            'tbpro_csat':    csat_basis(z, 'tbpro_csat'),
             'total_tickets': z.get('total_tickets'),
             'donor_tickets': z.get('donor_tickets'),
             'tbpro_tickets': z.get('tbpro_tickets'),
@@ -980,6 +1137,16 @@ def build_report(config, analysis, month_cap, year, prev_idea_snapshot=None):
     p = config['prev']
     tbpro_note_md = f"\n*{z['tbpro_csat_note']}*\n" if z.get('tbpro_csat_note') else ''
     donor_note_md = f"\n*{z['donor_csat_note']}*\n" if z.get('donor_csat_note') else ''
+    _rt_title, _rt_basis, _rt_items = donor_appeal_roundup(config.get('narrative') or {})
+    if _rt_items:
+        donor_note_md += f"\n### {_rt_title}\n" + (f"*{_rt_basis}*\n" if _rt_basis else '')
+        donor_note_md += ''.join(
+            f"{i}. **{e['theme']}:** {e.get('percent')}%"
+            + (f" ({e['count']} tickets)" if e.get('count') is not None else '')
+            + (f" — {str(e.get('text')).strip()}" if e.get('text') else '')
+            + "\n"
+            for i, e in enumerate(_rt_items, 1)
+        )
     sumo = config.get('sumo', {})
     ideas = config.get('tbpro_ideas', {})
     narrative = config.get('narrative', {})
@@ -1137,9 +1304,9 @@ def build_report(config, analysis, month_cap, year, prev_idea_snapshot=None):
 
 ---
 ## Support Metrics
-- **Overall CSAT:** {z['overall_csat'] or 'N/A'}% ({mom_pts(z['overall_csat'], p['overall_csat'])} pts MoM) {mom_arrow(z['overall_csat'], p['overall_csat'])}
+- **Overall CSAT (adjusted):** {z['overall_csat'] or 'N/A'}%{csat_raw_note(z, 'overall_csat')}, {mom_pts(csat_basis(z, 'overall_csat'), p['overall_csat'])} pts MoM on raw {mom_arrow(csat_basis(z, 'overall_csat'), p['overall_csat'])}
 - **CSAT — Donor Support:** {z['donor_csat'] or 'N/A'}% ({mom_pts(z['donor_csat'], p['donor_csat'])} pts MoM) {mom_arrow(z['donor_csat'], p['donor_csat'])}{'*' if z.get('donor_csat_note') else ''}
-- **CSAT — Thundermail:** {z['tbpro_csat'] or 'N/A'}%{'*' if z.get('tbpro_csat_note') else ' ✅'}
+- **CSAT — Thundermail (adjusted):** {z['tbpro_csat'] or 'N/A'}%{csat_raw_note(z, 'tbpro_csat')}{'*' if z.get('tbpro_csat_note') else ' ✅'}
 - **Volume:** {z['total_tickets'] or 'N/A'} tickets ({mom_pct(z['total_tickets'], p['total_tickets'])} MoM) — Donor Support {z['donor_tickets'] or 'N/A'}, Thundermail {z['tbpro_tickets'] or 'N/A'}{(', App Store Reviews ' + str(z['appstore_tickets'])) if z.get('appstore_tickets') else ''}
 {tm_load_md.rstrip()}
 {donor_note_md}{tbpro_note_md}
@@ -1147,10 +1314,10 @@ def build_report(config, analysis, month_cap, year, prev_idea_snapshot=None):
 ## Community Support
 
 ### Desktop Forum
-- **Overall solved rate:** {d_solved or 'N/A'}% ({d_mom} pts MoM) · {d_real if d_sumo.get('spam') else d_total} questions · {(' '.join(narrative.get('sumo_desktop_signal')) if isinstance(narrative.get('sumo_desktop_signal'), list) else narrative.get('sumo_desktop_signal')) or '[Key signal from Roland\'s data]'}
+- **Overall solved rate:** {d_solved or 'N/A'}% ({d_mom} pts MoM) · {d_real if d_sumo.get('spam') else d_total} questions · {(' '.join((narrative.get('sumo_desktop_signal') or narrative.get('roland_desktop'))) if isinstance((narrative.get('sumo_desktop_signal') or narrative.get('roland_desktop')), list) else (narrative.get('sumo_desktop_signal') or narrative.get('roland_desktop'))) or '[Key signal from Roland\'s data]'}
 {desktop_notes_md}
 ### Android Forum
-- **Overall solved rate:** {a_solved or 'N/A'}% ({a_mom} pts MoM) · {a_sumo.get('total_questions', '—')} questions · {(' '.join(narrative.get('sumo_android_signal')) if isinstance(narrative.get('sumo_android_signal'), list) else narrative.get('sumo_android_signal')) or '[Key signal]'}
+- **Overall solved rate:** {a_solved or 'N/A'}% ({a_mom} pts MoM) · {a_sumo.get('total_questions', '—')} questions · {(' '.join((narrative.get('sumo_android_signal') or narrative.get('roland_android'))) if isinstance((narrative.get('sumo_android_signal') or narrative.get('roland_android')), list) else (narrative.get('sumo_android_signal') or narrative.get('roland_android'))) or '[Key signal]'}
 
 ---
 ## Android Reviews
@@ -1185,7 +1352,9 @@ Raw data (CSV): [{month_cap.lower()}.csv]({csv_url})
 
 **Trusted contributor %** — share of answered questions where the last (or only) answer came from a trusted contributor.
 
-**CSAT** — share of rated tickets marked Good. Measured on tickets solved in the previous month (October for this report), not tickets created. After a ticket is solved, the customer answers "Did you get the help you needed?" with Good or Bad. A follow-up asks, "Please tell us more about your support experience." Comments are optional. CSAT = Good ÷ (Good + Bad). Donor 13 Good ÷ 17 ratings = 76.5%.
+**CSAT** — share of rated tickets marked Good. Measured on tickets solved in the report month, not tickets created. After a ticket is solved, the customer answers "Did you get the help you needed?" with Good or Bad. A follow-up asks, "Please tell us more about your support experience." Comments are optional. CSAT = Good ÷ (Good + Bad). Full playbook: [What is satisfaction and how do we measure it?](https://app.notion.com/p/mzthunderbird/What-is-satisfaction-and-how-do-we-measure-it-3062df5d45ae805e8ff3ce8d6894d555?source=copy_link)
+
+**Adjusted CSAT** — the Zendesk rating with a manual include or exclude decision based on ticket content. A ticket is excluded when it isn't about the brand it was filed under. The adjusted figure is the headline. The raw figure, before any adjustment, is shown beside it and is the basis for month-over-month change, so the comparison uses the same method each month.
 
 **CSAT response rate** — ratings received ÷ solved tickets surveyed. Low response rates mean a few ratings carry the whole percentage.
 
@@ -1872,9 +2041,9 @@ def build_dashboard_legacy(config, analysis, month_cap, year, today, prev_idea_s
 </div>
 <div class="grid" style="--sc: var(--accent)">
   <div class="card">
-    <div class="label">Thundermail CSAT</div>
+    <div class="label">Thundermail CSAT (adjusted)</div>
     <div class="value up">{z['tbpro_csat'] or '—'}%{'*' if z.get('tbpro_csat_note') else ''}</div>
-    <div class="change {'up' if z['tbpro_csat'] == 100 else 'flat'}">{'Perfect score ✅' if z['tbpro_csat'] == 100 and not z.get('tbpro_csat_note') else ''}</div>
+    <div class="change {'up' if csat_basis(z, 'tbpro_csat') == 100 else 'flat'}">{('raw ' + str(z['tbpro_csat_raw']) + '%') if z.get('tbpro_csat_raw') is not None else ('Perfect score ✅' if z['tbpro_csat'] == 100 and not z.get('tbpro_csat_note') else '')}</div>
   </div>
   <div class="card">
     <div class="label">Thundermail Tickets</div>
@@ -2390,7 +2559,7 @@ def build_dashboard(config, analysis, month_cap, year, today, prev_idea_snapshot
     second_friction = friction_ranked[1] if len(friction_ranked) > 1 else top_friction
     tb_gap = max(0, round(4 - analysis["tb_avg_rating"], 2))
     at_goal = analysis["tb_avg_rating"] >= 4
-    tb_goal_label = "at the 4★ goal" if at_goal else f"{tb_gap:.2f}★ to goal"
+    tb_goal_label = "goal 4.00★" if at_goal else f"{tb_gap:.2f}★ to goal"
     tb_delta = analysis["tb_avg_rating"] - (p.get("tb_avg_rating") or analysis["tb_avg_rating"])
     k9_delta = analysis["k9_avg_rating"] - (p.get("k9_avg_rating") or analysis["k9_avg_rating"])
 
@@ -2407,29 +2576,22 @@ def build_dashboard(config, analysis, month_cap, year, today, prev_idea_snapshot
     ) or '<tr><td colspan="3" class="muted">No all-time ideas loaded.</td></tr>'
     shipped = (ideas.get("landed") or [])[:3]
     inflight = (ideas.get("in_flight") or [])[:3]
-    shipped_body = '<div class="two-col"><div class="panel"><div class="panel__title">Landed</div>' + scan([
-        f'<a href="{safe(i.get("url"))}" target="_blank">{safe(_display_idea_title(i))}</a> · {i.get("votes", 0)} votes'
-        for i in shipped
-    ]) + '</div><div class="panel"><div class="panel__title">In flight</div>' + scan([
-        f'<a href="{safe(i.get("url"))}" target="_blank">{safe(_display_idea_title(i))}</a> · {i.get("votes", 0)} votes'
-        for i in inflight
-    ]) + "</div></div>"
+    # Empty lists are omitted: a panel with no ideas is not rendered, and the drill-down
+    # is skipped entirely when both lists are empty.
+    shipped_panels = []
+    if shipped:
+        shipped_panels.append('<div class="panel"><div class="panel__title">Landed</div>' + scan([
+            f'<a href="{safe(i.get("url"))}" target="_blank">{safe(_display_idea_title(i))}</a> · {i.get("votes", 0)} votes'
+            for i in shipped
+        ]) + '</div>')
+    if inflight:
+        shipped_panels.append('<div class="panel"><div class="panel__title">In flight</div>' + scan([
+            f'<a href="{safe(i.get("url"))}" target="_blank">{safe(_display_idea_title(i))}</a> · {i.get("votes", 0)} votes'
+            for i in inflight
+        ]) + '</div>')
+    shipped_body = (f'<div class="two-col">{"".join(shipped_panels)}</div>') if shipped_panels else ""
 
     # ── Dashboard visuals (scripts/dashboard_visuals.py): inline SVG, aggregate counts only ──
-    donor_counts = viz.csat_counts(
-        z.get("donor_csat"), z.get("donor_csat_counts"),
-        [z.get("donor_csat_note"), narrative.get("donor_context"),
-         (narrative.get("esr_framing") or {}).get("donor_context")],
-    )
-    tm_counts = viz.csat_counts(z.get("tbpro_csat"), z.get("tbpro_csat_counts"), [z.get("tbpro_csat_note")])
-    donor_funnel = viz.csat_funnels_block([viz.csat_funnel_html(
-        f"Donor Support CSAT, {month_cap} {year}", z.get("donor_csat"), donor_counts,
-        "Source: this month’s YAML (zendesk.donor_csat plus the rating counts quoted in the donor note). Aggregate counts only; no ticket text.",
-    )], heading="Donor CSAT funnel")
-    tm_funnel = viz.csat_funnels_block([viz.csat_funnel_html(
-        f"Thundermail CSAT, {month_cap} {year}", z.get("tbpro_csat"), tm_counts,
-        "Source: this month’s YAML (zendesk.tbpro_csat plus the rating counts quoted in tbpro_csat_note). Aggregate counts only; no ticket text.",
-    )], heading="Thundermail CSAT funnel")
     friction_bands_chart = viz.friction_bands_html(
         analysis.get("friction_bands"), month_cap, analysis["tb_count"], analysis["k9_count"],
     )
@@ -2438,25 +2600,27 @@ def build_dashboard(config, analysis, month_cap, year, today, prev_idea_snapshot
         {**p, "appstore_tickets": p.get("appstore_tickets", p.get("replies_to_low_star"))},
         month_cap, str(config.get("prev_month") or "Prior month"),
     )
-    trend_chart = viz.trend_strip_html(viz.build_trend_series(history, month_prefix, {
-        ("zendesk", "overall_csat"): z.get("overall_csat"),
+    trend_series = viz.build_trend_series(history, month_prefix, {
+        ("zendesk", "overall_csat"): csat_basis(z, "overall_csat"),
         ("zendesk", "donor_csat"): z.get("donor_csat"),
-        ("zendesk", "tbpro_csat"): z.get("tbpro_csat"),
+        ("zendesk", "tbpro_csat"): csat_basis(z, "tbpro_csat"),
         ("zendesk", "total_tickets"): z.get("total_tickets"),
         ("play_store", "tb_avg_rating"): analysis.get("tb_avg_rating"),
         ("play_store", "k9_avg_rating"): analysis.get("k9_avg_rating"),
         ("sumo", "desktop_solved_rate"): d_sumo.get("overall_solved_rate"),
         ("sumo", "android_solved_rate"): a_sumo.get("overall_solved_rate"),
-    }), month_prefix)
+    })
+    # Top strip: CSAT x3, Zendesk volume, SUMO x2. Play Store rating trends sit in Android Reviews.
+    trend_chart = viz.trend_strip_html(trend_series, month_prefix, group="top")
+    rating_trend_chart = viz.trend_strip_html(trend_series, month_prefix, group="android")
 
     thundermail_body = cards([
-        ("Thundermail CSAT", f'{safe(z.get("tbpro_csat"))}%', pts_delta(z.get("tbpro_csat"), p.get("tbpro_csat")), ""),
+        ("Thundermail CSAT (adjusted)", f'{safe(z.get("tbpro_csat"))}%', pts_delta(csat_basis(z, "tbpro_csat"), p.get("tbpro_csat")), ""),
         ("Tickets", safe(z.get("tbpro_tickets")), pct_delta(z.get("tbpro_tickets"), p.get("tbpro_tickets")), ""),
         ("New ideas", len(ideas.get("new_this_month", [])), month_cap, ""),
     ])
     if z.get("tbpro_csat_note"):
         thundermail_body += f'<p class="footnote">*{safe(z["tbpro_csat_note"])}</p>'
-    thundermail_body += tm_funnel
     if thundermail_load:
         surfaces = thundermail_load.get("posthog_surfaces") or {}
         services = thundermail_load.get("zendesk_services") or {}
@@ -2475,19 +2639,30 @@ def build_dashboard(config, analysis, month_cap, year, today, prev_idea_snapshot
             ("Webmail", "webmail", webmail_tickets),
         ]
         load_rows = ""
+        # Surfaces PostHog is not recording. Show that, never a misleading 0. Set under narrative.untracked_surfaces.
+        untracked = narrative.get("untracked_surfaces") or {}
         for service_label, surface_key, service in surface_rows:
             people = surfaces.get(surface_key)
-            note = (service.get("note") or "").strip()
+            gap = untracked.get(surface_key) or {}
+            note = (gap.get("note") or service.get("note") or "").strip()
             label_html = safe(service_label)
             if note:
                 label_html += f'<div class="tbl-sub">{safe(note)}</div>'
+            if gap:
+                people_cell = safe(gap.get("label") or "Not tracked")
+                rate_cell = "—"
+            else:
+                people_cell = safe(people)
+                rate_cell = (
+                    f'{safe(surface_rates.get(surface_key))}'
+                    f'{"%" if surface_rates.get(surface_key) is not None else ""}'
+                )
             load_rows += (
                 f"<tr><td>{label_html}</td>"
-                f'<td class="num">{safe(people)}</td>'
+                f'<td class="num">{people_cell}</td>'
                 f'<td class="num">{safe(service.get("tickets"))}</td>'
                 f'<td class="num">{safe(service.get("unique_requesters"))}</td>'
-                f'<td class="num">{safe(surface_rates.get(surface_key))}'
-                f'{"%" if surface_rates.get(surface_key) is not None else ""}</td></tr>'
+                f'<td class="num">{rate_cell}</td></tr>'
             )
         load_body = cards([
             ("PostHog-visible users", safe(thundermail_load.get("posthog_visible_users")), load_delta("posthog_visible_users_pct", "%"), ""),
@@ -2498,6 +2673,9 @@ def build_dashboard(config, analysis, month_cap, year, today, prev_idea_snapshot
         method_items = list(thundermail_load.get("methodology_scan") or [])
         if not method_items and thundermail_load.get("methodology"):
             method_items = [thundermail_load["methodology"]]
+        # Lisa: the Thundermail section does not show the "Appointment contact rate is directional" sentence.
+        method_items = [m for m in (re.sub(r"\s*The Appointment contact rate is directional[^.]*\.", "", str(item)).strip()
+                                    for item in method_items) if m]
         load_body += (
             '<div class="panel"><table><thead><tr><th>Surface</th>'
             '<th class="num">PostHog people</th><th class="num">Tickets</th>'
@@ -2521,7 +2699,8 @@ def build_dashboard(config, analysis, month_cap, year, today, prev_idea_snapshot
                 repeat_contactor_hint(repeat), True,
             )
     thundermail_body += '<h3 class="tm-subhead" id="tm-ideas">Ideas</h3>'
-    thundermail_body += drill("tm-shipped", "Shipped &amp; in flight", shipped_body, opened=True)
+    if shipped_body:
+        thundermail_body += drill("tm-shipped", "Shipped &amp; in flight", shipped_body, opened=True)
     quarterly_review_html = build_quarterly_review_html(quarterly_review)
     if quarterly_review_html:
         thundermail_body += drill(
@@ -2543,13 +2722,9 @@ def build_dashboard(config, analysis, month_cap, year, today, prev_idea_snapshot
         "5 rows",
     )
     kb_articles = config.get("thundermail_kb_articles") or []
-    kb_html = build_kb_articles_html(kb_articles)
-    if kb_html:
-        thundermail_body += '<h3 class="tm-subhead" id="tm-help">Knowledge Base</h3>'
-        thundermail_body += drill(
-            "tm-kb", "New KB articles", kb_html,
-            f'{len([a for a in kb_articles if a.get("url")])} published', True,
-        )
+    knowledge_html = build_macros_html(config.get("macros_created"), kb_articles)
+    if knowledge_html:
+        thundermail_body += knowledge_html
 
     k9_theme_map = dict((k9_discourse or {}).get("top_themes", []))
     push = analysis["friction"].get("Push / Notification Sync", {})
@@ -2580,15 +2755,15 @@ def build_dashboard(config, analysis, month_cap, year, today, prev_idea_snapshot
     if overlap_notes.get("rows"):
         overlap_html = "".join(
             f'<tr><td class="tbl-strong">{safe(row.get("signal"))}</td>'
-            f'<td>{safe(row.get("play_store"))}</td>'
-            f'<td>{safe(row.get("sumo_android"))}</td>'
-            f'<td>{safe(row.get("k9_forum"))}</td>'
+            f'<td class="num overlap-count">{safe(_normalize_mentions_text(row.get("play_store")) if row.get("play_store") not in (None, "") else None)}</td>'
+            f'<td class="num">{safe(row.get("sumo_android"))}</td>'
+            f'<td class="num">{safe(row.get("k9_forum"))}</td>'
             f'<td>{safe(row.get("read"))}</td></tr>'
             for row in overlap_notes["rows"]
         )
     else:
         overlap_html = "".join(
-            f'<tr><td class="tbl-strong">{name}</td><td class="num">{vals.get("negative", 0)} neg · {vals.get("total", 0)} mentions</td>'
+            f'<tr><td class="tbl-strong">{name}</td><td class="num overlap-count">{_mentions_label(vals.get("negative", 0), vals.get("total", 0))}</td>'
             f'<td class="num">{sumo_count or "—"}</td><td class="num">{k9_count or "—"}</td><td>{read}</td></tr>'
             for name, vals, sumo_count, k9_count, read in overlap_rows
         )
@@ -2628,18 +2803,30 @@ def build_dashboard(config, analysis, month_cap, year, today, prev_idea_snapshot
     )
     android_body = cards([
         ("TB Avg Rating", f'{analysis["tb_avg_rating"]:.2f}★',
-         (f"{tb_delta:+.2f} · ★ first month at the 4★ goal" if at_goal else f"{tb_delta:+.2f} · {tb_goal_label}"),
+         (f"{tb_delta:+.2f} · goal 4.00★" if at_goal else f"{tb_delta:+.2f} · {tb_goal_label}"),
          "up" if at_goal else ""),
         ("K-9 Avg Rating", f'{analysis["k9_avg_rating"]:.2f}★', f"{k9_delta:+.2f}", ""),
         ("Combined", f'{analysis["overall_avg_rating"]:.2f}★', f'{analysis["total_count"]} reviews', ""),
         ("Rating changes", rating_change_value, f'{rating_changes.get("matched", 0)} matched Review Links', ""),
-        ("Review tickets", analysis["replies_to_low_star"], f'down/up from {safe(p.get("replies_to_low_star"))}', ""),
+        ("Review tickets", analysis["replies_to_low_star"],
+         (f'{"up" if analysis["replies_to_low_star"] > (p.get("replies_to_low_star") or 0) else "down" if analysis["replies_to_low_star"] < (p.get("replies_to_low_star") or 0) else "unchanged"} '
+          f'from {safe(p.get("replies_to_low_star"))} '
+          f'({analysis["replies_to_low_star"] - (p.get("replies_to_low_star") or 0):+d})'), ""),
     ])
     play_shots = []
     for fig in config.get("play_listing_figures") or []:
         src = str((fig or {}).get("src") or "").strip()
         if not re.fullmatch(r"[A-Za-z0-9._-]+\.(png|webp|jpe?g)", src):
             continue
+        shot_path = monthly_out_dir(Path(__file__).parent.parent, year) / src
+        if shot_path.is_file():
+            try:
+                viz.check_listing_image_type(shot_path)
+            except ValueError as err:
+                # Abort from November 2026 onward; earlier months (October's JPEG-as-.png files) warn only.
+                if (int(year), int(config["month_num"])) >= (2026, 11):
+                    sys.exit(f"Play listing screenshot check failed: {err}")
+                print(f"  Warning: {err} (warn-only for months before November 2026)")
         caption = safe(fig.get("caption") or "Play Store")
         alt = safe(fig.get("alt") or fig.get("caption") or "Play Store")
         play_shots.append(
@@ -2650,6 +2837,11 @@ def build_dashboard(config, analysis, month_cap, year, today, prev_idea_snapshot
     if play_shots:
         android_body += f'<div class="two-col play-shots">{"".join(play_shots)}</div>'
     android_body += '<div class="two-col"><figure class="figure"><div class="figure__frame"><div class="chart-wrap"><canvas id="tbStarChart"></canvas></div></div><figcaption class="figure__caption">Thunderbird star distribution.</figcaption></figure><figure class="figure"><div class="figure__frame"><div class="chart-wrap"><canvas id="k9StarChart"></canvas></div></div><figcaption class="figure__caption">K-9 star distribution.</figcaption></figure></div>'
+    android_body += (
+        '<figure><div class="figure__frame"><div class="chart-wrap"><canvas id="ratingTrendChart"></canvas></div></div>'
+        '<figcaption class="footnote">Monthly Play Store averages; dashed line = 4★ goal.</figcaption></figure>'
+    )
+    android_body += rating_trend_chart
     android_body += drill("android-friction", "Top friction points · ranked by negative mentions", '<div class="friction">' + "".join(friction_rows) + "</div>" + friction_bands_chart, "5 themes", True)
     if methodology_notes:
         android_body += drill(
@@ -2659,7 +2851,7 @@ def build_dashboard(config, analysis, month_cap, year, today, prev_idea_snapshot
         )
     android_body += drill(
         "android-overlap", "Strongest signals · where Android channels overlap",
-        f'<div class="panel"><p class="tbl-sub">{safe(overlap_notes.get("intro") or "Play Store, SUMO Android and the K-9 forum are three entry points to the Thunderbird for Android codebase. Counts sit side by side and are never summed.")}</p><table class="overlap-table"><thead><tr><th>Signal</th><th>Play Store · TB+K-9</th><th>SUMO Android</th><th>K-9 forum</th><th>Overlap read</th></tr></thead><tbody>{overlap_html}</tbody></table>{f"""<p class="footnote">{safe(overlap_notes.get("footnote"))}</p>""" if overlap_notes.get("footnote") else ""}</div>',
+        f'<div class="panel"><p class="tbl-sub overlap-intro">{safe(overlap_notes.get("intro") or "Play Store, SUMO Android and the K-9 forum are three entry points to the Thunderbird for Android codebase. Counts sit side by side and are never summed.")}</p><table class="overlap-table"><thead><tr><th>Signal</th><th class="num overlap-count">Play Store · TB+K-9</th><th class="num">SUMO Android</th><th class="num">K-9 forum</th><th>Overlap read</th></tr></thead><tbody>{overlap_html}</tbody></table>{f"""<p class="footnote">{safe(overlap_notes.get("footnote"))}</p>""" if overlap_notes.get("footnote") else ""}</div>',
         "three channels", True, "overlap",
     )
     android_body += drill(
@@ -2669,12 +2861,11 @@ def build_dashboard(config, analysis, month_cap, year, today, prev_idea_snapshot
     )
     if at_goal:
         prev_tb = p.get("tb_avg_rating")
-        from_goal = f"Up from {prev_tb:.2f}★. " if isinstance(prev_tb, (int, float)) else ""
-        milestone_line = str(narrative.get("play_milestone") or "").strip()
+        from_goal = f"Previous month: {prev_tb:.2f}★. " if isinstance(prev_tb, (int, float)) else ""
         goal_scan = scan([
             (
                 f"<strong>Thunderbird for Android {analysis['tb_avg_rating']:.2f}★:</strong> "
-                f"{safe(milestone_line) if milestone_line else 'At the 4★ goal.'} "
+                f"Goal 4.00★. "
                 f"{from_goal}{analysis['rating_dist_tb'].get('5', 0)} of {analysis['tb_count']} reviews are 5★."
             ),
             f"<strong>{safe(top_friction[0])}:</strong> {top_friction[1]['negative']} negative mentions. Later lever.",
@@ -2699,6 +2890,21 @@ def build_dashboard(config, analysis, month_cap, year, today, prev_idea_snapshot
         or (narrative.get("esr_framing") or {}).get("donor_context")
         or "Donor-brand tickets and satisfaction for the month."
     )
+    _rt_title, _rt_basis, _rt_items = donor_appeal_roundup(narrative)
+    donor_roundup_html = ""
+    if _rt_items:
+        donor_roundup_html = (
+            '<div class="takeaway" id="donor-appeal-roundup">'
+            f'<div class="takeaway__label">{safe(_rt_title)}</div>'
+            + (f'<p>{safe(_rt_basis)}</p>' if _rt_basis else '')
+            + scan([
+                f'<strong>{safe(e["theme"])}:</strong> {safe(e.get("percent"))}%'
+                + (f' ({safe(e["count"])} tickets)' if e.get("count") is not None else '')
+                + (f'. {safe(e.get("text"))}' if e.get("text") else '')
+                for e in _rt_items
+            ])
+            + '</div>'
+        )
 
     def roland_table(items, columns):
         rows = ""
@@ -2750,6 +2956,11 @@ def build_dashboard(config, analysis, month_cap, year, today, prev_idea_snapshot
                     parts.append(f"<li>{with_links(text)}</li>")
         return '<ul class="scan-list">' + "".join(parts) + "</ul>" if parts else ""
     android_lines = narrative_lines(narrative.get("sumo_android_signal") or narrative.get("roland_android"))
+    android_source = narrative.get("roland_android") or narrative.get("sumo_android_signal") or []
+    if isinstance(android_source, str):
+        android_source = [android_source]
+    elif not isinstance(android_source, list):
+        android_source = []
     if d_priorities:
         desktop_body += drill("desktop-signals", f"{month_cap} engineering signals", roland_table(d_priorities, [("cluster", "Signal", False), ("aug", "Questions", True), ("resolved_pct", "Resolved", True), ("known_status", "Read", False)]), f"{len(d_priorities)} clusters", True)
 
@@ -2766,6 +2977,11 @@ def build_dashboard(config, analysis, month_cap, year, today, prev_idea_snapshot
         android_forum_body += f'<div class="alert-panel">{scan([safe(low_volume), safe(version_caveat)])}</div>'
     if a_priorities:
         android_forum_body += drill("sumo-android-clusters", "Top clusters · Roland AI read", roland_table(a_priorities[:6], [("cluster", "Cluster", False), ("aug", "Questions", True), ("severity", "Severity", True), ("resolved_pct", "Resolved", True)]), f"{len(a_priorities[:6])} clusters", True)
+    sumo_kb = config.get("sumo_kb_articles") or {}
+    if not isinstance(sumo_kb, dict):
+        sumo_kb = {}
+    desktop_body += build_sumo_knowledge_html(sumo_kb.get("desktop"), "sumo-desktop-knowledge", "Thunderbird Desktop")
+    android_forum_body += build_sumo_knowledge_html(sumo_kb.get("mobile"), "sumo-android-knowledge", "Thunderbird for Android")
 
     if k9_discourse:
         theme_rows = "".join(
@@ -2787,51 +3003,23 @@ def build_dashboard(config, analysis, month_cap, year, today, prev_idea_snapshot
     headline = narrative.get("dashboard_headline") or (lede_headline.split(". ")[0].rstrip(".") if lede_headline else "")
     lede_block = lede_html(lede_raw)
     def milestone_hero():
-        """Party-hat hero only when this month's Thunderbird CSV average is at the 4★ goal."""
-        line = str(narrative.get("play_milestone") or "").strip()
-        if analysis["tb_avg_rating"] < 4 or not line:
+        """Neutral goal block when this month's Thunderbird CSV average is at the 4★ goal. Facts only."""
+        if analysis["tb_avg_rating"] < 4:
             return f'<h1 class="masthead__headline">{safe(headline)}</h1>'
         prev_tb = p.get("tb_avg_rating")
-        from_bit = f"From {prev_tb:.2f}★. " if isinstance(prev_tb, (int, float)) else ""
+        from_bit = f"Previous month: {prev_tb:.2f}★. " if isinstance(prev_tb, (int, float)) else ""
         fives = analysis["rating_dist_tb"].get("5", 0)
-        def star(left, top, size, delay):
-            return (
-                f'<svg class="milestone__bit milestone__bit--star" style="left:{left};top:{top};animation-delay:{delay}" '
-                f'viewBox="0 0 24 24" width="{size}" height="{size}" aria-hidden="true">'
-                f'<path fill="currentColor" d="M12 1.6 14.7 8l6.7.5-5.1 4.2 1.7 6.6L12 15.8 6 19.3l1.7-6.6L2.6 8.5 9.3 8z"/>'
-                f'</svg>'
-            )
-        def hat(left, top, size, delay, fill):
-            return (
-                f'<svg class="milestone__bit milestone__bit--hat" style="left:{left};top:{top};animation-delay:{delay}" '
-                f'viewBox="0 0 32 32" width="{size}" height="{size}" aria-hidden="true">'
-                f'<path fill="{fill}" d="M16 2 29 26H3Z"/>'
-                f'<ellipse cx="16" cy="26" rx="14" ry="3.2" fill="#6d8bff"/>'
-                f'<circle cx="16" cy="3.2" r="2.2" fill="#e8e6f2"/>'
-                f'</svg>'
-            )
-        sky = "".join([
-            star("4%", "6px", 18, "0s"),
-            star("22%", "0", 12, ".12s"),
-            star("78%", "4px", 16, ".22s"),
-            star("90%", "28px", 11, ".34s"),
-            star("62%", "0", 14, ".08s"),
-            hat("70%", "18px", 28, ".18s", "#ff8a3d"),
-            hat("38%", "2px", 22, ".28s", "#34d27b"),
-            hat("86%", "8px", 24, ".4s", "#b794ff"),
-        ])
         return (
             f'<div class="milestone">'
-            f'<div class="milestone__sky" aria-hidden="true">{sky}</div>'
             f'<p class="milestone__kicker">Annual goal · Thunderbird for Android · 4.0★</p>'
             f'<h1 class="milestone__score">{analysis["tb_avg_rating"]:.2f}★</h1>'
-            f'<p class="milestone__line">{safe(line)}</p>'
+            f'<p class="milestone__line">Thunderbird average: {analysis["tb_avg_rating"]:.2f}★ (goal 4.00★)</p>'
             f'<p class="milestone__sub">{from_bit}{fives} of {analysis["tb_count"]} reviews are 5★.</p>'
             f'</div>'
         )
     hero_html = milestone_hero()
     masthead_highlights = safe_scan(narrative.get("masthead_highlights")) if narrative.get("masthead_highlights") else scan([
-        f'<strong>Overall CSAT:</strong> {safe(p.get("overall_csat"))}% → {safe(z.get("overall_csat"))}%',
+        f'<strong>Overall CSAT (adjusted):</strong> {safe(p.get("overall_csat"))}% → {safe(csat_basis(z, "overall_csat"))}% raw, {safe(z.get("overall_csat"))}% adjusted',
         f'<strong>Donor:</strong> {safe(p.get("donor_tickets"))} → {safe(z.get("donor_tickets"))} tickets',
         f'<strong>Thundermail:</strong> {safe(p.get("tbpro_tickets"))} → {safe(z.get("tbpro_tickets"))} tickets',
         f'<strong>Play Store:</strong> TB {analysis["tb_avg_rating"]:.2f}★ · K-9 {analysis["k9_avg_rating"]:.2f}★ · {safe(top_friction[0])} leads friction',
@@ -2849,14 +3037,14 @@ def build_dashboard(config, analysis, month_cap, year, today, prev_idea_snapshot
             ("Donor tickets", safe(z.get("donor_tickets")), pct_delta(z.get("donor_tickets"), p.get("donor_tickets")), ""),
             ("Share of volume", f'{round((z.get("donor_tickets") or 0)/(z.get("total_tickets") or 1)*100)}%', "all brands", ""),
             ("All-brand volume", safe(z.get("total_tickets")), pct_delta(z.get("total_tickets"), p.get("total_tickets")), ""),
-        ]) + f'<div class="takeaway"><div class="takeaway__label">The read</div><p>{donor_appeal}</p></div>' + donor_funnel),
+        ]) + f'<div class="takeaway"><div class="takeaway__label">The read</div><p>{donor_appeal}</p></div>' + donor_roundup_html),
         chapter(2, "thundermail", "Thundermail", "Support and product ideas", scan([
             f'{safe(z.get("tbpro_tickets"))} tickets ({pct_delta(z.get("tbpro_tickets"), p.get("tbpro_tickets"))} MoM)',
             f'{safe(z.get("tbpro_csat"))}% CSAT',
             f'{len(ideas.get("new_this_month", []))} new FeatureOS ideas',
         ]), thundermail_body),
         chapter(3, "android", "Android Reviews", "The rating", scan([
-            (f'Thunderbird {analysis["tb_avg_rating"]:.2f}★ ({tb_delta:+.2f}), the first month at the 4★ goal.'
+            (f'Thunderbird average: {analysis["tb_avg_rating"]:.2f}★ ({tb_delta:+.2f}; goal 4.00★).'
              if at_goal else f'Thunderbird {analysis["tb_avg_rating"]:.2f}★ ({tb_delta:+.2f}).'),
             *[safe(line) for line in (narrative.get("android_context") or []) if str(line).strip()],
             f'K-9 {analysis["k9_avg_rating"]:.2f}★ ({k9_delta:+.2f}).',
@@ -2864,7 +3052,7 @@ def build_dashboard(config, analysis, month_cap, year, today, prev_idea_snapshot
             f'<a href="#overlap">Cross-channel overlap →</a>',
         ]), android_body),
         chapter(4, "sumo-desktop", "Desktop Forum · SUMO", "Desktop engineering signals", scan_rich(desktop_source), desktop_body),
-        chapter(5, "sumo-android", "Android Forum · SUMO", "Small samples need explicit caveats", safe_scan(android_lines), android_forum_body),
+        chapter(5, "sumo-android", "Android Forum · SUMO", "Small samples", scan_rich(android_source) or safe_scan(["None"]), android_forum_body),
         chapter(6, "k9-forum", "K-9 Forum · Discourse · TfA codebase", "A third entry point to Android support demand", scan([
             f'{(k9_discourse or {}).get("total_topics", "—")} new topics',
             "Read alongside Play Store and SUMO Android, not as a separate product.",
@@ -2872,22 +3060,19 @@ def build_dashboard(config, analysis, month_cap, year, today, prev_idea_snapshot
     ]
 
     asks = [str(item).strip() for item in (narrative.get("asks") or []) if str(item).strip()]
-    chart_html = (
-        '<figure><div class="figure__frame"><div class="chart-wrap"><canvas id="ratingTrendChart"></canvas></div></div>'
-        '<figcaption class="footnote">Monthly Play Store averages; dashed line = 4★ goal.</figcaption></figure>'
-    )
+    # The Play Store averages chart now renders only inside the Android · TfA chapter (android_body).
     if asks:
         lead_inner = (
-            f'<div class="lead__grid">{chart_html}'
-            f'<div class="takeaway"><div class="takeaway__label">What we are asking for</div>{safe_scan(asks)}</div></div>'
+            f'<div class="takeaway"><div class="takeaway__label">What we are asking for</div>{safe_scan(asks)}</div>'
         )
     else:
-        lead_inner = chart_html
+        lead_inner = ""
+    lead_section = f'<!-- SECTION: lead --><section class="lead"><div class="wrap">{lead_inner}</div></section>' if lead_inner else ""
 
     def rrr_html(raw):
-        blocks, title, bullets = [], None, []
+        blocks, title, bullets, sub = [], None, [], None
         def flush():
-            nonlocal title, bullets
+            nonlocal title, bullets, sub
             if title or bullets:
                 heading = re.sub(r"[*_#]+", "", title or "").strip()
                 heading = re.sub(r"^[^\w]+|[^\w]+$", "", heading).strip()
@@ -2897,8 +3082,9 @@ def build_dashboard(config, analysis, month_cap, year, today, prev_idea_snapshot
                 heading = heading or "Section"
                 items = "".join(f"<li>{android_issue_links(item)}</li>" for item in bullets)
                 slug = re.sub(r"[^a-z]", "", heading.lower())
-                blocks.append(f'<h3 id="{slug}">{safe(heading)}</h3><ul class="scan-list">{items}</ul>')
-            title, bullets = None, []
+                sub_html = f'<p class="muted">{safe(sub)}</p>' if sub else ""
+                blocks.append(f'<h3 id="{slug}">{safe(heading)}</h3>{sub_html}<ul class="scan-list">{items}</ul>')
+            title, bullets, sub = None, [], None
         for line in str(raw or "").splitlines():
             text = line.strip()
             if not text:
@@ -2908,11 +3094,19 @@ def build_dashboard(config, analysis, month_cap, year, today, prev_idea_snapshot
                 title = text
             elif text.startswith("- "):
                 bullets.append(text[2:].strip())
+            elif title and not bullets and sub is None:
+                sub = text
         flush()
         return "".join(blocks) or f'<p>{safe(raw)}</p>'
 
     rrr_raw = narrative.get("receive_resolve_resound") or ""
     rrr_body = rrr_html(rrr_raw)
+    whats_new = [str(item).strip() for item in (narrative.get("whats_new") or []) if str(item).strip()]
+    if whats_new:
+        sections.append(build_recap_section("whats-new", "What's new in this report", whats_new))
+    whats_next = [str(item).strip() for item in (narrative.get("whats_next") or []) if str(item).strip()]
+    if whats_next:
+        sections.append(build_recap_section("whats-next", "What's coming next to support", whats_next))
     sections.append(chapter(7, "rrr", "CX Framework", "Receive · Resolve · Resound", "How this month maps to Thunderbird Support’s action framework.", rrr_body))
 
     return f'''<!DOCTYPE html>
@@ -2930,7 +3124,7 @@ def build_dashboard(config, analysis, month_cap, year, today, prev_idea_snapshot
 /* CSS REGION: layout */
 .topbar{{position:sticky;top:0;z-index:20;background:var(--color-surface-lower);border-bottom:1px solid var(--color-surface-border)}}.topbar__inner{{width:min(1180px,calc(100% - 32px));margin:auto;min-height:52px;display:flex;align-items:center;justify-content:space-between;gap:16px}}.topbar__brand{{font-weight:700;color:var(--color-text-base)}}.topbar__nav,.nav-group{{display:flex;align-items:center;gap:5px;overflow:auto}}.topbar__nav a{{color:var(--color-text-muted);font-size:.75rem;padding:7px;white-space:nowrap}}.topbar__nav a.is-active{{color:var(--color-text-base);background:var(--color-surface-raised)}}.nav-group{{border:1px solid var(--c-android);border-radius:99px;padding:2px 5px}}.nav-group__lbl,.filter-group__lbl{{font-size:.62rem;font-weight:700;text-transform:uppercase;color:var(--c-android);white-space:nowrap}}.dot{{width:7px;height:7px;display:inline-block;border-radius:50%;margin-right:5px}}
 .masthead{{padding:var(--space-48) 0 var(--space-32);border-bottom:1px solid var(--color-surface-border)}}.nameplate{{display:flex;justify-content:space-between;border-bottom:1px solid var(--color-surface-border);padding-bottom:24px}}.nameplate__title,.eyebrow,.chapter__kicker,.takeaway__label,.panel__title{{font-size:.7rem;font-weight:700;text-transform:uppercase;letter-spacing:.1em}}.nameplate__issue{{font: .72rem var(--font-mono);color:var(--color-text-muted);text-align:right}}.masthead__quarter,.panel,.takeaway,.alert-panel,.method-panel,.figure__frame{{background:var(--color-surface-raised);border:1px solid var(--color-surface-border);border-radius:var(--radius-md);padding:var(--space-16)}}.masthead__quarter{{margin:24px 0}}.eyebrow{{color:var(--color-primary)}}.masthead__headline{{font-size:clamp(2rem,5vw,4.15rem);line-height:1.02;letter-spacing:-.045em;max-width:980px}}.scan-list{{margin:0;padding-left:1.15rem;display:grid;gap:8px}}.scan-list .scan-list{{margin-top:8px}}.ribbon{{background:var(--color-surface-lower);padding:24px 0}}.ribbon__grid,.stat-grid{{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}}.figure-stat,.stat-card{{background:var(--color-surface-raised);border:1px solid var(--color-surface-border);border-top:3px solid var(--chapter-color,var(--color-primary));border-radius:var(--radius-md);padding:16px}}.figure-stat__val,.stat-card__val{{font-size:1.7rem;font-weight:700}}.figure-stat__lbl,.stat-card__lbl,.figure-stat__delta,.stat-card__delta{{font-size:.7rem;color:var(--color-text-muted)}}.stat-card__sub{{font-size:.72rem;color:var(--color-text-muted);margin-top:var(--space-8)}}.stat-grid--3{{grid-template-columns:repeat(3,minmax(0,1fr))}}.lead{{padding:32px 0}}.lead__grid,.two-col{{display:grid;grid-template-columns:1fr 1fr;gap:16px}}.chart-wrap{{height:260px}}
-.filterbar{{position:sticky;top:52px;z-index:15;display:flex;align-items:center;gap:8px;overflow:auto;padding:12px 0;background:var(--color-surface-base);border-bottom:1px solid var(--color-surface-border)}}.filter-btn{{border:1px solid var(--color-surface-border);background:var(--color-surface-raised);color:var(--color-text-secondary);border-radius:99px;padding:6px 10px;white-space:nowrap;cursor:pointer}}.filter-btn.is-active{{border-color:var(--color-primary);color:var(--color-text-base)}}.filter-group{{display:flex;align-items:center;gap:8px;border:1px dashed var(--c-android);border-radius:99px;padding:4px 8px}}.drill-toggle{{margin-left:auto}}.chapter{{padding:48px 0;border-bottom:1px solid var(--color-surface-border);scroll-margin-top:112px}}.chapter__head{{display:grid;grid-template-columns:56px 1fr;gap:16px;margin-bottom:24px}}.chapter__num{{font-family:var(--font-mono);color:var(--chapter-color)}}.chapter__kicker{{color:var(--chapter-color)}}.chapter__title{{font-size:clamp(1.55rem,3vw,2.5rem);line-height:1.1;margin:8px 0}}.chapter__standfirst{{color:var(--color-text-secondary);max-width:900px}}.panel{{overflow:auto}}table{{width:100%;border-collapse:collapse;font-size:.82rem}}th{{text-align:left;color:var(--color-text-muted);font-size:.67rem;text-transform:uppercase;padding:9px 10px;border-bottom:1px solid var(--color-surface-border);white-space:nowrap}}td{{padding:10px;border-bottom:1px solid var(--color-surface-border);vertical-align:top}}th.num,td.num{{width:1%;white-space:nowrap}}td.tbl-label,.overlap-table td,.overlap-table th{{white-space:normal;overflow:visible;height:auto;vertical-align:top}}.overlap-table{{table-layout:auto;height:auto;width:100%}}.overlap-table tr{{height:auto}}.overlap-table td:first-child{{min-width:12rem}}.ideas{{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}}.idea-chip{{display:grid;grid-template-columns:auto 1fr;gap:2px 9px;padding:12px;border:1px solid var(--color-surface-border);border-radius:6px}}.idea-chip__votes{{grid-row:1/3;color:var(--c-thundermail);font-family:var(--font-mono);font-weight:700}}.idea-chip__tag{{font-size:.67rem;color:var(--color-text-muted)}}
+.filterbar{{position:sticky;top:52px;z-index:15;display:flex;align-items:center;gap:8px;overflow:auto;padding:12px 0;background:var(--color-surface-base);border-bottom:1px solid var(--color-surface-border)}}.filter-btn{{border:1px solid var(--color-surface-border);background:var(--color-surface-raised);color:var(--color-text-secondary);border-radius:99px;padding:6px 10px;white-space:nowrap;cursor:pointer}}.filter-btn.is-active{{border-color:var(--color-primary);color:var(--color-text-base)}}.filter-group{{display:flex;align-items:center;gap:8px;border:1px dashed var(--c-android);border-radius:99px;padding:4px 8px}}.drill-toggle{{margin-left:auto}}.chapter{{padding:48px 0;border-bottom:1px solid var(--color-surface-border);scroll-margin-top:112px}}.chapter__head{{display:grid;grid-template-columns:56px 1fr;gap:16px;margin-bottom:24px}}.chapter__num{{font-family:var(--font-mono);color:var(--chapter-color)}}.chapter__kicker{{color:var(--chapter-color)}}.chapter__title{{font-size:clamp(1.55rem,3vw,2.5rem);line-height:1.1;margin:8px 0}}.chapter__standfirst{{color:var(--color-text-secondary);max-width:900px}}.panel{{overflow:auto}}table{{width:100%;border-collapse:collapse;font-size:.82rem}}th{{text-align:left;color:var(--color-text-muted);font-size:.67rem;text-transform:uppercase;padding:9px 10px;border-bottom:1px solid var(--color-surface-border);white-space:nowrap}}td{{padding:10px;border-bottom:1px solid var(--color-surface-border);vertical-align:top}}th.num,td.num{{width:1%;white-space:nowrap}}td.tbl-label,.overlap-table td,.overlap-table th{{white-space:normal;overflow:visible;height:auto;vertical-align:top}}.overlap-table{{table-layout:auto;height:auto;width:100%}}.overlap-table tr{{height:auto}}.overlap-table td:first-child{{min-width:12rem}}.overlap-table th{{white-space:nowrap}}.overlap-table td.num,.overlap-table th.num{{white-space:nowrap;text-align:right}}.overlap-table .overlap-count{{min-width:14rem}}.overlap-intro{{padding:0 10px}}.ideas{{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}}.idea-chip{{display:grid;grid-template-columns:auto 1fr;gap:2px 9px;padding:12px;border:1px solid var(--color-surface-border);border-radius:6px}}.idea-chip__votes{{grid-row:1/3;color:var(--c-thundermail);font-family:var(--font-mono);font-weight:700}}.idea-chip__tag{{font-size:.67rem;color:var(--color-text-muted)}}
 .friction{{display:grid;gap:8px}}.friction-item{{display:grid;grid-template-columns:38px 1fr 72px;gap:12px;align-items:center;padding:16px;border:1px solid var(--color-surface-border);border-radius:10px;background:var(--color-surface-raised)}}.friction-item--lead{{border-color:var(--color-critical)}}.friction-item__meta{{display:flex;flex-wrap:wrap;gap:4px 15px;font-size:.75rem;color:var(--color-text-secondary)}}.friction-item__neg{{font-size:1.65rem;font-weight:700;text-align:right}}.friction-item__neg-lbl{{text-align:right;font-size:.65rem;color:var(--color-text-muted)}}.takeaway,.alert-panel,.method-panel{{border-left:3px solid var(--chapter-color,var(--color-primary));margin-top:16px}}.narrative-pre{{white-space:pre-wrap;font:inherit;color:var(--color-text-secondary)}}
 /* CSS REGION: accordions */
 .drill{{margin:32px 0 12px;border:1px solid var(--color-surface-border);border-radius:10px;background:var(--color-surface-lower);scroll-margin-top:112px}}.drill>summary{{cursor:pointer;padding:12px 16px;color:var(--chapter-color,var(--color-primary));font-size:.7rem;font-weight:700;text-transform:uppercase;letter-spacing:.1em;list-style:none}}.drill>summary::before{{content:"▸";display:inline-block;width:1.1em}}.drill[open]>summary::before{{content:"▾"}}.drill__hint{{margin-left:8px;font-weight:500;text-transform:none;letter-spacing:0;color:var(--color-text-muted)}}.drill__body{{padding:0 16px 16px}}.colophon{{padding:32px 0 64px}}
@@ -2950,7 +3144,7 @@ body.nav-collapsed .sidebar{{display:none}}
 body.nav-collapsed .nav-toggle{{display:flex}}
 @media(max-width:800px){{body{{padding-left:0}}.sidebar{{display:none}}body.nav-open .sidebar{{display:flex}}.nav-toggle{{display:none!important}}.topbar{{display:block}}.topbar__menu{{display:flex}}}}
 @media(max-width:800px){{.topbar__nav .lbl,.nav-group__lbl{{display:none}}.ribbon__grid,.stat-grid{{grid-template-columns:repeat(2,1fr)}}.lead__grid,.two-col{{grid-template-columns:1fr}}.ideas{{grid-template-columns:1fr 1fr}}}}@media(max-width:480px){{.ribbon__grid,.stat-grid,.ideas{{grid-template-columns:1fr}}}}
-/* CSS REGION: 4★ milestone celebration */
+/* CSS REGION: 4★ goal callout (only used when the month's average is at goal) */
 .milestone{{position:relative;margin:8px 0 20px;padding:42px 0 0;max-width:760px}}
 .milestone__sky{{position:absolute;left:0;right:0;top:0;height:78px;pointer-events:none}}
 .milestone__bit{{position:absolute;transform-origin:center;animation:milestone-burst .7s ease both, milestone-drift 3s ease-in-out .7s infinite}}
@@ -2999,11 +3193,11 @@ body.nav-collapsed .nav-toggle{{display:flex}}
 <p class="eyebrow">Support Operations · Month in Review</p>{hero_html}{lede_block}<p class="footnote">Generated {today} · customer content redacted or paraphrased before write</p></div></header>
 <!-- SECTION: ribbon --><section class="ribbon"><div class="wrap"><div class="ribbon__grid">
 <div class="figure-stat"><div class="figure-stat__val">{safe(z.get("total_tickets"))}</div><div class="figure-stat__lbl">Total tickets</div><div class="figure-stat__delta">{pct_delta(z.get("total_tickets"),p.get("total_tickets"))} MoM</div></div>
-<div class="figure-stat"><div class="figure-stat__val">{safe(z.get("overall_csat"))}%</div><div class="figure-stat__lbl">Overall CSAT</div><div class="figure-stat__delta">{pts_delta(z.get("overall_csat"),p.get("overall_csat"))}</div></div>
+<div class="figure-stat"><div class="figure-stat__val">{safe(z.get("overall_csat"))}%</div><div class="figure-stat__lbl">Overall CSAT (adjusted)</div><div class="figure-stat__delta">{pts_delta(csat_basis(z, "overall_csat"),p.get("overall_csat"))}</div></div>
 <div class="figure-stat"><div class="figure-stat__val">{safe(z.get("donor_tickets"))}</div><div class="figure-stat__lbl">Donor tickets</div><div class="figure-stat__delta">{pct_delta(z.get("donor_tickets"),p.get("donor_tickets"))} MoM</div></div>
 <div class="figure-stat"><div class="figure-stat__val">{analysis["total_count"]}</div><div class="figure-stat__lbl">Play Store reviews</div><div class="figure-stat__delta">{analysis["unique_languages"]} languages</div></div>
 </div>{volume_chart}{trend_chart}</div></section>
-<!-- SECTION: lead --><section class="lead"><div class="wrap">{lead_inner}</div></section>
+{lead_section}
 <!-- SECTION: filterbar --><div class="wrap"><div class="filterbar"><button class="filter-btn is-active" data-filter="all">All sections</button><button class="filter-btn" data-filter="donor">Donor Support</button><button class="filter-btn" data-filter="thundermail">Thundermail</button><span class="filter-group"><span class="filter-group__lbl">Android · TfA</span><button class="filter-btn" data-filter="android-all">All Android</button><button class="filter-btn" data-filter="android">Reviews</button><button class="filter-btn" data-filter="sumo-android">SUMO</button><button class="filter-btn" data-filter="k9-forum">K-9</button></span><span class="filter-group filter-group--desktop"><span class="filter-group__lbl">Desktop</span><button class="filter-btn" data-filter="sumo-desktop">SUMO</button></span><button class="filter-btn drill-toggle" id="drillToggleAll">Expand all</button></div></div>
 <div class="wrap">{"".join(sections)}<!-- SECTION: colophon --><footer class="colophon" data-filter-target="all-only"><p class="footnote">Sources: Zendesk KPI inputs · Play Console GCS export · FeatureOS · SUMO reports · K-9 Discourse · live thunderbird-android GitHub merge report. User-facing product name: Thundermail. <a href="{report_url}#definitions" target="_blank">Definitions →</a></p></footer></div></main>
 <script>
@@ -3033,8 +3227,8 @@ def build_csv(config, analysis, month_cap, year):
 
     rows = [
         (month_cap, year, 'Support Metrics', 'Private Support', 'Overall CSAT',
-         None, z['overall_csat'], None, round(z['overall_csat'] - p['overall_csat'], 1) if z['overall_csat'] else None,
-         'up' if (z['overall_csat'] or 0) > p['overall_csat'] else 'down', None, None, None, 'Zendesk', ''),
+         None, z['overall_csat'], None, round(csat_basis(z, 'overall_csat') - p['overall_csat'], 1) if z['overall_csat'] else None,
+         'up' if (csat_basis(z, 'overall_csat') or 0) > p['overall_csat'] else 'down', None, None, None, 'Zendesk', ''),
         (month_cap, year, 'Support Metrics', 'Private Support', 'CSAT Donor Support',
          None, z['donor_csat'], None, round(z['donor_csat'] - p['donor_csat'], 1) if z['donor_csat'] else None,
          'up' if (z['donor_csat'] or 0) > p['donor_csat'] else 'down', None, None, None, 'Zendesk', ''),
@@ -3249,16 +3443,8 @@ def main():
     # to test a frozen month's YAML against a new layout.
     if preview_html:
         from datetime import date
-        cached = (history or {}).get(month_prefix, {}).get("k9_discourse") or {}
-        cached_k9 = None
-        if cached.get("total_topics"):
-            cached_k9 = {
-                "total_topics": cached["total_topics"],
-                "solved_pct": cached.get("solved_pct", 0),
-                "unanswered": round(cached["total_topics"] * cached.get("unanswered_pct", 0) / 100),
-                "unanswered_pct": cached.get("unanswered_pct", 0),
-                "top_themes": list((cached.get("themes") or {}).items()),
-            }
+        print("  Fetching K-9 Discourse forum data…")
+        cached_k9 = resolve_k9_discourse(history, month_prefix, month_cap, year)
         preview_html.parent.mkdir(parents=True, exist_ok=True)
         preview_html.write_text(
             build_dashboard(
@@ -3325,24 +3511,7 @@ def main():
         print(f"  Desktop SUMO top contributor: {sumo_contributors['desktop'][0][0]} ({sumo_contributors['desktop'][0][1]} answers)")
 
     print("  Fetching K-9 Discourse forum data…")
-    k9_discourse = fetch_k9_discourse(month_prefix)
-    if k9_discourse:
-        print(f"  K-9 Forum: {k9_discourse['total_topics']} topics · {k9_discourse['solved_pct']}% resolved · {k9_discourse['unanswered_pct']}% unanswered")
-    else:
-        cached = (history or {}).get(month_prefix, {}).get('k9_discourse')
-        if cached and cached.get('total_topics'):
-            print(f"  K-9 Forum: using cached data from history.json ({cached['total_topics']} topics)")
-            k9_discourse = {
-                'total_topics':     cached['total_topics'],
-                'solved':           round(cached['total_topics'] * cached.get('solved_pct', 0) / 100),
-                'solved_pct':       cached.get('solved_pct', 0),
-                'unanswered':       round(cached['total_topics'] * cached.get('unanswered_pct', 0) / 100),
-                'unanswered_pct':   cached.get('unanswered_pct', 0),
-                'top_themes':       list(cached.get('themes', {}).items()),
-                'top_contributors': [],
-            }
-        else:
-            print("  K-9 Discourse: no data (skipping tab)")
+    k9_discourse = resolve_k9_discourse(history, month_prefix, month_cap, year)
 
     new_md = build_report(config, analysis, month_cap, year, prev_idea_snapshot)
     # Preserve manually-edited narrative sections from an existing report

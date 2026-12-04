@@ -93,6 +93,7 @@ Check for:
 - `zendesk.total_tickets`, `donor_tickets`, `tbpro_tickets`
 - `zendesk.replies_to_low_star` (Zendesk is authoritative — covers all 3 apps)
 - `zendesk.tbpro_csat_note` if TB Pro sample is low
+- CSAT basis is tickets **solved** in the month, per brand (see CLAUDE.md → *Zendesk CSAT*). Drop misdirected or off-brand tickets from every figure and label the result "corrected".
 
 ---
 
@@ -219,6 +220,13 @@ Preview mode (`--preview-html`) must **not** write Notion.
 Review the generated HTML and Markdown against the YAML. Fix qualitative copy in YAML and
 regenerate; do not hand-tune generated HTML. Check the K-9 Discourse and Play Store analysis
 for signals worth calling out in the lede, overlap notes, or K-9 churn watch.
+
+Voice and structure (details in CLAUDE.md → *Report voice and the CX action statement*):
+- Plain and human, the way Lisa talks. "Up 0.29", not "+0.29".
+- Receive / Resolve / Resound each get the Support Vision line underneath. Play Store ratings go under Resolve.
+- "What's new in this report" describes report features, not signals or a changelog.
+- Say "satisfaction comments". Pull goodwill tickets from the "Good will gesture?" checkbox for Resound.
+- Check for leftover placeholders ("[Key signal…]", "[Priority 1]…") in the generated Markdown before pasting anywhere.
 
 ---
 

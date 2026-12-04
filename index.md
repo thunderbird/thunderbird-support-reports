@@ -22,3 +22,4 @@ In-progress data for the current month, refreshed hourly by automation:
 | August | [August 2026](reports/monthly/2026/august.md) | [Dashboard](https://thunderbird.github.io/thunderbird-support-reports/reports/monthly/2026/august.html) | [CSV](reports/monthly/2026/august.csv) |
 | September | [September 2026](reports/monthly/2026/september.md) | [Dashboard](https://thunderbird.github.io/thunderbird-support-reports/reports/monthly/2026/september.html) | [CSV](reports/monthly/2026/september.csv) |
 | October | [October 2026](reports/monthly/2026/october.md) | [Dashboard](https://thunderbird.github.io/thunderbird-support-reports/reports/monthly/2026/october.html) | [CSV](reports/monthly/2026/october.csv) |
+| November | [November 2026](reports/monthly/2026/november.md) | [Dashboard](https://thunderbird.github.io/thunderbird-support-reports/reports/monthly/2026/november.html) | [CSV](reports/monthly/2026/november.csv) |

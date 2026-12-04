@@ -140,6 +140,14 @@ tickets received in Zendesk that month (all star ratings, all three apps). Sourc
 Lisa provides metrics from the internal "Support Metrics MoM" Google Sheet (access-controlled; link kept out of this public repo).
 Contains: Zendesk CSAT/volume, SUMO solved rates, trusted contributor %
 
+### Zendesk CSAT — how Lisa counts it
+- **Basis:** tickets **solved** in the report month (not created, not rated). Ratings can land the next month, so late ratings on November-solved tickets still count for November. Zendesk Explore is the source of truth for the numbers; the API is for satisfaction comments only.
+- **By brand:** Donor Support and Thundermail are handled by different teams, so report CSAT per brand, plus overall. Response rate = rated ÷ surveyed.
+- **Adjusted:** a manual include or exclude decision based on ticket content. Drop tickets that were misdirected or not about the brand (November: 10632 and 11590) and label the figure "adjusted". Always show the raw figure beside it, and use the raw figure for month-over-month change, since earlier months are raw.
+- **Small samples:** say so plainly (donor CSAT was 13 ratings in November). No CSAT funnel charts; the number, the rating counts, and a footnote are enough.
+- Call them **satisfaction comments**, not just "comments".
+- **Goodwill:** Zendesk checkbox "Good will gesture?" (field `44640106507283`). Tickets with it checked feed Resound. Describe what we did (refunds past the 14-day window, a subscription extension), skip ticket statuses.
+
 ### SUMO data (Roland's repo)
 Roland does SUMO analysis at github.com/thunderbird/thunderbird-metrics-and-reports.
 Pull via GitHub API — no local clone needed:
@@ -315,6 +323,17 @@ Also runs in GH Actions daily alongside `tbpro_daily.py`.
 ## GitHub issue links
 
 Whenever `#NNNN` refers to a GitHub issue in report HTML or markdown, link it: `<a href="https://github.com/thunderbird/{repo}/issues/{n}" target="_blank">#NNNN</a>`. Default repo: `thunderbird-android`. See `.cursor/rules/github-issue-links.mdc` for repo disambiguation and exceptions (rankings, SUMO IDs, Zendesk tickets, CSS).
+
+## Report voice and the CX action statement
+
+**Voice.** Write the way Lisa talks: plain, direct, short sentences. Say "up 0.29" or "down 229 from October", not "+0.29" or "−229 MoM". No jargon like "directional" or "like-for-like" when a plain word works. Say "small sample", not "low n".
+
+**Receive / Resolve / Resound** follow the CX action statement in the Support Vision. Put one plain line under each heading (the generator renders it as a subtitle):
+- 🕊 **Receive** — "Be present. Show up as the expert." Volume and where it came from.
+- 🪽 **Resolve** — "Help fully, with clarity and compassion." CSAT, solved rates, donor comments, Play Store ratings.
+- ✨ **Resound** — "Go beyond the moment. Leave a lasting impression." Goodwill efforts ("Creating lasting memories") and the praise in satisfaction comments.
+
+**What's new in this report** lists features of the report (graphs, layout), never signals and never a changelog of the work. It sits just above "What's coming next to support" near the bottom. Empty lists are omitted. Knowledge is split into **Articles** and **Macros**; Thundermail macros are grouped by product. No Thunderbird for Android macros.
 
 ## The report format
 The report follows this exact structure — do not change it:
