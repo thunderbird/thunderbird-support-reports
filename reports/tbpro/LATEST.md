@@ -1,6 +1,6 @@
 # Thundermail — Flight 8 Live Report · 2026-12-04
 
-_Updated: **2026-12-04 12:15 ET** · refreshes hourly_  
+_Updated: **2026-12-04 13:19 ET** · refreshes hourly_  
 _24h window: 2026-12-03T16:00 → 2026-12-04T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
@@ -9,12 +9,12 @@ Flight 8 is **day 117** of rollout — **35,000 invitees**, **1534 tickets** so 
 
 ## At a glance
 
-- **15** new tickets in last 24h · **12** solved in last 24h
+- **15** new tickets in last 24h · **14** solved in last 24h
 - **1534** tickets total since launch · contact rate **4%** of 35000 invitees
-- **CSAT (24h)**: 75%  (3 good / 1 bad)
+- **CSAT (24h)**: 80%  (4 good / 1 bad)
 - **CSAT (since launch)**: 95%  (249 good / 14 bad)
 - **New FeatureOS ideas (24h)**: 5 · **since launch**: 100
-- **Median AHT**: 179.9h · mean 222.7h (proxy: updated_at − created_at, 52 solved tickets)
+- **Median AHT**: 183.1h · mean 223.9h (proxy: updated_at − created_at, 53 solved tickets)
 
 ## 🔎 Emerging patterns to investigate
 
@@ -301,7 +301,7 @@ _Phrases appearing in 24h tickets at significantly above-baseline rates. If a ro
 
 ### [#11977](https://tbpro.zendesk.com/agent/tickets/11977) · [solved] · [PE-Routing/36] Update mailboxes to 1000/10000
 - 3 incident(s):
-  - [#11637](https://tbpro.zendesk.com/agent/tickets/11637) · [open] · 2026-11-23 · _'Too many mailboxes'?_
+  - [#11637](https://tbpro.zendesk.com/agent/tickets/11637) · [solved] · 2026-11-23 · _'Too many mailboxes'?_
   - [#11928](https://tbpro.zendesk.com/agent/tickets/11928) · [solved] · 2026-11-30 · _vandelay import failing - I have about 800 "mailboxes" (IMAP folders)_
   - [#11954](https://tbpro.zendesk.com/agent/tickets/11954) · [solved] · 2026-11-30 · _vandelay import failing - I have about 800 "mailboxes" (IMAP folders)_
 
@@ -444,12 +444,12 @@ Herb Lippe
 
 ## Status breakdown (cumulative)
 
-- **closed**: 1314
-- **pending**: 103
-- **solved**: 52
+- **closed**: 1315
+- **pending**: 105
+- **solved**: 53
 - **hold**: 33
-- **open**: 22
-- **new**: 10
+- **open**: 19
+- **new**: 9
 
 ## Service (cumulative)
 
@@ -596,7 +596,7 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - [12156](https://tbpro.zendesk.com/agent/tickets/12156) · [pending] · 2026-12-04T00:01 · having great difficulty just to simply open my email in THUNDERBIRD.....my prefer email account. why
 - [12157](https://tbpro.zendesk.com/agent/tickets/12157) · [new] · 2026-12-04T00:41 · Can not create an account (email or password)
 - [12159](https://tbpro.zendesk.com/agent/tickets/12159) · [new] · 2026-12-04T01:33 · CardDAV iOS compatibility
-- [12160](https://tbpro.zendesk.com/agent/tickets/12160) · [new] · 2026-12-04T02:10 · tm2 No DKIM key
+- [12160](https://tbpro.zendesk.com/agent/tickets/12160) · [open] · 2026-12-04T02:10 · tm2 No DKIM key
 - [12162](https://tbpro.zendesk.com/agent/tickets/12162) · [new] · 2026-12-04T03:17 · Small nitpick/bug report - make the default 2FA account name more accurate
 - [12163](https://tbpro.zendesk.com/agent/tickets/12163) · [new] · 2026-12-04T04:03 · Access address books
 - [12164](https://tbpro.zendesk.com/agent/tickets/12164) · [new] · 2026-12-04T07:44 · Refund
@@ -619,6 +619,8 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - · [11855](https://tbpro.zendesk.com/agent/tickets/11855) · 2026-12-04T05:01 · Firefox Relay
 - 👍 [11833](https://tbpro.zendesk.com/agent/tickets/11833) · 2026-12-04T09:08 · パスワードの件
 - · [11892](https://tbpro.zendesk.com/agent/tickets/11892) · 2026-12-04T16:46 · Send later is not working well
+- 👍 [11637](https://tbpro.zendesk.com/agent/tickets/11637) · 2026-12-04T17:52 · 'Too many mailboxes'?
+- · [11820](https://tbpro.zendesk.com/agent/tickets/11820) · 2026-12-04T18:00 · Plus addressing
 
 ---
 _**Legend:** 🔎 emerging pattern · 🔧 open GitHub issue · ✅ closed GitHub issue · 🔗 linked issue · 👍 positive CSAT · 👎 negative CSAT_
