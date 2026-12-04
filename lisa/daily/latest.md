@@ -1,6 +1,6 @@
 # Thundermail — Flight 8 Live Report · 2026-12-04
 
-_Updated: **2026-12-04 11:18 ET** · refreshes hourly_  
+_Updated: **2026-12-04 12:15 ET** · refreshes hourly_  
 _24h window: 2026-12-03T16:00 → 2026-12-04T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
@@ -9,12 +9,12 @@ Flight 8 is **day 117** of rollout — **35,000 invitees**, **1534 tickets** so 
 
 ## At a glance
 
-- **15** new tickets in last 24h · **11** solved in last 24h
+- **15** new tickets in last 24h · **12** solved in last 24h
 - **1534** tickets total since launch · contact rate **4%** of 35000 invitees
 - **CSAT (24h)**: 75%  (3 good / 1 bad)
 - **CSAT (since launch)**: 95%  (249 good / 14 bad)
-- **New FeatureOS ideas (24h)**: 4 · **since launch**: 100
-- **Median AHT**: 182.0h · mean 224.3h (proxy: updated_at − created_at, 51 solved tickets)
+- **New FeatureOS ideas (24h)**: 5 · **since launch**: 100
+- **Median AHT**: 179.9h · mean 222.7h (proxy: updated_at − created_at, 52 solved tickets)
 
 ## 🔎 Emerging patterns to investigate
 
@@ -429,8 +429,10 @@ Herb Lippe
 
 ## New ideas on FeatureOS
 
-**Last 24h** — 4 new:
+**Last 24h** — 5 new:
 
+- [Please provide mm/dd/yyyy format when adding dates in my address book.](https://ideas.tb.pro/p/please-provide-mm-dd-yyyy-format-when-adding-dates-in-my-address-book) · 1 votes · _untagged_
+  > What you’d like to see Briefly describe the feature or improvement. When adding a contact in Thundermail, allow for dates to be input as mm/dd/yyyy Why it matters What problem does this solve, or…
 - [Support Sieve email filtering language](https://ideas.tb.pro/p/support-sieve-email-filtering-language) · 1 votes · _untagged_
   > What you’d like to see Briefly describe the feature or improvement. I hope that Thundermail will support Sieve, as defined in RFC5228. Why it matters Sieve is a language to implement safe server-side…
 - [Work towards long-term improvement of email privacy standards/interoperability](https://ideas.tb.pro/p/work-towards-long-term-improvement-of-email-privacy-standards-interoperability) · 1 votes · _untagged_
@@ -443,16 +445,16 @@ Herb Lippe
 ## Status breakdown (cumulative)
 
 - **closed**: 1314
-- **pending**: 101
-- **solved**: 51
+- **pending**: 103
+- **solved**: 52
 - **hold**: 33
-- **open**: 24
-- **new**: 11
+- **open**: 22
+- **new**: 10
 
 ## Service (cumulative)
 
-- **Account Hub**: 843
-- **Thundermail**: 568
+- **Account Hub**: 845
+- **Thundermail**: 566
 - **Send**: 32
 - **Appointment**: 20
 
@@ -460,7 +462,7 @@ Herb Lippe
 
 _How the user arrived (why) and how we resolved it (how) — agent-assigned per ticket._
 
-- **curious** + **explained**: 285
+- **curious** + **explained**: 286
 - **change request** + **actioned**: 202
 - **blocked** + **explained**: 133
 - **confused** + **explained**: 127
@@ -474,7 +476,7 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - **concerned** + **explained**: 38
 - **blocked** + **informed**: 32
 - **confused** + **—**: 18
-- **change request** + **explained**: 14
+- **change request** + **explained**: 15
 - **blocked** + **—**: 14
 - **concerned** + **investigated**: 14
 - **concerned** + **—**: 12
@@ -588,7 +590,7 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 ## New tickets — last 24h
 
 - [12152](https://tbpro.zendesk.com/agent/tickets/12152) · [open] · 2026-12-03T23:22 · Can't afford $6/Mo
-- [12153](https://tbpro.zendesk.com/agent/tickets/12153) · [new] · 2026-12-03T23:33 · To Yousef : Verified email -> Gmail spam
+- [12153](https://tbpro.zendesk.com/agent/tickets/12153) · [open] · 2026-12-03T23:33 · To Yousef : Verified email -> Gmail spam
 - [12154](https://tbpro.zendesk.com/agent/tickets/12154) · [open] · 2026-12-03T23:41 · Personal Filters
 - [12155](https://tbpro.zendesk.com/agent/tickets/12155) · [pending] · 2026-12-03T23:47 · Early Bird Subscription Refund Request
 - [12156](https://tbpro.zendesk.com/agent/tickets/12156) · [pending] · 2026-12-04T00:01 · having great difficulty just to simply open my email in THUNDERBIRD.....my prefer email account. why
@@ -616,6 +618,7 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - · [11803](https://tbpro.zendesk.com/agent/tickets/11803) · 2026-12-04T04:01 · Pre-purchase questions: custom domains, subaddressing, app passwords, ManageSieve, refunds
 - · [11855](https://tbpro.zendesk.com/agent/tickets/11855) · 2026-12-04T05:01 · Firefox Relay
 - 👍 [11833](https://tbpro.zendesk.com/agent/tickets/11833) · 2026-12-04T09:08 · パスワードの件
+- · [11892](https://tbpro.zendesk.com/agent/tickets/11892) · 2026-12-04T16:46 · Send later is not working well
 
 ---
 _**Legend:** 🔎 emerging pattern · 🔧 open GitHub issue · ✅ closed GitHub issue · 🔗 linked issue · 👍 positive CSAT · 👎 negative CSAT_
