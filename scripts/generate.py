@@ -245,6 +245,7 @@ def _decode_device(codename):
     return DEVICE_MAP.get(codename, codename) if codename else None
 
 from pii_redact import paraphrase_review, redact, redact_sumo_title
+import dashboard_visuals as viz
 
 
 def _best_quote(rows, pattern, max_len=160):
@@ -863,6 +864,7 @@ def analyze_csvs(base, config, month_prefix):
 
     pos_rows = [r for r in all_rows if r['_rating'] >= 4]
     friction = match_themes(all_rows, THEMES)
+    friction_bands = viz.theme_band_counts(all_rows, THEMES)
     friction_detail = deep_analyze_themes(all_rows, THEMES)
     wins     = match_themes(pos_rows, WIN_THEMES)
     top_langs = top_languages(all_rows)
@@ -893,6 +895,7 @@ def analyze_csvs(base, config, month_prefix):
         'rating_dist_k9': rating_distribution(k9),
         'top_languages': top_langs,
         'friction': friction, 'friction_detail': friction_detail, 'wins': wins,
+        'friction_bands': friction_bands,
         'rating_changes': rating_changes,
     }
 
@@ -2412,6 +2415,40 @@ def build_dashboard(config, analysis, month_cap, year, today, prev_idea_snapshot
         for i in inflight
     ]) + "</div></div>"
 
+    # ── Dashboard visuals (scripts/dashboard_visuals.py): inline SVG, aggregate counts only ──
+    donor_counts = viz.csat_counts(
+        z.get("donor_csat"), z.get("donor_csat_counts"),
+        [z.get("donor_csat_note"), narrative.get("donor_context"),
+         (narrative.get("esr_framing") or {}).get("donor_context")],
+    )
+    tm_counts = viz.csat_counts(z.get("tbpro_csat"), z.get("tbpro_csat_counts"), [z.get("tbpro_csat_note")])
+    donor_funnel = viz.csat_funnels_block([viz.csat_funnel_html(
+        f"Donor Support CSAT, {month_cap} {year}", z.get("donor_csat"), donor_counts,
+        "Source: this month’s YAML (zendesk.donor_csat plus the rating counts quoted in the donor note). Aggregate counts only; no ticket text.",
+    )], heading="Donor CSAT funnel")
+    tm_funnel = viz.csat_funnels_block([viz.csat_funnel_html(
+        f"Thundermail CSAT, {month_cap} {year}", z.get("tbpro_csat"), tm_counts,
+        "Source: this month’s YAML (zendesk.tbpro_csat plus the rating counts quoted in tbpro_csat_note). Aggregate counts only; no ticket text.",
+    )], heading="Thundermail CSAT funnel")
+    friction_bands_chart = viz.friction_bands_html(
+        analysis.get("friction_bands"), month_cap, analysis["tb_count"], analysis["k9_count"],
+    )
+    volume_chart = viz.volume_waterfall_html(
+        {**z, "appstore_tickets": z.get("appstore_tickets", z.get("replies_to_low_star"))},
+        {**p, "appstore_tickets": p.get("appstore_tickets", p.get("replies_to_low_star"))},
+        month_cap, str(config.get("prev_month") or "Prior month"),
+    )
+    trend_chart = viz.trend_strip_html(viz.build_trend_series(history, month_prefix, {
+        ("zendesk", "overall_csat"): z.get("overall_csat"),
+        ("zendesk", "donor_csat"): z.get("donor_csat"),
+        ("zendesk", "tbpro_csat"): z.get("tbpro_csat"),
+        ("zendesk", "total_tickets"): z.get("total_tickets"),
+        ("play_store", "tb_avg_rating"): analysis.get("tb_avg_rating"),
+        ("play_store", "k9_avg_rating"): analysis.get("k9_avg_rating"),
+        ("sumo", "desktop_solved_rate"): d_sumo.get("overall_solved_rate"),
+        ("sumo", "android_solved_rate"): a_sumo.get("overall_solved_rate"),
+    }), month_prefix)
+
     thundermail_body = cards([
         ("Thundermail CSAT", f'{safe(z.get("tbpro_csat"))}%', pts_delta(z.get("tbpro_csat"), p.get("tbpro_csat")), ""),
         ("Tickets", safe(z.get("tbpro_tickets")), pct_delta(z.get("tbpro_tickets"), p.get("tbpro_tickets")), ""),
@@ -2419,6 +2456,7 @@ def build_dashboard(config, analysis, month_cap, year, today, prev_idea_snapshot
     ])
     if z.get("tbpro_csat_note"):
         thundermail_body += f'<p class="footnote">*{safe(z["tbpro_csat_note"])}</p>'
+    thundermail_body += tm_funnel
     if thundermail_load:
         surfaces = thundermail_load.get("posthog_surfaces") or {}
         services = thundermail_load.get("zendesk_services") or {}
@@ -2612,7 +2650,7 @@ def build_dashboard(config, analysis, month_cap, year, today, prev_idea_snapshot
     if play_shots:
         android_body += f'<div class="two-col play-shots">{"".join(play_shots)}</div>'
     android_body += '<div class="two-col"><figure class="figure"><div class="figure__frame"><div class="chart-wrap"><canvas id="tbStarChart"></canvas></div></div><figcaption class="figure__caption">Thunderbird star distribution.</figcaption></figure><figure class="figure"><div class="figure__frame"><div class="chart-wrap"><canvas id="k9StarChart"></canvas></div></div><figcaption class="figure__caption">K-9 star distribution.</figcaption></figure></div>'
-    android_body += drill("android-friction", "Top friction points · ranked by negative mentions", '<div class="friction">' + "".join(friction_rows) + "</div>", "5 themes", True)
+    android_body += drill("android-friction", "Top friction points · ranked by negative mentions", '<div class="friction">' + "".join(friction_rows) + "</div>" + friction_bands_chart, "5 themes", True)
     if methodology_notes:
         android_body += drill(
             "android-methodology", "Methodology",
@@ -2811,7 +2849,7 @@ def build_dashboard(config, analysis, month_cap, year, today, prev_idea_snapshot
             ("Donor tickets", safe(z.get("donor_tickets")), pct_delta(z.get("donor_tickets"), p.get("donor_tickets")), ""),
             ("Share of volume", f'{round((z.get("donor_tickets") or 0)/(z.get("total_tickets") or 1)*100)}%', "all brands", ""),
             ("All-brand volume", safe(z.get("total_tickets")), pct_delta(z.get("total_tickets"), p.get("total_tickets")), ""),
-        ]) + f'<div class="takeaway"><div class="takeaway__label">The read</div><p>{donor_appeal}</p></div>'),
+        ]) + f'<div class="takeaway"><div class="takeaway__label">The read</div><p>{donor_appeal}</p></div>' + donor_funnel),
         chapter(2, "thundermail", "Thundermail", "Support and product ideas", scan([
             f'{safe(z.get("tbpro_tickets"))} tickets ({pct_delta(z.get("tbpro_tickets"), p.get("tbpro_tickets"))} MoM)',
             f'{safe(z.get("tbpro_csat"))}% CSAT',
@@ -2927,6 +2965,7 @@ body.nav-collapsed .nav-toggle{{display:flex}}
 @keyframes milestone-drift{{0%,100%{{transform:translateY(0)}}50%{{transform:translateY(-8px)}}}}
 @media (prefers-reduced-motion: reduce){{.milestone__bit{{animation:none;opacity:1;transform:none}}}}
 .play-shots{{margin-top:16px}}.play-shot img{{display:block;width:100%;height:auto;background:#fff;border-radius:6px}}.figure__caption{{display:block;margin-top:8px;font-size:.75rem;color:var(--color-text-muted)}}
+{viz.VIZ_CSS}
 </style></head><body>
 <!-- SECTION: sidebar --><nav class="sidebar" aria-label="Sections">
 <a class="sidebar__brand" href="#top">{month_cap} {year}</a>
@@ -2963,7 +3002,7 @@ body.nav-collapsed .nav-toggle{{display:flex}}
 <div class="figure-stat"><div class="figure-stat__val">{safe(z.get("overall_csat"))}%</div><div class="figure-stat__lbl">Overall CSAT</div><div class="figure-stat__delta">{pts_delta(z.get("overall_csat"),p.get("overall_csat"))}</div></div>
 <div class="figure-stat"><div class="figure-stat__val">{safe(z.get("donor_tickets"))}</div><div class="figure-stat__lbl">Donor tickets</div><div class="figure-stat__delta">{pct_delta(z.get("donor_tickets"),p.get("donor_tickets"))} MoM</div></div>
 <div class="figure-stat"><div class="figure-stat__val">{analysis["total_count"]}</div><div class="figure-stat__lbl">Play Store reviews</div><div class="figure-stat__delta">{analysis["unique_languages"]} languages</div></div>
-</div></div></section>
+</div>{volume_chart}{trend_chart}</div></section>
 <!-- SECTION: lead --><section class="lead"><div class="wrap">{lead_inner}</div></section>
 <!-- SECTION: filterbar --><div class="wrap"><div class="filterbar"><button class="filter-btn is-active" data-filter="all">All sections</button><button class="filter-btn" data-filter="donor">Donor Support</button><button class="filter-btn" data-filter="thundermail">Thundermail</button><span class="filter-group"><span class="filter-group__lbl">Android · TfA</span><button class="filter-btn" data-filter="android-all">All Android</button><button class="filter-btn" data-filter="android">Reviews</button><button class="filter-btn" data-filter="sumo-android">SUMO</button><button class="filter-btn" data-filter="k9-forum">K-9</button></span><span class="filter-group filter-group--desktop"><span class="filter-group__lbl">Desktop</span><button class="filter-btn" data-filter="sumo-desktop">SUMO</button></span><button class="filter-btn drill-toggle" id="drillToggleAll">Expand all</button></div></div>
 <div class="wrap">{"".join(sections)}<!-- SECTION: colophon --><footer class="colophon" data-filter-target="all-only"><p class="footnote">Sources: Zendesk KPI inputs · Play Console GCS export · FeatureOS · SUMO reports · K-9 Discourse · live thunderbird-android GitHub merge report. User-facing product name: Thundermail. <a href="{report_url}#definitions" target="_blank">Definitions →</a></p></footer></div></main>
