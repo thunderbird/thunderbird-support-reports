@@ -1,6 +1,6 @@
 # Thundermail — Flight 8 Live Report · 2026-12-04
 
-_Updated: **2026-12-04 03:19 ET** · refreshes hourly_  
+_Updated: **2026-12-04 04:17 ET** · refreshes hourly_  
 _24h window: 2026-12-03T16:00 → 2026-12-04T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
@@ -9,12 +9,12 @@ Flight 8 is **day 117** of rollout — **35,000 invitees**, **1530 tickets** so 
 
 ## At a glance
 
-- **11** new tickets in last 24h · **11** solved in last 24h
+- **11** new tickets in last 24h · **12** solved in last 24h
 - **1530** tickets total since launch · contact rate **4%** of 35000 invitees
-- **CSAT (24h)**: 50%  (1 good / 1 bad)
-- **CSAT (since launch)**: 95%  (247 good / 14 bad)
-- **New FeatureOS ideas (24h)**: 3 · **since launch**: 100
-- **Median AHT**: 180.5h · mean 223.6h (proxy: updated_at − created_at, 54 solved tickets)
+- **CSAT (24h)**: 67%  (2 good / 1 bad)
+- **CSAT (since launch)**: 95%  (248 good / 14 bad)
+- **New FeatureOS ideas (24h)**: 4 · **since launch**: 100
+- **Median AHT**: 182.6h · mean 223.8h (proxy: updated_at − created_at, 54 solved tickets)
 
 ## Known problems — 24 problem(s), 216 incident(s)
 
@@ -320,7 +320,7 @@ Flight 8 is **day 117** of rollout — **35,000 invitees**, **1530 tickets** so 
 ### [#12142](https://tbpro.zendesk.com/agent/tickets/12142) · [hold] · [Tracker] Custom Domain DKIM Public Keys Not Provisioned on `[domain]`
 - 🔧 GitHub: [thunderbird/thunderbird-accounts#1080](https://github.com/thunderbird/thunderbird-accounts/issues/1080) · _Consider alternatives to Cloudflare for thunderhosted.com._
 - 2 incident(s):
-  - [#12092](https://tbpro.zendesk.com/agent/tickets/12092) · [pending] · 2026-12-02 · _DKIM keys missing for saidani.tn_
+  - [#12092](https://tbpro.zendesk.com/agent/tickets/12092) · [open] · 2026-12-02 · _DKIM keys missing for saidani.tn_
   - [#12126](https://tbpro.zendesk.com/agent/tickets/12126) · [open] · 2026-12-03 · _Custom domain DKIM authentication failure. Public keys unavailable ([domain])_
 
 ## Other tickets linked to GitHub — 12 ticket(s) → 13 issue(s)
@@ -423,8 +423,10 @@ Herb Lippe
 
 ## New ideas on FeatureOS
 
-**Last 24h** — 3 new:
+**Last 24h** — 4 new:
 
+- [Support Sieve email filtering language](https://ideas.tb.pro/p/support-sieve-email-filtering-language) · 1 votes · _untagged_
+  > What you’d like to see Briefly describe the feature or improvement. I hope that Thundermail will support Sieve, as defined in RFC5228. Why it matters Sieve is a language to implement safe server-side…
 - [Work towards long-term improvement of email privacy standards/interoperability](https://ideas.tb.pro/p/work-towards-long-term-improvement-of-email-privacy-standards-interoperability) · 1 votes · _untagged_
   > This suggestion’s a little aspirational and not concrete - apologies if this isn’t the correct place to post it. What you’d like to see As a user of Proton Mail and developer interested in end-to-end…
 - [Mirror my existing email addresses](https://ideas.tb.pro/p/mirror-my-existing-email-addresses) · 1 votes · _untagged_
@@ -435,10 +437,10 @@ Herb Lippe
 ## Status breakdown (cumulative)
 
 - **closed**: 1312
-- **pending**: 98
+- **pending**: 96
 - **solved**: 54
 - **hold**: 33
-- **open**: 26
+- **open**: 28
 - **new**: 7
 
 ## Service (cumulative)
@@ -593,6 +595,7 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - · [11840](https://tbpro.zendesk.com/agent/tickets/11840) · 2026-12-04T04:01 · Custom domain for outgoing email only
 - · [11803](https://tbpro.zendesk.com/agent/tickets/11803) · 2026-12-04T04:01 · Pre-purchase questions: custom domains, subaddressing, app passwords, ManageSieve, refunds
 - · [11855](https://tbpro.zendesk.com/agent/tickets/11855) · 2026-12-04T05:01 · Firefox Relay
+- 👍 [11833](https://tbpro.zendesk.com/agent/tickets/11833) · 2026-12-04T09:08 · パスワードの件
 
 ---
 _**Legend:** 🔎 emerging pattern · 🔧 open GitHub issue · ✅ closed GitHub issue · 🔗 linked issue · 👍 positive CSAT · 👎 negative CSAT_
