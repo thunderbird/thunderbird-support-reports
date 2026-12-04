@@ -84,16 +84,13 @@ POSTHOG_SURFACE_PREDICATES = {
     # also catches error events (send.invalid.token, send.restoreKeys.error).
     # Current names (tbpro-add-on packages/send, live ~Oct 7) plus the pre-rename
     # names (download.size, upload.size, accessLink.created) so Sept/Oct still count.
-    # Send people = any of three parts: (1) the activity events above, (2) $pageview
-    # on the send.tb.pro web app, (3) $pageview on the Send Thunderbird extension
-    # pages (index.management.html, index.extension.html).
+    # Send people = unique people who fired a Send activity event. Events only: the
+    # Send team turned off automatic $pageview capture (tbpro-add-on PR #1260) because
+    # page URLs can contain shareable links, and Send only measures actions inside
+    # Send. Pageviews (web or extension) are deliberately excluded.
     "send": (
         "event IN ('file_downloaded', 'upload_completed', 'access_link_created', "
-        "'download.size', 'upload.size', 'accessLink.created') OR "
-        "(event = '$pageview' AND properties.$host = 'send.tb.pro') OR "
-        "(event = '$pageview' AND properties.$current_url LIKE 'moz-extension://%' AND "
-        "(properties.$current_url LIKE '%index.management.html%' OR "
-        "properties.$current_url LIKE '%index.extension.html%'))"
+        "'download.size', 'upload.size', 'accessLink.created')"
     ),
 }
 
@@ -397,7 +394,7 @@ def build_monthly_load(month, year):
             "Send people: unique people who fired Send activity events (file_downloaded, upload_completed, access_link_created; pre-rename download.size, upload.size, accessLink.created), viewed the send.tb.pro web app, or viewed the Send extension pages (index.management.html, index.extension.html).",
             "Numerator: unique Zendesk requesters on the Thundermail brand after merge / test / agent-created / excluded-incident filters. Surface tickets from pro_service_* tags (Account Hub, Thundermail, Appointment, Send).",
             "Webmail tickets: tagged Thundermail what: UI::Webmail (thundermail_what_ui__webmail) or intelligent-triage webmail (thundermail_entity_area_webmail) — union, counted once. They can also sit on Account Hub / Thundermail service tags.",
-            "Internal users: monthly unique-people queries use PostHog's Filter out internal and test users (person email does not contain @thunderbird.net; $host does not match localhost / 127.0.0.1). That currently excludes 0 people — person email is unset in this project and these events have no localhost $host — so counts still include staff. Zendesk requesters are not filtered the same way.",
+            "Internal users: monthly unique-people queries use PostHog's Filter out internal and test users (person email does not contain @thunderbird.net; $host does not match localhost / 127.0.0.1). Those internal users are excluded from the Send, Thundermail and login people counts. Zendesk requesters are not filtered the same way.",
             "Surfaces overlap and are never summed. Not an all-subscriber rate.",
         ],
     }
