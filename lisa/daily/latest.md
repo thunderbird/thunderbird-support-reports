@@ -1,6 +1,6 @@
 # Thundermail — Flight 8 Live Report · 2026-12-04
 
-_Updated: **2026-12-04 15:16 ET** · refreshes hourly_  
+_Updated: **2026-12-04 16:14 ET** · refreshes hourly_  
 _24h window: 2026-12-03T16:00 → 2026-12-04T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
@@ -16,7 +16,7 @@ Flight 8 is **day 117** of rollout — **35,000 invitees**, **1534 tickets** so 
 - **New FeatureOS ideas (24h)**: 6 · **since launch**: 100
 - **Median AHT**: 182.0h · mean 220.1h (proxy: updated_at − created_at, 51 solved tickets)
 
-## Known problems — 24 problem(s), 217 incident(s)
+## Known problems — 24 problem(s), 218 incident(s)
 
 ### [#6712](https://tbpro.zendesk.com/agent/tickets/6712) · [hold] · [Tracker] Who did we have to manually verify email for?
 - 🔧 GitHub: [thunderbird/mailstrom#255](https://github.com/thunderbird/mailstrom/issues/255) · _Reach out to Mailfence to delist our sending IPs_
@@ -235,9 +235,10 @@ Flight 8 is **day 117** of rollout — **35,000 invitees**, **1534 tickets** so 
 
 ### [#10009](https://tbpro.zendesk.com/agent/tickets/10009) · [hold] · [mailstrom/265] Apple Contacts ignores vCard 4 contacts over CardDAV
 - 🔧 GitHub: [thunderbird/mailstrom#265](https://github.com/thunderbird/mailstrom/issues/265) · _Apple contacts (and FritzBox)  fails to sync contacts (blocked on Stalwart v0.16_
-- 2 incident(s):
+- 3 incident(s):
   - [#9284](https://tbpro.zendesk.com/agent/tickets/9284) · [hold] · 2026-09-29 · _Can't connect cardav to macOS_
   - [#9502](https://tbpro.zendesk.com/agent/tickets/9502) · [hold] · 2026-10-06 · _Adressbücher_
+  - [#12159](https://tbpro.zendesk.com/agent/tickets/12159) · [hold] · 2026-12-04 · _CardDAV iOS compatibility_
 
 ### [#10111](https://tbpro.zendesk.com/agent/tickets/10111) · [hold] · [stormbox/64] Mark or hide IMAP marked-as-deleted messages
 - 🔧 GitHub: [thunderbird/stormbox#64](https://github.com/thunderbird/stormbox/issues/64) · _Mark or hide IMAP marked-as-deleted messages_
@@ -318,7 +319,6 @@ Flight 8 is **day 117** of rollout — **35,000 invitees**, **1534 tickets** so 
   - [#12066](https://tbpro.zendesk.com/agent/tickets/12066) · [hold] · 2026-12-02 · _Privacy / security issue_
 
 ### [#12142](https://tbpro.zendesk.com/agent/tickets/12142) · [hold] · [Tracker] Custom Domain DKIM Public Keys Not Provisioned on `[domain]`
-- 🔧 GitHub: [thunderbird/thunderbird-accounts#1080](https://github.com/thunderbird/thunderbird-accounts/issues/1080) · _Consider alternatives to Cloudflare for thunderhosted.com._
 - 3 incident(s):
   - [#12092](https://tbpro.zendesk.com/agent/tickets/12092) · [open] · 2026-12-02 · _DKIM keys missing for saidani.tn_
   - [#12126](https://tbpro.zendesk.com/agent/tickets/12126) · [pending] · 2026-12-03 · _Custom domain DKIM authentication failure. Public keys unavailable ([domain])_
@@ -442,15 +442,15 @@ Herb Lippe
 ## Status breakdown (cumulative)
 
 - **closed**: 1317
-- **pending**: 120
+- **pending**: 122
 - **solved**: 51
-- **hold**: 32
-- **open**: 14
+- **hold**: 33
+- **open**: 11
 
 ## Service (cumulative)
 
 - **Account Hub**: 845
-- **Thundermail**: 566
+- **Thundermail**: 567
 - **Send**: 32
 - **Appointment**: 20
 
@@ -458,7 +458,7 @@ Herb Lippe
 
 _How the user arrived (why) and how we resolved it (how) — agent-assigned per ticket._
 
-- **curious** + **explained**: 289
+- **curious** + **explained**: 290
 - **change request** + **actioned**: 202
 - **blocked** + **explained**: 133
 - **confused** + **explained**: 127
@@ -499,6 +499,7 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - **other** + **escalated**: 3
 - **curious** + **redirected**: 3
 - **confused** + **n/a**: 3
+- **change request** + **redirected**: 3
 - **confused** + **escalated**: 2
 - **praise** + **n/a**: 2
 - **request** + **escalated**: 2
@@ -508,7 +509,6 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - **blocked** + **n/a**: 2
 - **concerned** + **n/a**: 2
 - **change request** + **—**: 2
-- **change request** + **redirected**: 2
 - **telling us** + **informed**: 1
 - **request** + **—**: 1
 - **other** + **actioned**: 1
@@ -524,15 +524,8 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 
 - **[#12175](https://tbpro.zendesk.com/agent/tickets/12175)** · Synchronisation of calenders
   > I have an issue with the CalDAV server. Synchronisation is not working properly and I cannot remove or reconnect. See attached screenshot. What to do?
-- **[#12159](https://tbpro.zendesk.com/agent/tickets/12159)** · CardDAV iOS compatibility
+- **[#12159](https://tbpro.zendesk.com/agent/tickets/12159)** · CardDAV iOS compatibility — why: **change request** · how: **redirected**
   > I added my Thundermail address book to my iPhone via CardDAV, but nothing appears after a synchronization. After some digging, it appears iOS chokes on vCard 4.0 formats when…
-
-### Webmail — 2 tickets
-
-- **[#12163](https://tbpro.zendesk.com/agent/tickets/12163)** · Access address books
-  > I have a couple of address books with contacts. How do I get the webmail to access them? -- Jimmy Carter Charles City, VA
-- **[#12154](https://tbpro.zendesk.com/agent/tickets/12154)** · Personal Filters — why: **curious** · how: **informed**
-  > Is it possible to setup personal filters?
 
 ### Custom domain / DKIM / DNS — 2 tickets
 
@@ -547,6 +540,13 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
   > Hello, I'm Pedro Crucillo from Brazil. Since the thudermail waitlist has started I was very excited to use it, but I've found a problem with the payment system for me. When I…
 - **[#12152](https://tbpro.zendesk.com/agent/tickets/12152)** · Can't afford $6/Mo — why: **curious** · how: **explained**
   > Need free
+
+### Webmail — 2 tickets
+
+- **[#12163](https://tbpro.zendesk.com/agent/tickets/12163)** · Access address books — why: **curious** · how: **explained**
+  > I have a couple of address books with contacts. How do I get the webmail to access them? -- Jimmy Carter Charles City, VA
+- **[#12154](https://tbpro.zendesk.com/agent/tickets/12154)** · Personal Filters — why: **curious** · how: **informed**
+  > Is it possible to setup personal filters?
 
 ### Privacy / data / jurisdiction concerns — 1 tickets
 
@@ -591,10 +591,10 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - [12155](https://tbpro.zendesk.com/agent/tickets/12155) · [pending] · 2026-12-03T23:47 · Early Bird Subscription Refund Request
 - [12156](https://tbpro.zendesk.com/agent/tickets/12156) · [pending] · 2026-12-04T00:01 · having great difficulty just to simply open my email in THUNDERBIRD.....my prefer email account. why
 - [12157](https://tbpro.zendesk.com/agent/tickets/12157) · [pending] · 2026-12-04T00:41 · Can not create an account (email or password)
-- [12159](https://tbpro.zendesk.com/agent/tickets/12159) · [open] · 2026-12-04T01:33 · CardDAV iOS compatibility
+- [12159](https://tbpro.zendesk.com/agent/tickets/12159) · [hold] · 2026-12-04T01:33 · CardDAV iOS compatibility
 - [12160](https://tbpro.zendesk.com/agent/tickets/12160) · [pending] · 2026-12-04T02:10 · tm2 No DKIM key
 - [12162](https://tbpro.zendesk.com/agent/tickets/12162) · [pending] · 2026-12-04T03:17 · Small nitpick/bug report - make the default 2FA account name more accurate
-- [12163](https://tbpro.zendesk.com/agent/tickets/12163) · [open] · 2026-12-04T04:03 · Access address books
+- [12163](https://tbpro.zendesk.com/agent/tickets/12163) · [pending] · 2026-12-04T04:03 · Access address books
 - [12164](https://tbpro.zendesk.com/agent/tickets/12164) · [pending] · 2026-12-04T07:44 · Refund
 - [12173](https://tbpro.zendesk.com/agent/tickets/12173) · [pending] · 2026-12-04T14:45 · About the plans and subscription.
 - [12175](https://tbpro.zendesk.com/agent/tickets/12175) · [open] · 2026-12-04T15:48 · Synchronisation of calenders
