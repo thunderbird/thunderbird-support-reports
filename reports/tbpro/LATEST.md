@@ -1,20 +1,26 @@
 # Thundermail — Flight 8 Live Report · 2026-12-04
 
-_Updated: **2026-12-04 09:17 ET** · refreshes hourly_  
+_Updated: **2026-12-04 10:15 ET** · refreshes hourly_  
 _24h window: 2026-12-03T16:00 → 2026-12-04T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
 
-Flight 8 is **day 117** of rollout — **35,000 invitees**, **1530 tickets** so far (4.4% contact rate). CSAT since launch: **95%**. Top theme: **Aliases**. **24 known problem(s)** being tracked.
+Flight 8 is **day 117** of rollout — **35,000 invitees**, **1532 tickets** so far (4.4% contact rate). CSAT since launch: **95%**. Top theme: **Aliases**. **24 known problem(s)** being tracked.
 
 ## At a glance
 
-- **11** new tickets in last 24h · **12** solved in last 24h
-- **1530** tickets total since launch · contact rate **4%** of 35000 invitees
-- **CSAT (24h)**: 67%  (2 good / 1 bad)
-- **CSAT (since launch)**: 95%  (248 good / 14 bad)
+- **13** new tickets in last 24h · **11** solved in last 24h
+- **1532** tickets total since launch · contact rate **4%** of 35000 invitees
+- **CSAT (24h)**: 75%  (3 good / 1 bad)
+- **CSAT (since launch)**: 95%  (249 good / 14 bad)
 - **New FeatureOS ideas (24h)**: 4 · **since launch**: 100
-- **Median AHT**: 182.6h · mean 223.8h (proxy: updated_at − created_at, 54 solved tickets)
+- **Median AHT**: 182.0h · mean 223.4h (proxy: updated_at − created_at, 53 solved tickets)
+
+## 🔎 Emerging patterns to investigate
+
+_Phrases appearing in 24h tickets at significantly above-baseline rates. If a row points at multiple new tickets and the phrase doesn't match an existing known problem, it's a candidate for a new one._
+
+- **"month since"** — 2 tickets in 24h (new; baseline 0 cum) — [#12164](https://tbpro.zendesk.com/agent/tickets/12164), [#12174](https://tbpro.zendesk.com/agent/tickets/12174)
 
 ## Known problems — 24 problem(s), 216 incident(s)
 
@@ -28,7 +34,7 @@ Flight 8 is **day 117** of rollout — **35,000 invitees**, **1530 tickets** so 
   - [#10641](https://tbpro.zendesk.com/agent/tickets/10641) · [closed] · 2026-10-31 · _Thundermail acces_
   - [#10848](https://tbpro.zendesk.com/agent/tickets/10848) · [closed] · 2026-11-05 · _password_
   - [#12103](https://tbpro.zendesk.com/agent/tickets/12103) · [pending] · 2026-12-02 · _How do I verify my account_
-  - [#12144](https://tbpro.zendesk.com/agent/tickets/12144) · [open] · 2026-12-03 · _Can't sign in after setting up my password_
+  - [#12144](https://tbpro.zendesk.com/agent/tickets/12144) · [pending] · 2026-12-03 · _Can't sign in after setting up my password_
 
 ### [#6905](https://tbpro.zendesk.com/agent/tickets/6905) · [closed] · [stormbox/60] Missing Custom Aliases from 'From' dropdown in Webmail
 - ✅ GitHub: [thunderbird/stormbox#60](https://github.com/thunderbird/stormbox/issues/60) · _Webmail - no mail from own domain_
@@ -295,7 +301,7 @@ Flight 8 is **day 117** of rollout — **35,000 invitees**, **1530 tickets** so 
 
 ### [#11977](https://tbpro.zendesk.com/agent/tickets/11977) · [solved] · [PE-Routing/36] Update mailboxes to 1000/10000
 - 3 incident(s):
-  - [#11637](https://tbpro.zendesk.com/agent/tickets/11637) · [solved] · 2026-11-23 · _'Too many mailboxes'?_
+  - [#11637](https://tbpro.zendesk.com/agent/tickets/11637) · [open] · 2026-11-23 · _'Too many mailboxes'?_
   - [#11928](https://tbpro.zendesk.com/agent/tickets/11928) · [solved] · 2026-11-30 · _vandelay import failing - I have about 800 "mailboxes" (IMAP folders)_
   - [#11954](https://tbpro.zendesk.com/agent/tickets/11954) · [solved] · 2026-11-30 · _vandelay import failing - I have about 800 "mailboxes" (IMAP folders)_
 
@@ -437,16 +443,16 @@ Herb Lippe
 ## Status breakdown (cumulative)
 
 - **closed**: 1312
-- **pending**: 93
-- **solved**: 54
+- **pending**: 98
+- **solved**: 53
 - **hold**: 33
-- **open**: 31
-- **new**: 7
+- **open**: 27
+- **new**: 9
 
 ## Service (cumulative)
 
-- **Account Hub**: 841
-- **Thundermail**: 567
+- **Account Hub**: 842
+- **Thundermail**: 568
 - **Send**: 32
 - **Appointment**: 19
 
@@ -516,12 +522,24 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 
 ## Tickets in last 24h — by theme
 
+### Early bird / invite / waitlist — 2 tickets
+
+- **[#12173](https://tbpro.zendesk.com/agent/tickets/12173)** · About the plans and subscription.
+  > Hello, I'm Pedro Crucillo from Brazil. Since the thudermail waitlist has started I was very excited to use it, but I've found a problem with the payment system for me. When I…
+- **[#12155](https://tbpro.zendesk.com/agent/tickets/12155)** · Early Bird Subscription Refund Request — why: **change request** · how: **actioned**
+  > Hello, I would like to request a full refund of my Thundermail Early Bird annual subscription under your 14-day refund policy. I have cancelled my subscription and am requesting a…
+
 ### Webmail — 2 tickets
 
 - **[#12163](https://tbpro.zendesk.com/agent/tickets/12163)** · Access address books
   > I have a couple of address books with contacts. How do I get the webmail to access them? -- Jimmy Carter Charles City, VA
 - **[#12154](https://tbpro.zendesk.com/agent/tickets/12154)** · Personal Filters — why: **curious** · how: **informed**
   > Is it possible to setup personal filters?
+
+### Account access issues — 1 tickets
+
+- **[#12174](https://tbpro.zendesk.com/agent/tickets/12174)** · Unable to sign in to Thunderbird 
+  > Since 2015 or 2016, your records should show exactly when, I have used Thunderbird for dealing with my email account for [email]. I have made some small donations over the years…
 
 ### Subscription / billing / refund / cancel — 1 tickets
 
@@ -563,11 +581,6 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - **[#12156](https://tbpro.zendesk.com/agent/tickets/12156)** · having great difficulty just to simply open my email in THUNDERBIRD.....my prefer email account. why can't things be simpler — why: **blocked** · how: **redirected**
   > give me a simpler way to sign in. I am not TECH savvy
 
-### Early bird / invite / waitlist — 1 tickets
-
-- **[#12155](https://tbpro.zendesk.com/agent/tickets/12155)** · Early Bird Subscription Refund Request — why: **change request** · how: **actioned**
-  > Hello, I would like to request a full refund of my Thundermail Early Bird annual subscription under your 14-day refund policy. I have cancelled my subscription and am requesting a…
-
 ## New tickets — last 24h
 
 - [12152](https://tbpro.zendesk.com/agent/tickets/12152) · [open] · 2026-12-03T23:22 · Can't afford $6/Mo
@@ -581,13 +594,14 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - [12162](https://tbpro.zendesk.com/agent/tickets/12162) · [new] · 2026-12-04T03:17 · Small nitpick/bug report - make the default 2FA account name more accurate
 - [12163](https://tbpro.zendesk.com/agent/tickets/12163) · [new] · 2026-12-04T04:03 · Access address books
 - [12164](https://tbpro.zendesk.com/agent/tickets/12164) · [new] · 2026-12-04T07:44 · Refund
+- [12173](https://tbpro.zendesk.com/agent/tickets/12173) · [new] · 2026-12-04T14:45 · About the plans and subscription.
+- [12174](https://tbpro.zendesk.com/agent/tickets/12174) · [new] · 2026-12-04T15:02 · Unable to sign in to Thunderbird 
 
 ## Solved — last 24h
 
 - · [11954](https://tbpro.zendesk.com/agent/tickets/11954) · 2026-12-03T22:01 · vandelay import failing - I have about 800 "mailboxes" (IMAP folders)
 - · [11928](https://tbpro.zendesk.com/agent/tickets/11928) · 2026-12-03T22:01 · vandelay import failing - I have about 800 "mailboxes" (IMAP folders)
 - · [11656](https://tbpro.zendesk.com/agent/tickets/11656) · 2026-12-03T22:01 · Is there a Thundermail SMTP outage happening right now or something?
-- · [11637](https://tbpro.zendesk.com/agent/tickets/11637) · 2026-12-03T22:01 · 'Too many mailboxes'?
 - · [11844](https://tbpro.zendesk.com/agent/tickets/11844) · 2026-12-04T02:01 · cancel my subscription for a full refund and Account deletion
 - · [11623](https://tbpro.zendesk.com/agent/tickets/11623) · 2026-12-04T02:01 · Problême d'affichage dans la barre d'envoi 
 - · [11733](https://tbpro.zendesk.com/agent/tickets/11733) · 2026-12-04T02:14 · Uploads schlagen in Thunderbird und Firefox fehl
