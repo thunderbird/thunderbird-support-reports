@@ -1,29 +1,29 @@
 # Thundermail — Flight 8 Live Report · 2026-12-03
 
-_Updated: **2026-12-03 22:19 ET** · refreshes hourly_  
+_Updated: **2026-12-03 23:16 ET** · refreshes hourly_  
 _24h window: 2026-12-02T16:00 → 2026-12-03T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
 
-Flight 8 is **day 116** of rollout — **35,000 invitees**, **1528 tickets** so far (4.4% contact rate). CSAT since launch: **95%**. Top theme: **Aliases**. **24 known problem(s)** being tracked.
+Flight 8 is **day 116** of rollout — **35,000 invitees**, **1529 tickets** so far (4.4% contact rate). CSAT since launch: **95%**. Top theme: **Aliases**. **24 known problem(s)** being tracked.
 
 ## At a glance
 
-- **23** new tickets in last 24h · **12** solved in last 24h
-- **1528** tickets total since launch · contact rate **4%** of 35000 invitees
+- **23** new tickets in last 24h · **9** solved in last 24h
+- **1529** tickets total since launch · contact rate **4%** of 35000 invitees
 - **CSAT (24h)**: 100%  (2 good / 0 bad)
 - **CSAT (since launch)**: 95%  (247 good / 14 bad)
 - **New FeatureOS ideas (24h)**: 4 · **since launch**: 100
-- **Median AHT**: 176.2h · mean 221.7h (proxy: updated_at − created_at, 54 solved tickets)
+- **Median AHT**: 180.5h · mean 223.1h (proxy: updated_at − created_at, 54 solved tickets)
 
 ## 🔎 Emerging patterns to investigate
 
 _Phrases appearing in 24h tickets at significantly above-baseline rates. If a row points at multiple new tickets and the phrase doesn't match an existing known problem, it's a candidate for a new one._
 
 - **"custom domains"** — 3 tickets in 24h (5.2× baseline; baseline 66 cum) — [#12100](https://tbpro.zendesk.com/agent/tickets/12100), [#12110](https://tbpro.zendesk.com/agent/tickets/12110), [#12142](https://tbpro.zendesk.com/agent/tickets/12142)
-- **"passed failed"** — 2 tickets in 24h (new; baseline 0 cum) — [#12126](https://tbpro.zendesk.com/agent/tickets/12126), [#12142](https://tbpro.zendesk.com/agent/tickets/12142)
+- **"domainkey mrirv mrirv"** — 2 tickets in 24h (new; baseline 0 cum) — [#12126](https://tbpro.zendesk.com/agent/tickets/12126), [#12142](https://tbpro.zendesk.com/agent/tickets/12142)
 - **"received invitation"** — 2 tickets in 24h (17.7× baseline; baseline 13 cum) — [#12139](https://tbpro.zendesk.com/agent/tickets/12139), [#12141](https://tbpro.zendesk.com/agent/tickets/12141)
-- **"follow previous request"** — 2 tickets in 24h (9.2× baseline; baseline 25 cum) — [#12119](https://tbpro.zendesk.com/agent/tickets/12119), [#12138](https://tbpro.zendesk.com/agent/tickets/12138)
+- **"previous request"** — 2 tickets in 24h (9.2× baseline; baseline 25 cum) — [#12119](https://tbpro.zendesk.com/agent/tickets/12119), [#12138](https://tbpro.zendesk.com/agent/tickets/12138)
 
 ## Known problems — 24 problem(s), 216 incident(s)
 
@@ -448,11 +448,11 @@ Herb Lippe
 ## Status breakdown (cumulative)
 
 - **closed**: 1312
-- **pending**: 102
+- **pending**: 100
 - **solved**: 54
 - **hold**: 33
-- **open**: 22
-- **new**: 5
+- **open**: 24
+- **new**: 6
 
 ## Service (cumulative)
 
@@ -566,10 +566,10 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 
 ### App setup / configuration — 2 tickets
 
-- **[#12145](https://tbpro.zendesk.com/agent/tickets/12145)** · Thunderbird Email — why: **curious** · how: **explained**
-  > Hello. I already have a Thunderbird account with a gmail address attached. Can I add my Thundermail address to show up in Thunderbird along with my other gmail account? If not,…
 - **[#12111](https://tbpro.zendesk.com/agent/tickets/12111)** · Contact Sync iOS — why: **curious** · how: **informed**
   > Is there a way I can sync my contacts on iOS? I'm hoping for a two-way that would allow me to replace google's contacts. Thanks in advance.
+- **[#12145](https://tbpro.zendesk.com/agent/tickets/12145)** · Thunderbird Email — why: **curious** · how: **explained**
+  > Hello. I already have a Thunderbird account with a gmail address attached. Can I add my Thundermail address to show up in Thunderbird along with my other gmail account? If not,…
 
 ### Pricing — general pricing concern — 2 tickets
 
@@ -588,6 +588,11 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - **[#12110](https://tbpro.zendesk.com/agent/tickets/12110)** · setting it up on iOS — why: **confused** · how: **explained**
   > I have the instructions to add thundermail to iOS, however I'm having trouble following it. The instruction said go to email setting and create app password. When I open email…
 
+### Account access issues — Account Hub trouble — 1 tickets
+
+- **[#12104](https://tbpro.zendesk.com/agent/tickets/12104)** · Connection error — why: **blocked** · how: **investigated**
+  > When I try to log in to my Thunderbird pro, I get an error message that says "Could not connect" "UNIQUE constraint Constraint failed: folders.account_id, folders.parent_id,…
+
 ### Appointment / calendar — 1 tickets
 
 - **[#12133](https://tbpro.zendesk.com/agent/tickets/12133)** · Changing appointments — why: **request** · how: **explained**
@@ -602,11 +607,6 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 
 - **[#12128](https://tbpro.zendesk.com/agent/tickets/12128)** · invite link expired  — why: **curious** · how: **explained**
   > Hello, can you generate a new invitation link that allows me to sign up for the beta? My invite link is not working.
-
-### Account access issues — Account Hub trouble — 1 tickets
-
-- **[#12104](https://tbpro.zendesk.com/agent/tickets/12104)** · Connection error — why: **blocked** · how: **investigated**
-  > When I try to log in to my Thunderbird pro, I get an error message that says "Could not connect" "UNIQUE constraint Constraint failed: folders.account_id, folders.parent_id,…
 
 ### Account access issues — 1 tickets
 
@@ -623,11 +623,11 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - [12100](https://tbpro.zendesk.com/agent/tickets/12100) · [pending] · 2026-12-02T21:05 · Custom Domains
 - [12102](https://tbpro.zendesk.com/agent/tickets/12102) · [hold] · 2026-12-02T21:16 · [stormbox/81] Webmail users can 'see' previously logged in Thundermail account 🔗 [thunderbird/stormbox#81](https://github.com/thunderbird/stormbox/issues/81)
 - [12103](https://tbpro.zendesk.com/agent/tickets/12103) · [pending] · 2026-12-02T21:45 · How do I verify my account
-- [12104](https://tbpro.zendesk.com/agent/tickets/12104) · [pending] · 2026-12-02T23:52 · Connection error
+- [12104](https://tbpro.zendesk.com/agent/tickets/12104) · [open] · 2026-12-02T23:52 · Connection error
 - [12107](https://tbpro.zendesk.com/agent/tickets/12107) · [pending] · 2026-12-03T01:14 · App info
 - [12108](https://tbpro.zendesk.com/agent/tickets/12108) · [open] · 2026-12-03T01:57 · Email verification step
 - [12110](https://tbpro.zendesk.com/agent/tickets/12110) · [open] · 2026-12-03T02:20 · setting it up on iOS
-- [12111](https://tbpro.zendesk.com/agent/tickets/12111) · [pending] · 2026-12-03T03:39 · Contact Sync iOS
+- [12111](https://tbpro.zendesk.com/agent/tickets/12111) · [open] · 2026-12-03T03:39 · Contact Sync iOS
 - [12112](https://tbpro.zendesk.com/agent/tickets/12112) · [pending] · 2026-12-03T06:29 · Thundermail Subscription
 - [12119](https://tbpro.zendesk.com/agent/tickets/12119) · [open] · 2026-12-03T08:42 · Re: [Thundermail] Re: Servers and support
 - [12126](https://tbpro.zendesk.com/agent/tickets/12126) · [pending] · 2026-12-03T10:14 · Custom domain DKIM authentication failure. Public keys unavailable ([domain])
@@ -647,9 +647,6 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 ## Solved — last 24h
 
 - · [11977](https://tbpro.zendesk.com/agent/tickets/11977) · 2026-12-02T21:52 · [PE-Routing/36] Update mailboxes to 1000/10000
-- · [11847](https://tbpro.zendesk.com/agent/tickets/11847) · 2026-12-03T03:01 · Account deletion and refund request
-- · [11803](https://tbpro.zendesk.com/agent/tickets/11803) · 2026-12-03T03:02 · Pre-purchase questions: custom domains, subaddressing, app passwords, ManageSieve, refunds
-- · [11840](https://tbpro.zendesk.com/agent/tickets/11840) · 2026-12-03T03:03 · Custom domain for outgoing email only
 - · [11855](https://tbpro.zendesk.com/agent/tickets/11855) · 2026-12-03T04:02 · Firefox Relay
 - 👍 [11871](https://tbpro.zendesk.com/agent/tickets/11871) · 2026-12-03T17:09 · Can't set up thundermail account on Samsung email app 
 - 👍 [11982](https://tbpro.zendesk.com/agent/tickets/11982) · 2026-12-03T17:17 · Recovery email change/removal
