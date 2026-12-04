@@ -442,7 +442,7 @@ thundermail_load:
     accounts: 6891
     mail: 6981
     appointment: 4929
-    send: 364
+    send: 343
     webmail: 3174
   posthog_signins:
     webmail: 3174
@@ -508,7 +508,7 @@ thundermail_load:
     accounts: 3.4
     mail: 2.5
     appointment: 0.1
-    send: 2.7
+    send: 2.9
     webmail: 1.2
   previous:
     month: 2026-10
@@ -599,15 +599,12 @@ thundermail_load:
   - 'Appointment people: apmt.* product events plus $pageview on appointment.tb.pro. Public bookers reach that page with no
     Thundermail account, so Appointment people include them — schedule-owner activity is account-side and far smaller (product
     events and appointment-frontend logins). The Appointment contact rate is directional because bookers sit in the denominator.'
-  - 'Send people: unique people who fired Send activity events (file_downloaded, upload_completed, access_link_created; pre-rename download.size, upload.size, accessLink.created), viewed the send.tb.pro web app, or viewed the Send extension pages (index.management.html, index.extension.html).'
+  - 'Send people: unique people who fired a Send activity event (file_downloaded, upload_completed, access_link_created; pre-rename download.size, upload.size, accessLink.created). Pageviews are excluded: the Send team turned off automatic pageview capture, so they do not measure use.'
   - 'Numerator: unique Zendesk requesters on the Thundermail brand after merge / test / agent-created / excluded-incident
     filters. Surface tickets from pro_service_* tags (Account Hub, Thundermail, Appointment, Send).'
   - 'Webmail tickets: tagged Thundermail what: UI::Webmail (thundermail_what_ui__webmail) or intelligent-triage webmail (thundermail_entity_area_webmail)
     — union, counted once. They can also sit on Account Hub / Thundermail service tags.'
-  - 'Internal users: monthly unique-people queries use PostHog''s Filter out internal and test users (person email does not
-    contain @thunderbird.net; $host does not match localhost / 127.0.0.1). That currently excludes 0 people — person email
-    is unset in this project and these events have no localhost $host — so counts still include staff. Zendesk requesters
-    are not filtered the same way.'
+  - 'Internal users: PostHog people counts exclude internal and test users (email at @thunderbird.net, or localhost hosts). Zendesk requesters are not filtered the same way.'
   - Surfaces overlap and are never summed. Not an all-subscriber rate.
   methodology: 'Counts unique people, never raw events. One mailbox that sends 500 messages is still one person (uniq(person_id),
     not Total count). Overall contact-rate denominator: unique people on PostHog accounts.activity — PostHog-visible users,
@@ -618,14 +615,11 @@ thundermail_load:
     miss a re-auth. Appointment people: apmt.* product events plus $pageview on appointment.tb.pro. Public bookers reach that
     page with no Thundermail account, so Appointment people include them — schedule-owner activity is account-side and far
     smaller (product events and appointment-frontend logins). The Appointment contact rate is directional because bookers
-    sit in the denominator. Send people: unique people who fired Send activity events (file_downloaded, upload_completed, access_link_created; pre-rename download.size, upload.size, accessLink.created), viewed the send.tb.pro web app, or viewed the Send extension pages (index.management.html, index.extension.html). Numerator: unique Zendesk requesters on
+    sit in the denominator. Send people: unique people who fired a Send activity event (file_downloaded, upload_completed, access_link_created; pre-rename download.size, upload.size, accessLink.created). Pageviews are excluded: the Send team turned off automatic pageview capture, so they do not measure use. Numerator: unique Zendesk requesters on
     the Thundermail brand after merge / test / agent-created / excluded-incident filters. Surface tickets from pro_service_*
     tags (Account Hub, Thundermail, Appointment, Send). Webmail tickets: tagged Thundermail what: UI::Webmail (thundermail_what_ui__webmail)
     or intelligent-triage webmail (thundermail_entity_area_webmail) — union, counted once. They can also sit on Account Hub
-    / Thundermail service tags. Internal users: monthly unique-people queries use PostHog''s Filter out internal and test
-    users (person email does not contain @thunderbird.net; $host does not match localhost / 127.0.0.1). That currently excludes
-    0 people — person email is unset in this project and these events have no localhost $host — so counts still include staff.
-    Zendesk requesters are not filtered the same way. Surfaces overlap and are never summed. Not an all-subscriber rate.'
+    / Thundermail service tags. Internal users: PostHog people counts exclude internal and test users (email at @thunderbird.net, or localhost hosts). Zendesk requesters are not filtered the same way. Surfaces overlap and are never summed. Not an all-subscriber rate.'
   mom:
     posthog_visible_users_pct: 33.4
     unique_requesters_pct: 33.5

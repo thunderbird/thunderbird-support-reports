@@ -1362,7 +1362,7 @@ Raw data (CSV): [{month_cap.lower()}.csv]({csv_url})
 
 **Webmail sign-ins** — unique people with `accounts.login` and clientId `thunderbird-stormbox`. Long-lived sessions may not require a new sign-in, so this is a floor rather than a complete count of webmail users. Webmail tickets are tagged Thundermail what: UI::Webmail (`thundermail_what_ui__webmail`) or intelligent-triage webmail (`thundermail_entity_area_webmail`) — union, counted once. They can also sit on Account Hub / Thundermail service tags.
 
-**Internal users** — we cannot omit staff the way the PostHog UI does. This project has 0 people with an email property and those events have no usable `$host`, so unique-people counts include staff.
+**Internal users** — PostHog people counts exclude internal and test users: anyone with a @thunderbird.net email, and events from localhost. Zendesk requesters are not filtered the same way.
 """
     return md
 
