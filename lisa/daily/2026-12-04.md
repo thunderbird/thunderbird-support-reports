@@ -1,16 +1,16 @@
 # Thundermail — Flight 8 Live Report · 2026-12-04
 
-_Updated: **2026-12-04 02:17 ET** · refreshes hourly_  
+_Updated: **2026-12-04 03:19 ET** · refreshes hourly_  
 _24h window: 2026-12-03T16:00 → 2026-12-04T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
 
-Flight 8 is **day 117** of rollout — **35,000 invitees**, **1529 tickets** so far (4.4% contact rate). CSAT since launch: **95%**. Top theme: **Aliases**. **24 known problem(s)** being tracked.
+Flight 8 is **day 117** of rollout — **35,000 invitees**, **1530 tickets** so far (4.4% contact rate). CSAT since launch: **95%**. Top theme: **Aliases**. **24 known problem(s)** being tracked.
 
 ## At a glance
 
-- **10** new tickets in last 24h · **11** solved in last 24h
-- **1529** tickets total since launch · contact rate **4%** of 35000 invitees
+- **11** new tickets in last 24h · **11** solved in last 24h
+- **1530** tickets total since launch · contact rate **4%** of 35000 invitees
 - **CSAT (24h)**: 50%  (1 good / 1 bad)
 - **CSAT (since launch)**: 95%  (247 good / 14 bad)
 - **New FeatureOS ideas (24h)**: 3 · **since launch**: 100
@@ -416,9 +416,10 @@ Herb Lippe
 - 👎 [11549](https://tbpro.zendesk.com/agent/tickets/11549) · _CalDAV-Synchronisierung fehlerhaft – Thunderbird, DAVx⁵ und Appointment_  
   - Reason: **My issue wasn't resolved** · Comment: _musste mir alleine helfen und ein anderem weg nehmen aber das problem wurde nicht gelösst und es hat sich auch keiner gemeldet._
 
-## Refund & cancellation tickets (last 24h) — 0
+## Refund & cancellation tickets (last 24h) — 1
 
-_(none in last 24h)_
+- [12164](https://tbpro.zendesk.com/agent/tickets/12164) · [new] · _Refund_
+  > Any chance I can get a refund? It can be prorated to my first month since I've used it these first couple of days.
 
 ## New ideas on FeatureOS
 
@@ -434,15 +435,15 @@ _(none in last 24h)_
 ## Status breakdown (cumulative)
 
 - **closed**: 1312
-- **pending**: 99
+- **pending**: 98
 - **solved**: 54
 - **hold**: 33
-- **open**: 25
-- **new**: 6
+- **open**: 26
+- **new**: 7
 
 ## Service (cumulative)
 
-- **Account Hub**: 840
+- **Account Hub**: 841
 - **Thundermail**: 567
 - **Send**: 32
 - **Appointment**: 19
@@ -520,6 +521,11 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - **[#12154](https://tbpro.zendesk.com/agent/tickets/12154)** · Personal Filters — why: **curious** · how: **informed**
   > Is it possible to setup personal filters?
 
+### Subscription / billing / refund / cancel — 1 tickets
+
+- **[#12164](https://tbpro.zendesk.com/agent/tickets/12164)** · Refund
+  > Any chance I can get a refund? It can be prorated to my first month since I've used it these first couple of days.
+
 ### MFA / two-factor — 1 tickets
 
 - **[#12162](https://tbpro.zendesk.com/agent/tickets/12162)** · Small nitpick/bug report - make the default 2FA account name more accurate
@@ -572,6 +578,7 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - [12160](https://tbpro.zendesk.com/agent/tickets/12160) · [new] · 2026-12-04T02:10 · tm2 No DKIM key
 - [12162](https://tbpro.zendesk.com/agent/tickets/12162) · [new] · 2026-12-04T03:17 · Small nitpick/bug report - make the default 2FA account name more accurate
 - [12163](https://tbpro.zendesk.com/agent/tickets/12163) · [new] · 2026-12-04T04:03 · Access address books
+- [12164](https://tbpro.zendesk.com/agent/tickets/12164) · [new] · 2026-12-04T07:44 · Refund
 
 ## Solved — last 24h
 
