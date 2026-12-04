@@ -1,6 +1,6 @@
 # Thundermail — Flight 8 Live Report · 2026-12-04
 
-_Updated: **2026-12-04 06:15 ET** · refreshes hourly_  
+_Updated: **2026-12-04 07:22 ET** · refreshes hourly_  
 _24h window: 2026-12-03T16:00 → 2026-12-04T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
@@ -302,7 +302,7 @@ Flight 8 is **day 117** of rollout — **35,000 invitees**, **1530 tickets** so 
 ### [#11979](https://tbpro.zendesk.com/agent/tickets/11979) · [hold] · Paid Early Bird account still shows "payment is being processed"
 - 5 incident(s):
   - [#11961](https://tbpro.zendesk.com/agent/tickets/11961) · [solved] · 2026-11-30 · _Account setup not completing_
-  - [#11965](https://tbpro.zendesk.com/agent/tickets/11965) · [hold] · 2026-11-30 · _Paid Early Bird account still shows "payment is being processed"_
+  - [#11965](https://tbpro.zendesk.com/agent/tickets/11965) · [open] · 2026-11-30 · _Paid Early Bird account still shows "payment is being processed"_
   - [#11969](https://tbpro.zendesk.com/agent/tickets/11969) · [pending] · 2026-11-30 · _Stuck on payment processing screen_
   - [#11975](https://tbpro.zendesk.com/agent/tickets/11975) · [solved] · 2026-11-30 · _"Your payment is being processed."_
   - [#11978](https://tbpro.zendesk.com/agent/tickets/11978) · [pending] · 2026-11-30 · _Email Reminder_
@@ -439,8 +439,8 @@ Herb Lippe
 - **closed**: 1312
 - **pending**: 96
 - **solved**: 54
-- **hold**: 33
-- **open**: 28
+- **hold**: 32
+- **open**: 29
 - **new**: 7
 
 ## Service (cumulative)
