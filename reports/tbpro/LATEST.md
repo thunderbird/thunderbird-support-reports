@@ -1,20 +1,20 @@
 # Thundermail — Flight 8 Live Report · 2026-12-04
 
-_Updated: **2026-12-04 10:15 ET** · refreshes hourly_  
+_Updated: **2026-12-04 11:18 ET** · refreshes hourly_  
 _24h window: 2026-12-03T16:00 → 2026-12-04T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
 
-Flight 8 is **day 117** of rollout — **35,000 invitees**, **1532 tickets** so far (4.4% contact rate). CSAT since launch: **95%**. Top theme: **Aliases**. **24 known problem(s)** being tracked.
+Flight 8 is **day 117** of rollout — **35,000 invitees**, **1534 tickets** so far (4.4% contact rate). CSAT since launch: **95%**. Top theme: **Aliases**. **24 known problem(s)** being tracked.
 
 ## At a glance
 
-- **13** new tickets in last 24h · **11** solved in last 24h
-- **1532** tickets total since launch · contact rate **4%** of 35000 invitees
+- **15** new tickets in last 24h · **11** solved in last 24h
+- **1534** tickets total since launch · contact rate **4%** of 35000 invitees
 - **CSAT (24h)**: 75%  (3 good / 1 bad)
 - **CSAT (since launch)**: 95%  (249 good / 14 bad)
 - **New FeatureOS ideas (24h)**: 4 · **since launch**: 100
-- **Median AHT**: 182.0h · mean 223.4h (proxy: updated_at − created_at, 53 solved tickets)
+- **Median AHT**: 182.0h · mean 224.3h (proxy: updated_at − created_at, 51 solved tickets)
 
 ## 🔎 Emerging patterns to investigate
 
@@ -308,7 +308,7 @@ _Phrases appearing in 24h tickets at significantly above-baseline rates. If a ro
 ### [#11979](https://tbpro.zendesk.com/agent/tickets/11979) · [hold] · Paid Early Bird account still shows "payment is being processed"
 - 5 incident(s):
   - [#11961](https://tbpro.zendesk.com/agent/tickets/11961) · [solved] · 2026-11-30 · _Account setup not completing_
-  - [#11965](https://tbpro.zendesk.com/agent/tickets/11965) · [open] · 2026-11-30 · _Paid Early Bird account still shows "payment is being processed"_
+  - [#11965](https://tbpro.zendesk.com/agent/tickets/11965) · [pending] · 2026-11-30 · _Paid Early Bird account still shows "payment is being processed"_
   - [#11969](https://tbpro.zendesk.com/agent/tickets/11969) · [pending] · 2026-11-30 · _Stuck on payment processing screen_
   - [#11975](https://tbpro.zendesk.com/agent/tickets/11975) · [solved] · 2026-11-30 · _"Your payment is being processed."_
   - [#11978](https://tbpro.zendesk.com/agent/tickets/11978) · [pending] · 2026-11-30 · _Email Reminder_
@@ -442,19 +442,19 @@ Herb Lippe
 
 ## Status breakdown (cumulative)
 
-- **closed**: 1312
-- **pending**: 98
-- **solved**: 53
+- **closed**: 1314
+- **pending**: 101
+- **solved**: 51
 - **hold**: 33
-- **open**: 27
-- **new**: 9
+- **open**: 24
+- **new**: 11
 
 ## Service (cumulative)
 
-- **Account Hub**: 842
+- **Account Hub**: 843
 - **Thundermail**: 568
 - **Send**: 32
-- **Appointment**: 19
+- **Appointment**: 20
 
 ## Why × How (cumulative)
 
@@ -463,7 +463,7 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - **curious** + **explained**: 285
 - **change request** + **actioned**: 202
 - **blocked** + **explained**: 133
-- **confused** + **explained**: 126
+- **confused** + **explained**: 127
 - **curious** + **informed**: 80
 - **confused** + **redirected**: 80
 - **confused** + **informed**: 71
@@ -522,6 +522,20 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 
 ## Tickets in last 24h — by theme
 
+### Custom domain / DKIM / DNS — 2 tickets
+
+- **[#12176](https://tbpro.zendesk.com/agent/tickets/12176)** · Custom domain instructions don't work for Cloudflare
+  > I'm trying to add custom domain, but the instructions provided don't match Cloudflare's settings so I can't make some records. What goes into the Weight field? I'm trying to move…
+- **[#12160](https://tbpro.zendesk.com/agent/tickets/12160)** · tm2 No DKIM key
+  > My domain is missing a DKIM key for tm2. I ran the domain checker tool and it told me to contact support about it. I have included the results in a screenshot added to the…
+
+### Appointment / calendar — 2 tickets
+
+- **[#12175](https://tbpro.zendesk.com/agent/tickets/12175)** · Synchronisation of calenders
+  > I have an issue with the CalDAV server. Synchronisation is not working properly and I cannot remove or reconnect. See attached screenshot. What to do?
+- **[#12159](https://tbpro.zendesk.com/agent/tickets/12159)** · CardDAV iOS compatibility
+  > I added my Thundermail address book to my iPhone via CardDAV, but nothing appears after a synchronization. After some digging, it appears iOS chokes on vCard 4.0 formats when…
+
 ### Early bird / invite / waitlist — 2 tickets
 
 - **[#12173](https://tbpro.zendesk.com/agent/tickets/12173)** · About the plans and subscription.
@@ -550,16 +564,6 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 
 - **[#12162](https://tbpro.zendesk.com/agent/tickets/12162)** · Small nitpick/bug report - make the default 2FA account name more accurate
   > When setting up 2FA for my Thundermail account, the default account name it setup was “Thunderbird”. Since the 2FA code is for my Thundermail account - and not for a particular…
-
-### Custom domain / DKIM / DNS — 1 tickets
-
-- **[#12160](https://tbpro.zendesk.com/agent/tickets/12160)** · tm2 No DKIM key
-  > My domain is missing a DKIM key for tm2. I ran the domain checker tool and it told me to contact support about it. I have included the results in a screenshot added to the…
-
-### Appointment / calendar — 1 tickets
-
-- **[#12159](https://tbpro.zendesk.com/agent/tickets/12159)** · CardDAV iOS compatibility
-  > I added my Thundermail address book to my iPhone via CardDAV, but nothing appears after a synchronization. After some digging, it appears iOS chokes on vCard 4.0 formats when…
 
 ### Account creation / signup confusion — 1 tickets
 
@@ -596,6 +600,8 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - [12164](https://tbpro.zendesk.com/agent/tickets/12164) · [new] · 2026-12-04T07:44 · Refund
 - [12173](https://tbpro.zendesk.com/agent/tickets/12173) · [new] · 2026-12-04T14:45 · About the plans and subscription.
 - [12174](https://tbpro.zendesk.com/agent/tickets/12174) · [new] · 2026-12-04T15:02 · Unable to sign in to Thunderbird 
+- [12175](https://tbpro.zendesk.com/agent/tickets/12175) · [new] · 2026-12-04T15:48 · Synchronisation of calenders
+- [12176](https://tbpro.zendesk.com/agent/tickets/12176) · [new] · 2026-12-04T16:13 · Custom domain instructions don't work for Cloudflare
 
 ## Solved — last 24h
 
