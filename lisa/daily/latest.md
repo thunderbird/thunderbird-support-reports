@@ -1,20 +1,20 @@
 # Thundermail — Flight 8 Live Report · 2026-12-04
 
-_Updated: **2026-12-04 17:14 ET** · refreshes hourly_  
+_Updated: **2026-12-04 18:13 ET** · refreshes hourly_  
 _24h window: 2026-12-03T16:00 → 2026-12-04T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
 
-Flight 8 is **day 117** of rollout — **35,000 invitees**, **1534 tickets** so far (4.4% contact rate). CSAT since launch: **95%**. Top theme: **Aliases**. **24 known problem(s)** being tracked.
+Flight 8 is **day 117** of rollout — **35,000 invitees**, **1536 tickets** so far (4.4% contact rate). CSAT since launch: **95%**. Top theme: **Aliases**. **24 known problem(s)** being tracked.
 
 ## At a glance
 
 - **15** new tickets in last 24h · **14** solved in last 24h
-- **1534** tickets total since launch · contact rate **4%** of 35000 invitees
+- **1536** tickets total since launch · contact rate **4%** of 35000 invitees
 - **CSAT (24h)**: 80%  (4 good / 1 bad)
 - **CSAT (since launch)**: 95%  (249 good / 14 bad)
 - **New FeatureOS ideas (24h)**: 5 · **since launch**: 100
-- **Median AHT**: 182.6h · mean 212.2h (proxy: updated_at − created_at, 48 solved tickets)
+- **Median AHT**: 179.9h · mean 175.3h (proxy: updated_at − created_at, 46 solved tickets)
 
 ## Known problems — 24 problem(s), 218 incident(s)
 
@@ -189,7 +189,7 @@ Flight 8 is **day 117** of rollout — **35,000 invitees**, **1534 tickets** so 
 ### [#8686](https://tbpro.zendesk.com/agent/tickets/8686) · [hold] · [stormbox/131] Aliases are not tied to JMAP identities
 - ✅ GitHub: [thunderbird/stormbox#131](https://github.com/thunderbird/stormbox/issues/131) · _Aliases are not tied to JMAP identities_
 - 1 incident(s):
-  - [#8399](https://tbpro.zendesk.com/agent/tickets/8399) · [pending] · 2026-09-05 · _Alias and Pro Email Address_
+  - [#8399](https://tbpro.zendesk.com/agent/tickets/8399) · [open] · 2026-09-05 · _Alias and Pro Email Address_
 
 ### [#8715](https://tbpro.zendesk.com/agent/tickets/8715) · [closed] · [private-issue-tracking/54] Unsubscribed users can access Thundermail via Thunderbird
 - 2 incident(s):
@@ -208,7 +208,7 @@ Flight 8 is **day 117** of rollout — **35,000 invitees**, **1534 tickets** so 
 ### [#9007](https://tbpro.zendesk.com/agent/tickets/9007) · [hold] · [send/1068] Uploading files fails with CORS and POST errors
 - 🔧 GitHub: [thunderbird/tbpro-add-on#1068](https://github.com/thunderbird/tbpro-add-on/issues/1068) · _Thunderbird send: Uplodaing files fails with CORS and POST errors_
 - 4 incident(s):
-  - [#8689](https://tbpro.zendesk.com/agent/tickets/8689) · [solved] · 2026-09-14 · _Slow and failing Send uploads_
+  - [#8689](https://tbpro.zendesk.com/agent/tickets/8689) · [closed] · 2026-09-14 · _Slow and failing Send uploads_
   - [#11053](https://tbpro.zendesk.com/agent/tickets/11053) · [hold] · 2026-11-10 · _Send large files_
   - [#11137](https://tbpro.zendesk.com/agent/tickets/11137) · [hold] · 2026-11-11 · _Thundermail Send_
   - [#11280](https://tbpro.zendesk.com/agent/tickets/11280) · [closed] · 2026-11-13 · _Thunderbird Sent not uploading from Thunderbird Desktop App_
@@ -430,7 +430,7 @@ Herb Lippe
   > What you’d like to see An organization-level commitment to using renewable energy for Thundermail infrastructure, similar to the certification achieved by green-focused providers like Mailbox.org.…
 - [Please provide mm/dd/yyyy format when adding dates in my address book.](https://ideas.tb.pro/p/please-provide-mm-dd-yyyy-format-when-adding-dates-in-my-address-book) · 1 votes · _Thundermail, Community, Improvement_
   > What you’d like to see Briefly describe the feature or improvement. When adding a contact in Thundermail, allow for dates to be input as mm/dd/yyyy Why it matters What problem does this solve, or…
-- [Work towards long-term improvement of email privacy standards/interoperability](https://ideas.tb.pro/p/work-towards-long-term-improvement-of-email-privacy-standards-interoperability) · 1 votes · _untagged_
+- [Work towards long-term improvement of email privacy standards/interoperability](https://ideas.tb.pro/p/work-towards-long-term-improvement-of-email-privacy-standards-interoperability) · 1 votes · _Thundermail, Privacy & Security_
   > This suggestion’s a little aspirational and not concrete - apologies if this isn’t the correct place to post it. What you’d like to see As a user of Proton Mail and developer interested in end-to-end…
 - [Mirror my existing email addresses](https://ideas.tb.pro/p/mirror-my-existing-email-addresses) · 1 votes · _untagged_
   > What you’d like to see I’ve had a primary email address for many years (@bellsouth.net) that was hosted by that company, and later by ATT. Quite a few years ago, they farmed out hosting to YAHOO.…
@@ -439,16 +439,17 @@ Herb Lippe
 
 ## Status breakdown (cumulative)
 
-- **closed**: 1320
-- **pending**: 122
-- **solved**: 48
+- **closed**: 1322
+- **pending**: 118
+- **solved**: 46
 - **hold**: 34
-- **open**: 10
+- **open**: 14
+- **new**: 2
 
 ## Service (cumulative)
 
 - **Account Hub**: 846
-- **Thundermail**: 566
+- **Thundermail**: 568
 - **Send**: 32
 - **Appointment**: 20
 
@@ -546,6 +547,11 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - **[#12154](https://tbpro.zendesk.com/agent/tickets/12154)** · Personal Filters — why: **curious** · how: **informed**
   > Is it possible to setup personal filters?
 
+### MFA / two-factor — 1 tickets
+
+- **[#12162](https://tbpro.zendesk.com/agent/tickets/12162)** · Small nitpick/bug report - make the default 2FA account name more accurate — why: **change request** · how: **explained**
+  > When setting up 2FA for my Thundermail account, the default account name it setup was “Thunderbird”. Since the 2FA code is for my Thundermail account - and not for a particular…
+
 ### Privacy / data / jurisdiction concerns — 1 tickets
 
 - **[#12180](https://tbpro.zendesk.com/agent/tickets/12180)** · Please remove my name from your waiting list — why: **concerned** · how: **actioned**
@@ -555,11 +561,6 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 
 - **[#12164](https://tbpro.zendesk.com/agent/tickets/12164)** · Refund — why: **curious** · how: **explained**
   > Any chance I can get a refund? It can be prorated to my first month since I've used it these first couple of days.
-
-### MFA / two-factor — 1 tickets
-
-- **[#12162](https://tbpro.zendesk.com/agent/tickets/12162)** · Small nitpick/bug report - make the default 2FA account name more accurate — why: **change request** · how: **explained**
-  > When setting up 2FA for my Thundermail account, the default account name it setup was “Thunderbird”. Since the 2FA code is for my Thundermail account - and not for a particular…
 
 ### Early bird signup — 1 tickets
 
@@ -591,7 +592,7 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - [12157](https://tbpro.zendesk.com/agent/tickets/12157) · [pending] · 2026-12-04T00:41 · Can not create an account (email or password)
 - [12159](https://tbpro.zendesk.com/agent/tickets/12159) · [hold] · 2026-12-04T01:33 · CardDAV iOS compatibility
 - [12160](https://tbpro.zendesk.com/agent/tickets/12160) · [pending] · 2026-12-04T02:10 · tm2 No DKIM key
-- [12162](https://tbpro.zendesk.com/agent/tickets/12162) · [pending] · 2026-12-04T03:17 · Small nitpick/bug report - make the default 2FA account name more accurate
+- [12162](https://tbpro.zendesk.com/agent/tickets/12162) · [open] · 2026-12-04T03:17 · Small nitpick/bug report - make the default 2FA account name more accurate
 - [12163](https://tbpro.zendesk.com/agent/tickets/12163) · [pending] · 2026-12-04T04:03 · Access address books
 - [12164](https://tbpro.zendesk.com/agent/tickets/12164) · [pending] · 2026-12-04T07:44 · Refund
 - [12173](https://tbpro.zendesk.com/agent/tickets/12173) · [pending] · 2026-12-04T14:45 · About the plans and subscription.
