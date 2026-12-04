@@ -1,20 +1,20 @@
 # Thundermail — Flight 8 Live Report · 2026-12-03
 
-_Updated: **2026-12-03 20:35 ET** · refreshes hourly_  
+_Updated: **2026-12-03 21:22 ET** · refreshes hourly_  
 _24h window: 2026-12-02T16:00 → 2026-12-03T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
 
-Flight 8 is **day 116** of rollout — **35,000 invitees**, **1526 tickets** so far (4.4% contact rate). CSAT since launch: **95%**. Top theme: **Aliases**. **24 known problem(s)** being tracked.
+Flight 8 is **day 116** of rollout — **35,000 invitees**, **1527 tickets** so far (4.4% contact rate). CSAT since launch: **95%**. Top theme: **Aliases**. **24 known problem(s)** being tracked.
 
 ## At a glance
 
-- **23** new tickets in last 24h · **14** solved in last 24h
-- **1526** tickets total since launch · contact rate **4%** of 35000 invitees
+- **23** new tickets in last 24h · **12** solved in last 24h
+- **1527** tickets total since launch · contact rate **4%** of 35000 invitees
 - **CSAT (24h)**: 100%  (2 good / 0 bad)
 - **CSAT (since launch)**: 95%  (247 good / 14 bad)
 - **New FeatureOS ideas (24h)**: 4 · **since launch**: 100
-- **Median AHT**: 174.6h · mean 221.1h (proxy: updated_at − created_at, 53 solved tickets)
+- **Median AHT**: 176.2h · mean 221.7h (proxy: updated_at − created_at, 54 solved tickets)
 
 ## 🔎 Emerging patterns to investigate
 
@@ -25,7 +25,7 @@ _Phrases appearing in 24h tickets at significantly above-baseline rates. If a ro
 - **"received invitation"** — 2 tickets in 24h (17.7× baseline; baseline 13 cum) — [#12139](https://tbpro.zendesk.com/agent/tickets/12139), [#12141](https://tbpro.zendesk.com/agent/tickets/12141)
 - **"follow previous"** — 2 tickets in 24h (9.2× baseline; baseline 25 cum) — [#12119](https://tbpro.zendesk.com/agent/tickets/12119), [#12138](https://tbpro.zendesk.com/agent/tickets/12138)
 
-## Known problems — 24 problem(s), 215 incident(s)
+## Known problems — 24 problem(s), 216 incident(s)
 
 ### [#6712](https://tbpro.zendesk.com/agent/tickets/6712) · [hold] · [Tracker] Who did we have to manually verify email for?
 - 🔧 GitHub: [thunderbird/mailstrom#255](https://github.com/thunderbird/mailstrom/issues/255) · _Reach out to Mailfence to delist our sending IPs_
@@ -45,7 +45,7 @@ _Phrases appearing in 24h tickets at significantly above-baseline rates. If a ro
   - [#7714](https://tbpro.zendesk.com/agent/tickets/7714) · [closed] · 2026-08-17 · _Unable to Send From Custom Domain in Thundermail Webmail_
 
 ### [#7053](https://tbpro.zendesk.com/agent/tickets/7053) · [hold] · [Tracker] Account refunded and canceled, purge queue
-- 147 incident(s):
+- 148 incident(s):
   - [#7558](https://tbpro.zendesk.com/agent/tickets/7558) · [closed] · 2026-08-10 · _Delete Account and Refund Request_
   - [#7572](https://tbpro.zendesk.com/agent/tickets/7572) · [closed] · 2026-08-10 · _Refund request_
   - [#7580](https://tbpro.zendesk.com/agent/tickets/7580) · [closed] · 2026-08-10 · _Refund and account deletion_
@@ -193,6 +193,7 @@ _Phrases appearing in 24h tickets at significantly above-baseline rates. If a ro
   - [#12034](https://tbpro.zendesk.com/agent/tickets/12034) · [pending] · 2026-12-01 · _Cancel account, refund_
   - [#12088](https://tbpro.zendesk.com/agent/tickets/12088) · [pending] · 2026-12-02 · _Cancel Account _
   - [#12146](https://tbpro.zendesk.com/agent/tickets/12146) · [pending] · 2026-12-03 · _Cancel Thundermail_
+  - [#12155](https://tbpro.zendesk.com/agent/tickets/12155) · [pending] · 2026-12-03 · _Early Bird Subscription Refund Request_
 
 ### [#8686](https://tbpro.zendesk.com/agent/tickets/8686) · [hold] · [stormbox/131] Aliases are not tied to JMAP identities
 - ✅ GitHub: [thunderbird/stormbox#131](https://github.com/thunderbird/stormbox/issues/131) · _Aliases are not tied to JMAP identities_
@@ -328,7 +329,7 @@ _Phrases appearing in 24h tickets at significantly above-baseline rates. If a ro
 ### [#12142](https://tbpro.zendesk.com/agent/tickets/12142) · [hold] · [Tracker] Custom Domain DKIM Public Keys Not Provisioned on `[domain]`
 - 🔧 GitHub: [thunderbird/thunderbird-accounts#1080](https://github.com/thunderbird/thunderbird-accounts/issues/1080) · _Consider alternatives to Cloudflare for thunderhosted.com._
 - 2 incident(s):
-  - [#12092](https://tbpro.zendesk.com/agent/tickets/12092) · [open] · 2026-12-02 · _DKIM keys missing for saidani.tn_
+  - [#12092](https://tbpro.zendesk.com/agent/tickets/12092) · [pending] · 2026-12-02 · _DKIM keys missing for saidani.tn_
   - [#12126](https://tbpro.zendesk.com/agent/tickets/12126) · [pending] · 2026-12-03 · _Custom domain DKIM authentication failure. Public keys unavailable ([domain])_
 
 ## Other tickets linked to GitHub — 12 ticket(s) → 13 issue(s)
@@ -428,7 +429,7 @@ Herb Lippe
 
 - [12146](https://tbpro.zendesk.com/agent/tickets/12146) · [pending] · _Cancel Thundermail_
   > After reviewing Thundermail I really don't this service
-- [12155](https://tbpro.zendesk.com/agent/tickets/12155) · [open] · _Early Bird Subscription Refund Request_
+- [12155](https://tbpro.zendesk.com/agent/tickets/12155) · [pending] · _Early Bird Subscription Refund Request_
   > Hello, I would like to request a full refund of my Thundermail Early Bird annual subscription under your 14-day refund policy. I have cancelled my subscription and am requesting a refund within the eligible period.…
 
 ## New ideas on FeatureOS
@@ -447,16 +448,16 @@ Herb Lippe
 ## Status breakdown (cumulative)
 
 - **closed**: 1312
-- **pending**: 102
-- **solved**: 53
+- **pending**: 103
+- **solved**: 54
 - **hold**: 33
-- **open**: 23
-- **new**: 3
+- **open**: 21
+- **new**: 4
 
 ## Service (cumulative)
 
 - **Account Hub**: 839
-- **Thundermail**: 566
+- **Thundermail**: 567
 - **Send**: 32
 - **Appointment**: 19
 
@@ -465,9 +466,9 @@ Herb Lippe
 _How the user arrived (why) and how we resolved it (how) — agent-assigned per ticket._
 
 - **curious** + **explained**: 285
-- **change request** + **actioned**: 201
+- **change request** + **actioned**: 202
 - **blocked** + **explained**: 133
-- **confused** + **explained**: 127
+- **confused** + **explained**: 126
 - **curious** + **informed**: 80
 - **confused** + **redirected**: 80
 - **confused** + **informed**: 71
@@ -646,8 +647,6 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 ## Solved — last 24h
 
 - · [11977](https://tbpro.zendesk.com/agent/tickets/11977) · 2026-12-02T21:52 · [PE-Routing/36] Update mailboxes to 1000/10000
-- · [11844](https://tbpro.zendesk.com/agent/tickets/11844) · 2026-12-03T01:10 · cancel my subscription for a full refund and Account deletion
-- · [11623](https://tbpro.zendesk.com/agent/tickets/11623) · 2026-12-03T01:14 · Problême d'affichage dans la barre d'envoi 
 - · [11847](https://tbpro.zendesk.com/agent/tickets/11847) · 2026-12-03T03:01 · Account deletion and refund request
 - · [11803](https://tbpro.zendesk.com/agent/tickets/11803) · 2026-12-03T03:02 · Pre-purchase questions: custom domains, subaddressing, app passwords, ManageSieve, refunds
 - · [11840](https://tbpro.zendesk.com/agent/tickets/11840) · 2026-12-03T03:03 · Custom domain for outgoing email only
