@@ -1,6 +1,6 @@
 # Thundermail — Flight 8 Live Report · 2026-12-04
 
-_Updated: **2026-12-04 00:16 ET** · refreshes hourly_  
+_Updated: **2026-12-04 01:24 ET** · refreshes hourly_  
 _24h window: 2026-12-03T16:00 → 2026-12-04T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
@@ -321,7 +321,7 @@ Flight 8 is **day 117** of rollout — **35,000 invitees**, **1529 tickets** so 
 - 🔧 GitHub: [thunderbird/thunderbird-accounts#1080](https://github.com/thunderbird/thunderbird-accounts/issues/1080) · _Consider alternatives to Cloudflare for thunderhosted.com._
 - 2 incident(s):
   - [#12092](https://tbpro.zendesk.com/agent/tickets/12092) · [pending] · 2026-12-02 · _DKIM keys missing for saidani.tn_
-  - [#12126](https://tbpro.zendesk.com/agent/tickets/12126) · [pending] · 2026-12-03 · _Custom domain DKIM authentication failure. Public keys unavailable ([domain])_
+  - [#12126](https://tbpro.zendesk.com/agent/tickets/12126) · [open] · 2026-12-03 · _Custom domain DKIM authentication failure. Public keys unavailable ([domain])_
 
 ## Other tickets linked to GitHub — 12 ticket(s) → 13 issue(s)
 
@@ -434,10 +434,10 @@ _(none in last 24h)_
 ## Status breakdown (cumulative)
 
 - **closed**: 1312
-- **pending**: 100
+- **pending**: 99
 - **solved**: 54
 - **hold**: 33
-- **open**: 24
+- **open**: 25
 - **new**: 6
 
 ## Service (cumulative)
