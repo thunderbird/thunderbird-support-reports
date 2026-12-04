@@ -1,20 +1,24 @@
-# TB Pro — Weekly Executive Summary · 2026-11-23 → 2026-11-27
+# TB Pro — Weekly Executive Summary · 2026-11-30 → 2026-12-04
 
-_2026-08-10 launch · 35000 invitees · 0.1% contact rate · generated 2026-11-27_
+_2026-08-10 launch · 35000 invitees · 0.3% contact rate · generated 2026-12-04_
 
 ## 🔴 Wave invite status: **BLOCK**
 
 **Hard blockers:**
-- 🔴 8 unresolved escalated tickets this week
+- 🔴 10 unresolved escalated tickets this week
 
 **Watch signals:**
-- 🟡 1 known problem with 3 linked reports (2 open) — [[send/1068] Uploading files fails with CORS and POST errors](https://tbpro.zendesk.com/agent/tickets/9007)
-- 🟡 1 known problem with 4 linked reports (3 open) — [[stormbox/208] Thundermail Spam Filter Does Not Recognize Emails Forwarded…](https://tbpro.zendesk.com/agent/tickets/9810)
-- 🟡 1 known problem with 10 linked reports (8 open) — [[thunderbird-accounts/#1507] Cannot create a new catch-all account or see…](https://tbpro.zendesk.com/agent/tickets/11632)
-- 🟡 1 known problem with 5 linked reports (4 open) — [[thunderbird-accounts/1513] Adding an alias can result in ](https://tbpro.zendesk.com/agent/tickets/11631)You cannot use this…"
-- 🟡 1 known problem with 6 linked reports (2 open) — [[Tracking] Can't send emails outside of webmail ](https://tbpro.zendesk.com/agent/tickets/11626)Mailbox not found" - Outlook…"
-- 🟡 Refund/cancel rate 9% of real subscriber tickets (4 / 46)
-- 🟡 6 ticket(s) with user urgency: critical still open: [#11850](https://tbpro.zendesk.com/agent/tickets/11850) I'm already lost.; [#11651](https://tbpro.zendesk.com/agent/tickets/11651) Problem with mail, calendar and contacts; [#11618](https://tbpro.zendesk.com/agent/tickets/11618) Critical: Catch-all alias disappeared and cannot be…; [#11824](https://tbpro.zendesk.com/agent/tickets/11824) Cancel Subscription; [#11821](https://tbpro.zendesk.com/agent/tickets/11821) Signing in; [#11640](https://tbpro.zendesk.com/agent/tickets/11640) Obter conta
+- 🟡 1 known problem with 8 linked reports (2 open) — [[Tracker] Who did we have to manually verify email for?](https://tbpro.zendesk.com/agent/tickets/6712)
+- 🟡 1 known problem with 4 linked reports (2 open) — [[send/1068] Uploading files fails with CORS and POST errors](https://tbpro.zendesk.com/agent/tickets/9007)
+- 🟡 1 known problem with 5 linked reports (3 open) — [[stormbox/208] Thundermail Spam Filter Does Not Recognize Emails Forwarded…](https://tbpro.zendesk.com/agent/tickets/9810)
+- 🟡 1 known problem with 5 linked reports (3 open) — [Paid Early Bird account still shows ](https://tbpro.zendesk.com/agent/tickets/11979)payment is being processed""
+- 🟡 1 known problem with 5 linked reports (3 open) — [[thunderbird-accounts/1513] Adding an alias can result in ](https://tbpro.zendesk.com/agent/tickets/11631)You cannot use this…"
+- 🟡 1 known problem with 3 open reports — [[Tracker] Custom Domain DKIM Public Keys Not Provisioned on…](https://tbpro.zendesk.com/agent/tickets/12142)
+- 🟡 Refund/cancel rate 11% of real subscriber tickets (11 / 99)
+- 🟡 Volume 113 tickets this week vs 68 prior week (+45, +66% WoW)
+- 🟡 9 ticket(s) with user urgency: critical still open: [#11968](https://tbpro.zendesk.com/agent/tickets/11968) Please cancel my subscription to Thundermail and issue…; [#11966](https://tbpro.zendesk.com/agent/tickets/11966) Link activation; [#11962](https://tbpro.zendesk.com/agent/tickets/11962) refund request; [#11939](https://tbpro.zendesk.com/agent/tickets/11939) SMTP unauthorised for alias; [#12157](https://tbpro.zendesk.com/agent/tickets/12157) Can not create an account (email or password); [#12146](https://tbpro.zendesk.com/agent/tickets/12146) Cancel Thundermail; [#12103](https://tbpro.zendesk.com/agent/tickets/12103) How do I verify my account; [#12008](https://tbpro.zendesk.com/agent/tickets/12008) kan niet inloggen in thunderbird heb thunderbird al…; [#12001](https://tbpro.zendesk.com/agent/tickets/12001) Tbird spawns a browser tab for account that has been…
+- 🟡 Open bug report linked to thunderbird/thunderbird-accounts#1080: Consider alternatives to Cloudflare for [domain].
+- 🟡 Open bug report linked to thunderbird/thunderbird-accounts#1517: Stalwart 0.16 regression: Sending from an address covered only by a catch-all…
 
 ---
 
@@ -22,63 +26,97 @@ _2026-08-10 launch · 35000 invitees · 0.1% contact rate · generated 2026-11-2
 
 | Metric | Value |
 |--------|-------|
-| New tickets | **55** (-27, -33% WoW) |
-| Real subscriber issues | **46** |
-| Misdirected (non-subscribers) | **9** |
-| Solved this week | **114** |
-| CSAT | **100% (15 responses)** |
-| Refunds / cancels | **4** |
-| Other-brand queue (now) | **25** |
-| New ideas this week | **8** |
+| New tickets | **113** (+45, +66% WoW) |
+| Real subscriber issues | **99** |
+| Misdirected (non-subscribers) | **14** |
+| Solved this week | **98** |
+| CSAT | **91% (23 responses)** |
+| Refunds / cancels | **11** |
+| Other-brand queue (now) | **8** |
+| New ideas this week | **19** |
 
 ## Refund reasons
 
 _Accounts What dropdown, plus the free-text Refund Reason. Counts are tickets created this week._
 
-**Refund or cancel tickets with no reason set:** 4 (#11847, #11844, #11803, #11824)
+10 ticket(s), 9 people.
+
+| Reason | Tickets |
+|--------|--------:|
+| Reason not shared | 5 |
+| General | 3 |
+| Immature product / not yet ready | 1 |
+| Missing features | 1 |
+
+**What agents wrote:**
+
+- #11972 Immature product / not yet ready — No iOS app
+- #12034 Missing features — Separate inbox per alias
+
+**Refund or cancel tickets with no reason set:** 1 (#11967)
 
 **Daily ticket volume:**
-- `2026-11-23` █████████████████████ 21
-- `2026-11-24` ████████ 8
-- `2026-11-25` █████ 5
-- `2026-11-26` ██████████████ 14
-- `2026-11-27` ███████ 7
+- `2026-11-30` ██████████████████████████ 26
+- `2026-12-01` █████████████████████ 21
+- `2026-12-02` ██████████████████████████████ 32
+- `2026-12-03` ███████████████████████ 23
+- `2026-12-04` ███████████ 11
 
 ## What we heard
 
-- **Aliases**: 14 (25%) (-2 WoW)
-- **Subscription / billing / refund / cancel**: 5 (9%) (+1 WoW)
-- **Webmail**: 5 (9%) (-2 WoW)
-- **Misdirected contacts**: 5 (9%) (-6 WoW)
-- **Early bird / invite / waitlist**: 4 (7%) (+3 WoW)
-- **Other / uncategorized**: 4 (7%) (-5 WoW)
-- **Appointment / calendar**: 4 (7%) (+4 WoW)
-- **App setup / configuration**: 3 (5%) (+1 WoW)
+- **Pricing**: 18 (16%) (+14 WoW)
+- **Aliases**: 14 (12%) (+2 WoW)
+- **Other / uncategorized**: 11 (10%) (+7 WoW)
+- **Subscription / billing / refund / cancel**: 10 (9%) (+7 WoW)
+- **Custom domain / DKIM / DNS**: 8 (7%) (+8 WoW)
+- **Account access issues**: 7 (6%) (+3 WoW)
+- **Early bird signup**: 7 (6%) (+2 WoW)
+- **Early bird / invite / waitlist**: 5 (4%) (+4 WoW)
 
 ## Known problems
 
-- **[Tracker] Account refunded and canceled, purge queue** — 139 linked reports (3 open) (-2 new this wk)
-- **[thunderbird-accounts/#1507] Cannot create a new catch-all account or see…** — 10 linked reports (8 open) (-2 new this wk) · [thunderbird/thunderbird-accounts#1507](https://github.com/thunderbird/thunderbird-accounts/issues/1507) _closed_
-- **[Tracking] Can't send emails outside of webmail "Mailbox not found" - Outlook…** — 6 linked reports (2 open) (-2 new this wk)
-- **[thunderbird-accounts/1513] Adding an alias can result in "You cannot use this…** — 5 linked reports (4 open) (-1 new this wk) · [thunderbird/thunderbird-accounts#1513](https://github.com/thunderbird/thunderbird-accounts/issues/1513) _closed_
-- **[stormbox/208] Thundermail Spam Filter Does Not Recognize Emails Forwarded…** — 4 linked reports (3 open)
-- **[send/1068] Uploading files fails with CORS and POST errors** — 3 linked reports (2 open)
+- **[Tracker] Account refunded and canceled, purge queue** — 148 linked reports (8 open) (+6 new this wk)
+- **[thunderbird-accounts/#1507] Cannot create a new catch-all account or see…** — 9 linked reports (1 open) (-4 new this wk)
+- **[Tracker] Who did we have to manually verify email for?** — 8 linked reports (2 open) (+2 new this wk)
+- **[stormbox/208] Thundermail Spam Filter Does Not Recognize Emails Forwarded…** — 5 linked reports (3 open) (-2 new this wk)
+- **Paid Early Bird account still shows "payment is being processed"** — 5 linked reports (3 open) (+5 new this wk)
+- **[thunderbird-accounts/1513] Adding an alias can result in "You cannot use this…** — 5 linked reports (3 open) (-2 new this wk)
+- **[send/1068] Uploading files fails with CORS and POST errors** — 4 linked reports (2 open)
+- **[Tracker] Custom Domain DKIM Public Keys Not Provisioned on `[domain]`** — 3 open reports (+3 new this wk)
 - **[mailstrom/265] Apple Contacts ignores vCard 4 contacts over CardDAV** — 2 open reports
 - **[stormbox/64] Mark or hide IMAP marked-as-deleted messages** — 2 linked reports (1 open)
-- **[tbpro-add-on/1397] SEND fails on slow internet connections for files larger…** — 2 linked reports (1 open) (+1 new this wk)
+- **[tbpro-add-on/1397] SEND fails on slow internet connections for files larger…** — 2 linked reports (1 open) (-1 new this wk)
 - **[routing/8] [domain] needs to be A record not CNAME** — 1 open report
 - **[stormbox/131] Aliases are not tied to JMAP identities** — 1 open report
-- **[stormbox/260] Inline picture pastes in Webmail set centre justification** — 1 open report
+- **[stormbox/81] Webmail users can 'see' previously logged in Thundermail account** — 1 open report (+1 new this wk) · [thunderbird/stormbox#81](https://github.com/thunderbird/stormbox/issues/81) _open_
+- **[thunderbird-accounts/1542] Fix sending from addresses covered by a…** — 1 open report (+1 new this wk)
+
+## Reported bugs
+
+- [thunderbird/thunderbird-accounts#1080](https://github.com/thunderbird/thunderbird-accounts/issues/1080) — Consider alternatives to Cloudflare for thunderhosted.com. _open_
+- [thunderbird/thunderbird-accounts#1517](https://github.com/thunderbird/thunderbird-accounts/issues/1517) — Stalwart 0.16 regression: Sending from an address covered only by a catch-all… _open_
+
 ## New ideas this week
 
-- [Send only email accounts ](https://ideas.tb.pro/p/send-only-email-accounts) · 1 vote(s)
-- [Thundermail low level logs access for checking email sending and receiving](https://ideas.tb.pro/p/thundermail-low-level-logs-access-for-checking-email-sending-and-receiving) · 1 vote(s)
-- [Seamless integration of all thundermail features in thunderbird](https://ideas.tb.pro/p/seamless-integration-of-all-thundermail-features-in-thunderbird) · 1 vote(s)
-- [Upload files to "Send" with a CLI tool](https://ideas.tb.pro/p/upload-files-to-send-with-a-cli-tool) · 2 vote(s)
-- [Make it easier to add custom domains](https://ideas.tb.pro/p/make-it-easier-to-add-custom-domains) · 1 vote(s)
-- [Transfer alias addresses to another Thunderbird user](https://ideas.tb.pro/p/transfer-alias-addresses-to-another-thunderbird-user) · 8 vote(s)
-- [Confirmation dialog before deleting an alias](https://ideas.tb.pro/p/confirmation-dialog-before-deleting-an-alias) · 1 vote(s)
-- [Swap the primary address with an alias](https://ideas.tb.pro/p/swap-the-primary-address-with-an-alias) · 1 vote(s)
+- [Commitment to sustainability and renewable energy sourcing](https://ideas.tb.pro/p/commitment-to-sustainability-and-renewable-energy-sourcing) · 1 vote(s)
+- [Please provide mm/dd/yyyy format when adding dates in my address book.](https://ideas.tb.pro/p/please-provide-mm-dd-yyyy-format-when-adding-dates-in-my-address-book) · 1 vote(s)
+- [Support Sieve email filtering language](https://ideas.tb.pro/p/support-sieve-email-filtering-language) · 1 vote(s)
+- [Work towards long-term improvement of email privacy standards/interoperability](https://ideas.tb.pro/p/work-towards-long-term-improvement-of-email-privacy-standards-interoperability) · 1 vote(s)
+- [Mirror my existing email addresses](https://ideas.tb.pro/p/mirror-my-existing-email-addresses) · 1 vote(s)
+- [Blocking SPAM!!!!!!!!!!!!](https://ideas.tb.pro/p/blocking-spam) · 1 vote(s)
+- [Add new folders](https://ideas.tb.pro/p/add-new-folders) · 1 vote(s)
+- [HELP](https://ideas.tb.pro/p/help) · 1 vote(s)
+- [Multiple E-mail addresses - not aliases.](https://ideas.tb.pro/p/multiple-e-mail-addresses-not-aliases) · 1 vote(s)
+- [No limits reasonably ](https://ideas.tb.pro/p/no-limits-reasonably) · 1 vote(s)
+- [2fa QR code in dark themes ](https://ideas.tb.pro/p/2fa-qr-code-in-dark-themes) · 2 vote(s)
+- [RSS Feed Server-side Sync and Private Newsgroup Account](https://ideas.tb.pro/p/rss-feed-server-side-sync-and-private-newsgroup-account) · 1 vote(s)
+- [Recommended Calendar Setup/App on Android](https://ideas.tb.pro/p/recommended-calendar-setup-app-on-android) · 1 vote(s)
+- [Unlimited Aliases for more than just people who use custom domains](https://ideas.tb.pro/p/unlimited-aliases-for-more-than-just-people-who-use-custom-domains) · 10 vote(s)
+- [Be able to use external email servers in web client](https://ideas.tb.pro/p/be-able-to-use-external-email-servers-in-web-client) · 2 vote(s)
+- [Auto-Register Alias for other Domain](https://ideas.tb.pro/p/auto-register-alias-for-other-domain) · 1 vote(s)
+- [Either implement filters in TM or explain how to do it another way](https://ideas.tb.pro/p/either-implement-filters-in-tm-or-explain-how-to-do-it-another-way) · 1 vote(s)
+- [Feature/Billing Request: Localized Pricing (BRL) and Pix Payment Support for Thunderbird Email Services in Brazil](https://ideas.tb.pro/p/feature-billing-request-localized-pricing-brl-and-pix-payment-support-for-thunderbird-email-services-in-brazil) · 1 vote(s)
+- [Consistent tb.pro subdomains across all services](https://ideas.tb.pro/p/consistent-tb-pro-subdomains-across-all-services) · 1 vote(s)
 
 ---
 _**Legend:** ✅ CLEAR — no blockers, proceed · 🟡 WATCH — monitor before acting · 🔴 BLOCK — hold invites_
