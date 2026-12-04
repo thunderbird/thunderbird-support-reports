@@ -69,14 +69,14 @@ class VolumeWaterfallTests(unittest.TestCase):
         z = {"total_tickets": 120, "donor_tickets": 50, "tbpro_tickets": 40, "appstore_tickets": 10}
         p = {"total_tickets": 100, "donor_tickets": 40, "tbpro_tickets": 40, "appstore_tickets": 10}
         out = viz.volume_waterfall_html(z, p, "May", "April")
-        self.assertIn("Other (derived)", out)
+        self.assertIn("Other is derived", out)
 
     def test_brand_under_five_is_rolled_into_other(self):
         z = {"total_tickets": 100, "donor_tickets": 60, "tbpro_tickets": 37, "appstore_tickets": 3}
         p = {"total_tickets": 100, "donor_tickets": 50, "tbpro_tickets": 46, "appstore_tickets": 4}
         out = viz.volume_waterfall_html(z, p, "May", "April")
         self.assertNotIn("App Store Reviews", out)
-        self.assertIn("incl. n&lt;5", out)
+        self.assertIn("suppressed", out)
 
     def test_missing_totals_render_nothing(self):
         self.assertEqual(viz.volume_waterfall_html({"donor_tickets": 3}, {}, "May", "April"), "")
@@ -246,7 +246,7 @@ class NoHatchTests(unittest.TestCase):
         small = viz.csat_counts(76.5, None, ["76.5% on 17 ratings (13 Good, 4 Bad; 37% response rate)"])
         funnel = viz.csat_funnel_html("Donor", 76.5, small, "s")
         self.assertIn('class="f-supp"', funnel)
-        self.assertIn("Bad: n&lt;5", funnel)
+        self.assertIn("Bad n&lt;5", funnel)
 
     def test_totals_withheld_note_appears_once_per_theme(self):
         rows = [{"_app": a, "_rating": r, "_text": "push"} for a, r in
@@ -282,6 +282,125 @@ class CsatFunnelSizeTests(unittest.TestCase):
     def test_light_and_dark_label_tokens_exist(self):
         self.assertIn('[data-theme="light"]{--viz-on:#ffffff}', viz.VIZ_CSS)
         self.assertIn("--viz-on:#0d0c14", viz.VIZ_CSS)
+
+
+def _boxes(svg):
+    """Rect boxes and estimated text boxes (x0, y0, x1, y1, text, cls) from a funnel SVG."""
+    import html as _html
+    rects = [(float(x), float(y), float(x) + float(w), float(y) + float(h), cls)
+             for x, y, w, h, cls in re.findall(r'<rect x="([\d.]+)" y="([\d.]+)" width="([\d.]+)" height="([\d.]+)"[^>]*class="([^"]*)"', svg)]
+    texts = []
+    for m in re.finditer(r'<text class="(\w+)" x="([\d.]+)" y="([\d.]+)" font-size="(\d+)"([^>]*)>([^<]*)</text>', svg):
+        cls, x, y, fs, rest, txt = m.groups()
+        x, y, fs = float(x), float(y), float(fs)
+        w = len(_html.unescape(txt)) * fs * 0.62  # conservative width estimate
+        x0 = x - w / 2 if "middle" in rest else x
+        texts.append((x0, y - fs * 0.8, x0 + w, y + fs * 0.2, _html.unescape(txt), cls))
+    return rects, texts
+
+
+def _overlap(a, b):
+    return a[0] < b[2] and b[0] < a[2] and a[1] < b[3] and b[1] < a[3]
+
+
+class ThundermailMissingCountsTests(unittest.TestCase):
+    SENTENCE_BITS = ("Sample size (n) is not stored", "cannot be drawn", "Treat the rate as directional", "n not stored")
+
+    def test_thundermail_omits_panel_and_sentence_when_counts_missing(self):
+        c = viz.csat_counts(94.8, None, [None])
+        out = viz.csat_funnel_section("Thundermail CSAT", 94.8, c, "s", "Thundermail CSAT funnel", omit_if_counts_missing=True)
+        self.assertEqual(out, "")
+
+    def test_thundermail_with_counts_still_draws(self):
+        c = viz.csat_counts(97.9, None, ["47 Good, 1 Bad"])
+        out = viz.csat_funnel_section("Thundermail CSAT", 97.9, c, "s", "Thundermail CSAT funnel", omit_if_counts_missing=True)
+        self.assertIn("n=48", out)
+        for bit in self.SENTENCE_BITS:
+            self.assertNotIn(bit, out)
+
+    def test_default_behaviour_unchanged_for_other_callers(self):
+        c = viz.csat_counts(94.8, None, [None])
+        out = viz.csat_funnel_section("Donor", 94.8, c, "s", "Donor CSAT funnel")
+        self.assertIn("Sample size (n) is not stored", out)
+
+
+class ThundermailNoDerivedTextTests(unittest.TestCase):
+    def _tm(self):
+        c = viz.csat_counts(97.9, {"rated": 48, "good": 47, "bad": 1, "response_rate_pct": 33.8}, [])
+        self.assertIn("surveyed", c["derived"])
+        return viz.csat_funnel_section("Thundermail CSAT", 97.9, c, "Source: test", "Thundermail CSAT funnel",
+                                       omit_if_counts_missing=True, note_derived=False)
+
+    def test_thundermail_section_omits_derived_and_directional_text(self):
+        out = self._tm()
+        self.assertIn("n=48", out)
+        self.assertIn("n≈142 (estimated)", out)
+        for banned in ("Derived", "(derived)", "Derived, not stored", "directional", "not stored"):
+            self.assertNotIn(banned, out)
+
+    def test_thundermail_surveyed_caption_says_estimated_not_derived(self):
+        out = self._tm()
+        self.assertIn("n≈142 (estimated)", out)
+        self.assertIn("Estimated surveys:", out)
+        self.assertIn("rated ÷ response rate", out)
+        self.assertNotIn("derived", re.sub(r'class="[^"]*"', "", out).lower())
+
+    def test_donor_default_keeps_derived_legend_and_footnote(self):
+        c = viz.csat_counts(76.9, {"rated": 13, "good": 10, "bad": 3, "response_rate_pct": 9.8}, [])
+        out = viz.csat_funnel_section("Donor", 76.9, c, "s", "Donor CSAT funnel")
+        self.assertIn("Derived (not stored)", out)
+        self.assertIn("Derived, not stored: surveyed", out)
+        self.assertIn("n≈133 (derived)", out)
+        self.assertIn("as directional", out)
+
+    def test_methodology_sentence_not_generated_any_more(self):
+        src = (Path(__file__).parents[1] / "scripts" / "usage_support_load.py").read_text()
+        self.assertNotIn("contact rate is directional", src)
+
+
+class CsatFunnelOverlapTests(unittest.TestCase):
+    DONOR = ({"rated": 13, "good": 10, "bad": 3, "response_rate_pct": 9.8}, 76.9)
+    TM = ({"rated": 48, "good": 47, "bad": 1, "response_rate_pct": 33.8}, 97.9)
+
+    def _svg(self, case):
+        block, pct = case
+        c = viz.csat_counts(pct, block, [])
+        return _svgs(viz.csat_funnel_html("CSAT", pct, c, "s"))[0]
+
+    def test_no_label_overlaps_a_bar_or_another_label(self):
+        for case in (self.DONOR, self.TM):
+            svg = self._svg(case)
+            width = float(re.search(r'viewBox="0 0 ([\d.]+)', svg).group(1))
+            rects, texts = _boxes(svg)
+            self.assertTrue(texts)
+            for t in texts:
+                self.assertLessEqual(t[2], width, t[4])
+                self.assertGreaterEqual(t[0], 0, t[4])
+                for r in rects:
+                    self.assertFalse(_overlap(t, r), f"{t[4]!r} overlaps a bar")
+            for i, a in enumerate(texts):
+                for b in texts[i + 1:]:
+                    self.assertFalse(_overlap(a, b), f"{a[4]!r} overlaps {b[4]!r}")
+
+    def test_narrow_segments_use_chip_row_with_counts_and_outside_n_lt_5(self):
+        svg = self._svg(self.DONOR)
+        self.assertIn("Good n=10 · 77%", svg)
+        self.assertIn("Bad n&lt;5", svg)
+        self.assertIn("9.8% response rate", svg)
+        self.assertIn('class="f-supp"', svg)
+        self.assertNotIn('class="on"', svg)  # nothing is drawn inside a bar
+        svg_tm = self._svg(self.TM)
+        self.assertIn("Bad n&lt;5", svg_tm)  # 1 bad is suppressed
+        self.assertIn("Good n=47 · 98%", svg_tm)
+        self.assertIn("33.8% response rate", svg_tm)
+
+    def test_wide_unsuppressed_segments_keep_inside_labels(self):
+        c = viz.csat_counts(60, {"rated": 100, "good": 60, "bad": 40, "surveyed": 120}, [])
+        svg = _svgs(viz.csat_funnel_html("X", 60, c, "s"))[0]
+        self.assertIn('class="on"', svg)
+        rects, texts = _boxes(svg)
+        for t in (t for t in texts if t[5] == "on"):
+            self.assertTrue(any(r[0] <= t[0] and t[2] <= r[2] and r[1] <= t[1] and t[3] <= r[3] for r in rects), t[4])
 
 
 class ListingImageTypeTests(unittest.TestCase):

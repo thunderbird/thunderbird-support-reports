@@ -754,6 +754,100 @@
       }
     }
   },
+  "2026-11": {
+    "month": "November",
+    "year": 2026,
+    "play_store": {
+      "tb_count": 442,
+      "k9_count": 52,
+      "total_count": 494,
+      "tb_avg_rating": 3.9,
+      "k9_avg_rating": 3.87,
+      "replies_to_low_star": 157,
+      "unique_languages": 31
+    },
+    "friction_neg": {
+      "Push / Notification Sync": 25,
+      "Crashes & Freezes": 3,
+      "Stuck Outbox / Send Failure": 1,
+      "Spam Filter Absent": 5,
+      "Calendar Missing": 8,
+      "QR / Settings Import": 1,
+      "Email Headers / Print": 0
+    },
+    "zendesk": {
+      "overall_csat": 93.4,
+      "donor_csat": 76.9,
+      "tbpro_csat": 97.9,
+      "total_tickets": 1315,
+      "donor_tickets": 650,
+      "tbpro_tickets": 508
+    },
+    "sumo": {
+      "desktop_solved_rate": 61,
+      "desktop_ignored_pct": 20,
+      "desktop_tc_pct": 42,
+      "desktop_questions": 825,
+      "android_solved_rate": 65,
+      "android_ignored_pct": 22,
+      "android_tc_pct": 51,
+      "android_questions": 49
+    },
+    "tbpro_ideas": {
+      "Disposable Addresses": 24,
+      "Lifetime one price subscription": 16,
+      "Transfer alias addresses to another Thunderbird user": 13,
+      "Separate SMTP accounts per alias": 11,
+      "Add an option to PIN a message to the top": 8,
+      "Email Forwarding for custom domains": 8,
+      "Automatic encryption and key exchange": 7,
+      "message source": 7,
+      "Adding third-party caldav contacts and calendars to the webview": 5,
+      "Ability to Drag and Reorder Folders in Webmail": 5,
+      "Seamless integration with other open-source, privacy-focused apps": 4,
+      "Thundermail MCP Server": 4,
+      "Block Spy Pixels/Trackers/Clean Links.": 4,
+      "More advanced appointment features": 3,
+      "Payment via Bank Transfer": 3,
+      "Send only email accounts": 2,
+      "Upload files to \"Send\" with a CLI tool": 2,
+      "Add all added Aliases/emails to a dropdown in Identities": 2,
+      "A minimalist home dashboard I can check first": 2,
+      "Make alias management more accessible": 2,
+      "Better spam handling": 2,
+      "Better URL for Surveys": 2,
+      "Configurable subaddress delimiter (_ or - besides +)": 1,
+      "Multiple app passwords, optionally limited to IMAP/SMTP": 1,
+      "Thundermail low level logs access for checking email sending and receiving": 1,
+      "Seamless integration of all thundermail features in thunderbird": 1,
+      "Confirmation dialog before deleting an alias": 1,
+      "Integration and Customer Focus": 1,
+      "Inline picture pastes in Webmail set centre justification": 1,
+      "Let us move the compose window on Webmail": 1,
+      "Tags showing which alias received an email (like Sterna does it)": 1,
+      "Link Email Aliases to Folders and/or Tags": 1,
+      "Favicon": 1,
+      "Better URL for Bugs": 1,
+      "sync calender Desktop to Android": 1,
+      "Option for fixed duration delay delivery of emails": 1,
+      "A small permanent perk for early supporters (applied on top of any tier)": 215,
+      "Additional pricing tiers": 165,
+      "Prevent recycling of email addresses on Thundermail domains": 156,
+      "Server Side Email Filtering": 137,
+      "Ability to change primary e-mail": 134
+    },
+    "k9_discourse": {
+      "total_topics": 29,
+      "solved_pct": 0,
+      "unanswered_pct": 69,
+      "themes": {
+        "Setup / Accounts": 3,
+        "Attachments": 2,
+        "Sync / Fetch": 1,
+        "Notifications": 1
+      }
+    }
+  },
   "featureos_status": {
     "2026-06": {
       "captured_at": "2026-07-02T00:03:43Z",
@@ -3572,6 +3666,2125 @@
           "votes": 0,
           "status": "By design",
           "updated_at": "2026-10-20T02:02:48.767Z"
+        }
+      ]
+    },
+    "2026-11": {
+      "captured_at": "2026-12-03T15:05:02Z",
+      "ideas": [
+        {
+          "slug": "a-small-permanent-perk-for-early-supporters-applied-on-top-of-any-tier",
+          "title": "A small permanent perk for early supporters (applied on top of any tier)",
+          "votes": 216,
+          "status": "Exploring the Idea",
+          "updated_at": "2026-11-20T19:24:06.560Z"
+        },
+        {
+          "slug": "additional-pricing-tiers",
+          "title": "Additional pricing tiers",
+          "votes": 167,
+          "status": "On the roadmap",
+          "updated_at": "2026-12-01T15:18:40.423Z"
+        },
+        {
+          "slug": "prevent-recycling-of-email-addresses-on-thundermail-domains",
+          "title": "Prevent recycling of email addresses on Thundermail domains",
+          "votes": 157,
+          "status": "On the roadmap",
+          "updated_at": "2026-12-03T03:55:30.563Z"
+        },
+        {
+          "slug": "server-side-email-filtering",
+          "title": "Server Side Email Filtering",
+          "votes": 139,
+          "status": "In flight",
+          "updated_at": "2026-11-24T16:24:25.220Z"
+        },
+        {
+          "slug": "ability-to-change-primary-e-mail",
+          "title": "Ability to change primary e-mail",
+          "votes": 136,
+          "status": "Exploring the Idea",
+          "updated_at": "2026-12-01T15:02:57.482Z"
+        },
+        {
+          "slug": "family-plan",
+          "title": "Family plan",
+          "votes": 112,
+          "status": "Exploring the Idea",
+          "updated_at": "2026-12-01T19:01:33.669Z"
+        },
+        {
+          "slug": "most-email-providers-support-multiple-custom-domains-but-almost-all-of-them-route-everything-into-one-mailbox",
+          "title": "Most email providers support multiple custom domains, but almost all of them route everything into one mailbox.",
+          "votes": 103,
+          "status": "Open for discussion",
+          "updated_at": "2026-11-25T21:58:48.674Z"
+        },
+        {
+          "slug": "import-email-calendar-and-contacts-feature",
+          "title": "Import email, calendar and contacts feature",
+          "votes": 103,
+          "status": "On the roadmap",
+          "updated_at": "2026-10-20T02:18:33.564Z"
+        },
+        {
+          "slug": "fido2-for-mfa",
+          "title": "FIDO2 for MFA",
+          "votes": 90,
+          "status": "Exploring the Idea",
+          "updated_at": "2026-11-01T16:30:17.800Z"
+        },
+        {
+          "slug": "additional-encryption-at-rest-with-openpgp-or-s-mime",
+          "title": "Additional Encryption at Rest with OpenPGP or S/MIME",
+          "votes": 89,
+          "status": "On the roadmap",
+          "updated_at": "2026-12-03T04:23:11.878Z"
+        },
+        {
+          "slug": "webmail-for-thundermail",
+          "title": "Webmail for Thundermail",
+          "votes": 88,
+          "status": "Landed!",
+          "updated_at": "2026-10-20T02:19:09.285Z"
+        },
+        {
+          "slug": "bundle-firefox-relay-functionality",
+          "title": "Bundle Firefox Relay Functionality",
+          "votes": 84,
+          "status": "Exploring the Idea",
+          "updated_at": "2026-12-03T04:24:43.703Z"
+        },
+        {
+          "slug": "thunderbird-email-domains-should-be-easily-sayable-typeable",
+          "title": "Thunderbird email domains should be easily sayable + typeable",
+          "votes": 82,
+          "status": "Great idea; not yet",
+          "updated_at": "2026-11-09T19:41:55.628Z"
+        },
+        {
+          "slug": "let-dots-not-count-for-a-username",
+          "title": "Let dots not count for a username",
+          "votes": 78,
+          "status": "No for now",
+          "updated_at": "2026-10-20T02:07:53.117Z"
+        },
+        {
+          "slug": "dnssec-dane-support",
+          "title": "DNSSEC/DANE Support",
+          "votes": 77,
+          "status": "On the roadmap",
+          "updated_at": "2026-11-02T18:45:02.104Z"
+        },
+        {
+          "slug": "multifactor-authentication",
+          "title": "Multifactor Authentication",
+          "votes": 72,
+          "status": "Landed!",
+          "updated_at": "2026-10-20T02:19:35.087Z"
+        },
+        {
+          "slug": "full-calendar-support-in-webmail",
+          "title": "Full calendar support in webmail",
+          "votes": 69,
+          "status": "In flight",
+          "updated_at": "2026-11-25T21:06:40.968Z"
+        },
+        {
+          "slug": "increase-custom-domains-limit",
+          "title": "Increase custom domains limit",
+          "votes": 68,
+          "status": "Exploring the Idea",
+          "updated_at": "2026-10-20T02:18:04.228Z"
+        },
+        {
+          "slug": "thunderdrive-evolution-from-send-to-drive",
+          "title": "ThunderDRIVE - Evolution from 'Send' to 'Drive'",
+          "votes": 66,
+          "status": "Open for discussion",
+          "updated_at": "2026-11-01T13:21:50.013Z"
+        },
+        {
+          "slug": "a-la-carte-pricing",
+          "title": "\u00c0 la carte pricing",
+          "votes": 65,
+          "status": "Exploring the Idea",
+          "updated_at": "2026-10-20T02:17:13.991Z"
+        },
+        {
+          "slug": "please-support-ipv6-on-all-thunderbird-pro-services",
+          "title": "Please support IPv6 on all Thunderbird Pro Services",
+          "votes": 63,
+          "status": "On the roadmap",
+          "updated_at": "2026-10-20T02:20:00.187Z"
+        },
+        {
+          "slug": "sign-in-with-thunderbird",
+          "title": "Sign-in with Thunderbird",
+          "votes": 54,
+          "status": "Great idea; not yet",
+          "updated_at": "2026-10-20T02:17:39.367Z"
+        },
+        {
+          "slug": "integrating-aliases-with-identities-in-thunderbird",
+          "title": "Integrating aliases with identities in Thunderbird",
+          "votes": 46,
+          "status": "Open for discussion",
+          "updated_at": "2026-11-20T18:42:16.251Z"
+        },
+        {
+          "slug": "passkey",
+          "title": "Passkey",
+          "votes": 46,
+          "status": "Exploring the Idea",
+          "updated_at": "2026-10-23T05:48:10.499Z"
+        },
+        {
+          "slug": "email-hosting-for-small-businesses",
+          "title": "Email hosting for small businesses",
+          "votes": 40,
+          "status": "Great idea; not yet",
+          "updated_at": "2026-11-10T13:47:58.713Z"
+        },
+        {
+          "slug": "regional-pricing-for-thundermail",
+          "title": "Regional Pricing for Thundermail",
+          "votes": 40,
+          "status": "Exploring the Idea",
+          "updated_at": "2026-11-28T14:51:42.576Z"
+        },
+        {
+          "slug": "nested-labels-or-tags-as-in-fastmail",
+          "title": "Nested Labels (or Tags), as in Fastmail",
+          "votes": 39,
+          "status": "Open for discussion",
+          "updated_at": "2026-10-20T02:09:45.037Z"
+        },
+        {
+          "slug": "username-as-login-instead-of-account-email",
+          "title": "Username as login instead of account email",
+          "votes": 37,
+          "status": "No for now",
+          "updated_at": "2026-10-20T02:08:05.895Z"
+        },
+        {
+          "slug": "add-gmail-style-send-mail-as-external-sending-identities-to-thundermail",
+          "title": "Add Gmail-style \u201cSend mail as\u201d / external sending identities to Thundermail",
+          "votes": 37,
+          "status": "Open for discussion",
+          "updated_at": "2026-12-03T03:42:02.757Z"
+        },
+        {
+          "slug": "dark-mode",
+          "title": "Dark Mode",
+          "votes": 35,
+          "status": "In flight",
+          "updated_at": "2026-11-20T18:05:51.062Z"
+        },
+        {
+          "slug": "reseller-msp-program-enable-it-partners-to-offer-thunderbird-pro-to-clients",
+          "title": "Reseller & MSP Program: Enable IT Partners to Offer Thunderbird Pro to Clients",
+          "votes": 35,
+          "status": "Open for discussion",
+          "updated_at": "2026-10-20T02:16:18.854Z"
+        },
+        {
+          "slug": "send-allow-use-of-alias-as-primary-identity",
+          "title": "Send: Allow use of alias as primary identity",
+          "votes": 34,
+          "status": "Exploring the Idea",
+          "updated_at": "2026-12-01T09:15:03.287Z"
+        },
+        {
+          "slug": "add-support-for-multiple-calendars",
+          "title": "Add support for multiple calendars",
+          "votes": 33,
+          "status": "By design",
+          "updated_at": "2026-10-20T02:12:34.583Z"
+        },
+        {
+          "slug": "use-stalwart-s-webdav-implementation",
+          "title": "Use Stalwart\u2019s WebDAV implementation",
+          "votes": 33,
+          "status": "Open for discussion",
+          "updated_at": "2026-11-28T14:51:35.518Z"
+        },
+        {
+          "slug": "combine-tb-pro-and-thundermail-com-aliases",
+          "title": "Combine tb.pro and thundermail.com aliases",
+          "votes": 32,
+          "status": "No for now",
+          "updated_at": "2026-10-20T02:04:34.306Z"
+        },
+        {
+          "slug": "yubikey-security-key-2fa",
+          "title": "Yubikey / security key 2FA",
+          "votes": 32,
+          "status": "Exploring the Idea",
+          "updated_at": "2026-12-01T19:55:55.598Z"
+        },
+        {
+          "slug": "european-hosting",
+          "title": "European Hosting",
+          "votes": 32,
+          "status": "Open for discussion",
+          "updated_at": "2026-11-15T20:33:54.255Z"
+        },
+        {
+          "slug": "nextcloud-and-other-privacy-focused-cloud-providers-intgration",
+          "title": "Nextcloud and other privacy focused cloud providers intgration",
+          "votes": 29,
+          "status": "Open for discussion",
+          "updated_at": "2026-10-20T02:09:53.305Z"
+        },
+        {
+          "slug": "instant-synching-with-push-notifications",
+          "title": "Instant synching with Push notifications",
+          "votes": 29,
+          "status": "By design",
+          "updated_at": "2026-10-20T02:12:05.316Z"
+        },
+        {
+          "slug": "syncing-filters-between-thunderbird-instances",
+          "title": "Syncing filters between Thunderbird instances",
+          "votes": 29,
+          "status": "Open for discussion",
+          "updated_at": "2026-11-05T01:15:15.214Z"
+        },
+        {
+          "slug": "snooze-emails",
+          "title": "Snooze emails",
+          "votes": 29,
+          "status": "Open for discussion",
+          "updated_at": "2026-10-20T13:59:39.026Z"
+        },
+        {
+          "slug": "unlimited-aliases",
+          "title": "Unlimited aliases",
+          "votes": 28,
+          "status": "Landed!",
+          "updated_at": "2026-12-03T03:35:58.460Z"
+        },
+        {
+          "slug": "passwordless-login-using-passkeys",
+          "title": "Passwordless login using passkeys",
+          "votes": 27,
+          "status": "Open for discussion",
+          "updated_at": "2026-12-02T11:24:01.572Z"
+        },
+        {
+          "slug": "hello-when-is-thundermail-expected-to-be-available-in-spanish-thanks-translated-from-hola-cuando-se-espera-que-thundermail-este-en-espanol-gracias",
+          "title": "Hello: When is Thundermail expected to be available in Spanish? Thanks. / Translated from: Hola: \u00bfCu\u00e1ndo se espera que Thundermail est\u00e9 en espa\u00f1ol? Gracias",
+          "votes": 27,
+          "status": "Open for discussion",
+          "updated_at": "2026-11-03T18:05:11.190Z"
+        },
+        {
+          "slug": "disposable-addresses",
+          "title": "Disposable Addresses",
+          "votes": 26,
+          "status": "Open for discussion",
+          "updated_at": "2026-12-03T04:17:50.422Z"
+        },
+        {
+          "slug": "isolated-inboxes",
+          "title": "Isolated inboxes",
+          "votes": 25,
+          "status": "Open for discussion",
+          "updated_at": "2026-12-01T09:25:54.397Z"
+        },
+        {
+          "slug": "fetch-from-other-accounts-by-imap",
+          "title": "Fetch from other accounts by IMAP",
+          "votes": 25,
+          "status": "Open for discussion",
+          "updated_at": "2026-10-20T02:18:43.223Z"
+        },
+        {
+          "slug": "multiple-app-passwords",
+          "title": "Multiple App Passwords",
+          "votes": 24,
+          "status": "Landed!",
+          "updated_at": "2026-12-03T13:09:56.482Z"
+        },
+        {
+          "slug": "support-for-catch-all-and-wildcard-email-aliases-e-g-anything-domain-com",
+          "title": "Support for Catch-All and Wildcard Email Aliases (e.g. anything@*.domain.com)",
+          "votes": 24,
+          "status": "Open for discussion",
+          "updated_at": "2026-10-20T02:19:46.583Z"
+        },
+        {
+          "slug": "visual-server-side-mail-rules-using-jmap-sieve",
+          "title": "Visual server-side mail rules using JMAP Sieve",
+          "votes": 22,
+          "status": "In flight",
+          "updated_at": "2026-10-28T10:33:07.234Z"
+        },
+        {
+          "slug": "better-defaulting-of-from-address",
+          "title": "Better defaulting of \"From\" address",
+          "votes": 22,
+          "status": "Open for discussion",
+          "updated_at": "2026-10-20T02:06:38.328Z"
+        },
+        {
+          "slug": "chat-solution",
+          "title": "Chat solution",
+          "votes": 22,
+          "status": "Open for discussion",
+          "updated_at": "2026-10-20T02:20:34.149Z"
+        },
+        {
+          "slug": "digital-legacy",
+          "title": "DIGITAL LEGACY",
+          "votes": 19,
+          "status": "Open for discussion",
+          "updated_at": "2026-10-20T02:05:42.988Z"
+        },
+        {
+          "slug": "password-manager-as-part-of-the-thundermail-suite",
+          "title": "Password manager as part of the Thundermail suite",
+          "votes": 19,
+          "status": "Open for discussion",
+          "updated_at": "2026-11-09T19:30:54.663Z"
+        },
+        {
+          "slug": "appointment-microsoft-teams-support",
+          "title": "Appointment: Microsoft Teams Support",
+          "votes": 19,
+          "status": "Open for discussion",
+          "updated_at": "2026-10-20T02:19:04.747Z"
+        },
+        {
+          "slug": "syncing-between-web-and-thunderbird-applications",
+          "title": "Syncing between Web and Thunderbird applications",
+          "votes": 18,
+          "status": "Open for discussion",
+          "updated_at": "2026-11-03T15:23:36.333Z"
+        },
+        {
+          "slug": "built-in-aliasing",
+          "title": "Built in aliasing",
+          "votes": 18,
+          "status": "Open for discussion",
+          "updated_at": "2026-10-20T02:07:45.580Z"
+        },
+        {
+          "slug": "appointment-allow-use-of-alias-as-primary-identity",
+          "title": "Appointment: Allow use of alias as primary identity",
+          "votes": 18,
+          "status": "Exploring the Idea",
+          "updated_at": "2026-11-30T13:28:00.576Z"
+        },
+        {
+          "slug": "feature-request-public-calendar-ics-feed-shareable-subscription-url-for-external-integration",
+          "title": "**Feature Request: Public Calendar ICS Feed / Shareable Subscription URL for External Integration**",
+          "votes": 18,
+          "status": "Open for discussion",
+          "updated_at": "2026-11-23T18:24:33.769Z"
+        },
+        {
+          "slug": "domain-hosting-support-for-thundermail",
+          "title": "Domain Hosting Support for Thundermail",
+          "votes": 18,
+          "status": "Exploring the Idea",
+          "updated_at": "2026-10-30T14:29:51.445Z"
+        },
+        {
+          "slug": "lifetime-one-price-subscription",
+          "title": "Lifetime one price subscription",
+          "votes": 17,
+          "status": "Open for discussion",
+          "updated_at": "2026-11-20T17:32:51.645Z"
+        },
+        {
+          "slug": "webmail-privacy-improvement-block-remote-images-by-default",
+          "title": "Webmail Privacy Improvement: Block Remote Images By Default",
+          "votes": 17,
+          "status": "Open for discussion",
+          "updated_at": "2026-11-09T19:29:38.987Z"
+        },
+        {
+          "slug": "per-app-passwords",
+          "title": "Per-app passwords",
+          "votes": 17,
+          "status": "Open for discussion",
+          "updated_at": "2026-10-20T02:10:58.594Z"
+        },
+        {
+          "slug": "native-email-forwarding-redirection-rules-no-external-services",
+          "title": "native email forwarding / redirection rules (no external services)",
+          "votes": 17,
+          "status": "Open for discussion",
+          "updated_at": "2026-10-20T02:15:16.257Z"
+        },
+        {
+          "slug": "send-multiple-folder-support",
+          "title": "Send Multiple Folder Support",
+          "votes": 17,
+          "status": "On the roadmap",
+          "updated_at": "2026-11-09T19:24:30.443Z"
+        },
+        {
+          "slug": "show-active-login-sessions",
+          "title": "Show active login sessions",
+          "votes": 17,
+          "status": "Landed!",
+          "updated_at": "2026-11-05T15:38:22.289Z"
+        },
+        {
+          "slug": "agency-plan",
+          "title": "Agency Plan",
+          "votes": 16,
+          "status": "Open for discussion",
+          "updated_at": "2026-10-20T02:17:42.078Z"
+        },
+        {
+          "slug": "add-export-bind-file-for-custom-domains-to-simplify-dns-setup-at-sites-that-allow-import-of-bind-files",
+          "title": "Add export BIND file for custom domains, to simplify DNS setup at sites that allow import of BIND files",
+          "votes": 16,
+          "status": "Open for discussion",
+          "updated_at": "2026-11-25T21:16:10.418Z"
+        },
+        {
+          "slug": "birthdays-calendar-populated-from-contacts",
+          "title": "Birthdays calendar populated from contacts",
+          "votes": 15,
+          "status": "Open for discussion",
+          "updated_at": "2026-12-01T15:18:28.116Z"
+        },
+        {
+          "slug": "appointment-jitsi-meet-integration",
+          "title": "Appointment: Jitsi Meet Integration",
+          "votes": 15,
+          "status": "Open for discussion",
+          "updated_at": "2026-10-20T02:18:52.731Z"
+        },
+        {
+          "slug": "transfer-alias-addresses-to-another-thunderbird-user",
+          "title": "Transfer alias addresses to another Thunderbird user",
+          "votes": 14,
+          "status": "Open for discussion",
+          "updated_at": "2026-12-03T04:11:53.399Z"
+        },
+        {
+          "slug": "calender-allow-using-custom-domain-alias-for-event-invites",
+          "title": "Calender: Allow using custom domain alias for event invites",
+          "votes": 14,
+          "status": "Open for discussion",
+          "updated_at": "2026-11-20T18:42:37.976Z"
+        },
+        {
+          "slug": "send-later-for-emails-in-thundermail",
+          "title": "Send later for emails in Thundermail",
+          "votes": 14,
+          "status": "Open for discussion",
+          "updated_at": "2026-10-20T13:57:56.562Z"
+        },
+        {
+          "slug": "consider-bimi-support-for-webmail",
+          "title": "Consider BIMI support for Webmail",
+          "votes": 14,
+          "status": "Open for discussion",
+          "updated_at": "2026-10-20T02:13:16.631Z"
+        },
+        {
+          "slug": "send-e2e-cross-device-login-verification",
+          "title": "Send E2E cross-device login/verification",
+          "votes": 14,
+          "status": "On the roadmap",
+          "updated_at": "2026-10-20T02:19:20.001Z"
+        },
+        {
+          "slug": "new-message-and-aliases",
+          "title": "New Message and Aliases",
+          "votes": 13,
+          "status": "Landed!",
+          "updated_at": "2026-10-20T02:09:12.582Z"
+        },
+        {
+          "slug": "virtual-phone-numbers-for-sms-verification-codes-2fa",
+          "title": "Virtual phone numbers for SMS verification codes (2FA)",
+          "votes": 13,
+          "status": "Open for discussion",
+          "updated_at": "2026-10-31T00:53:10.754Z"
+        },
+        {
+          "slug": "separate-smtp-accounts-per-alias",
+          "title": "Separate SMTP accounts per alias",
+          "votes": 12,
+          "status": "Open for discussion",
+          "updated_at": "2026-12-01T12:53:54.666Z"
+        },
+        {
+          "slug": "import-ics-appointment-directly-from-email-under-user-control",
+          "title": "Import .ics appointment directly from email, under user control",
+          "votes": 12,
+          "status": "Open for discussion",
+          "updated_at": "2026-10-31T15:52:04.481Z"
+        },
+        {
+          "slug": "24-hour-time-format-for-appointment-availability",
+          "title": "[24 hour] time format for Appointment availability",
+          "votes": 12,
+          "status": "Open for discussion",
+          "updated_at": "2026-10-20T02:06:58.427Z"
+        },
+        {
+          "slug": "15-email-adresses-and-not-15-aliases",
+          "title": "15 email adresses and not 15 aliases",
+          "votes": 12,
+          "status": "Landed!",
+          "updated_at": "2026-10-20T02:13:00.205Z"
+        },
+        {
+          "slug": "allow-permission-to-send-from-any-email",
+          "title": "Allow permission to send from \"any\" email",
+          "votes": 12,
+          "status": "Landed!",
+          "updated_at": "2026-10-20T02:20:11.496Z"
+        },
+        {
+          "slug": "threaded-conversations",
+          "title": "Threaded Conversations",
+          "votes": 11,
+          "status": "Open for discussion",
+          "updated_at": "2026-10-24T12:29:09.890Z"
+        },
+        {
+          "slug": "alias-integration-with-1password",
+          "title": "Alias integration with 1Password",
+          "votes": 11,
+          "status": "Open for discussion",
+          "updated_at": "2026-11-12T23:11:16.440Z"
+        },
+        {
+          "slug": "tb-pro-as-s-mime-certificat-provider",
+          "title": "TB.pro as s/mime certificat provider",
+          "votes": 11,
+          "status": "Open for discussion",
+          "updated_at": "2026-10-20T02:02:12.714Z"
+        },
+        {
+          "slug": "alias-identities-support-in-webmail",
+          "title": "Alias/Identities support in Webmail",
+          "votes": 11,
+          "status": "Landed!",
+          "updated_at": "2026-10-21T20:18:46.997Z"
+        },
+        {
+          "slug": "gmail-is-ending-pop3-support-you-guys-need-to-get-this-done",
+          "title": "Gmail is ending POP3 support - you guys need to get this done.",
+          "votes": 11,
+          "status": "Open for discussion",
+          "updated_at": "2026-10-23T16:43:19.036Z"
+        },
+        {
+          "slug": "ability-to-change-primary-email-used-to-set-up-for-a-created-alias",
+          "title": "Ability to change primary email used to set up (for a created alias)",
+          "votes": 10,
+          "status": "New idea",
+          "updated_at": "2026-10-17T21:47:09.193Z"
+        },
+        {
+          "slug": "minor-privacy-issue",
+          "title": "Minor privacy issue",
+          "votes": 10,
+          "status": "Open for discussion",
+          "updated_at": "2026-10-20T02:03:08.020Z"
+        },
+        {
+          "slug": "display-name",
+          "title": "Display Name",
+          "votes": 10,
+          "status": "Open for discussion",
+          "updated_at": "2026-10-20T02:04:24.594Z"
+        },
+        {
+          "slug": "limited-free-tier",
+          "title": "Limited Free Tier",
+          "votes": 10,
+          "status": "Great idea; not yet",
+          "updated_at": "2026-11-21T01:00:43.995Z"
+        },
+        {
+          "slug": "permission-based-inbox-approve-senders-before-they-can-reach-you",
+          "title": "Permission-based inbox: approve senders before they can reach you",
+          "votes": 10,
+          "status": "Open for discussion",
+          "updated_at": "2026-10-20T02:05:40.773Z"
+        },
+        {
+          "slug": "allow-enabling-catch-all-on-custom-domains-before-having-to-complete-and-verify-dns-changes",
+          "title": "Allow enabling catch-all on custom domains before having to complete and verify DNS changes",
+          "votes": 10,
+          "status": "Exploring the Idea",
+          "updated_at": "2026-10-20T02:10:21.198Z"
+        },
+        {
+          "slug": "tabs",
+          "title": "Tabs",
+          "votes": 10,
+          "status": "Open for discussion",
+          "updated_at": "2026-11-09T19:25:21.449Z"
+        },
+        {
+          "slug": "appointment-do-not-require-calendar-connection",
+          "title": "Appointment: do not require calendar connection",
+          "votes": 10,
+          "status": "Open for discussion",
+          "updated_at": "2026-10-20T02:18:01.417Z"
+        },
+        {
+          "slug": "add-an-option-to-pin-a-message-to-the-top",
+          "title": "Add an option to PIN a message to the top",
+          "votes": 9,
+          "status": "Open for discussion",
+          "updated_at": "2026-12-02T10:34:07.963Z"
+        },
+        {
+          "slug": "add-private-notes-to-emails",
+          "title": "Add private notes to emails",
+          "votes": 9,
+          "status": "Open for discussion",
+          "updated_at": "2026-10-15T14:04:42.921Z"
+        },
+        {
+          "slug": "implement-tags",
+          "title": "Implement Tags",
+          "votes": 9,
+          "status": "In flight",
+          "updated_at": "2026-11-10T00:04:51.555Z"
+        },
+        {
+          "slug": "show-correct-sender-information-for-alias-services-e-g-simplelogin",
+          "title": "Show correct sender information for alias services (e.g., SimpleLogin)",
+          "votes": 9,
+          "status": "Open for discussion",
+          "updated_at": "2026-09-24T00:16:35.294Z"
+        },
+        {
+          "slug": "username-centric-account-identity-for-enhanced-security-and-asset-flexibility",
+          "title": "Username-Centric Account Identity for Enhanced Security and Asset Flexibility",
+          "votes": 9,
+          "status": "Open for discussion",
+          "updated_at": "2026-10-20T02:03:02.048Z"
+        },
+        {
+          "slug": "sso-add-sign-in-with-thundermail-oauth-openid-connect",
+          "title": "SSO - Add \"Sign in with Thundermail\" (OAuth/OpenID Connect)",
+          "votes": 9,
+          "status": "Open for discussion",
+          "updated_at": "2026-10-20T02:08:39.163Z"
+        },
+        {
+          "slug": "send-email-alert-when-custom-domain-dns-verification-fails",
+          "title": "Send email alert when custom domain DNS verification fails",
+          "votes": 9,
+          "status": "Exploring the Idea",
+          "updated_at": "2026-10-20T02:12:45.307Z"
+        },
+        {
+          "slug": "add-domain-option-mythundermail-com",
+          "title": "Add domain option @mythundermail.com",
+          "votes": 9,
+          "status": "Open for discussion",
+          "updated_at": "2026-11-05T21:09:50.513Z"
+        },
+        {
+          "slug": "events-should-be-able-to-end-on-the-next-calendar-day",
+          "title": "Events should be able to end on the next calendar day",
+          "votes": 9,
+          "status": "Open for discussion",
+          "updated_at": "2026-10-20T02:16:57.980Z"
+        },
+        {
+          "slug": "multiple-appointment-schedules",
+          "title": "Multiple Appointment schedules",
+          "votes": 9,
+          "status": "Open for discussion",
+          "updated_at": "2026-10-20T02:18:47.666Z"
+        },
+        {
+          "slug": "email-forwarding-for-custom-domains",
+          "title": "Email Forwarding for custom domains",
+          "votes": 8,
+          "status": "Open for discussion",
+          "updated_at": "2026-11-09T19:54:42.848Z"
+        },
+        {
+          "slug": "calendar-automatic-event-updates",
+          "title": "Calendar: Automatic event updates",
+          "votes": 8,
+          "status": "Open for discussion",
+          "updated_at": "2026-11-04T19:16:27.749Z"
+        },
+        {
+          "slug": "auto-categorize-emails-similar-to-proton-mail-and-gmail",
+          "title": "Auto categorize emails, similar to Proton Mail and Gmail",
+          "votes": 8,
+          "status": "Open for discussion",
+          "updated_at": "2026-11-02T03:24:49.477Z"
+        },
+        {
+          "slug": "multiple-contact-books",
+          "title": "Multiple contact books",
+          "votes": 8,
+          "status": "Landed!",
+          "updated_at": "2026-10-23T23:36:33.075Z"
+        },
+        {
+          "slug": "auto-dark-mode-in-webmail",
+          "title": "Auto dark mode in webmail",
+          "votes": 8,
+          "status": "Landed!",
+          "updated_at": "2026-10-20T02:09:30.411Z"
+        },
+        {
+          "slug": "linux-mint-online-accounts-support",
+          "title": "Linux Mint Online Accounts Support",
+          "votes": 8,
+          "status": "Open for discussion",
+          "updated_at": "2026-10-20T02:11:19.798Z"
+        },
+        {
+          "slug": "support-sender-s-profile-picture",
+          "title": "Support sender\u2019s profile picture",
+          "votes": 8,
+          "status": "Open for discussion",
+          "updated_at": "2026-10-20T02:13:10.241Z"
+        },
+        {
+          "slug": "white-labeling-custom-branding-for-calendar-schedules",
+          "title": "White labeling / Custom branding for calendar schedules",
+          "votes": 8,
+          "status": "Open for discussion",
+          "updated_at": "2026-10-20T02:13:42.017Z"
+        },
+        {
+          "slug": "secure-portal-expand-send-to-allow-for-encrypting-normal-emails",
+          "title": "Secure portal - expand Send to allow for encrypting normal emails",
+          "votes": 8,
+          "status": "Open for discussion",
+          "updated_at": "2026-10-20T02:15:23.243Z"
+        },
+        {
+          "slug": "eu-based-thunderbird-pro",
+          "title": "EU Based Thunderbird Pro",
+          "votes": 8,
+          "status": "By design",
+          "updated_at": "2026-10-20T02:16:05.831Z"
+        },
+        {
+          "slug": "offer-hipaa-baa-business-associate-agreement",
+          "title": "Offer HIPAA BAA (Business Associate Agreement)",
+          "votes": 8,
+          "status": "Exploring the Idea",
+          "updated_at": "2026-10-20T02:16:11.945Z"
+        },
+        {
+          "slug": "ability-to-drag-and-reorder-folders-in-webmail",
+          "title": "Ability to Drag and Reorder Folders in Webmail",
+          "votes": 7,
+          "status": "Open for discussion",
+          "updated_at": "2026-11-20T17:45:36.574Z"
+        },
+        {
+          "slug": "automatic-encryption-and-key-exchange",
+          "title": "Automatic encryption and key exchange",
+          "votes": 7,
+          "status": "Open for discussion",
+          "updated_at": "2026-11-09T19:36:19.454Z"
+        },
+        {
+          "slug": "message-source",
+          "title": "message source",
+          "votes": 7,
+          "status": "Open for discussion",
+          "updated_at": "2026-11-09T19:36:51.066Z"
+        },
+        {
+          "slug": "auto-sorting",
+          "title": "Auto-Sorting",
+          "votes": 7,
+          "status": "Open for discussion",
+          "updated_at": "2026-12-03T13:27:52.151Z"
+        },
+        {
+          "slug": "webcal",
+          "title": "Webcal ",
+          "votes": 7,
+          "status": "Open for discussion",
+          "updated_at": "2026-09-29T17:56:39.179Z"
+        },
+        {
+          "slug": "increased-privacy-create-a-sailfish-os-mobile-app",
+          "title": "Increased privacy? Create a Sailfish OS mobile app",
+          "votes": 7,
+          "status": "Open for discussion",
+          "updated_at": "2026-10-13T19:24:35.448Z"
+        },
+        {
+          "slug": "auto-populate-appointments-from-thundermail-calendars",
+          "title": "Auto-populate Appointments from Thundermail calendars",
+          "votes": 7,
+          "status": "Open for discussion",
+          "updated_at": "2026-09-25T17:50:24.838Z"
+        },
+        {
+          "slug": "folders-in-send",
+          "title": "Folders in Send ",
+          "votes": 7,
+          "status": "Open for discussion",
+          "updated_at": "2026-10-20T02:04:08.129Z"
+        },
+        {
+          "slug": "block-sender-and-block-domain-in-webmail-not-just-mark-as-junk",
+          "title": "Block sender and block domain in webmail, not just mark as junk",
+          "votes": 7,
+          "status": "Open for discussion",
+          "updated_at": "2026-11-09T19:23:36.590Z"
+        },
+        {
+          "slug": "multiple-mfa-entries-for-each-type-and-rename-able",
+          "title": "Multiple MFA entries for each type (and rename-able)",
+          "votes": 7,
+          "status": "Exploring the Idea",
+          "updated_at": "2026-10-20T02:10:18.050Z"
+        },
+        {
+          "slug": "jmap-client-web-desktop-android-ios",
+          "title": "JMAP Client : Web, Desktop, Android & IOS",
+          "votes": 7,
+          "status": "Off-topic",
+          "updated_at": "2026-10-20T02:19:52.959Z"
+        },
+        {
+          "slug": "option-to-have-text-labels-on-buttons-in-web-interface",
+          "title": "Option to have text labels on buttons in web interface",
+          "votes": 6,
+          "status": "Open for discussion",
+          "updated_at": "2026-10-31T15:53:23.572Z"
+        },
+        {
+          "slug": "compact-mode-with-streamlined-interface-for-webmail",
+          "title": "Compact mode with streamlined interface for webmail",
+          "votes": 6,
+          "status": "Open for discussion",
+          "updated_at": "2026-10-23T16:47:26.782Z"
+        },
+        {
+          "slug": "ability-to-set-and-increase-decrease-font-size-optionally-sticky-preference",
+          "title": "Ability to Set and Increase/Decrease Font size. (Optionally sticky preference)",
+          "votes": 6,
+          "status": "Open for discussion",
+          "updated_at": "2026-10-23T16:36:54.738Z"
+        },
+        {
+          "slug": "accept-bitcoin-payments",
+          "title": "Accept Bitcoin Payments ",
+          "votes": 6,
+          "status": "Open for discussion",
+          "updated_at": "2026-10-16T12:27:40.541Z"
+        },
+        {
+          "slug": "disposable-emails-masked-aliases-with-1password-integration",
+          "title": "Disposable Emails (Masked Aliases) with 1Password Integration",
+          "votes": 6,
+          "status": "Open for discussion",
+          "updated_at": "2026-10-13T17:59:10.414Z"
+        },
+        {
+          "slug": "gmail-integration",
+          "title": "Gmail integration",
+          "votes": 6,
+          "status": "Open for discussion",
+          "updated_at": "2026-10-20T02:05:08.050Z"
+        },
+        {
+          "slug": "collaborative-shared-accounts",
+          "title": "Collaborative / Shared accounts",
+          "votes": 6,
+          "status": "Open for discussion",
+          "updated_at": "2026-11-09T19:30:37.807Z"
+        },
+        {
+          "slug": "email-based-multifactor-authentication",
+          "title": "Email-based Multifactor Authentication",
+          "votes": 6,
+          "status": "Exploring the Idea",
+          "updated_at": "2026-10-20T02:10:37.879Z"
+        },
+        {
+          "slug": "keep-it-simple",
+          "title": "Keep it simple",
+          "votes": 6,
+          "status": "Open for discussion",
+          "updated_at": "2026-10-23T16:44:23.282Z"
+        },
+        {
+          "slug": "native-outlook-microsoft-calendar-integration-for-appointments",
+          "title": "Native Outlook / Microsoft Calendar integration for Appointments",
+          "votes": 6,
+          "status": "Open for discussion",
+          "updated_at": "2026-11-09T22:51:26.621Z"
+        },
+        {
+          "slug": "custom-full-name-email-display-format",
+          "title": "Custom \u201cFull Name <email>\u201d display format",
+          "votes": 6,
+          "status": "Open for discussion",
+          "updated_at": "2026-10-20T02:14:25.050Z"
+        },
+        {
+          "slug": "please-add-a-built-in-calendar-app-to-thunderbird-mobile-android",
+          "title": "Please add a built-in Calendar app to Thunderbird Mobile (Android)",
+          "votes": 6,
+          "status": "Off-topic",
+          "updated_at": "2026-10-20T02:15:54.379Z"
+        },
+        {
+          "slug": "schedule-with-multiple-appointment-users-at-once",
+          "title": "Schedule with multiple Appointment users at once",
+          "votes": 6,
+          "status": "Open for discussion",
+          "updated_at": "2026-10-20T02:18:45.529Z"
+        },
+        {
+          "slug": "appointment-google-meet-support",
+          "title": "Appointment: Google Meet Support",
+          "votes": 6,
+          "status": "Open for discussion",
+          "updated_at": "2026-10-20T02:18:57.668Z"
+        },
+        {
+          "slug": "appointment-mcp-server",
+          "title": "Appointment MCP Server",
+          "votes": 6,
+          "status": "Open for discussion",
+          "updated_at": "2026-10-20T02:20:19.664Z"
+        },
+        {
+          "slug": "more-advanced-appointment-features",
+          "title": "More advanced appointment features",
+          "votes": 5,
+          "status": "New idea",
+          "updated_at": "2026-11-26T14:48:50.013Z"
+        },
+        {
+          "slug": "adding-third-party-caldav-contacts-and-calendars-to-the-webview",
+          "title": "Adding third-party caldav contacts and calendars to the webview",
+          "votes": 5,
+          "status": "Open for discussion",
+          "updated_at": "2026-11-25T21:52:36.501Z"
+        },
+        {
+          "slug": "thundermail-mcp-server",
+          "title": "Thundermail MCP Server",
+          "votes": 5,
+          "status": "Open for discussion",
+          "updated_at": "2026-11-13T23:40:05.673Z"
+        },
+        {
+          "slug": "merge-duplicate-contacts",
+          "title": "Merge duplicate contacts",
+          "votes": 5,
+          "status": "Open for discussion",
+          "updated_at": "2026-10-03T23:02:52.600Z"
+        },
+        {
+          "slug": "block-specific-aliases-from-catch-all",
+          "title": "Block specific aliases from catch-all",
+          "votes": 5,
+          "status": "Open for discussion",
+          "updated_at": "2026-09-25T00:51:25.090Z"
+        },
+        {
+          "slug": "default-reply-as-should-use-receiving-address-catch-all-identity-matching-for-custom-domains",
+          "title": "Default reply-as should use receiving address (catch-all identity matching for custom domains)",
+          "votes": 5,
+          "status": "Open for discussion",
+          "updated_at": "2026-10-20T02:03:37.004Z"
+        },
+        {
+          "slug": "clarify-alias-reuse",
+          "title": "Clarify alias reuse",
+          "votes": 5,
+          "status": "Open for discussion",
+          "updated_at": "2026-10-20T02:04:39.934Z"
+        },
+        {
+          "slug": "consider-removing-three-character-restrictions-on-alias-for-custom-domains",
+          "title": "Consider removing three character restrictions on alias for custom domains",
+          "votes": 5,
+          "status": "Landed!",
+          "updated_at": "2026-10-20T02:08:01.562Z"
+        },
+        {
+          "slug": "appointment-dashboard-calendars-should-honor-colors-in-settings",
+          "title": "Appointment: Dashboard calendars should honor colors in settings",
+          "votes": 5,
+          "status": "Open for discussion",
+          "updated_at": "2026-11-10T18:22:32.927Z"
+        },
+        {
+          "slug": "exit-settings-return-to-email",
+          "title": "Exit Settings > Return to Email",
+          "votes": 5,
+          "status": "Landed!",
+          "updated_at": "2026-10-20T02:09:17.215Z"
+        },
+        {
+          "slug": "sms-based-multifactor-authentication",
+          "title": "SMS-based Multifactor Authentication",
+          "votes": 5,
+          "status": "No for now",
+          "updated_at": "2026-10-20T02:10:31.266Z"
+        },
+        {
+          "slug": "fast-user-switching-web-mail",
+          "title": "Fast User Switching (Web Mail)",
+          "votes": 5,
+          "status": "Open for discussion",
+          "updated_at": "2026-10-20T02:10:43.673Z"
+        },
+        {
+          "slug": "add-send-to-the-spaces-toolbar",
+          "title": "Add Send to the Spaces Toolbar",
+          "votes": 5,
+          "status": "Open for discussion",
+          "updated_at": "2026-10-20T02:14:53.172Z"
+        },
+        {
+          "slug": "calendar-ability-to-scroll-vertically-and-smoothly-in-the-month-view",
+          "title": "Calendar - ability to scroll vertically and smoothly in the month view",
+          "votes": 5,
+          "status": "Open for discussion",
+          "updated_at": "2026-10-20T02:15:44.365Z"
+        },
+        {
+          "slug": "integrate-send-into-popular-chat-apps-slack-matrix-discord-telegram-as-well-as-thunderbird-s-chat-app",
+          "title": "Integrate Send into popular chat apps (slack, matrix, discord, telegram) as well as Thunderbird's chat app",
+          "votes": 5,
+          "status": "Open for discussion",
+          "updated_at": "2026-10-20T02:17:02.909Z"
+        },
+        {
+          "slug": "add-copy-link-icons-to-https-accounts-tb-pro-mail",
+          "title": "Add \"copy link\" icons to https://accounts.tb.pro/mail",
+          "votes": 5,
+          "status": "Open for discussion",
+          "updated_at": "2026-10-20T02:18:07.799Z"
+        },
+        {
+          "slug": "in-email-quick-responses",
+          "title": "In-email quick responses",
+          "votes": 5,
+          "status": "Open for discussion",
+          "updated_at": "2026-10-20T02:20:27.099Z"
+        },
+        {
+          "slug": "seamless-integration-with-other-open-source-privacy-focused-apps",
+          "title": "Seamless integration with other open-source, privacy-focused apps",
+          "votes": 4,
+          "status": "Open for discussion",
+          "updated_at": "2026-11-20T18:46:41.811Z"
+        },
+        {
+          "slug": "block-spy-pixels-trackers-clean-links",
+          "title": "Block Spy Pixels/Trackers/Clean Links.",
+          "votes": 4,
+          "status": "Open for discussion",
+          "updated_at": "2026-12-03T04:14:55.712Z"
+        },
+        {
+          "slug": "multiple-events-in-appointment-confirmation-email",
+          "title": "Multiple events in Appointment + confirmation email",
+          "votes": 4,
+          "status": "Open for discussion",
+          "updated_at": "2026-10-19T22:01:08.125Z"
+        },
+        {
+          "slug": "label-bundling",
+          "title": "Label Bundling",
+          "votes": 4,
+          "status": "Open for discussion",
+          "updated_at": "2026-10-17T21:45:32.157Z"
+        },
+        {
+          "slug": "alias-labeling",
+          "title": "alias labeling",
+          "votes": 4,
+          "status": "Open for discussion",
+          "updated_at": "2026-11-10T16:30:13.876Z"
+        },
+        {
+          "slug": "https-ideas-tb-pro-add-sso-with-our-thundermail-com-account",
+          "title": "https://ideas.tb.pro add SSO With our thundermail.com account",
+          "votes": 4,
+          "status": "Landed!",
+          "updated_at": "2026-10-29T05:43:10.624Z"
+        },
+        {
+          "slug": "add-an-additional-warning-for-alias-suppression-to-confirm-alias-deletion",
+          "title": "Add an additional warning for alias suppression, to confirm alias deletion",
+          "votes": 4,
+          "status": "Open for discussion",
+          "updated_at": "2026-11-24T15:17:12.814Z"
+        },
+        {
+          "slug": "appointment-location",
+          "title": "Appointment Location",
+          "votes": 4,
+          "status": "Open for discussion",
+          "updated_at": "2026-10-20T02:03:19.361Z"
+        },
+        {
+          "slug": "link-directly-to-messages-in-webmail",
+          "title": "link directly to messages in webmail ",
+          "votes": 4,
+          "status": "Open for discussion",
+          "updated_at": "2026-10-20T02:06:51.692Z"
+        },
+        {
+          "slug": "implement-localisation-for-public-pages-appointment-send",
+          "title": "implement localisation for public pages (Appointment, Send)",
+          "votes": 4,
+          "status": "Open for discussion",
+          "updated_at": "2026-10-20T02:07:21.701Z"
+        },
+        {
+          "slug": "support-ical-subscriptions-in-appointments",
+          "title": "Support Ical Subscriptions in Appointments ",
+          "votes": 4,
+          "status": "Open for discussion",
+          "updated_at": "2026-10-20T02:07:33.017Z"
+        },
+        {
+          "slug": "paid-bookings",
+          "title": "Paid bookings",
+          "votes": 4,
+          "status": "Open for discussion",
+          "updated_at": "2026-10-20T02:07:38.600Z"
+        },
+        {
+          "slug": "time-out-for-site",
+          "title": "Time Out for Site",
+          "votes": 4,
+          "status": "Open for discussion",
+          "updated_at": "2026-10-20T02:09:04.315Z"
+        },
+        {
+          "slug": "missing-cname-record-_mta-sts",
+          "title": "Missing cname record!!!! _mta-sts",
+          "votes": 4,
+          "status": "Open for discussion",
+          "updated_at": "2026-10-20T02:10:26.940Z"
+        },
+        {
+          "slug": "dns-setup-and-monitoring-of-dmarc-spf-dkim-etc",
+          "title": "DNS setup and monitoring of: DMARC, SPF, DKIM, etc.",
+          "votes": 4,
+          "status": "Exploring the Idea",
+          "updated_at": "2026-11-16T06:05:13.697Z"
+        },
+        {
+          "slug": "emails-appear-multiple-times-if-multiple-aliases-are-configured-in-the-client",
+          "title": "Emails appear multiple times if multiple aliases are configured in the client",
+          "votes": 4,
+          "status": "Landed!",
+          "updated_at": "2026-10-20T02:13:50.902Z"
+        },
+        {
+          "slug": "custom-link-preview-for-send-links",
+          "title": "Custom link preview for Send links",
+          "votes": 4,
+          "status": "Open for discussion",
+          "updated_at": "2026-10-20T02:16:52.594Z"
+        },
+        {
+          "slug": "make-bookable-meeting-duration-a-range-of-durations",
+          "title": "Make bookable meeting duration a range of durations",
+          "votes": 4,
+          "status": "Open for discussion",
+          "updated_at": "2026-10-20T02:18:22.400Z"
+        },
+        {
+          "slug": "configurable-subaddress-delimiter-_-or-besides",
+          "title": "Configurable subaddress delimiter (_ or - besides +)",
+          "votes": 3,
+          "status": "Open for discussion",
+          "updated_at": "2026-12-03T03:44:51.495Z"
+        },
+        {
+          "slug": "upload-files-to-send-with-a-cli-tool",
+          "title": "Upload files to \"Send\" with a CLI tool",
+          "votes": 3,
+          "status": "Open for discussion",
+          "updated_at": "2026-11-24T21:32:32.960Z"
+        },
+        {
+          "slug": "add-all-added-aliases-emails-to-a-dropdown-in-identities",
+          "title": "Add all added Aliases/emails to a dropdown in Identities",
+          "votes": 3,
+          "status": "Open for discussion",
+          "updated_at": "2026-11-24T15:21:59.419Z"
+        },
+        {
+          "slug": "payment-via-bank-transfer",
+          "title": "Payment via Bank Transfer",
+          "votes": 3,
+          "status": "Open for discussion",
+          "updated_at": "2026-11-09T19:34:45.422Z"
+        },
+        {
+          "slug": "webmail-browser-notifications",
+          "title": "Webmail browser notifications",
+          "votes": 3,
+          "status": "Open for discussion",
+          "updated_at": "2026-10-23T10:37:51.318Z"
+        },
+        {
+          "slug": "read-and-delivery-receipts-like-in-exchange",
+          "title": "Read and delivery receipts (like in Exchange)",
+          "votes": 3,
+          "status": "Open for discussion",
+          "updated_at": "2026-11-05T18:30:35.742Z"
+        },
+        {
+          "slug": "ics-support-in-appointment-external-calendar",
+          "title": "ICS support in Appointment external calendar",
+          "votes": 3,
+          "status": "Open for discussion",
+          "updated_at": "2026-10-20T02:02:08.691Z"
+        },
+        {
+          "slug": "move-to-button-search-box",
+          "title": "Move to button/search box",
+          "votes": 3,
+          "status": "Open for discussion",
+          "updated_at": "2026-10-20T02:04:46.721Z"
+        },
+        {
+          "slug": "allow-mail-sent-to-aliases-to-be-auto-forwarded",
+          "title": "Allow mail sent to aliases to be auto-forwarded",
+          "votes": 3,
+          "status": "Open for discussion",
+          "updated_at": "2026-10-20T02:05:23.583Z"
+        },
+        {
+          "slug": "using-send-as-receiving-portal",
+          "title": "Using Send as Receiving Portal",
+          "votes": 3,
+          "status": "Open for discussion",
+          "updated_at": "2026-08-24T20:35:17.507Z"
+        },
+        {
+          "slug": "account-merging-for-early-supporters",
+          "title": "Account Merging for Early Supporters",
+          "votes": 3,
+          "status": "Open for discussion",
+          "updated_at": "2026-10-20T02:07:50.687Z"
+        },
+        {
+          "slug": "sign-send-extension",
+          "title": "Sign send extension",
+          "votes": 3,
+          "status": "Open for discussion",
+          "updated_at": "2026-10-20T02:08:51.265Z"
+        },
+        {
+          "slug": "automatic-email-reminders-for-calendar-events",
+          "title": "Automatic email reminders for calendar events",
+          "votes": 3,
+          "status": "Open for discussion",
+          "updated_at": "2026-10-20T02:09:21.676Z"
+        },
+        {
+          "slug": "webmail-columns",
+          "title": "Webmail columns",
+          "votes": 3,
+          "status": "Open for discussion",
+          "updated_at": "2026-10-20T02:10:13.249Z"
+        },
+        {
+          "slug": "sync-notes-and-create-a-call-feature-voip",
+          "title": "Sync notes and create a call feature VOIP. ",
+          "votes": 3,
+          "status": "Open for discussion",
+          "updated_at": "2026-10-20T02:11:27.779Z"
+        },
+        {
+          "slug": "enforced-breaks-between-meetings",
+          "title": "Enforced breaks between meetings",
+          "votes": 3,
+          "status": "Open for discussion",
+          "updated_at": "2026-10-21T20:18:00.874Z"
+        },
+        {
+          "slug": "non-email-based-signup-login-and-recovery-system",
+          "title": "Non email-based signup  login and recovery system",
+          "votes": 3,
+          "status": "Open for discussion",
+          "updated_at": "2026-10-20T02:12:53.252Z"
+        },
+        {
+          "slug": "resellers-it-companies",
+          "title": "Resellers & IT Companies",
+          "votes": 3,
+          "status": "Open for discussion",
+          "updated_at": "2026-10-20T02:14:12.563Z"
+        },
+        {
+          "slug": "appointment-more-flexible-start-times-for-booking-slots",
+          "title": "Appointment: More flexible start times for booking slots",
+          "votes": 3,
+          "status": "Open for discussion",
+          "updated_at": "2026-10-20T02:17:18.357Z"
+        },
+        {
+          "slug": "allow-2-character-usernames-for-early-adopter-users",
+          "title": "Allow 2-character usernames for early-adopter users",
+          "votes": 3,
+          "status": "Off-topic",
+          "updated_at": "2026-10-23T16:35:39.023Z"
+        },
+        {
+          "slug": "multiple-app-passwords-optionally-limited-to-imap-smtp",
+          "title": "Multiple app passwords, optionally limited to IMAP/SMTP",
+          "votes": 2,
+          "status": "New idea",
+          "updated_at": "2026-12-03T13:11:51.836Z"
+        },
+        {
+          "slug": "send-only-email-accounts",
+          "title": "Send only email accounts ",
+          "votes": 2,
+          "status": "Open for discussion",
+          "updated_at": "2026-12-03T04:09:33.607Z"
+        },
+        {
+          "slug": "a-minimalist-home-dashboard-i-can-check-first",
+          "title": "A minimalist home dashboard I can check first ",
+          "votes": 2,
+          "status": "Open for discussion",
+          "updated_at": "2026-11-25T18:38:27.419Z"
+        },
+        {
+          "slug": "make-alias-management-more-accessible",
+          "title": "Make alias management more accessible",
+          "votes": 2,
+          "status": "Open for discussion",
+          "updated_at": "2026-11-20T18:35:52.659Z"
+        },
+        {
+          "slug": "tags-showing-which-alias-received-an-email-like-sterna-does-it",
+          "title": "Tags showing which alias received an email (like Sterna does it)",
+          "votes": 2,
+          "status": "Open for discussion",
+          "updated_at": "2026-11-20T17:57:51.793Z"
+        },
+        {
+          "slug": "link-email-aliases-to-folders-and-or-tags",
+          "title": "Link Email Aliases to Folders and/or Tags",
+          "votes": 2,
+          "status": "Open for discussion",
+          "updated_at": "2026-11-20T18:05:18.183Z"
+        },
+        {
+          "slug": "better-spam-handling",
+          "title": "Better spam handling",
+          "votes": 2,
+          "status": "Open for discussion",
+          "updated_at": "2026-11-24T15:33:50.218Z"
+        },
+        {
+          "slug": "better-url-for-surveys",
+          "title": "Better URL for Surveys",
+          "votes": 2,
+          "status": "Open for discussion",
+          "updated_at": "2026-11-10T21:07:49.892Z"
+        },
+        {
+          "slug": "use-ai-as-personal-assistant-to-manage-my-mail-into-custom-categories-let-ai-pre-read-incoming-messages-to-sort-them-into-broad-categories-with-a-prompt-line-to-guide-its-choices",
+          "title": "Use AI as personal assistant to manage my mail into custom categories - let AI pre-read incoming messages, to sort them into broad categories, with a prompt line to guide its choices",
+          "votes": 2,
+          "status": "Open for discussion",
+          "updated_at": "2026-11-02T03:26:24.973Z"
+        },
+        {
+          "slug": "automatically-filter-messages-to-folders-based-on-sender",
+          "title": "Automatically filter messages to folders based on sender",
+          "votes": 2,
+          "status": "Open for discussion",
+          "updated_at": "2026-11-03T14:59:09.200Z"
+        },
+        {
+          "slug": "support-domains-with-punycode",
+          "title": "Support domains with Punycode",
+          "votes": 2,
+          "status": "Open for discussion",
+          "updated_at": "2026-09-29T12:58:14.644Z"
+        },
+        {
+          "slug": "integration-feature-for-remote-work",
+          "title": "integration Feature for Remote Work",
+          "votes": 2,
+          "status": "Open for discussion",
+          "updated_at": "2026-09-28T12:40:03.128Z"
+        },
+        {
+          "slug": "clarity-on-mail-merge-and-e-mail-limits",
+          "title": "Clarity on Mail Merge and E-mail Limits",
+          "votes": 2,
+          "status": "Open for discussion",
+          "updated_at": "2026-11-26T14:56:32.512Z"
+        },
+        {
+          "slug": "button-to-easy-add-to-contacts-or-copy-to-clipboard-the-from-email-address",
+          "title": "button to easy Add to contacts or Copy to clipboard the *from email address*",
+          "votes": 2,
+          "status": "Open for discussion",
+          "updated_at": "2026-10-20T02:03:13.385Z"
+        },
+        {
+          "slug": "moving-to-next-former-mail-without-having-to-go-back-to-inbox",
+          "title": "Moving to next/former mail without having to go back to inbox ",
+          "votes": 2,
+          "status": "Open for discussion",
+          "updated_at": "2026-10-20T02:03:24.256Z"
+        },
+        {
+          "slug": "fold-the-adress-list-in-webmail-when-there-s-a-lot-of-addresses",
+          "title": "Fold the adress list in webmail when there's a lot of addresses",
+          "votes": 2,
+          "status": "Open for discussion",
+          "updated_at": "2026-10-20T02:03:43.458Z"
+        },
+        {
+          "slug": "resume-uploads-in-send",
+          "title": "Resume uploads in send",
+          "votes": 2,
+          "status": "Open for discussion",
+          "updated_at": "2026-10-20T02:03:51.802Z"
+        },
+        {
+          "slug": "duplicate-detection-in-send",
+          "title": "Duplicate detection in Send",
+          "votes": 2,
+          "status": "Open for discussion",
+          "updated_at": "2026-10-20T02:03:56.957Z"
+        },
+        {
+          "slug": "connect-autoresponders-to-aliases",
+          "title": "Connect autoresponders to aliases",
+          "votes": 2,
+          "status": "Open for discussion",
+          "updated_at": "2026-10-20T02:05:29.821Z"
+        },
+        {
+          "slug": "schedule-delete-for-emails-i-receive-thundermail-web",
+          "title": "Schedule delete for emails I receive (Thundermail Web)",
+          "votes": 2,
+          "status": "Open for discussion",
+          "updated_at": "2026-10-20T02:05:50.499Z"
+        },
+        {
+          "slug": "payment",
+          "title": "Payment",
+          "votes": 2,
+          "status": "Off-topic",
+          "updated_at": "2026-10-20T02:06:07.361Z"
+        },
+        {
+          "slug": "ip-whitelisting",
+          "title": "IP Whitelisting",
+          "votes": 2,
+          "status": "Open for discussion",
+          "updated_at": "2026-08-19T16:30:44.288Z"
+        },
+        {
+          "slug": "donation-on-subscription",
+          "title": "Donation on subscription ",
+          "votes": 2,
+          "status": "Open for discussion",
+          "updated_at": "2026-08-31T13:46:45.687Z"
+        },
+        {
+          "slug": "ability-to-center-the-appointment-dashboard-on-the-current-date",
+          "title": "Ability to center the Appointment Dashboard on the current date",
+          "votes": 2,
+          "status": "Open for discussion",
+          "updated_at": "2026-10-20T02:06:48.690Z"
+        },
+        {
+          "slug": "loading-blocked-remote-content",
+          "title": "Loading \"Blocked Remote Content\"",
+          "votes": 2,
+          "status": "Off-topic",
+          "updated_at": "2026-10-20T02:07:11.961Z"
+        },
+        {
+          "slug": "calendar",
+          "title": "Calendar",
+          "votes": 2,
+          "status": "By design",
+          "updated_at": "2026-10-20T02:09:38.023Z"
+        },
+        {
+          "slug": "auto-add-person-to-an-email",
+          "title": "Auto-add person to an email",
+          "votes": 2,
+          "status": "Open for discussion",
+          "updated_at": "2026-10-20T02:10:51.751Z"
+        },
+        {
+          "slug": "setting-for-maximum-bookings-per-day-or-time-frame",
+          "title": "Setting for maximum bookings per day or time-frame.",
+          "votes": 2,
+          "status": "Open for discussion",
+          "updated_at": "2026-10-21T20:17:51.376Z"
+        },
+        {
+          "slug": "ability-to-manage-our-additional-thundermail-calendars-and-address-books-from-dashboard-instead-of-external-applications",
+          "title": "Ability to manage our additional Thundermail calendars and address books from dashboard instead of external applications",
+          "votes": 2,
+          "status": "Open for discussion",
+          "updated_at": "2026-10-20T02:12:39.087Z"
+        },
+        {
+          "slug": "show-warning-or-error-if-domain-name-has-no-adresses-nor-aliases",
+          "title": "Show warning or error if domain name has no adresses nor aliases",
+          "votes": 2,
+          "status": "Open for discussion",
+          "updated_at": "2026-10-20T02:14:32.611Z"
+        },
+        {
+          "slug": "send-later-support-for-thunderbird-desktop",
+          "title": "Send later support for Thunderbird Desktop",
+          "votes": 2,
+          "status": "Off-topic",
+          "updated_at": "2026-10-20T13:41:52.688Z"
+        },
+        {
+          "slug": "improving-usability-and-readability",
+          "title": "Improving usability and readability",
+          "votes": 2,
+          "status": "Off-topic",
+          "updated_at": "2026-10-20T02:15:38.838Z"
+        },
+        {
+          "slug": "calendar-standalone-app-for-android-and-desktop",
+          "title": "Calendar standalone app for Android and Desktop",
+          "votes": 2,
+          "status": "Off-topic",
+          "updated_at": "2026-10-20T02:16:40.491Z"
+        },
+        {
+          "slug": "managed-calendar-with-calendar-managed-availability-phrases",
+          "title": "Managed Calendar with  \u201cCalendar Managed Availability phrases\u201d",
+          "votes": 2,
+          "status": "Open for discussion",
+          "updated_at": "2026-10-20T02:17:48.587Z"
+        },
+        {
+          "slug": "quick-send-system-tray-icon",
+          "title": "Quick Send system tray icon",
+          "votes": 2,
+          "status": "Open for discussion",
+          "updated_at": "2026-10-20T02:17:51.191Z"
+        },
+        {
+          "slug": "thunderbird-send-drag-and-drop",
+          "title": "Thunderbird Send: Drag and Drop",
+          "votes": 2,
+          "status": "Off-topic",
+          "updated_at": "2026-03-02T15:53:37.554Z"
+        },
+        {
+          "slug": "multiple-e-mail-addresses-not-aliases",
+          "title": "Multiple E-mail addresses - not aliases.",
+          "votes": 1,
+          "status": "New idea",
+          "updated_at": "2026-12-03T13:33:08.865Z"
+        },
+        {
+          "slug": "no-limits-reasonably",
+          "title": "No limits reasonably ",
+          "votes": 1,
+          "status": "New idea",
+          "updated_at": "2026-12-02T22:55:10.484Z"
+        },
+        {
+          "slug": "2fa-qr-code-in-dark-themes",
+          "title": "2fa QR code in dark themes ",
+          "votes": 1,
+          "status": "New idea",
+          "updated_at": "2026-12-03T13:28:23.004Z"
+        },
+        {
+          "slug": "rss-feed-server-side-sync-and-private-newsgroup-account",
+          "title": "RSS Feed Server-side Sync and Private Newsgroup Account",
+          "votes": 1,
+          "status": "New idea",
+          "updated_at": "2026-12-03T11:52:56.304Z"
+        },
+        {
+          "slug": "recommended-calendar-setup-app-on-android",
+          "title": "Recommended Calendar Setup/App on Android",
+          "votes": 1,
+          "status": "New idea",
+          "updated_at": "2026-12-03T09:18:29.530Z"
+        },
+        {
+          "slug": "unlimited-aliases-for-more-than-just-people-who-use-custom-domains",
+          "title": "Unlimited Aliases for more than just people who use custom domains",
+          "votes": 1,
+          "status": "New idea",
+          "updated_at": "2026-12-03T03:32:48.590Z"
+        },
+        {
+          "slug": "be-able-to-use-external-email-servers-in-web-client",
+          "title": "Be able to use external email servers in web client",
+          "votes": 1,
+          "status": "New idea",
+          "updated_at": "2026-12-03T13:30:06.339Z"
+        },
+        {
+          "slug": "auto-register-alias-for-other-domain",
+          "title": "Auto-Register Alias for other Domain",
+          "votes": 1,
+          "status": "New idea",
+          "updated_at": "2026-12-01T23:34:10.149Z"
+        },
+        {
+          "slug": "either-implement-filters-in-tm-or-explain-how-to-do-it-another-way",
+          "title": "Either implement filters in TM or explain how to do it another way",
+          "votes": 1,
+          "status": "Open for discussion",
+          "updated_at": "2026-12-01T15:30:39.615Z"
+        },
+        {
+          "slug": "feature-billing-request-localized-pricing-brl-and-pix-payment-support-for-thunderbird-email-services-in-brazil",
+          "title": "Feature/Billing Request: Localized Pricing (BRL) and Pix Payment Support for Thunderbird Email Services in Brazil",
+          "votes": 1,
+          "status": "New idea",
+          "updated_at": "2026-12-02T01:05:25.697Z"
+        },
+        {
+          "slug": "consistent-tb-pro-subdomains-across-all-services",
+          "title": "Consistent tb.pro subdomains across all services",
+          "votes": 1,
+          "status": "No for now",
+          "updated_at": "2026-12-01T20:22:22.128Z"
+        },
+        {
+          "slug": "thundermail-low-level-logs-access-for-checking-email-sending-and-receiving",
+          "title": "Thundermail low level logs access for checking email sending and receiving",
+          "votes": 1,
+          "status": "Open for discussion",
+          "updated_at": "2026-11-27T16:39:28.022Z"
+        },
+        {
+          "slug": "seamless-integration-of-all-thundermail-features-in-thunderbird",
+          "title": "Seamless integration of all thundermail features in thunderbird",
+          "votes": 1,
+          "status": "New idea",
+          "updated_at": "2026-12-03T08:47:23.199Z"
+        },
+        {
+          "slug": "make-it-easier-to-add-custom-domains",
+          "title": "Make it easier to add custom domains",
+          "votes": 1,
+          "status": "Off-topic",
+          "updated_at": "2026-11-24T14:19:40.357Z"
+        },
+        {
+          "slug": "confirmation-dialog-before-deleting-an-alias",
+          "title": "Confirmation dialog before deleting an alias",
+          "votes": 1,
+          "status": "New idea",
+          "updated_at": "2026-11-24T14:35:18.778Z"
+        },
+        {
+          "slug": "integration-and-customer-focus",
+          "title": "Integration and Customer Focus",
+          "votes": 1,
+          "status": "Open for discussion",
+          "updated_at": "2026-11-25T21:50:20.628Z"
+        },
+        {
+          "slug": "delete-drafts",
+          "title": "Delete Drafts",
+          "votes": 1,
+          "status": "Off-topic",
+          "updated_at": "2026-11-16T19:07:00.846Z"
+        },
+        {
+          "slug": "add-keyboard-shortcuts-to-navigate-between-inboxes",
+          "title": "Add keyboard shortcuts to navigate between inboxes",
+          "votes": 1,
+          "status": "Off-topic",
+          "updated_at": "2026-11-20T17:49:42.138Z"
+        },
+        {
+          "slug": "inline-picture-pastes-in-webmail-set-centre-justification",
+          "title": "Inline picture pastes in Webmail set centre justification",
+          "votes": 1,
+          "status": "Open for discussion",
+          "updated_at": "2026-11-20T19:21:27.655Z"
+        },
+        {
+          "slug": "let-us-move-the-compose-window-on-webmail",
+          "title": "Let us move the compose window on Webmail",
+          "votes": 1,
+          "status": "Open for discussion",
+          "updated_at": "2026-11-20T17:59:08.050Z"
+        },
+        {
+          "slug": "thunderbird-on-android",
+          "title": "Thunderbird on Android",
+          "votes": 1,
+          "status": "Off-topic",
+          "updated_at": "2026-11-16T06:30:09.758Z"
+        },
+        {
+          "slug": "favicon",
+          "title": "Favicon",
+          "votes": 1,
+          "status": "Open for discussion",
+          "updated_at": "2026-11-20T18:04:22.830Z"
+        },
+        {
+          "slug": "better-url-for-bugs",
+          "title": "Better URL for Bugs",
+          "votes": 1,
+          "status": "Open for discussion",
+          "updated_at": "2026-11-20T18:03:32.677Z"
+        },
+        {
+          "slug": "sync-calender-desktop-to-android",
+          "title": "sync calender Desktop to Android",
+          "votes": 1,
+          "status": "New idea",
+          "updated_at": "2026-11-24T15:42:50.638Z"
+        },
+        {
+          "slug": "until-you-provide-a-way-to-contact-support-this-is-the-only-way-to-contact-you",
+          "title": "Until you provide a way to contact Support, this is the only way to contact you",
+          "votes": 1,
+          "status": "Off-topic",
+          "updated_at": "2026-11-09T19:38:40.202Z"
+        },
+        {
+          "slug": "can-the-new-service-replace-an-outlook-server",
+          "title": "Can the new service replace an Outlook server?",
+          "votes": 1,
+          "status": "Off-topic",
+          "updated_at": "2026-11-09T19:39:40.131Z"
+        },
+        {
+          "slug": "open-winmail-dat-files",
+          "title": "Open Winmail.dat Files",
+          "votes": 1,
+          "status": "Off-topic",
+          "updated_at": "2026-11-09T19:40:53.700Z"
+        },
+        {
+          "slug": "compete-with-fastmail-com",
+          "title": "Compete with Fastmail.com",
+          "votes": 1,
+          "status": "Off-topic",
+          "updated_at": "2026-11-25T19:05:46.198Z"
+        },
+        {
+          "slug": "option-for-fixed-duration-delay-delivery-of-emails",
+          "title": "Option for fixed duration delay delivery of emails",
+          "votes": 1,
+          "status": "Open for discussion",
+          "updated_at": "2026-11-25T19:09:07.413Z"
+        },
+        {
+          "slug": "integration-with-password-managers",
+          "title": "Integration with password managers",
+          "votes": 1,
+          "status": "By design",
+          "updated_at": "2026-11-04T20:12:23.501Z"
+        },
+        {
+          "slug": "more-of-a-personal-look-and-feel",
+          "title": "More of a personal look and feel",
+          "votes": 1,
+          "status": "Off-topic",
+          "updated_at": "2026-11-03T14:49:50.550Z"
+        },
+        {
+          "slug": "reading-pane-layout",
+          "title": "Reading Pane Layout",
+          "votes": 1,
+          "status": "Off-topic",
+          "updated_at": "2026-10-30T14:37:49.841Z"
+        },
+        {
+          "slug": "delete-tagged-emails-from-tag-view",
+          "title": "Delete tagged emails from tag view",
+          "votes": 1,
+          "status": "Off-topic",
+          "updated_at": "2026-11-03T15:51:59.375Z"
+        },
+        {
+          "slug": "quick-access-to-mails-folders",
+          "title": "Quick access to mails folders",
+          "votes": 1,
+          "status": "Off-topic",
+          "updated_at": "2026-10-27T17:30:30.499Z"
+        },
+        {
+          "slug": "collapsible-tags",
+          "title": " Collapsible tags",
+          "votes": 1,
+          "status": "Open for discussion",
+          "updated_at": "2026-10-15T14:41:43.061Z"
+        },
+        {
+          "slug": "regular-emails-with-tips-on-how-to-best-use-thundermail-in-a-browser",
+          "title": "Regular emails with tips on how to best use Thundermail in a browser",
+          "votes": 1,
+          "status": "Open for discussion",
+          "updated_at": "2026-10-13T17:54:06.213Z"
+        },
+        {
+          "slug": "tips-when-using-thundermail-in-a-browser",
+          "title": "Tips when using Thundermail in a browser",
+          "votes": 1,
+          "status": "Open for discussion",
+          "updated_at": "2026-10-13T17:58:11.722Z"
+        },
+        {
+          "slug": "full-contact-sync-for-ios-and-android",
+          "title": "Full Contact Sync for iOS and Android",
+          "votes": 1,
+          "status": "By design",
+          "updated_at": "2026-12-01T19:31:04.369Z"
+        },
+        {
+          "slug": "make-use-of-bulwark",
+          "title": "Make use of bulwark",
+          "votes": 1,
+          "status": "No for now",
+          "updated_at": "2026-09-20T17:31:25.345Z"
+        },
+        {
+          "slug": "add-button-to-turn-off-keyboard-shortcuts",
+          "title": "Add button to turn off keyboard shortcuts",
+          "votes": 1,
+          "status": "Open for discussion",
+          "updated_at": "2026-10-20T02:02:18.630Z"
+        },
+        {
+          "slug": "create-an-email-linked-task-application",
+          "title": "Create an email-linked task application",
+          "votes": 1,
+          "status": "Open for discussion",
+          "updated_at": "2026-10-20T02:02:24.313Z"
+        },
+        {
+          "slug": "messages-preview-dark-light-mode-toggle-switch-remembers-state",
+          "title": "Messages Preview: Dark/Light Mode toggle switch remembers state",
+          "votes": 1,
+          "status": "Off-topic",
+          "updated_at": "2026-10-20T02:02:37.554Z"
+        },
+        {
+          "slug": "thunderbackup",
+          "title": "ThunderBackup",
+          "votes": 1,
+          "status": "Off-topic",
+          "updated_at": "2026-10-20T02:02:42.034Z"
+        },
+        {
+          "slug": "native-ios-app",
+          "title": "Native iOS App",
+          "votes": 1,
+          "status": "Off-topic",
+          "updated_at": "2026-10-20T02:02:56.415Z"
+        },
+        {
+          "slug": "mail-archiv",
+          "title": "Mail Archiv",
+          "votes": 1,
+          "status": "Off-topic",
+          "updated_at": "2026-10-20T02:03:29.844Z"
+        },
+        {
+          "slug": "ios-application",
+          "title": "iOS Application",
+          "votes": 1,
+          "status": "Off-topic",
+          "updated_at": "2026-10-20T02:04:03.036Z"
+        },
+        {
+          "slug": "blocking-deletion-of-individual-alias-addresses",
+          "title": "Blocking deletion of individual alias addresses",
+          "votes": 1,
+          "status": "Open for discussion",
+          "updated_at": "2026-11-24T16:02:23.707Z"
+        },
+        {
+          "slug": "additional-address-books",
+          "title": "Additional address books",
+          "votes": 1,
+          "status": "Open for discussion",
+          "updated_at": "2026-10-20T02:04:29.528Z"
+        },
+        {
+          "slug": "add-private-cryptocurrency-payment-options-monero-xmr",
+          "title": "Add Private-Cryptocurrency Payment Options | Monero (XMR)",
+          "votes": 1,
+          "status": "Open for discussion",
+          "updated_at": "2026-10-20T02:04:54.077Z"
+        },
+        {
+          "slug": "quick-search-for-emails-from-the-same-sender",
+          "title": "Quick Search for emails from the same sender",
+          "votes": 1,
+          "status": "Open for discussion",
+          "updated_at": "2026-10-24T15:21:18.872Z"
+        },
+        {
+          "slug": "direct-subscription-management-in-accounts-page",
+          "title": "Direct Subscription Management in Accounts Page",
+          "votes": 1,
+          "status": "Open for discussion",
+          "updated_at": "2026-10-20T02:05:37.755Z"
+        },
+        {
+          "slug": "an-idea-to-make-thunderbird-unique-with-comments-feature",
+          "title": "An idea to make Thunderbird unique with comments feature. ",
+          "votes": 1,
+          "status": "Open for discussion",
+          "updated_at": "2026-08-31T13:47:12.803Z"
+        },
+        {
+          "slug": "coinciding-appointment-titles-overlay-and-are-unreadable",
+          "title": "Coinciding appointment titles overlay and are unreadable",
+          "votes": 1,
+          "status": "Off-topic",
+          "updated_at": "2026-10-20T02:06:19.593Z"
+        },
+        {
+          "slug": "rss-feed-access-missing-from-spaces",
+          "title": "RSS Feed Access Missing from Spaces",
+          "votes": 1,
+          "status": "Off-topic",
+          "updated_at": "2026-10-20T02:06:23.846Z"
+        },
+        {
+          "slug": "accessibility-values",
+          "title": "Accessibility Values",
+          "votes": 1,
+          "status": "Off-topic",
+          "updated_at": "2026-10-20T02:06:31.627Z"
+        },
+        {
+          "slug": "tracking-of-updates-seguimiento-de-novedades",
+          "title": "TRACKING OF UPDATES / SEGUIMIENTO DE NOVEDADES",
+          "votes": 1,
+          "status": "Off-topic",
+          "updated_at": "2026-10-20T02:07:19.324Z"
+        },
+        {
+          "slug": "moving-the-window-dividers",
+          "title": "Moving the window dividers",
+          "votes": 1,
+          "status": "Open for discussion",
+          "updated_at": "2026-10-20T02:08:13.356Z"
+        },
+        {
+          "slug": "implementazione-codice-app-procedures-cloud",
+          "title": "Implementazione Codice \"app.Procedures.Cloud\"",
+          "votes": 1,
+          "status": "Open for discussion",
+          "updated_at": "2026-10-20T02:11:39.894Z"
+        },
+        {
+          "slug": "enable-jmap-even-if-thunderbird-does-not-support-it-yet",
+          "title": "Enable JMAP even if Thunderbird does not support it yet.",
+          "votes": 1,
+          "status": "Off-topic",
+          "updated_at": "2026-11-16T19:12:18.292Z"
+        },
+        {
+          "slug": "new-idea",
+          "title": "NEW IDEA",
+          "votes": 1,
+          "status": "Off-topic",
+          "updated_at": "2026-10-20T02:14:39.425Z"
+        },
+        {
+          "slug": "appointment-use-only-the-username-in-the-personal-link",
+          "title": "Appointment: Use only the username in the personal link",
+          "votes": 1,
+          "status": "Open for discussion",
+          "updated_at": "2026-10-20T02:14:42.585Z"
+        },
+        {
+          "slug": "calendar-improvement",
+          "title": "Calendar Improvement",
+          "votes": 1,
+          "status": "Off-topic",
+          "updated_at": "2026-10-20T02:15:12.516Z"
+        },
+        {
+          "slug": "en-native-ui-themes-replicating-major-email-clients-gmail-apple-mail-outlook-fr-themes-ui-natifs-reproduisant-les-principaux-clients-mail-gmail-apple-mail-outlook",
+          "title": "[EN] Native UI Themes replicating major email clients (Gmail, Apple Mail, Outlook) / [FR]  Th\u00e8mes UI natifs reproduisant les principaux clients mail (Gmail, Apple Mail, Outlook)",
+          "votes": 1,
+          "status": "Off-topic",
+          "updated_at": "2026-10-20T02:16:28.234Z"
+        },
+        {
+          "slug": "calendar-auto-decline-and-warnings-for-out-of-working-hours",
+          "title": "Calendar auto decline and warnings for out of working hours",
+          "votes": 1,
+          "status": "By design",
+          "updated_at": "2026-10-20T02:17:26.723Z"
+        },
+        {
+          "slug": "indication-that-i-m-on-waitlist",
+          "title": "Indication that I'm on waitlist",
+          "votes": 1,
+          "status": "Off-topic",
+          "updated_at": "2026-10-20T02:18:29.107Z"
+        },
+        {
+          "slug": "invite-waves",
+          "title": "Invite Waves",
+          "votes": 1,
+          "status": "Off-topic",
+          "updated_at": "2026-02-12T12:45:01.179Z"
+        },
+        {
+          "slug": "testing-submissions",
+          "title": "Testing submissions",
+          "votes": 1,
+          "status": "Off-topic",
+          "updated_at": "2025-11-05T18:29:12.098Z"
+        },
+        {
+          "slug": "sync-contact-categories",
+          "title": "Sync Contact Categories",
+          "votes": 0,
+          "status": "By design",
+          "updated_at": "2026-10-20T02:02:48.767Z"
+        },
+        {
+          "slug": "implementation-of-task-manager-example-and-screenshot-inlcuded",
+          "title": "Implementation of task manager (example and screenshot inlcuded)",
+          "votes": 0,
+          "status": "Off-topic",
+          "updated_at": "2026-10-20T02:17:56.312Z"
         }
       ]
     }

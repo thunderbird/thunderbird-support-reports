@@ -80,9 +80,20 @@ POSTHOG_SURFACE_PREDICATES = {
         "event LIKE 'apmt.%' OR "
         "(event = '$pageview' AND properties.$host = 'appointment.tb.pro')"
     ),
+    # Send activity events, named explicitly. Do not match send.% : that prefix
+    # also catches error events (send.invalid.token, send.restoreKeys.error).
+    # Current names (tbpro-add-on packages/send, live ~Oct 7) plus the pre-rename
+    # names (download.size, upload.size, accessLink.created) so Sept/Oct still count.
+    # Send people = any of three parts: (1) the activity events above, (2) $pageview
+    # on the send.tb.pro web app, (3) $pageview on the Send Thunderbird extension
+    # pages (index.management.html, index.extension.html).
     "send": (
-        "event LIKE 'send.%' OR event = 'download.size' OR "
-        "(event = '$pageview' AND properties.$host = 'send.tb.pro')"
+        "event IN ('file_downloaded', 'upload_completed', 'access_link_created', "
+        "'download.size', 'upload.size', 'accessLink.created') OR "
+        "(event = '$pageview' AND properties.$host = 'send.tb.pro') OR "
+        "(event = '$pageview' AND properties.$current_url LIKE 'moz-extension://%' AND "
+        "(properties.$current_url LIKE '%index.management.html%' OR "
+        "properties.$current_url LIKE '%index.extension.html%'))"
     ),
 }
 
@@ -382,8 +393,8 @@ def build_monthly_load(month, year):
             "Overall contact-rate denominator: unique people on PostHog accounts.activity — PostHog-visible users, not all subscribers, not Stalwart-only IMAP users who never hit PostHog, and not the mail series.",
             "Mail people: unique people who fired ham ingest, spam ingest, or outbound sent (thundermail.message-ingest.ham, thundermail.message-ingest.spam, thundermail.message-sending.sent). Same events as the PostHog insight; Unique users, not Total count.",
             "Webmail people: unique people with accounts.login and clientId thunderbird-stormbox. Sign-ins in the month are a floor — long-lived sessions miss a re-auth.",
-            "Appointment people: apmt.* product events plus $pageview on appointment.tb.pro. Public bookers reach that page with no Thundermail account, so Appointment people include them — schedule-owner activity is account-side and far smaller (product events and appointment-frontend logins). The Appointment contact rate is directional because bookers sit in the denominator.",
-            "Send people: product events plus $pageview on send.tb.pro. Almost all of them show both send.tb.pro and send.*, so read Send as account-side use — not the public-booker pattern.",
+            "Appointment people: apmt.* product events plus $pageview on appointment.tb.pro. Public bookers reach that page with no Thundermail account, so Appointment people include them — schedule-owner activity is account-side and far smaller (product events and appointment-frontend logins).",
+            "Send people: unique people who fired Send activity events (file_downloaded, upload_completed, access_link_created; pre-rename download.size, upload.size, accessLink.created), viewed the send.tb.pro web app, or viewed the Send extension pages (index.management.html, index.extension.html).",
             "Numerator: unique Zendesk requesters on the Thundermail brand after merge / test / agent-created / excluded-incident filters. Surface tickets from pro_service_* tags (Account Hub, Thundermail, Appointment, Send).",
             "Webmail tickets: tagged Thundermail what: UI::Webmail (thundermail_what_ui__webmail) or intelligent-triage webmail (thundermail_entity_area_webmail) — union, counted once. They can also sit on Account Hub / Thundermail service tags.",
             "Internal users: monthly unique-people queries use PostHog's Filter out internal and test users (person email does not contain @thunderbird.net; $host does not match localhost / 127.0.0.1). That currently excludes 0 people — person email is unset in this project and these events have no localhost $host — so counts still include staff. Zendesk requesters are not filtered the same way.",

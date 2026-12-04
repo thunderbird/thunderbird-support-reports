@@ -27,6 +27,7 @@ import re
 from pathlib import Path
 
 SUPPRESS_BELOW = 5          # any displayed count under this becomes "n<5"
+CHIP_BELOW = 60              # funnel Good/Bad segments narrower than this (px) get a chip row instead of inside text
 SMALL_SAMPLE_BELOW = 30     # CSAT ratings under this get a small-sample caveat
 EXPORT_BREAK = "2026-06"    # first month of GCS bucket exports (Jan-May were manual downloads)
 MONTH_ABBR = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"]
@@ -43,7 +44,7 @@ VIZ_CSS = """
 .viz svg{display:block;width:100%;height:auto}.viz svg text{font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;fill:var(--color-text-base)}.viz svg .mut{fill:var(--color-text-muted)}.viz svg .on{fill:var(--viz-on)}
 .viz .f-pri{fill:var(--color-primary)}.viz .f-bad{fill:var(--color-critical)}.viz .f-good{fill:var(--color-success)}.viz .f-mid{fill:var(--c-rrr)}.viz .f-acc{fill:var(--c-android)}.viz .f-alt{fill:var(--c-k9-forum)}
 .viz .s-pri{stroke:var(--color-primary)}.viz .s-acc{stroke:var(--c-android)}.viz .s-good{stroke:var(--color-success)}.viz .s-alt{stroke:var(--c-k9-forum)}.viz .s-grid{stroke:var(--color-surface-border)}.viz .s-mut{stroke:var(--color-text-muted)}
-.viz .f-supp{fill:var(--color-text-muted);fill-opacity:.4}.viz svg .chip{font-weight:600}
+.viz .f-supp{fill:var(--color-text-muted);fill-opacity:.4}.viz svg .chip{font-weight:600}.viz svg .lbl{fill:var(--color-text-base)}
 .viz--csat .viz__pair{grid-template-columns:repeat(auto-fit,minmax(260px,460px))}.viz--csat .viz__card{max-width:460px}.viz--csat svg{width:100%;max-width:420px;margin:0 auto}
 .viz .derived{opacity:.55}.viz .solid{opacity:.92}
 .viz .sw-pri{background:var(--color-primary)}.viz .sw-bad{background:var(--color-critical)}.viz .sw-good{background:var(--color-success)}.viz .sw-mid{background:var(--c-rrr)}.viz .sw-supp{background:var(--color-text-muted);opacity:.4}.viz .sw-derived{background:var(--color-primary);opacity:.55}
@@ -224,7 +225,7 @@ def trend_strip_html(series, month_prefix, group="all"):
         legend = f'<div class="viz__legend"><span>{legend_txt}</span></div>'
     if group == "android":
         foot = [
-            f"Source: data/history.json (monthly Play Store averages calculated from the CSV exports, {_e(labels[0])} to {_e(labels[-1])}); "
+            f"Source: data/history.json (monthly Play Store averages calculated from the review exports fetched via gcloud from the GCS bucket, {_e(labels[0])} to {_e(labels[-1])}); "
             "the current month uses the values generate.py just calculated. Each panel has its own y-scale, so compare shapes, not heights. "
             f"Change is latest vs {_e(labels[0])}.",
         ]
@@ -301,11 +302,15 @@ def volume_brands(z, p):
 
 
 def volume_waterfall_html(z, p, month_cap, prev_month_cap):
+    """Stacked columns from zero: brand composition of prior and current month ticket volume.
+
+    The axis always starts at 0, so bar heights are proportional to ticket counts. Brands
+    with either side under 5 are rolled into Other (suppression). Function name kept for callers.
+    """
     got = volume_brands(z or {}, p or {})
     if not got:
         return ""
     brands, total_prev, total_cur = got
-    # Brands with either side under 5 are rolled into Other (suppression).
     shown = [(l, a, b) for l, a, b in brands if a >= SUPPRESS_BELOW and b >= SUPPRESS_BELOW]
     rolled = len(shown) != len(brands)
     if not shown:
@@ -313,84 +318,78 @@ def volume_waterfall_html(z, p, month_cap, prev_month_cap):
     other_prev = total_prev - sum(a for _, a, _ in shown)
     other_cur = total_cur - sum(b for _, _, b in shown)
     other_derived = bool(other_prev or other_cur)
-    steps = [(f"{prev_month_cap} total", total_prev, "total", None)]
-    for label, a, b in shown:
-        steps.append((label, b - a, "delta", (a, b)))
-    if other_derived:
-        label = "Other (derived)" if not rolled else "Other (derived, incl. n<5)"
-        if other_prev < SUPPRESS_BELOW or other_cur < SUPPRESS_BELOW:
-            steps.append((label, other_cur - other_prev, "delta", None))
-        else:
-            steps.append((label, other_cur - other_prev, "delta", (other_prev, other_cur)))
-    steps.append((f"{month_cap} total", total_cur, "total", None))
 
-    run, levels = 0, []
-    for _, val, kind, _ in steps:
-        if kind == "total":
-            run = val
-            levels.append(val)
-        else:
-            levels.extend([run, run + val])
-            run += val
-    lo, hi = min(levels), max(levels)
-    span = max(hi - lo, 1)
-    step = _nice_step(span * 1.5)
-    vmin = max(0, math.floor((lo - span * 0.3) / step) * step)
-    vmax = math.ceil((hi + span * 0.25) / step) * step
-    truncated = vmin > 0
+    short = {"Donor Support": "Donor", "App Store Reviews": "App Store"}
+    colour = {"Donor Support": ("f-good", "sw-good", None),
+              "Thundermail": ("f-pri", "sw-pri", None),
+              "App Store Reviews": ("f-acc", None, "var(--c-android)")}
+    series = []
+    for label, a, b in shown:
+        fill, sw, sw_style = colour.get(label, ("f-alt", None, "var(--c-k9-forum)"))
+        series.append((label, short.get(label, label), fill, sw, sw_style, a, b))
+    if other_derived:
+        series.append(("Other", "Other", "f-mid", "sw-mid", None, other_prev, other_cur))
+
+    vmax_raw = max(total_prev, total_cur)
+    step = _nice_step(vmax_raw / 4)
+    vmax = math.ceil(vmax_raw * 1.08 / step) * step
 
     W, H = 900, 380
     ml, mr, mt, mb = 70, 20, 30, 70
-    bw = 100 if len(steps) <= 6 else 84
-    gap = (W - ml - mr - bw * len(steps)) / (len(steps) - 1)
+    bw = 170
+    bar_x = {0: 250, 1: 530}  # prior month column, current month column
 
     def Y(v):
-        return mt + (H - mt - mb) * (1 - (v - vmin) / (vmax - vmin))
+        return mt + (H - mt - mb) * (1 - v / vmax)
 
-    svg = f'<svg viewBox="0 0 {W} {H}" role="img" aria-label="Ticket volume change by brand, {_e(prev_month_cap)} to {_e(month_cap)}">'
-    t = vmin
+    svg = f'<svg viewBox="0 0 {W} {H}" role="img" aria-label="Ticket volume by brand, {_e(prev_month_cap)} and {_e(month_cap)}, axis from zero">'
+    t = 0
     while t <= vmax:
         svg += (
             f'<line x1="{ml}" x2="{W - mr}" y1="{Y(t):.1f}" y2="{Y(t):.1f}" class="s-grid"/>'
             f'<text class="mut" x="{ml - 8}" y="{Y(t) + 4:.1f}" font-size="11" text-anchor="end">{t:,}</text>'
         )
         t += step
-    run = 0
-    for i, (label, val, kind, ends) in enumerate(steps):
-        x = ml + i * (bw + gap)
-        if kind == "total":
-            top, bot, cls, txt = val, vmin, "f-pri", f"{val:,}"
-            run = val
-        else:
-            a, b = run, run + val
-            top, bot = max(a, b), min(a, b)
-            cls = "f-bad" if val > 0 else ("f-good" if val < 0 else "f-pri")  # more tickets = red
-            txt = f"{val:+d}"
-            run = b
-        yt, yb = Y(top), Y(bot)
-        svg += f'<rect x="{x:.1f}" y="{yt:.1f}" width="{bw}" height="{max(yb - yt, 2):.1f}" rx="3" class="{cls} solid"/>'
-        svg += f'<text x="{x + bw / 2:.1f}" y="{yt - 7:.1f}" font-size="14" font-weight="700" text-anchor="middle">{txt}</text>'
-        svg += f'<text x="{x + bw / 2:.1f}" y="{H - mb + 18:.1f}" font-size="12" font-weight="600" text-anchor="middle">{_e(label)}</text>'
-        if kind == "delta":
-            sub = f"{ends[0]:,} → {ends[1]:,}" if ends else "n<5 in a month"
-            svg += f'<text class="mut" x="{x + bw / 2:.1f}" y="{H - mb + 36:.1f}" font-size="11" text-anchor="middle">{sub}</text>'
-        if i < len(steps) - 1:
-            svg += (
-                f'<line x1="{x + bw:.1f}" x2="{x + bw + gap:.1f}" y1="{Y(run):.1f}" y2="{Y(run):.1f}" '
-                f'class="s-mut" stroke-dasharray="3 3"/>'
-            )
-    if truncated:
-        svg += f'<text class="mut" x="{ml}" y="{H - 8}" font-size="10">Y-axis starts at {vmin:,} (truncated) so the brand changes are visible.</text>'
+
+    for col, (col_label, col_total) in enumerate([(prev_month_cap, total_prev), (month_cap, total_cur)]):
+        x = bar_x[col]
+        cum = 0
+        for label, sname, fill, _sw, _style, a, b in series:
+            v = a if col == 0 else b
+            top, bot = Y(cum + v), Y(cum)
+            svg += f'<rect x="{x}" y="{top:.1f}" width="{bw}" height="{max(bot - top, 2):.1f}" rx="2" class="{fill} solid"/>'
+            mid = (top + bot) / 2 + 4
+            if col == 0:
+                svg += (f'<text x="{x - 10}" y="{mid:.1f}" font-size="12" font-weight="600" text-anchor="end">'
+                        f'{_e(sname)} {v:,}</text>')
+            else:
+                delta = v - a
+                pct = (100.0 * delta / a) if a else 0.0
+                tail = f"({delta:+,}, {pct:+.1f}%)" if label != "Other" else f"({delta:+,})"
+                svg += (f'<text x="{x + bw + 10}" y="{mid:.1f}" font-size="12" font-weight="600">'
+                        f'{_e(sname)} {v:,} {tail}</text>')
+            cum += v
+        svg += (f'<text x="{x + bw / 2:.1f}" y="{Y(cum) - 9:.1f}" font-size="14" font-weight="700" '
+                f'text-anchor="middle">{col_total:,}</text>')
+        svg += (f'<text x="{x + bw / 2:.1f}" y="{H - mb + 20:.1f}" font-size="12" font-weight="600" '
+                f'text-anchor="middle">{_e(col_label)} total</text>')
+    overall = total_cur - total_prev
+    pct_all = 100.0 * overall / total_prev if total_prev else 0.0
+    svg += (f'<text x="{bar_x[1] + bw / 2:.1f}" y="{H - mb + 38:.1f}" font-size="11" text-anchor="middle" class="mut">'
+            f'{overall:+,} overall ({pct_all:+.1f}%)</text>')
     svg += "</svg>"
 
-    total_delta = total_cur - total_prev
-    legend = (
-        '<div class="viz__legend"><span><i class="sw-pri"></i>Total</span>'
-        '<span><i class="sw-bad"></i>More tickets</span><span><i class="sw-good"></i>Fewer tickets</span></div>'
-    )
+    legend_items = []
+    for label, _sname, _fill, sw, sw_style, _a, _b in series:
+        if sw:
+            legend_items.append(f'<span><i class="{sw}"></i>{_e(label)}</span>')
+        else:
+            legend_items.append(f'<span><i style="background:{sw_style}"></i>{_e(label)}</span>')
+    legend = '<div class="viz__legend">' + "".join(legend_items) + "</div>"
     foot = [
         "Source: this month’s YAML zendesk block and the prior-month values (data/history.json, with the YAML prev block as a fallback). "
         "Counts are aggregate Zendesk ticket volumes by brand; no ticket text.",
+        "Axis starts at zero, so bar heights are proportional to ticket counts.",
     ]
     if other_derived:
         foot.append(
@@ -399,11 +398,9 @@ def volume_waterfall_html(z, p, month_cap, prev_month_cap):
         )
     elif rolled:
         foot.append("Brands with fewer than 5 tickets in either month are rolled into Other.")
-    if truncated:
-        foot.append("Bars between the totals show change only; the truncated axis exaggerates bar heights.")
     return _wrap(
         f"Ticket volume, {prev_month_cap} to {month_cap}",
-        f"Which brands moved the Zendesk total ({total_delta:+,} overall: {total_prev:,} → {total_cur:,})?",
+        f"How did each brand contribute to the Zendesk total ({overall:+,} overall: {total_prev:,} → {total_cur:,})?",
         f'{legend}<div class="viz__card">{svg}</div>',
         foot, "viz-volume",
     )
@@ -512,7 +509,7 @@ def friction_bands_html(bands, month_cap, tb_count, k9_count):
         + '<span><i class="sw-supp"></i>n&lt;5 suppressed (flat grey stub, not to scale)</span></div>'
     )
     foot = [
-        f"Source: {_e(month_cap)} Play Store CSVs counted by generate.py ({tb_count} TB reviews including beta, {k9_count} K-9 reviews), "
+        f"Source: {_e(month_cap)} Play Store review exports fetched from the GCS bucket via gcloud and counted by generate.py ({tb_count} TB reviews including beta, {k9_count} K-9 reviews), "
         "using the same theme patterns as the friction table above, on lowercased review text, no date filter; bands come from the star rating. "
         "Review counts only, no review text.",
         "A review can match more than one theme, so themes overlap and rows must not be summed.",
@@ -555,6 +552,8 @@ def csat_counts(csat_pct, counts_block, texts):
         good = int(m.group(1))
     if rate is None and (m := _RE_RATE.search(joined)):
         rate = float(m.group(1))
+    if rated is None and _is_num(good) and _is_num(bad):
+        rated = good + bad  # rated is the sum of the stored Good and Bad counts
     rated = rated if _is_num(rated) else None
     derived = set()
     if rated is not None:
@@ -577,7 +576,7 @@ def csat_counts(csat_pct, counts_block, texts):
     }
 
 
-def csat_funnel_html(title, csat_pct, counts, source_note):
+def csat_funnel_html(title, csat_pct, counts, source_note, note_derived=True):
     """One funnel card: surveyed → rated → Good / Bad. Returns "" when csat_pct is missing."""
     if not _is_num(csat_pct):
         return ""
@@ -597,20 +596,59 @@ def csat_funnel_html(title, csat_pct, counts, source_note):
         caveat = '<div class="viz__caveat">Sample size (n) is not stored for this month, so a funnel cannot be drawn. Treat the rate as directional.</div>'
         return f'<div class="viz__card">{svg}{caveat}{_foot([source_note])}</div>'
 
+    # Layout rule: bars are centred on the left part of the card; every stage label sits OUTSIDE the bar,
+    # in a column to the right, joined by a thin leader line. Good / Bad are drawn as an unlabelled split bar
+    # with a row of two labelled chips below it whenever either segment is under CHIP_BELOW px wide
+    # (or suppressed); only wide, unsuppressed segments carry their label inside the bar.
+    cx, maxw = 130, 240
+    lx = cx + maxw // 2 + 14  # label column x
     stages = []
     if counts["surveyed"] and counts["surveyed"] >= rated:
-        rate_txt = f"{counts['rate']:g}%" if _is_num(counts["rate"]) else "stored rate"
-        stages.append(("surveyed", counts["surveyed"],
-                       f"n≈{counts['surveyed']} (derived)" if "surveyed" in derived else f"n={counts['surveyed']}",
-                       f"Surveyed: rated ÷ {rate_txt} response rate" if "surveyed" in derived else "Surveyed"))
-    stages.append(("rated", rated, f"n={rated}",
-                   f"Rated ({counts['rate']:g}% response rate)" if _is_num(counts["rate"]) else "Rated"))
+        if "surveyed" not in derived:
+            surveyed_lines = [(f"n={counts['surveyed']}", True), ("Surveyed", False)]
+        elif note_derived:
+            surveyed_lines = [(f"n≈{counts['surveyed']} (derived)", True), ("Surveyed", False)]
+        else:
+            # Thundermail wording: the figure is an estimate (rated ÷ response rate), not a count.
+            surveyed_lines = [(f"n≈{counts['surveyed']} (estimated)", True),
+                              ("Estimated surveys:", False), ("rated ÷ response rate", False)]
+        stages.append(("surveyed", counts["surveyed"], surveyed_lines))
+    rated_lines = [(f"n={rated}", True), ("Rated", False)]
+    if _is_num(counts["rate"]):
+        rated_lines.append((f"{counts['rate']:g}% response rate", False))
+    stages.append(("rated", rated, rated_lines))
     top_n = stages[0][1]
     has_split = good is not None and bad is not None
-    height = 28 + len(stages) * (bh + gap) + ((bh + gap) if has_split else 0) + 22
+
+    def label_lines(lines, y):
+        """Right-column label for a bar row (2 or 3 lines), vertically centred on the bar."""
+        base = (y + 14, y + 27, y + 39) if len(lines) == 3 else (y + 19, y + 32)
+        out = ""
+        for (txt, bold), by in zip(lines, base):
+            out += (f'<text class="lbl" x="{lx}" y="{by}" font-size="{14 if bold else 10}"'
+                    f'{" font-weight=\"700\"" if bold else ""}>{_e(txt)}</text>')
+        return out
+
+    chips_needed = False
+    split_parts = ()
+    if has_split:
+        split_parts = (("Good", good, "f-good", "good"), ("Bad", bad, "f-bad", "bad"))
+    rated_w = max(12.0, maxw * (rated / top_n))
+    if has_split:
+        join = 2
+        n_supp = sum(1 for _, n, _, _ in split_parts if n < SUPPRESS_BELOW)
+        stub_w = min(12.0, rated_w * 0.3)
+        scaled_total = sum(n for _, n, _, _ in split_parts if n >= SUPPRESS_BELOW)
+        avail = rated_w - n_supp * stub_w - (len(split_parts) - 1) * join
+        widths = {}
+        for label, n, _, _ in split_parts:
+            widths[label] = stub_w if n < SUPPRESS_BELOW else (avail * n / scaled_total if scaled_total else 0)
+        chips_needed = n_supp > 0 or any(w < CHIP_BELOW for w in widths.values())
+
+    height = 28 + len(stages) * (bh + gap) + ((bh + gap) if has_split else 0) + (24 if chips_needed else 8)
     svg = (
         f'<svg viewBox="0 0 {W} {height}" role="img" aria-label="{_e(title)} funnel">'
-        + f'<text x="{cx}" y="18" font-size="14" font-weight="700" text-anchor="middle">{_e(title)}</text>'
+        + f'<text x="10" y="18" font-size="14" font-weight="700">{_e(title)}</text>'
     )
     y = 28
     if rated < SUPPRESS_BELOW:
@@ -621,44 +659,48 @@ def csat_funnel_html(title, csat_pct, counts, source_note):
         caveat = f'<div class="viz__caveat">Small sample: fewer than 5 ratings, so counts are suppressed. Treat {csat_pct:g}% as directional.</div>'
         return f'<div class="viz__card">{svg}{caveat}{_foot([source_note])}</div>'
 
-    for key, n, label_n, label in stages:
-        ww = maxw * (n / top_n)
+    for key, n, lines in stages:
+        ww = max(12.0, maxw * (n / top_n))
         cls = "f-pri derived" if key == "surveyed" else "f-pri solid"
         svg += (
             f'<rect x="{cx - ww / 2:.1f}" y="{y}" width="{ww:.1f}" height="{bh}" rx="4" class="{cls}"/>'
-            f'<text class="on" x="{cx}" y="{y + bh / 2 - 1:.1f}" font-size="14" font-weight="700" text-anchor="middle">{_e(label_n)}</text>'
-            f'<text class="on" x="{cx}" y="{y + bh / 2 + 13:.1f}" font-size="10" text-anchor="middle">{_e(label)}</text>'
+            f'<line class="s-mut" x1="{cx + ww / 2 + 2:.1f}" y1="{y + bh / 2}" x2="{lx - 5}" y2="{y + bh / 2}" stroke-width="1"/>'
+            + label_lines(lines, y)
         )
         y += bh + gap
     if has_split:
-        gw = maxw * (rated / top_n)
-        parts = (("Good", good, "f-good", "good"), ("Bad", bad, "f-bad", "bad"))
-        stub_w, join = 28, 4
-        n_supp = sum(1 for _, n, _, _ in parts if n < SUPPRESS_BELOW)
-        scaled_total = sum(n for _, n, _, _ in parts if n >= SUPPRESS_BELOW)
-        avail = gw - n_supp * stub_w - (len(parts) - 1) * join
-        x = cx - gw / 2
-        supp_notes = []
-        for label, n, cls, key in parts:
-            suffix = " (derived)" if key in derived else ""
+        x = cx - rated_w / 2
+        chips = []
+        for label, n, cls, key in split_parts:
+            suffix = " (derived)" if (key in derived and note_derived) else ""
+            pct = f" · {round(100 * n / rated)}%"
+            ww = widths[label]
             if n < SUPPRESS_BELOW:
-                # Flat grey stub, no text on it; the n<5 label is a plain line under the row.
-                supp_notes.append(f"{label}: n&lt;5{suffix}")
-                svg += f'<rect x="{x:.1f}" y="{y}" width="{stub_w}" height="{bh}" rx="4" class="f-supp"/>'
-                x += stub_w + join
+                # Flat grey stub, no text on or over it; its n<5 label is in the chip row.
+                svg += f'<rect x="{x:.1f}" y="{y}" width="{ww:.1f}" height="{bh}" rx="3" class="f-supp"/>'
+                chips.append(("f-supp", f"{label} n&lt;5{suffix}"))
             else:
-                ww = avail * (n / scaled_total)
                 op = "derived" if key in derived else "solid"
-                tag = label if ww < 80 else f"{label}{suffix}"
-                svg += (
-                    f'<rect x="{x:.1f}" y="{y}" width="{ww:.1f}" height="{bh}" rx="4" class="{cls} {op}"/>'
-                    f'<text class="on" x="{x + ww / 2:.1f}" y="{y + bh / 2 - 1:.1f}" font-size="14" font-weight="700" text-anchor="middle">n={n}</text>'
-                    f'<text class="on" x="{x + ww / 2:.1f}" y="{y + bh / 2 + 13:.1f}" font-size="10" text-anchor="middle">{tag}</text>'
-                )
-                x += ww + join
+                svg += f'<rect x="{x:.1f}" y="{y}" width="{ww:.1f}" height="{bh}" rx="3" class="{cls} {op}"/>'
+                if chips_needed:
+                    chips.append((cls, f"{label} n={n}{pct}{suffix}"))
+                else:
+                    tag = label if ww < 80 else f"{label}{suffix}"
+                    svg += (
+                        f'<text class="on" x="{x + ww / 2:.1f}" y="{y + bh / 2 - 1:.1f}" font-size="14" font-weight="700" text-anchor="middle">n={n}</text>'
+                        f'<text class="on" x="{x + ww / 2:.1f}" y="{y + bh / 2 + 13:.1f}" font-size="10" text-anchor="middle">{tag}</text>'
+                    )
+            x += ww + 2
         y += bh + gap
-        if supp_notes:
-            svg += f'<text class="chip" x="{cx}" y="{y + 12}" font-size="12" text-anchor="middle">{" · ".join(supp_notes)}</text>'
+        if chips_needed:
+            cxp = 10.0
+            for cls, txt in chips:
+                plain = html.unescape(txt)
+                svg += (
+                    f'<rect x="{cxp:.1f}" y="{y + 1}" width="10" height="10" rx="2" class="{cls}"/>'
+                    f'<text class="chip" x="{cxp + 15:.1f}" y="{y + 10}" font-size="11">{txt}</text>'
+                )
+                cxp += 15 + len(plain) * 11 * 0.62 + 18
     svg += "</svg>"
 
     caveat = ""
@@ -668,7 +710,7 @@ def csat_funnel_html(title, csat_pct, counts, source_note):
             f"One rating moves CSAT by about {100 / rated:.1f} pts, so treat {csat_pct:g}% as directional.</div>"
         )
     notes = [source_note]
-    if derived:
+    if derived and note_derived:
         pieces = {"surveyed": "surveyed (rated ÷ response rate; the rate is a rounded whole percent, so ± a few)",
                   "good": "Good", "bad": "Bad"}
         notes.append("Derived, not stored: " + ", ".join(pieces[k] for k in ("surveyed", "good", "bad") if k in derived) + ".")
@@ -676,13 +718,22 @@ def csat_funnel_html(title, csat_pct, counts, source_note):
     return f'<div class="viz__card">{svg}{caveat}{_foot(notes)}</div>'
 
 
-def csat_funnels_block(cards_html, heading="CSAT funnel", legend=True):
+def csat_funnel_section(title, csat_pct, counts, source_note, heading, omit_if_counts_missing=False, note_derived=True):
+    """Funnel card wrapped in the shared container. With omit_if_counts_missing, a funnel that
+    cannot be drawn (no rated n) returns "" so the panel, note and caveat are all omitted."""
+    if omit_if_counts_missing and (not isinstance(counts, dict) or counts.get("rated") is None):
+        return ""
+    return csat_funnels_block([csat_funnel_html(title, csat_pct, counts, source_note, note_derived=note_derived)],
+                              heading=heading, derived_legend=note_derived)
+
+
+def csat_funnels_block(cards_html, heading="CSAT funnel", legend=True, derived_legend=True):
     """Wrap one or more funnel cards in the shared .viz container."""
     cards = [c for c in cards_html if c]
     if not cards:
         return ""
     leg = (
-        '<div class="viz__legend"><span><i class="sw-derived"></i>Derived (not stored)</span>'
+        '<div class="viz__legend">' + ('<span><i class="sw-derived"></i>Derived (not stored)</span>' if derived_legend else "") +
         '<span><i class="sw-pri"></i>Stored</span><span><i class="sw-good"></i>Good</span>'
         '<span><i class="sw-bad"></i>Bad</span><span><i class="sw-supp"></i>n&lt;5 suppressed</span></div>'
         if legend else ""
