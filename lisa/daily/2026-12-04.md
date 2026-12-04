@@ -1,20 +1,20 @@
 # Thundermail — Flight 8 Live Report · 2026-12-04
 
-_Updated: **2026-12-04 13:19 ET** · refreshes hourly_  
+_Updated: **2026-12-04 14:14 ET** · refreshes hourly_  
 _24h window: 2026-12-03T16:00 → 2026-12-04T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
 
-Flight 8 is **day 117** of rollout — **35,000 invitees**, **1534 tickets** so far (4.4% contact rate). CSAT since launch: **95%**. Top theme: **Aliases**. **24 known problem(s)** being tracked.
+Flight 8 is **day 117** of rollout — **35,000 invitees**, **1535 tickets** so far (4.4% contact rate). CSAT since launch: **95%**. Top theme: **Aliases**. **24 known problem(s)** being tracked.
 
 ## At a glance
 
-- **15** new tickets in last 24h · **14** solved in last 24h
-- **1534** tickets total since launch · contact rate **4%** of 35000 invitees
+- **16** new tickets in last 24h · **14** solved in last 24h
+- **1535** tickets total since launch · contact rate **4%** of 35000 invitees
 - **CSAT (24h)**: 80%  (4 good / 1 bad)
 - **CSAT (since launch)**: 95%  (249 good / 14 bad)
-- **New FeatureOS ideas (24h)**: 5 · **since launch**: 100
-- **Median AHT**: 183.1h · mean 223.9h (proxy: updated_at − created_at, 53 solved tickets)
+- **New FeatureOS ideas (24h)**: 6 · **since launch**: 100
+- **Median AHT**: 182.0h · mean 220.1h (proxy: updated_at − created_at, 51 solved tickets)
 
 ## 🔎 Emerging patterns to investigate
 
@@ -22,7 +22,7 @@ _Phrases appearing in 24h tickets at significantly above-baseline rates. If a ro
 
 - **"month since"** — 2 tickets in 24h (new; baseline 0 cum) — [#12164](https://tbpro.zendesk.com/agent/tickets/12164), [#12174](https://tbpro.zendesk.com/agent/tickets/12174)
 
-## Known problems — 24 problem(s), 216 incident(s)
+## Known problems — 24 problem(s), 217 incident(s)
 
 ### [#6712](https://tbpro.zendesk.com/agent/tickets/6712) · [hold] · [Tracker] Who did we have to manually verify email for?
 - 🔧 GitHub: [thunderbird/mailstrom#255](https://github.com/thunderbird/mailstrom/issues/255) · _Reach out to Mailfence to delist our sending IPs_
@@ -325,9 +325,10 @@ _Phrases appearing in 24h tickets at significantly above-baseline rates. If a ro
 
 ### [#12142](https://tbpro.zendesk.com/agent/tickets/12142) · [hold] · [Tracker] Custom Domain DKIM Public Keys Not Provisioned on `[domain]`
 - 🔧 GitHub: [thunderbird/thunderbird-accounts#1080](https://github.com/thunderbird/thunderbird-accounts/issues/1080) · _Consider alternatives to Cloudflare for thunderhosted.com._
-- 2 incident(s):
+- 3 incident(s):
   - [#12092](https://tbpro.zendesk.com/agent/tickets/12092) · [open] · 2026-12-02 · _DKIM keys missing for saidani.tn_
-  - [#12126](https://tbpro.zendesk.com/agent/tickets/12126) · [open] · 2026-12-03 · _Custom domain DKIM authentication failure. Public keys unavailable ([domain])_
+  - [#12126](https://tbpro.zendesk.com/agent/tickets/12126) · [pending] · 2026-12-03 · _Custom domain DKIM authentication failure. Public keys unavailable ([domain])_
+  - [#12160](https://tbpro.zendesk.com/agent/tickets/12160) · [pending] · 2026-12-04 · _tm2 No DKIM key_
 
 ## Other tickets linked to GitHub — 12 ticket(s) → 13 issue(s)
 
@@ -429,8 +430,10 @@ Herb Lippe
 
 ## New ideas on FeatureOS
 
-**Last 24h** — 5 new:
+**Last 24h** — 6 new:
 
+- [Commitment to sustainability and renewable energy sourcing](https://ideas.tb.pro/p/commitment-to-sustainability-and-renewable-energy-sourcing) · 1 votes · _untagged_
+  > What you’d like to see An organization-level commitment to using renewable energy for Thundermail infrastructure, similar to the certification achieved by green-focused providers like Mailbox.org.…
 - [Please provide mm/dd/yyyy format when adding dates in my address book.](https://ideas.tb.pro/p/please-provide-mm-dd-yyyy-format-when-adding-dates-in-my-address-book) · 1 votes · _untagged_
   > What you’d like to see Briefly describe the feature or improvement. When adding a contact in Thundermail, allow for dates to be input as mm/dd/yyyy Why it matters What problem does this solve, or…
 - [Support Sieve email filtering language](https://ideas.tb.pro/p/support-sieve-email-filtering-language) · 1 votes · _untagged_
@@ -444,17 +447,17 @@ Herb Lippe
 
 ## Status breakdown (cumulative)
 
-- **closed**: 1315
-- **pending**: 105
-- **solved**: 53
-- **hold**: 33
-- **open**: 19
-- **new**: 9
+- **closed**: 1317
+- **pending**: 112
+- **solved**: 51
+- **hold**: 32
+- **open**: 18
+- **new**: 5
 
 ## Service (cumulative)
 
 - **Account Hub**: 845
-- **Thundermail**: 566
+- **Thundermail**: 567
 - **Send**: 32
 - **Appointment**: 20
 
@@ -468,15 +471,15 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - **confused** + **explained**: 127
 - **curious** + **informed**: 80
 - **confused** + **redirected**: 80
-- **confused** + **informed**: 71
+- **confused** + **informed**: 72
 - **blocked** + **redirected**: 67
-- **blocked** + **investigated**: 63
+- **blocked** + **investigated**: 64
 - **blocked** + **escalated**: 55
 - **request** + **redirected**: 54
 - **concerned** + **explained**: 38
 - **blocked** + **informed**: 32
 - **confused** + **—**: 18
-- **change request** + **explained**: 15
+- **change request** + **explained**: 16
 - **blocked** + **—**: 14
 - **concerned** + **investigated**: 14
 - **concerned** + **—**: 12
@@ -485,7 +488,7 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - **telling us** + **explained**: 10
 - **concerned** + **escalated**: 10
 - **confused** + **investigated**: 9
-- **concerned** + **informed**: 7
+- **concerned** + **informed**: 8
 - **curious** + **—**: 7
 - **curious** + **actioned**: 6
 - **curious** + **investigated**: 6
@@ -524,13 +527,6 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 
 ## Tickets in last 24h — by theme
 
-### Custom domain / DKIM / DNS — 2 tickets
-
-- **[#12176](https://tbpro.zendesk.com/agent/tickets/12176)** · Custom domain instructions don't work for Cloudflare
-  > I'm trying to add custom domain, but the instructions provided don't match Cloudflare's settings so I can't make some records. What goes into the Weight field? I'm trying to move…
-- **[#12160](https://tbpro.zendesk.com/agent/tickets/12160)** · tm2 No DKIM key
-  > My domain is missing a DKIM key for tm2. I ran the domain checker tool and it told me to contact support about it. I have included the results in a screenshot added to the…
-
 ### Appointment / calendar — 2 tickets
 
 - **[#12175](https://tbpro.zendesk.com/agent/tickets/12175)** · Synchronisation of calenders
@@ -552,6 +548,18 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - **[#12154](https://tbpro.zendesk.com/agent/tickets/12154)** · Personal Filters — why: **curious** · how: **informed**
   > Is it possible to setup personal filters?
 
+### Custom domain / DKIM / DNS — 2 tickets
+
+- **[#12176](https://tbpro.zendesk.com/agent/tickets/12176)** · Custom domain instructions don't work for Cloudflare — why: **confused** · how: **informed**
+  > I'm trying to add custom domain, but the instructions provided don't match Cloudflare's settings so I can't make some records. What goes into the Weight field? I'm trying to move…
+- **[#12160](https://tbpro.zendesk.com/agent/tickets/12160)** · tm2 No DKIM key — why: **concerned** · how: **informed**
+  > My domain is missing a DKIM key for tm2. I ran the domain checker tool and it told me to contact support about it. I have included the results in a screenshot added to the…
+
+### Privacy / data / jurisdiction concerns — 1 tickets
+
+- **[#12180](https://tbpro.zendesk.com/agent/tickets/12180)** · Please remove my name from your waiting list
+  > Having read your legal document I have decided that Thundermail is not for me so please remove my name from the waiting list. My concern is that the service is subject to US law,…
+
 ### Account access issues — 1 tickets
 
 - **[#12174](https://tbpro.zendesk.com/agent/tickets/12174)** · Unable to sign in to Thunderbird 
@@ -562,48 +570,49 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - **[#12164](https://tbpro.zendesk.com/agent/tickets/12164)** · Refund
   > Any chance I can get a refund? It can be prorated to my first month since I've used it these first couple of days.
 
-### MFA / two-factor — 1 tickets
-
-- **[#12162](https://tbpro.zendesk.com/agent/tickets/12162)** · Small nitpick/bug report - make the default 2FA account name more accurate
-  > When setting up 2FA for my Thundermail account, the default account name it setup was “Thunderbird”. Since the 2FA code is for my Thundermail account - and not for a particular…
-
-### Account creation / signup confusion — 1 tickets
-
-- **[#12157](https://tbpro.zendesk.com/agent/tickets/12157)** · Can not create an account (email or password)
-  > Tried using your system to create an email account --- no success. Then it locked me out. I was accepted into the ThunderBird Email system and asked to set-up an account. Wasn't…
-
 ### Spam / Junk Filtering — 1 tickets
 
 - **[#12153](https://tbpro.zendesk.com/agent/tickets/12153)** · To Yousef : Verified email -> Gmail spam
   > Delivered-To: [email] Received: by 2002:a05:7326:e31c:b0:23c:6b00:27dd with SMTP id ew28csp642755rdc; Thu, 3 Dec 2026 14:48:44 -0800 (PST) X-Received: by…
 
-### Pricing — annual-only inquiry — 1 tickets
+### MFA / two-factor — 1 tickets
 
-- **[#12152](https://tbpro.zendesk.com/agent/tickets/12152)** · Can't afford $6/Mo — why: **curious** · how: **explained**
-  > Need free
+- **[#12162](https://tbpro.zendesk.com/agent/tickets/12162)** · Small nitpick/bug report - make the default 2FA account name more accurate — why: **change request** · how: **explained**
+  > When setting up 2FA for my Thundermail account, the default account name it setup was “Thunderbird”. Since the 2FA code is for my Thundermail account - and not for a particular…
+
+### Early bird signup — 1 tickets
+
+- **[#12157](https://tbpro.zendesk.com/agent/tickets/12157)** · Can not create an account (email or password) — why: **blocked** · how: **investigated**
+  > Tried using your system to create an email account --- no success. Then it locked me out. I was accepted into the ThunderBird Email system and asked to set-up an account. Wasn't…
 
 ### Account access issues — wrong product, redirected to SUMO — 1 tickets
 
 - **[#12156](https://tbpro.zendesk.com/agent/tickets/12156)** · having great difficulty just to simply open my email in THUNDERBIRD.....my prefer email account. why can't things be simpler — why: **blocked** · how: **redirected**
   > give me a simpler way to sign in. I am not TECH savvy
 
+### Pricing — annual-only inquiry — 1 tickets
+
+- **[#12152](https://tbpro.zendesk.com/agent/tickets/12152)** · Can't afford $6/Mo — why: **curious** · how: **explained**
+  > Need free
+
 ## New tickets — last 24h
 
-- [12152](https://tbpro.zendesk.com/agent/tickets/12152) · [open] · 2026-12-03T23:22 · Can't afford $6/Mo
+- [12152](https://tbpro.zendesk.com/agent/tickets/12152) · [pending] · 2026-12-03T23:22 · Can't afford $6/Mo
 - [12153](https://tbpro.zendesk.com/agent/tickets/12153) · [open] · 2026-12-03T23:33 · To Yousef : Verified email -> Gmail spam
-- [12154](https://tbpro.zendesk.com/agent/tickets/12154) · [open] · 2026-12-03T23:41 · Personal Filters
+- [12154](https://tbpro.zendesk.com/agent/tickets/12154) · [pending] · 2026-12-03T23:41 · Personal Filters
 - [12155](https://tbpro.zendesk.com/agent/tickets/12155) · [pending] · 2026-12-03T23:47 · Early Bird Subscription Refund Request
 - [12156](https://tbpro.zendesk.com/agent/tickets/12156) · [pending] · 2026-12-04T00:01 · having great difficulty just to simply open my email in THUNDERBIRD.....my prefer email account. why
-- [12157](https://tbpro.zendesk.com/agent/tickets/12157) · [new] · 2026-12-04T00:41 · Can not create an account (email or password)
-- [12159](https://tbpro.zendesk.com/agent/tickets/12159) · [new] · 2026-12-04T01:33 · CardDAV iOS compatibility
-- [12160](https://tbpro.zendesk.com/agent/tickets/12160) · [open] · 2026-12-04T02:10 · tm2 No DKIM key
-- [12162](https://tbpro.zendesk.com/agent/tickets/12162) · [new] · 2026-12-04T03:17 · Small nitpick/bug report - make the default 2FA account name more accurate
-- [12163](https://tbpro.zendesk.com/agent/tickets/12163) · [new] · 2026-12-04T04:03 · Access address books
+- [12157](https://tbpro.zendesk.com/agent/tickets/12157) · [pending] · 2026-12-04T00:41 · Can not create an account (email or password)
+- [12159](https://tbpro.zendesk.com/agent/tickets/12159) · [open] · 2026-12-04T01:33 · CardDAV iOS compatibility
+- [12160](https://tbpro.zendesk.com/agent/tickets/12160) · [pending] · 2026-12-04T02:10 · tm2 No DKIM key
+- [12162](https://tbpro.zendesk.com/agent/tickets/12162) · [pending] · 2026-12-04T03:17 · Small nitpick/bug report - make the default 2FA account name more accurate
+- [12163](https://tbpro.zendesk.com/agent/tickets/12163) · [open] · 2026-12-04T04:03 · Access address books
 - [12164](https://tbpro.zendesk.com/agent/tickets/12164) · [new] · 2026-12-04T07:44 · Refund
 - [12173](https://tbpro.zendesk.com/agent/tickets/12173) · [new] · 2026-12-04T14:45 · About the plans and subscription.
 - [12174](https://tbpro.zendesk.com/agent/tickets/12174) · [new] · 2026-12-04T15:02 · Unable to sign in to Thunderbird 
 - [12175](https://tbpro.zendesk.com/agent/tickets/12175) · [new] · 2026-12-04T15:48 · Synchronisation of calenders
-- [12176](https://tbpro.zendesk.com/agent/tickets/12176) · [new] · 2026-12-04T16:13 · Custom domain instructions don't work for Cloudflare
+- [12176](https://tbpro.zendesk.com/agent/tickets/12176) · [pending] · 2026-12-04T16:13 · Custom domain instructions don't work for Cloudflare
+- [12180](https://tbpro.zendesk.com/agent/tickets/12180) · [new] · 2026-12-04T19:08 · Please remove my name from your waiting list
 
 ## Solved — last 24h
 
