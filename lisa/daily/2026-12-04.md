@@ -1,6 +1,6 @@
 # Thundermail — Flight 8 Live Report · 2026-12-04
 
-_Updated: **2026-12-04 08:16 ET** · refreshes hourly_  
+_Updated: **2026-12-04 09:17 ET** · refreshes hourly_  
 _24h window: 2026-12-03T16:00 → 2026-12-04T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
@@ -437,10 +437,10 @@ Herb Lippe
 ## Status breakdown (cumulative)
 
 - **closed**: 1312
-- **pending**: 96
+- **pending**: 93
 - **solved**: 54
-- **hold**: 32
-- **open**: 29
+- **hold**: 33
+- **open**: 31
 - **new**: 7
 
 ## Service (cumulative)
@@ -553,6 +553,11 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - **[#12153](https://tbpro.zendesk.com/agent/tickets/12153)** · To Yousef : Verified email -> Gmail spam
   > Delivered-To: [email] Received: by 2002:a05:7326:e31c:b0:23c:6b00:27dd with SMTP id ew28csp642755rdc; Thu, 3 Dec 2026 14:48:44 -0800 (PST) X-Received: by…
 
+### Pricing — annual-only inquiry — 1 tickets
+
+- **[#12152](https://tbpro.zendesk.com/agent/tickets/12152)** · Can't afford $6/Mo — why: **curious** · how: **explained**
+  > Need free
+
 ### Account access issues — wrong product, redirected to SUMO — 1 tickets
 
 - **[#12156](https://tbpro.zendesk.com/agent/tickets/12156)** · having great difficulty just to simply open my email in THUNDERBIRD.....my prefer email account. why can't things be simpler — why: **blocked** · how: **redirected**
@@ -563,14 +568,9 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - **[#12155](https://tbpro.zendesk.com/agent/tickets/12155)** · Early Bird Subscription Refund Request — why: **change request** · how: **actioned**
   > Hello, I would like to request a full refund of my Thundermail Early Bird annual subscription under your 14-day refund policy. I have cancelled my subscription and am requesting a…
 
-### Pricing — annual-only inquiry — 1 tickets
-
-- **[#12152](https://tbpro.zendesk.com/agent/tickets/12152)** · Can't afford $6/Mo — why: **curious** · how: **explained**
-  > Need free
-
 ## New tickets — last 24h
 
-- [12152](https://tbpro.zendesk.com/agent/tickets/12152) · [pending] · 2026-12-03T23:22 · Can't afford $6/Mo
+- [12152](https://tbpro.zendesk.com/agent/tickets/12152) · [open] · 2026-12-03T23:22 · Can't afford $6/Mo
 - [12153](https://tbpro.zendesk.com/agent/tickets/12153) · [new] · 2026-12-03T23:33 · To Yousef : Verified email -> Gmail spam
 - [12154](https://tbpro.zendesk.com/agent/tickets/12154) · [open] · 2026-12-03T23:41 · Personal Filters
 - [12155](https://tbpro.zendesk.com/agent/tickets/12155) · [pending] · 2026-12-03T23:47 · Early Bird Subscription Refund Request
