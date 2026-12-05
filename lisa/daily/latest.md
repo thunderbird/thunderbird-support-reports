@@ -1,20 +1,20 @@
 # Thundermail — Flight 8 Live Report · 2026-12-05
 
-_Updated: **2026-12-05 14:12 ET** · refreshes hourly_  
+_Updated: **2026-12-05 15:14 ET** · refreshes hourly_  
 _24h window: 2026-12-04T16:00 → 2026-12-05T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
 
-Flight 8 is **day 118** of rollout — **35,000 invitees**, **1548 tickets** so far (4.4% contact rate). CSAT since launch: **95%**. Top theme: **Aliases**. **24 known problem(s)** being tracked.
+Flight 8 is **day 118** of rollout — **35,000 invitees**, **1549 tickets** so far (4.4% contact rate). CSAT since launch: **95%**. Top theme: **Aliases**. **24 known problem(s)** being tracked.
 
 ## At a glance
 
-- **14** new tickets in last 24h · **11** solved in last 24h
-- **1548** tickets total since launch · contact rate **4%** of 35000 invitees
-- **CSAT (24h)**: 80%  (4 good / 1 bad)
+- **15** new tickets in last 24h · **12** solved in last 24h
+- **1549** tickets total since launch · contact rate **4%** of 35000 invitees
+- **CSAT (24h)**: 67%  (4 good / 2 bad)
 - **CSAT (since launch)**: 95%  (250 good / 14 bad)
 - **New FeatureOS ideas (24h)**: 7 · **since launch**: 100
-- **Median AHT**: 168.2h · mean 170.5h (proxy: updated_at − created_at, 42 solved tickets)
+- **Median AHT**: 167.8h · mean 171.7h (proxy: updated_at − created_at, 41 solved tickets)
 
 ## Known problems — 24 problem(s), 218 incident(s)
 
@@ -442,12 +442,12 @@ _(none in last 24h)_
 
 ## Status breakdown (cumulative)
 
-- **closed**: 1334
-- **pending**: 101
-- **solved**: 42
+- **closed**: 1336
+- **pending**: 100
+- **solved**: 41
 - **hold**: 33
 - **open**: 24
-- **new**: 14
+- **new**: 15
 
 ## Service (cumulative)
 
@@ -522,8 +522,10 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 
 ## Tickets in last 24h — by theme
 
-### Other / uncategorized — 7 tickets
+### Other / uncategorized — 8 tickets
 
+- **[#12223](https://tbpro.zendesk.com/agent/tickets/12223)** · Password 
+  > Forgotten password
 - **[#12216](https://tbpro.zendesk.com/agent/tickets/12216)** · connexion 
   > je n'arrive pas à me connecter
 - **[#12207](https://tbpro.zendesk.com/agent/tickets/12207)** · HIPAA
@@ -587,6 +589,7 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - [12216](https://tbpro.zendesk.com/agent/tickets/12216) · [new] · 2026-12-05T17:09 · connexion 
 - [12219](https://tbpro.zendesk.com/agent/tickets/12219) · [new] · 2026-12-05T18:27 · Settings?
 - [12220](https://tbpro.zendesk.com/agent/tickets/12220) · [new] · 2026-12-05T19:06 · Trouble signing in
+- [12223](https://tbpro.zendesk.com/agent/tickets/12223) · [new] · 2026-12-05T19:58 · Password 
 
 ## Solved — last 24h
 
@@ -601,6 +604,7 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - · [11820](https://tbpro.zendesk.com/agent/tickets/11820) · 2026-12-05T18:01 · Plus addressing
 - · [11918](https://tbpro.zendesk.com/agent/tickets/11918) · 2026-12-05T18:01 · forgot password
 - · [11945](https://tbpro.zendesk.com/agent/tickets/11945) · 2026-12-05T18:09 · Account page not loading
+- 👎 [11549](https://tbpro.zendesk.com/agent/tickets/11549) · 2026-12-05T20:10 · CalDAV-Synchronisierung fehlerhaft – Thunderbird, DAVx⁵ und Appointment
 
 ---
 _**Legend:** 🔎 emerging pattern · 🔧 open GitHub issue · ✅ closed GitHub issue · 🔗 linked issue · 👍 positive CSAT · 👎 negative CSAT_
