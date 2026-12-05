@@ -1,16 +1,16 @@
 # Thundermail — Flight 8 Live Report · 2026-12-05
 
-_Updated: **2026-12-05 05:14 ET** · refreshes hourly_  
+_Updated: **2026-12-05 06:13 ET** · refreshes hourly_  
 _24h window: 2026-12-04T16:00 → 2026-12-05T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
 
-Flight 8 is **day 118** of rollout — **35,000 invitees**, **1540 tickets** so far (4.4% contact rate). CSAT since launch: **95%**. Top theme: **Aliases**. **24 known problem(s)** being tracked.
+Flight 8 is **day 118** of rollout — **35,000 invitees**, **1541 tickets** so far (4.4% contact rate). CSAT since launch: **95%**. Top theme: **Aliases**. **24 known problem(s)** being tracked.
 
 ## At a glance
 
-- **6** new tickets in last 24h · **0** solved in last 24h
-- **1540** tickets total since launch · contact rate **4%** of 35000 invitees
+- **7** new tickets in last 24h · **0** solved in last 24h
+- **1541** tickets total since launch · contact rate **4%** of 35000 invitees
 - **CSAT (24h)**: 75%  (3 good / 1 bad)
 - **CSAT (since launch)**: 95%  (250 good / 14 bad)
 - **New FeatureOS ideas (24h)**: 1 · **since launch**: 100
@@ -320,7 +320,7 @@ Flight 8 is **day 118** of rollout — **35,000 invitees**, **1540 tickets** so 
 
 ### [#12142](https://tbpro.zendesk.com/agent/tickets/12142) · [hold] · [Tracker] Custom Domain DKIM Public Keys Not Provisioned on `[domain]`
 - 3 incident(s):
-  - [#12092](https://tbpro.zendesk.com/agent/tickets/12092) · [pending] · 2026-12-02 · _DKIM keys missing for saidani.tn_
+  - [#12092](https://tbpro.zendesk.com/agent/tickets/12092) · [open] · 2026-12-02 · _DKIM keys missing for saidani.tn_
   - [#12126](https://tbpro.zendesk.com/agent/tickets/12126) · [pending] · 2026-12-03 · _Custom domain DKIM authentication failure. Public keys unavailable ([domain])_
   - [#12160](https://tbpro.zendesk.com/agent/tickets/12160) · [pending] · 2026-12-04 · _tm2 No DKIM key_
 
@@ -431,15 +431,15 @@ _(none in last 24h)_
 ## Status breakdown (cumulative)
 
 - **closed**: 1325
-- **pending**: 117
+- **pending**: 116
 - **solved**: 42
 - **hold**: 34
-- **open**: 16
-- **new**: 6
+- **open**: 17
+- **new**: 7
 
 ## Service (cumulative)
 
-- **Account Hub**: 847
+- **Account Hub**: 848
 - **Thundermail**: 570
 - **Send**: 32
 - **Appointment**: 20
@@ -523,6 +523,11 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - **[#12186](https://tbpro.zendesk.com/agent/tickets/12186)** · i can't sign into thundermail.
   > I downloaded thunderbird for windows. when i clicked sign in with thundermail, it opened firefox and gave me a JSON, Raw Data, and Headers page. what do i do???
 
+### Account creation / signup confusion — 1 tickets
+
+- **[#12199](https://tbpro.zendesk.com/agent/tickets/12199)** · What is my address
+  > Hi, I have signed up for email, but now do not know what my new email address is. I suspect I know my password. I was charged $72.62 on Dec 3.
+
 ### Aliases — 1 tickets
 
 - **[#12197](https://tbpro.zendesk.com/agent/tickets/12197)** · Own Domain number of eMail addresses
@@ -536,6 +541,7 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - [12191](https://tbpro.zendesk.com/agent/tickets/12191) · [new] · 2026-12-05T01:54 · Password 
 - [12192](https://tbpro.zendesk.com/agent/tickets/12192) · [new] · 2026-12-05T05:56 · 行代
 - [12197](https://tbpro.zendesk.com/agent/tickets/12197) · [new] · 2026-12-05T09:26 · Own Domain number of eMail addresses
+- [12199](https://tbpro.zendesk.com/agent/tickets/12199) · [new] · 2026-12-05T10:35 · What is my address
 
 ## Solved — last 24h
 
