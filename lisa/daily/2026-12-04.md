@@ -1,6 +1,6 @@
 # Thundermail — Flight 8 Live Report · 2026-12-04
 
-_Updated: **2026-12-04 21:20 ET** · refreshes hourly_  
+_Updated: **2026-12-04 22:17 ET** · refreshes hourly_  
 _24h window: 2026-12-03T16:00 → 2026-12-04T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
@@ -9,12 +9,12 @@ Flight 8 is **day 117** of rollout — **35,000 invitees**, **1538 tickets** so 
 
 ## At a glance
 
-- **15** new tickets in last 24h · **14** solved in last 24h
+- **15** new tickets in last 24h · **13** solved in last 24h
 - **1538** tickets total since launch · contact rate **4%** of 35000 invitees
 - **CSAT (24h)**: 100%  (4 good / 0 bad)
 - **CSAT (since launch)**: 95%  (249 good / 14 bad)
 - **New FeatureOS ideas (24h)**: 5 · **since launch**: 100
-- **Median AHT**: 176.7h · mean 173.2h (proxy: updated_at − created_at, 44 solved tickets)
+- **Median AHT**: 176.7h · mean 173.8h (proxy: updated_at − created_at, 44 solved tickets)
 
 ## Known problems — 24 problem(s), 218 incident(s)
 
@@ -440,10 +440,10 @@ Herb Lippe
 ## Status breakdown (cumulative)
 
 - **closed**: 1324
-- **pending**: 119
+- **pending**: 118
 - **solved**: 44
 - **hold**: 34
-- **open**: 13
+- **open**: 14
 - **new**: 4
 
 ## Service (cumulative)
@@ -607,7 +607,6 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - · [11656](https://tbpro.zendesk.com/agent/tickets/11656) · 2026-12-03T22:01 · Is there a Thundermail SMTP outage happening right now or something?
 - · [11844](https://tbpro.zendesk.com/agent/tickets/11844) · 2026-12-04T02:01 · cancel my subscription for a full refund and Account deletion
 - · [11623](https://tbpro.zendesk.com/agent/tickets/11623) · 2026-12-04T02:01 · Problême d'affichage dans la barre d'envoi 
-- · [11733](https://tbpro.zendesk.com/agent/tickets/11733) · 2026-12-04T02:14 · Uploads schlagen in Thunderbird und Firefox fehl
 - · [11847](https://tbpro.zendesk.com/agent/tickets/11847) · 2026-12-04T04:01 · Account deletion and refund request
 - · [11840](https://tbpro.zendesk.com/agent/tickets/11840) · 2026-12-04T04:01 · Custom domain for outgoing email only
 - · [11803](https://tbpro.zendesk.com/agent/tickets/11803) · 2026-12-04T04:01 · Pre-purchase questions: custom domains, subaddressing, app passwords, ManageSieve, refunds
