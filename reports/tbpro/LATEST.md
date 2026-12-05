@@ -1,6 +1,6 @@
 # Thundermail — Flight 8 Live Report · 2026-12-05
 
-_Updated: **2026-12-05 07:19 ET** · refreshes hourly_  
+_Updated: **2026-12-05 08:13 ET** · refreshes hourly_  
 _24h window: 2026-12-04T16:00 → 2026-12-05T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
@@ -230,7 +230,7 @@ Flight 8 is **day 118** of rollout — **35,000 invitees**, **1541 tickets** so 
   - [#9638](https://tbpro.zendesk.com/agent/tickets/9638) · [closed] · 2026-10-11 · _Mails coming from Firefox Relax are always marked as Spam_
   - [#10076](https://tbpro.zendesk.com/agent/tickets/10076) · [pending] · 2026-10-15 · _Thundermail Spam Filter Not Recognizing Firefox Relay Addresses _
   - [#11584](https://tbpro.zendesk.com/agent/tickets/11584) · [hold] · 2026-11-22 · _Firefox Relay emails to spam_
-  - [#11649](https://tbpro.zendesk.com/agent/tickets/11649) · [hold] · 2026-11-23 · _my relay forwarded emails keep going to junk._
+  - [#11649](https://tbpro.zendesk.com/agent/tickets/11649) · [open] · 2026-11-23 · _my relay forwarded emails keep going to junk._
   - [#11855](https://tbpro.zendesk.com/agent/tickets/11855) · [solved] · 2026-11-27 · _Firefox Relay_
 
 ### [#10009](https://tbpro.zendesk.com/agent/tickets/10009) · [hold] · [mailstrom/265] Apple Contacts ignores vCard 4 contacts over CardDAV
@@ -321,7 +321,7 @@ Flight 8 is **day 118** of rollout — **35,000 invitees**, **1541 tickets** so 
 ### [#12142](https://tbpro.zendesk.com/agent/tickets/12142) · [hold] · [Tracker] Custom Domain DKIM Public Keys Not Provisioned on `[domain]`
 - 3 incident(s):
   - [#12092](https://tbpro.zendesk.com/agent/tickets/12092) · [open] · 2026-12-02 · _DKIM keys missing for saidani.tn_
-  - [#12126](https://tbpro.zendesk.com/agent/tickets/12126) · [pending] · 2026-12-03 · _Custom domain DKIM authentication failure. Public keys unavailable ([domain])_
+  - [#12126](https://tbpro.zendesk.com/agent/tickets/12126) · [open] · 2026-12-03 · _Custom domain DKIM authentication failure. Public keys unavailable ([domain])_
   - [#12160](https://tbpro.zendesk.com/agent/tickets/12160) · [pending] · 2026-12-04 · _tm2 No DKIM key_
 
 ## Other tickets linked to GitHub — 12 ticket(s) → 13 issue(s)
@@ -431,10 +431,10 @@ _(none in last 24h)_
 ## Status breakdown (cumulative)
 
 - **closed**: 1325
-- **pending**: 114
+- **pending**: 112
 - **solved**: 42
-- **hold**: 34
-- **open**: 19
+- **hold**: 33
+- **open**: 22
 - **new**: 7
 
 ## Service (cumulative)
