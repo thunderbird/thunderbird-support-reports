@@ -1,20 +1,20 @@
 # Thundermail — Flight 8 Live Report · 2026-12-05
 
-_Updated: **2026-12-05 15:14 ET** · refreshes hourly_  
+_Updated: **2026-12-05 16:13 ET** · refreshes hourly_  
 _24h window: 2026-12-04T16:00 → 2026-12-05T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
 
-Flight 8 is **day 118** of rollout — **35,000 invitees**, **1549 tickets** so far (4.4% contact rate). CSAT since launch: **95%**. Top theme: **Aliases**. **24 known problem(s)** being tracked.
+Flight 8 is **day 118** of rollout — **35,000 invitees**, **1550 tickets** so far (4.4% contact rate). CSAT since launch: **95%**. Top theme: **Aliases**. **24 known problem(s)** being tracked.
 
 ## At a glance
 
-- **15** new tickets in last 24h · **12** solved in last 24h
-- **1549** tickets total since launch · contact rate **4%** of 35000 invitees
+- **16** new tickets in last 24h · **12** solved in last 24h
+- **1550** tickets total since launch · contact rate **4%** of 35000 invitees
 - **CSAT (24h)**: 67%  (4 good / 2 bad)
 - **CSAT (since launch)**: 95%  (250 good / 14 bad)
 - **New FeatureOS ideas (24h)**: 7 · **since launch**: 100
-- **Median AHT**: 167.8h · mean 171.7h (proxy: updated_at − created_at, 41 solved tickets)
+- **Median AHT**: 159.7h · mean 161.9h (proxy: updated_at − created_at, 41 solved tickets)
 
 ## Known problems — 24 problem(s), 218 incident(s)
 
@@ -177,7 +177,7 @@ Flight 8 is **day 118** of rollout — **35,000 invitees**, **1549 tickets** so 
   - [#11601](https://tbpro.zendesk.com/agent/tickets/11601) · [closed] · 2026-11-22 · _Refund request_
   - [#11844](https://tbpro.zendesk.com/agent/tickets/11844) · [solved] · 2026-11-27 · _cancel my subscription for a full refund and Account deletion_
   - [#11847](https://tbpro.zendesk.com/agent/tickets/11847) · [solved] · 2026-11-27 · _Account deletion and refund request_
-  - [#11956](https://tbpro.zendesk.com/agent/tickets/11956) · [pending] · 2026-11-30 · _Thundermail annual subscription refund request_
+  - [#11956](https://tbpro.zendesk.com/agent/tickets/11956) · [solved] · 2026-11-30 · _Thundermail annual subscription refund request_
   - [#11962](https://tbpro.zendesk.com/agent/tickets/11962) · [pending] · 2026-11-30 · _refund request_
   - [#11968](https://tbpro.zendesk.com/agent/tickets/11968) · [pending] · 2026-11-30 · _Please cancel my subscription to Thundermail and issue a refund_
   - [#11972](https://tbpro.zendesk.com/agent/tickets/11972) · [pending] · 2026-11-30 · _Cancellation & Refund_
@@ -279,7 +279,7 @@ Flight 8 is **day 118** of rollout — **35,000 invitees**, **1549 tickets** so 
   - [#11532](https://tbpro.zendesk.com/agent/tickets/11532) · [solved] · 2026-11-20 · _Alias on verified custom domain disappeared, cannot be recreated, sending rejected_
   - [#11573](https://tbpro.zendesk.com/agent/tickets/11573) · [closed] · 2026-11-22 · _Cannot create [email] or a catch-all - "You cannot use this email address", while other aliases on the same domain work_
   - [#11662](https://tbpro.zendesk.com/agent/tickets/11662) · [hold] · 2026-11-24 · _Delivered-To headers are inconsistent for custom domain_
-  - [#11678](https://tbpro.zendesk.com/agent/tickets/11678) · [solved] · 2026-11-24 · _After recent maintenance can't send emails from Thunderbird (desktop, Android)_
+  - [#11678](https://tbpro.zendesk.com/agent/tickets/11678) · [closed] · 2026-11-24 · _After recent maintenance can't send emails from Thunderbird (desktop, Android)_
 
 ### [#11632](https://tbpro.zendesk.com/agent/tickets/11632) · [hold] · [thunderbird-accounts/#1507] Cannot create a new catch-all account or see existing catch-all
 - ✅ GitHub: [thunderbird/thunderbird-accounts#1507](https://github.com/thunderbird/thunderbird-accounts/issues/1507) · _Stalwart Upgrade: Adding catch-all fails_
@@ -442,17 +442,17 @@ _(none in last 24h)_
 
 ## Status breakdown (cumulative)
 
-- **closed**: 1336
-- **pending**: 100
+- **closed**: 1341
+- **pending**: 95
 - **solved**: 41
 - **hold**: 33
 - **open**: 24
-- **new**: 15
+- **new**: 16
 
 ## Service (cumulative)
 
 - **Account Hub**: 849
-- **Thundermail**: 575
+- **Thundermail**: 576
 - **Send**: 32
 - **Appointment**: 20
 
@@ -522,8 +522,10 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 
 ## Tickets in last 24h — by theme
 
-### Other / uncategorized — 8 tickets
+### Other / uncategorized — 9 tickets
 
+- **[#12224](https://tbpro.zendesk.com/agent/tickets/12224)** · E-Mail Name
+  > Hi [name]: FYI, I was planning to use [email] I parked it before completing the registration. Instead, I’m considering going with [email] What do I need to do? Thanks for your…
 - **[#12223](https://tbpro.zendesk.com/agent/tickets/12223)** · Password 
   > Forgotten password
 - **[#12216](https://tbpro.zendesk.com/agent/tickets/12216)** · connexion 
@@ -590,6 +592,7 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - [12219](https://tbpro.zendesk.com/agent/tickets/12219) · [new] · 2026-12-05T18:27 · Settings?
 - [12220](https://tbpro.zendesk.com/agent/tickets/12220) · [new] · 2026-12-05T19:06 · Trouble signing in
 - [12223](https://tbpro.zendesk.com/agent/tickets/12223) · [new] · 2026-12-05T19:58 · Password 
+- [12224](https://tbpro.zendesk.com/agent/tickets/12224) · [new] · 2026-12-05T20:25 · E-Mail Name
 
 ## Solved — last 24h
 
