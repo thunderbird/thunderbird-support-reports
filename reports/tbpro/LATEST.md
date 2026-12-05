@@ -1,20 +1,20 @@
 # Thundermail — Flight 8 Live Report · 2026-12-05
 
-_Updated: **2026-12-05 11:15 ET** · refreshes hourly_  
+_Updated: **2026-12-05 12:12 ET** · refreshes hourly_  
 _24h window: 2026-12-04T16:00 → 2026-12-05T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
 
-Flight 8 is **day 118** of rollout — **35,000 invitees**, **1544 tickets** so far (4.4% contact rate). CSAT since launch: **95%**. Top theme: **Aliases**. **24 known problem(s)** being tracked.
+Flight 8 is **day 118** of rollout — **35,000 invitees**, **1546 tickets** so far (4.4% contact rate). CSAT since launch: **95%**. Top theme: **Aliases**. **24 known problem(s)** being tracked.
 
 ## At a glance
 
-- **10** new tickets in last 24h · **4** solved in last 24h
-- **1544** tickets total since launch · contact rate **4%** of 35000 invitees
+- **12** new tickets in last 24h · **8** solved in last 24h
+- **1546** tickets total since launch · contact rate **4%** of 35000 invitees
 - **CSAT (24h)**: 80%  (4 good / 1 bad)
 - **CSAT (since launch)**: 95%  (250 good / 14 bad)
-- **New FeatureOS ideas (24h)**: 5 · **since launch**: 100
-- **Median AHT**: 175.5h · mean 180.7h (proxy: updated_at − created_at, 45 solved tickets)
+- **New FeatureOS ideas (24h)**: 6 · **since launch**: 100
+- **Median AHT**: 174.1h · mean 180.3h (proxy: updated_at − created_at, 48 solved tickets)
 
 ## Known problems — 24 problem(s), 218 incident(s)
 
@@ -423,8 +423,10 @@ _(none in last 24h)_
 
 ## New ideas on FeatureOS
 
-**Last 24h** — 5 new:
+**Last 24h** — 6 new:
 
+- [Built-in contact and calendar sync in Thunderbird for Android](https://ideas.tb.pro/p/built-in-contact-and-calendar-sync-in-thunderbird-for-android) · 1 votes · _untagged_
+  > What you’d like to see Thunderbird for Android should sync Thundermail contacts and calendars straight into Android's own address book and calendar. No extra sync app needed. Turning on mail,…
 - [Sync Thunderbird message filters to Thundermail as server-side rules](https://ideas.tb.pro/p/sync-thunderbird-message-filters-to-thundermail-as-server-side-rules) · 1 votes · _untagged_
   > What you’d like to see A way to move my Thunderbird message filters to Thundermail, so they run on the server. Ideally a two-way sync: filters made in Thunderbird show up in webmail, and the other…
 - [Theme customization: OLED black and accent colors](https://ideas.tb.pro/p/theme-customization-oled-black-and-accent-colors) · 1 votes · _Thundermail_
@@ -439,16 +441,16 @@ _(none in last 24h)_
 ## Status breakdown (cumulative)
 
 - **closed**: 1326
-- **pending**: 107
-- **solved**: 45
+- **pending**: 104
+- **solved**: 48
 - **hold**: 33
 - **open**: 23
-- **new**: 10
+- **new**: 12
 
 ## Service (cumulative)
 
 - **Account Hub**: 848
-- **Thundermail**: 573
+- **Thundermail**: 574
 - **Send**: 32
 - **Appointment**: 20
 
@@ -518,8 +520,10 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 
 ## Tickets in last 24h — by theme
 
-### Other / uncategorized — 6 tickets
+### Other / uncategorized — 7 tickets
 
+- **[#12216](https://tbpro.zendesk.com/agent/tickets/12216)** · connexion 
+  > je n'arrive pas à me connecter
 - **[#12207](https://tbpro.zendesk.com/agent/tickets/12207)** · HIPAA
   > I'm curious to know if Thundermail is/will be HIPAA compliant?
 - **[#12192](https://tbpro.zendesk.com/agent/tickets/12192)** · 行代
@@ -532,6 +536,13 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
   > Fix it.
 - **[#12186](https://tbpro.zendesk.com/agent/tickets/12186)** · i can't sign into thundermail.
   > I downloaded thunderbird for windows. when i clicked sign in with thundermail, it opened firefox and gave me a JSON, Raw Data, and Headers page. what do i do???
+
+### Aliases — 2 tickets
+
+- **[#12215](https://tbpro.zendesk.com/agent/tickets/12215)** · Alias
+  > Can't find add alias on dashboard
+- **[#12197](https://tbpro.zendesk.com/agent/tickets/12197)** · Own Domain number of eMail addresses
+  > If I have my own domain how many eMail addresses (not aliases) can I have?
 
 ### Account access issues — 1 tickets
 
@@ -548,11 +559,6 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - **[#12199](https://tbpro.zendesk.com/agent/tickets/12199)** · What is my address
   > Hi, I have signed up for email, but now do not know what my new email address is. I suspect I know my password. I was charged $72.62 on Dec 3.
 
-### Aliases — 1 tickets
-
-- **[#12197](https://tbpro.zendesk.com/agent/tickets/12197)** · Own Domain number of eMail addresses
-  > If I have my own domain how many eMail addresses (not aliases) can I have?
-
 ## New tickets — last 24h
 
 - [12186](https://tbpro.zendesk.com/agent/tickets/12186) · [new] · 2026-12-04T22:31 · i can't sign into thundermail.
@@ -565,6 +571,8 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - [12205](https://tbpro.zendesk.com/agent/tickets/12205) · [new] · 2026-12-05T14:14 · Forwarding all emails from thunder mail to google or apple, how?
 - [12207](https://tbpro.zendesk.com/agent/tickets/12207) · [new] · 2026-12-05T14:51 · HIPAA
 - [12212](https://tbpro.zendesk.com/agent/tickets/12212) · [new] · 2026-12-05T16:05 · Thundermail sign up
+- [12215](https://tbpro.zendesk.com/agent/tickets/12215) · [new] · 2026-12-05T16:44 · Alias
+- [12216](https://tbpro.zendesk.com/agent/tickets/12216) · [new] · 2026-12-05T17:09 · connexion 
 
 ## Solved — last 24h
 
@@ -572,6 +580,10 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - · [11532](https://tbpro.zendesk.com/agent/tickets/11532) · 2026-12-05T15:09 · Alias on verified custom domain disappeared, cannot be recreated, sending rejected
 - · [11511](https://tbpro.zendesk.com/agent/tickets/11511) · 2026-12-05T16:04 · cannot send emails with my domain
 - · [11898](https://tbpro.zendesk.com/agent/tickets/11898) · 2026-12-05T16:04 · Connect thundermail in Iphone app
+- · [11892](https://tbpro.zendesk.com/agent/tickets/11892) · 2026-12-05T17:01 · Send later is not working well
+- · [11908](https://tbpro.zendesk.com/agent/tickets/11908) · 2026-12-05T17:01 · Expired Waitlist Token?
+- · [11875](https://tbpro.zendesk.com/agent/tickets/11875) · 2026-12-05T17:01 · oubli du mot de passe
+- · [11894](https://tbpro.zendesk.com/agent/tickets/11894) · 2026-12-05T17:11 · Re: [Thundermail] Re: set up filter for a folder
 
 ---
 _**Legend:** 🔎 emerging pattern · 🔧 open GitHub issue · ✅ closed GitHub issue · 🔗 linked issue · 👍 positive CSAT · 👎 negative CSAT_
