@@ -1,6 +1,6 @@
 # Thundermail — Flight 8 Live Report · 2026-12-05
 
-_Updated: **2026-12-05 12:12 ET** · refreshes hourly_  
+_Updated: **2026-12-05 13:17 ET** · refreshes hourly_  
 _24h window: 2026-12-04T16:00 → 2026-12-05T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
@@ -9,12 +9,12 @@ Flight 8 is **day 118** of rollout — **35,000 invitees**, **1546 tickets** so 
 
 ## At a glance
 
-- **12** new tickets in last 24h · **8** solved in last 24h
+- **12** new tickets in last 24h · **11** solved in last 24h
 - **1546** tickets total since launch · contact rate **4%** of 35000 invitees
 - **CSAT (24h)**: 80%  (4 good / 1 bad)
 - **CSAT (since launch)**: 95%  (250 good / 14 bad)
-- **New FeatureOS ideas (24h)**: 6 · **since launch**: 100
-- **Median AHT**: 174.1h · mean 180.3h (proxy: updated_at − created_at, 48 solved tickets)
+- **New FeatureOS ideas (24h)**: 7 · **since launch**: 100
+- **Median AHT**: 168.2h · mean 170.5h (proxy: updated_at − created_at, 42 solved tickets)
 
 ## Known problems — 24 problem(s), 218 incident(s)
 
@@ -263,7 +263,7 @@ Flight 8 is **day 118** of rollout — **35,000 invitees**, **1546 tickets** so 
 - 1 incident(s):
   - [#11039](https://tbpro.zendesk.com/agent/tickets/11039) · [closed] · 2026-11-10 · _Missing features and questions_
 
-### [#11626](https://tbpro.zendesk.com/agent/tickets/11626) · [solved] · [Tracking] Can't send emails outside of webmail "Mailbox not found" - Outlook and Yahoo
+### [#11626](https://tbpro.zendesk.com/agent/tickets/11626) · [closed] · [Tracking] Can't send emails outside of webmail "Mailbox not found" - Outlook and Yahoo
 - 6 incident(s):
   - [#11530](https://tbpro.zendesk.com/agent/tickets/11530) · [closed] · 2026-11-20 · _Re: [Thundermail] Re: Access through a Bookmark in FIREFOX_
   - [#11551](https://tbpro.zendesk.com/agent/tickets/11551) · [closed] · 2026-11-21 · _Sending from Thunderbird_
@@ -284,14 +284,14 @@ Flight 8 is **day 118** of rollout — **35,000 invitees**, **1546 tickets** so 
 ### [#11632](https://tbpro.zendesk.com/agent/tickets/11632) · [hold] · [thunderbird-accounts/#1507] Cannot create a new catch-all account or see existing catch-all
 - ✅ GitHub: [thunderbird/thunderbird-accounts#1507](https://github.com/thunderbird/thunderbird-accounts/issues/1507) · _Stalwart Upgrade: Adding catch-all fails_
 - 9 incident(s):
-  - [#11521](https://tbpro.zendesk.com/agent/tickets/11521) · [solved] · 2026-11-20 · _can't add my main email address_
-  - [#11537](https://tbpro.zendesk.com/agent/tickets/11537) · [solved] · 2026-11-21 · _Can't create alias?_
-  - [#11560](https://tbpro.zendesk.com/agent/tickets/11560) · [solved] · 2026-11-21 · _can't create catch all alias for custom domain_
-  - [#11577](https://tbpro.zendesk.com/agent/tickets/11577) · [solved] · 2026-11-22 · _SMTP: catch-all addresses can no longer send since the Nov 19 Stalwart 0.16 migration (501 5.5.4)_
+  - [#11521](https://tbpro.zendesk.com/agent/tickets/11521) · [closed] · 2026-11-20 · _can't add my main email address_
+  - [#11537](https://tbpro.zendesk.com/agent/tickets/11537) · [closed] · 2026-11-21 · _Can't create alias?_
+  - [#11560](https://tbpro.zendesk.com/agent/tickets/11560) · [closed] · 2026-11-21 · _can't create catch all alias for custom domain_
+  - [#11577](https://tbpro.zendesk.com/agent/tickets/11577) · [closed] · 2026-11-22 · _SMTP: catch-all addresses can no longer send since the Nov 19 Stalwart 0.16 migration (501 5.5.4)_
   - [#11589](https://tbpro.zendesk.com/agent/tickets/11589) · [closed] · 2026-11-22 · _Cannot create catch all alias for my custom domain._
   - [#11618](https://tbpro.zendesk.com/agent/tickets/11618) · [pending] · 2026-11-23 · _Critical: Catch-all alias disappeared and cannot be recreated – 550 Mailbox does not exist_
-  - [#11619](https://tbpro.zendesk.com/agent/tickets/11619) · [solved] · 2026-11-23 · _Catchall-Aliases for custom domains are gone and can't be re-added_
-  - [#11645](https://tbpro.zendesk.com/agent/tickets/11645) · [solved] · 2026-11-23 · _Cannot add catch-all email address_
+  - [#11619](https://tbpro.zendesk.com/agent/tickets/11619) · [closed] · 2026-11-23 · _Catchall-Aliases for custom domains are gone and can't be re-added_
+  - [#11645](https://tbpro.zendesk.com/agent/tickets/11645) · [closed] · 2026-11-23 · _Cannot add catch-all email address_
   - [#11682](https://tbpro.zendesk.com/agent/tickets/11682) · [closed] · 2026-11-24 · _"You are not allowed to send from this address" + Catch-All Aliases Vanished_
 
 ### [#11977](https://tbpro.zendesk.com/agent/tickets/11977) · [solved] · [PE-Routing/36] Update mailboxes to 1000/10000
@@ -423,8 +423,10 @@ _(none in last 24h)_
 
 ## New ideas on FeatureOS
 
-**Last 24h** — 6 new:
+**Last 24h** — 7 new:
 
+- [1](https://ideas.tb.pro/p/1) · 1 votes · _untagged_
+  > What you’d like to see Briefly describe the feature or improvement. Why it matters What problem does this solve, or what benefit does it bring? Your use case Share an example of how you’d use this…
 - [Built-in contact and calendar sync in Thunderbird for Android](https://ideas.tb.pro/p/built-in-contact-and-calendar-sync-in-thunderbird-for-android) · 1 votes · _untagged_
   > What you’d like to see Thunderbird for Android should sync Thundermail contacts and calendars straight into Android's own address book and calendar. No extra sync app needed. Turning on mail,…
 - [Sync Thunderbird message filters to Thundermail as server-side rules](https://ideas.tb.pro/p/sync-thunderbird-message-filters-to-thundermail-as-server-side-rules) · 1 votes · _untagged_
@@ -440,9 +442,9 @@ _(none in last 24h)_
 
 ## Status breakdown (cumulative)
 
-- **closed**: 1326
-- **pending**: 104
-- **solved**: 48
+- **closed**: 1334
+- **pending**: 102
+- **solved**: 42
 - **hold**: 33
 - **open**: 23
 - **new**: 12
@@ -581,9 +583,12 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - · [11511](https://tbpro.zendesk.com/agent/tickets/11511) · 2026-12-05T16:04 · cannot send emails with my domain
 - · [11898](https://tbpro.zendesk.com/agent/tickets/11898) · 2026-12-05T16:04 · Connect thundermail in Iphone app
 - · [11892](https://tbpro.zendesk.com/agent/tickets/11892) · 2026-12-05T17:01 · Send later is not working well
-- · [11908](https://tbpro.zendesk.com/agent/tickets/11908) · 2026-12-05T17:01 · Expired Waitlist Token?
 - · [11875](https://tbpro.zendesk.com/agent/tickets/11875) · 2026-12-05T17:01 · oubli du mot de passe
 - · [11894](https://tbpro.zendesk.com/agent/tickets/11894) · 2026-12-05T17:11 · Re: [Thundermail] Re: set up filter for a folder
+- · [11908](https://tbpro.zendesk.com/agent/tickets/11908) · 2026-12-05T17:12 · Expired Waitlist Token?
+- · [11820](https://tbpro.zendesk.com/agent/tickets/11820) · 2026-12-05T18:01 · Plus addressing
+- · [11918](https://tbpro.zendesk.com/agent/tickets/11918) · 2026-12-05T18:01 · forgot password
+- · [11945](https://tbpro.zendesk.com/agent/tickets/11945) · 2026-12-05T18:09 · Account page not loading
 
 ---
 _**Legend:** 🔎 emerging pattern · 🔧 open GitHub issue · ✅ closed GitHub issue · 🔗 linked issue · 👍 positive CSAT · 👎 negative CSAT_
