@@ -1,20 +1,20 @@
 # Thundermail — Flight 8 Live Report · 2026-12-05
 
-_Updated: **2026-12-05 08:13 ET** · refreshes hourly_  
+_Updated: **2026-12-05 09:14 ET** · refreshes hourly_  
 _24h window: 2026-12-04T16:00 → 2026-12-05T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
 
-Flight 8 is **day 118** of rollout — **35,000 invitees**, **1541 tickets** so far (4.4% contact rate). CSAT since launch: **95%**. Top theme: **Aliases**. **24 known problem(s)** being tracked.
+Flight 8 is **day 118** of rollout — **35,000 invitees**, **1542 tickets** so far (4.4% contact rate). CSAT since launch: **95%**. Top theme: **Aliases**. **24 known problem(s)** being tracked.
 
 ## At a glance
 
-- **7** new tickets in last 24h · **0** solved in last 24h
-- **1541** tickets total since launch · contact rate **4%** of 35000 invitees
-- **CSAT (24h)**: 75%  (3 good / 1 bad)
+- **8** new tickets in last 24h · **0** solved in last 24h
+- **1542** tickets total since launch · contact rate **4%** of 35000 invitees
+- **CSAT (24h)**: 80%  (4 good / 1 bad)
 - **CSAT (since launch)**: 95%  (250 good / 14 bad)
 - **New FeatureOS ideas (24h)**: 1 · **since launch**: 100
-- **Median AHT**: 176.7h · mean 173.8h (proxy: updated_at − created_at, 42 solved tickets)
+- **Median AHT**: 175.5h · mean 173.3h (proxy: updated_at − created_at, 41 solved tickets)
 
 ## Known problems — 24 problem(s), 218 incident(s)
 
@@ -430,17 +430,17 @@ _(none in last 24h)_
 
 ## Status breakdown (cumulative)
 
-- **closed**: 1325
-- **pending**: 112
-- **solved**: 42
+- **closed**: 1326
+- **pending**: 111
+- **solved**: 41
 - **hold**: 33
-- **open**: 22
-- **new**: 7
+- **open**: 23
+- **new**: 8
 
 ## Service (cumulative)
 
 - **Account Hub**: 848
-- **Thundermail**: 570
+- **Thundermail**: 571
 - **Send**: 32
 - **Appointment**: 20
 
@@ -523,6 +523,11 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - **[#12186](https://tbpro.zendesk.com/agent/tickets/12186)** · i can't sign into thundermail.
   > I downloaded thunderbird for windows. when i clicked sign in with thundermail, it opened firefox and gave me a JSON, Raw Data, and Headers page. what do i do???
 
+### Webmail — 1 tickets
+
+- **[#12205](https://tbpro.zendesk.com/agent/tickets/12205)** · Forwarding all emails from thunder mail to google or apple, how?
+  > I could not find a setting to forward all mails received to my thunder mail account to another account like google or apple. Must be easy, but I cannot find it. I only use webmail…
+
 ### Account creation / signup confusion — 1 tickets
 
 - **[#12199](https://tbpro.zendesk.com/agent/tickets/12199)** · What is my address
@@ -542,6 +547,7 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - [12192](https://tbpro.zendesk.com/agent/tickets/12192) · [new] · 2026-12-05T05:56 · 行代
 - [12197](https://tbpro.zendesk.com/agent/tickets/12197) · [new] · 2026-12-05T09:26 · Own Domain number of eMail addresses
 - [12199](https://tbpro.zendesk.com/agent/tickets/12199) · [new] · 2026-12-05T10:35 · What is my address
+- [12205](https://tbpro.zendesk.com/agent/tickets/12205) · [new] · 2026-12-05T14:14 · Forwarding all emails from thunder mail to google or apple, how?
 
 ## Solved — last 24h
 
