@@ -1,20 +1,20 @@
 # Thundermail — Flight 8 Live Report · 2026-12-05
 
-_Updated: **2026-12-05 17:13 ET** · refreshes hourly_  
+_Updated: **2026-12-05 18:13 ET** · refreshes hourly_  
 _24h window: 2026-12-04T16:00 → 2026-12-05T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
 
-Flight 8 is **day 118** of rollout — **35,000 invitees**, **1551 tickets** so far (4.4% contact rate). CSAT since launch: **95%**. Top theme: **Aliases**. **24 known problem(s)** being tracked.
+Flight 8 is **day 118** of rollout — **35,000 invitees**, **1552 tickets** so far (4.4% contact rate). CSAT since launch: **95%**. Top theme: **Aliases**. **24 known problem(s)** being tracked.
 
 ## At a glance
 
 - **16** new tickets in last 24h · **12** solved in last 24h
-- **1551** tickets total since launch · contact rate **4%** of 35000 invitees
+- **1552** tickets total since launch · contact rate **4%** of 35000 invitees
 - **CSAT (24h)**: 67%  (4 good / 2 bad)
 - **CSAT (since launch)**: 95%  (250 good / 14 bad)
 - **New FeatureOS ideas (24h)**: 7 · **since launch**: 100
-- **Median AHT**: 154.4h · mean 160.7h (proxy: updated_at − created_at, 43 solved tickets)
+- **Median AHT**: 150.6h · mean 157.4h (proxy: updated_at − created_at, 47 solved tickets)
 
 ## Known problems — 24 problem(s), 218 incident(s)
 
@@ -178,7 +178,7 @@ Flight 8 is **day 118** of rollout — **35,000 invitees**, **1551 tickets** so 
   - [#11844](https://tbpro.zendesk.com/agent/tickets/11844) · [solved] · 2026-11-27 · _cancel my subscription for a full refund and Account deletion_
   - [#11847](https://tbpro.zendesk.com/agent/tickets/11847) · [solved] · 2026-11-27 · _Account deletion and refund request_
   - [#11956](https://tbpro.zendesk.com/agent/tickets/11956) · [solved] · 2026-11-30 · _Thundermail annual subscription refund request_
-  - [#11962](https://tbpro.zendesk.com/agent/tickets/11962) · [pending] · 2026-11-30 · _refund request_
+  - [#11962](https://tbpro.zendesk.com/agent/tickets/11962) · [solved] · 2026-11-30 · _refund request_
   - [#11968](https://tbpro.zendesk.com/agent/tickets/11968) · [pending] · 2026-11-30 · _Please cancel my subscription to Thundermail and issue a refund_
   - [#11972](https://tbpro.zendesk.com/agent/tickets/11972) · [pending] · 2026-11-30 · _Cancellation & Refund_
   - [#12034](https://tbpro.zendesk.com/agent/tickets/12034) · [pending] · 2026-12-01 · _Cancel account, refund_
@@ -417,9 +417,10 @@ Finally, I have been using FireFox for years because I love the browser.
 Herb Lippe
  still need help? …_
 
-## Refund & cancellation tickets (last 24h) — 0
+## Refund & cancellation tickets (last 24h) — 1
 
-_(none in last 24h)_
+- [12228](https://tbpro.zendesk.com/agent/tickets/12228) · [new] · _Account cancellation_
+  > I understand that Thundermail is in a rather early stage of development. But I think it doesn’t meet my expectations yet. So I’d like you to close my account and delete all data you have collected from me. Thank you!
 
 ## New ideas on FeatureOS
 
@@ -443,15 +444,15 @@ _(none in last 24h)_
 ## Status breakdown (cumulative)
 
 - **closed**: 1341
-- **pending**: 93
-- **solved**: 43
+- **pending**: 89
+- **solved**: 47
 - **hold**: 33
 - **open**: 24
-- **new**: 17
+- **new**: 18
 
 ## Service (cumulative)
 
-- **Account Hub**: 849
+- **Account Hub**: 850
 - **Thundermail**: 577
 - **Send**: 32
 - **Appointment**: 20
