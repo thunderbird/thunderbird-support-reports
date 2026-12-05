@@ -1,16 +1,16 @@
 # Thundermail — Flight 8 Live Report · 2026-12-05
 
-_Updated: **2026-12-05 04:15 ET** · refreshes hourly_  
+_Updated: **2026-12-05 05:14 ET** · refreshes hourly_  
 _24h window: 2026-12-04T16:00 → 2026-12-05T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
 
-Flight 8 is **day 118** of rollout — **35,000 invitees**, **1539 tickets** so far (4.4% contact rate). CSAT since launch: **95%**. Top theme: **Aliases**. **24 known problem(s)** being tracked.
+Flight 8 is **day 118** of rollout — **35,000 invitees**, **1540 tickets** so far (4.4% contact rate). CSAT since launch: **95%**. Top theme: **Aliases**. **24 known problem(s)** being tracked.
 
 ## At a glance
 
-- **5** new tickets in last 24h · **0** solved in last 24h
-- **1539** tickets total since launch · contact rate **4%** of 35000 invitees
+- **6** new tickets in last 24h · **0** solved in last 24h
+- **1540** tickets total since launch · contact rate **4%** of 35000 invitees
 - **CSAT (24h)**: 75%  (3 good / 1 bad)
 - **CSAT (since launch)**: 95%  (250 good / 14 bad)
 - **New FeatureOS ideas (24h)**: 1 · **since launch**: 100
@@ -431,16 +431,16 @@ _(none in last 24h)_
 ## Status breakdown (cumulative)
 
 - **closed**: 1325
-- **pending**: 118
+- **pending**: 117
 - **solved**: 42
 - **hold**: 34
-- **open**: 15
-- **new**: 5
+- **open**: 16
+- **new**: 6
 
 ## Service (cumulative)
 
 - **Account Hub**: 847
-- **Thundermail**: 569
+- **Thundermail**: 570
 - **Send**: 32
 - **Appointment**: 20
 
@@ -523,6 +523,11 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - **[#12186](https://tbpro.zendesk.com/agent/tickets/12186)** · i can't sign into thundermail.
   > I downloaded thunderbird for windows. when i clicked sign in with thundermail, it opened firefox and gave me a JSON, Raw Data, and Headers page. what do i do???
 
+### Aliases — 1 tickets
+
+- **[#12197](https://tbpro.zendesk.com/agent/tickets/12197)** · Own Domain number of eMail addresses
+  > If I have my own domain how many eMail addresses (not aliases) can I have?
+
 ## New tickets — last 24h
 
 - [12186](https://tbpro.zendesk.com/agent/tickets/12186) · [new] · 2026-12-04T22:31 · i can't sign into thundermail.
@@ -530,6 +535,7 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - [12189](https://tbpro.zendesk.com/agent/tickets/12189) · [new] · 2026-12-05T00:47 · E-Mail
 - [12191](https://tbpro.zendesk.com/agent/tickets/12191) · [new] · 2026-12-05T01:54 · Password 
 - [12192](https://tbpro.zendesk.com/agent/tickets/12192) · [new] · 2026-12-05T05:56 · 行代
+- [12197](https://tbpro.zendesk.com/agent/tickets/12197) · [new] · 2026-12-05T09:26 · Own Domain number of eMail addresses
 
 ## Solved — last 24h
 
