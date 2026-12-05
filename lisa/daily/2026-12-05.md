@@ -1,20 +1,20 @@
 # Thundermail — Flight 8 Live Report · 2026-12-05
 
-_Updated: **2026-12-05 10:13 ET** · refreshes hourly_  
+_Updated: **2026-12-05 11:15 ET** · refreshes hourly_  
 _24h window: 2026-12-04T16:00 → 2026-12-05T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
 
-Flight 8 is **day 118** of rollout — **35,000 invitees**, **1543 tickets** so far (4.4% contact rate). CSAT since launch: **95%**. Top theme: **Aliases**. **24 known problem(s)** being tracked.
+Flight 8 is **day 118** of rollout — **35,000 invitees**, **1544 tickets** so far (4.4% contact rate). CSAT since launch: **95%**. Top theme: **Aliases**. **24 known problem(s)** being tracked.
 
 ## At a glance
 
-- **9** new tickets in last 24h · **2** solved in last 24h
-- **1543** tickets total since launch · contact rate **4%** of 35000 invitees
+- **10** new tickets in last 24h · **4** solved in last 24h
+- **1544** tickets total since launch · contact rate **4%** of 35000 invitees
 - **CSAT (24h)**: 80%  (4 good / 1 bad)
 - **CSAT (since launch)**: 95%  (250 good / 14 bad)
-- **New FeatureOS ideas (24h)**: 1 · **since launch**: 100
-- **Median AHT**: 175.5h · mean 177.0h (proxy: updated_at − created_at, 43 solved tickets)
+- **New FeatureOS ideas (24h)**: 5 · **since launch**: 100
+- **Median AHT**: 175.5h · mean 180.7h (proxy: updated_at − created_at, 45 solved tickets)
 
 ## Known problems — 24 problem(s), 218 incident(s)
 
@@ -275,7 +275,7 @@ Flight 8 is **day 118** of rollout — **35,000 invitees**, **1543 tickets** so 
 ### [#11631](https://tbpro.zendesk.com/agent/tickets/11631) · [hold] · [thunderbird-accounts/1513] Adding an alias can result in "You cannot use this email address"
 - ✅ GitHub: [thunderbird/thunderbird-accounts#1513](https://github.com/thunderbird/thunderbird-accounts/issues/1513) · _Adding an alias can result in ""You cannot use this email address"_
 - 5 incident(s):
-  - [#11511](https://tbpro.zendesk.com/agent/tickets/11511) · [pending] · 2026-11-20 · _cannot send emails with my domain_
+  - [#11511](https://tbpro.zendesk.com/agent/tickets/11511) · [solved] · 2026-11-20 · _cannot send emails with my domain_
   - [#11532](https://tbpro.zendesk.com/agent/tickets/11532) · [solved] · 2026-11-20 · _Alias on verified custom domain disappeared, cannot be recreated, sending rejected_
   - [#11573](https://tbpro.zendesk.com/agent/tickets/11573) · [closed] · 2026-11-22 · _Cannot create [email] or a catch-all - "You cannot use this email address", while other aliases on the same domain work_
   - [#11662](https://tbpro.zendesk.com/agent/tickets/11662) · [hold] · 2026-11-24 · _Delivered-To headers are inconsistent for custom domain_
@@ -423,24 +423,32 @@ _(none in last 24h)_
 
 ## New ideas on FeatureOS
 
-**Last 24h** — 1 new:
+**Last 24h** — 5 new:
 
+- [Sync Thunderbird message filters to Thundermail as server-side rules](https://ideas.tb.pro/p/sync-thunderbird-message-filters-to-thundermail-as-server-side-rules) · 1 votes · _untagged_
+  > What you’d like to see A way to move my Thunderbird message filters to Thundermail, so they run on the server. Ideally a two-way sync: filters made in Thunderbird show up in webmail, and the other…
+- [Theme customization: OLED black and accent colors](https://ideas.tb.pro/p/theme-customization-oled-black-and-accent-colors) · 1 votes · _Thundermail_
+  > What you’d like to see More theme options in webmail. A true black (OLED) mode next to light and dark. A choice of accent colors. Why it matters The current dark mode is gray. On OLED screens, true…
+- [Server side email disclaimer](https://ideas.tb.pro/p/server-side-email-disclaimer) · 1 votes · _untagged_
+  > What you’d like to see Be able to add email disclaimer to every email I sent at server level. (Not the footer signature) Why it matters For legal purposes / business use. Your use case For example:…
+- [Grouping / Reorder email alias](https://ideas.tb.pro/p/grouping-reorder-email-alias) · 1 votes · _untagged_
+  > What you’d like to see In Email settings, I would like to group and reorder email alias by my own category. Why it matters I use 1 email alias for 1 website/app and now it’s order by when I add it so…
 - [App password security options](https://ideas.tb.pro/p/app-password-security-options) · 1 votes · _untagged_
   > What you’d like to see The ability to make features such as SSL/TLS optional for app password sign-ins Why it matters This would allow the use of older devices and older clients. Your use case I work…
 
 ## Status breakdown (cumulative)
 
 - **closed**: 1326
-- **pending**: 109
-- **solved**: 43
+- **pending**: 107
+- **solved**: 45
 - **hold**: 33
 - **open**: 23
-- **new**: 9
+- **new**: 10
 
 ## Service (cumulative)
 
 - **Account Hub**: 848
-- **Thundermail**: 572
+- **Thundermail**: 573
 - **Send**: 32
 - **Appointment**: 20
 
@@ -525,6 +533,11 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - **[#12186](https://tbpro.zendesk.com/agent/tickets/12186)** · i can't sign into thundermail.
   > I downloaded thunderbird for windows. when i clicked sign in with thundermail, it opened firefox and gave me a JSON, Raw Data, and Headers page. what do i do???
 
+### Account access issues — 1 tickets
+
+- **[#12212](https://tbpro.zendesk.com/agent/tickets/12212)** · Thundermail sign up
+  > I got an invite to sign up for thundermail, but I am not receiving the email to verify the account
+
 ### Webmail — 1 tickets
 
 - **[#12205](https://tbpro.zendesk.com/agent/tickets/12205)** · Forwarding all emails from thunder mail to google or apple, how?
@@ -551,11 +564,14 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - [12199](https://tbpro.zendesk.com/agent/tickets/12199) · [new] · 2026-12-05T10:35 · What is my address
 - [12205](https://tbpro.zendesk.com/agent/tickets/12205) · [new] · 2026-12-05T14:14 · Forwarding all emails from thunder mail to google or apple, how?
 - [12207](https://tbpro.zendesk.com/agent/tickets/12207) · [new] · 2026-12-05T14:51 · HIPAA
+- [12212](https://tbpro.zendesk.com/agent/tickets/12212) · [new] · 2026-12-05T16:05 · Thundermail sign up
 
 ## Solved — last 24h
 
 - · [11906](https://tbpro.zendesk.com/agent/tickets/11906) · 2026-12-05T15:01 · warum kann ich mehr auf mein konto zugreifen
 - · [11532](https://tbpro.zendesk.com/agent/tickets/11532) · 2026-12-05T15:09 · Alias on verified custom domain disappeared, cannot be recreated, sending rejected
+- · [11511](https://tbpro.zendesk.com/agent/tickets/11511) · 2026-12-05T16:04 · cannot send emails with my domain
+- · [11898](https://tbpro.zendesk.com/agent/tickets/11898) · 2026-12-05T16:04 · Connect thundermail in Iphone app
 
 ---
 _**Legend:** 🔎 emerging pattern · 🔧 open GitHub issue · ✅ closed GitHub issue · 🔗 linked issue · 👍 positive CSAT · 👎 negative CSAT_
