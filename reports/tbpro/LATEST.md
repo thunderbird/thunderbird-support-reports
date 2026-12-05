@@ -1,6 +1,6 @@
 # Thundermail — Flight 8 Live Report · 2026-12-04
 
-_Updated: **2026-12-04 18:13 ET** · refreshes hourly_  
+_Updated: **2026-12-04 19:35 ET** · refreshes hourly_  
 _24h window: 2026-12-03T16:00 → 2026-12-04T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
@@ -11,10 +11,10 @@ Flight 8 is **day 117** of rollout — **35,000 invitees**, **1536 tickets** so 
 
 - **15** new tickets in last 24h · **14** solved in last 24h
 - **1536** tickets total since launch · contact rate **4%** of 35000 invitees
-- **CSAT (24h)**: 80%  (4 good / 1 bad)
+- **CSAT (24h)**: 100%  (4 good / 0 bad)
 - **CSAT (since launch)**: 95%  (249 good / 14 bad)
 - **New FeatureOS ideas (24h)**: 5 · **since launch**: 100
-- **Median AHT**: 179.9h · mean 175.3h (proxy: updated_at − created_at, 46 solved tickets)
+- **Median AHT**: 176.7h · mean 173.2h (proxy: updated_at − created_at, 44 solved tickets)
 
 ## Known problems — 24 problem(s), 218 incident(s)
 
@@ -398,6 +398,8 @@ Wenn ich da das gleiche Passwort verwenden, wie bei Thunderbird auf dem Mac-PC, 
 Danke für Ihr Hilfe. 
 Mfg
 Henning Gerken_
+- 👎 [11549](https://tbpro.zendesk.com/agent/tickets/11549) · _CalDAV-Synchronisierung fehlerhaft – Thunderbird, DAVx⁵ und Appointment_  
+  - Reason: **My issue wasn't resolved** · Comment: _musste mir alleine helfen und ein anderem weg nehmen aber das problem wurde nicht gelösst und es hat sich auch keiner gemeldet._
 - 👎 [11346](https://tbpro.zendesk.com/agent/tickets/11346) · _How Can I create a Contact List like for a mailing list for a club?_  
   - Reason: **The answer I got was unclear or unhelpful** · Comment: _Here is a copy of the message I was trying to send you. =Originally, I had 2 .jpg clips but I cannot get them to you from here.
  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -414,8 +416,6 @@ Finally, I have been using FireFox for years because I love the browser.
 
 Herb Lippe
  still need help? …_
-- 👎 [11549](https://tbpro.zendesk.com/agent/tickets/11549) · _CalDAV-Synchronisierung fehlerhaft – Thunderbird, DAVx⁵ und Appointment_  
-  - Reason: **My issue wasn't resolved** · Comment: _musste mir alleine helfen und ein anderem weg nehmen aber das problem wurde nicht gelösst und es hat sich auch keiner gemeldet._
 
 ## Refund & cancellation tickets (last 24h) — 1
 
@@ -439,9 +439,9 @@ Herb Lippe
 
 ## Status breakdown (cumulative)
 
-- **closed**: 1322
+- **closed**: 1324
 - **pending**: 118
-- **solved**: 46
+- **solved**: 44
 - **hold**: 34
 - **open**: 14
 - **new**: 2
@@ -519,19 +519,19 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 
 ## Tickets in last 24h — by theme
 
-### Appointment / calendar — 2 tickets
-
-- **[#12175](https://tbpro.zendesk.com/agent/tickets/12175)** · Synchronisation of calenders
-  > I have an issue with the CalDAV server. Synchronisation is not working properly and I cannot remove or reconnect. See attached screenshot. What to do?
-- **[#12159](https://tbpro.zendesk.com/agent/tickets/12159)** · CardDAV iOS compatibility — why: **change request** · how: **redirected**
-  > I added my Thundermail address book to my iPhone via CardDAV, but nothing appears after a synchronization. After some digging, it appears iOS chokes on vCard 4.0 formats when…
-
 ### Custom domain / DKIM / DNS — 2 tickets
 
 - **[#12176](https://tbpro.zendesk.com/agent/tickets/12176)** · Custom domain instructions don't work for Cloudflare — why: **confused** · how: **informed**
   > I'm trying to add custom domain, but the instructions provided don't match Cloudflare's settings so I can't make some records. What goes into the Weight field? I'm trying to move…
 - **[#12160](https://tbpro.zendesk.com/agent/tickets/12160)** · tm2 No DKIM key — why: **concerned** · how: **informed**
   > My domain is missing a DKIM key for tm2. I ran the domain checker tool and it told me to contact support about it. I have included the results in a screenshot added to the…
+
+### Appointment / calendar — 2 tickets
+
+- **[#12175](https://tbpro.zendesk.com/agent/tickets/12175)** · Synchronisation of calenders
+  > I have an issue with the CalDAV server. Synchronisation is not working properly and I cannot remove or reconnect. See attached screenshot. What to do?
+- **[#12159](https://tbpro.zendesk.com/agent/tickets/12159)** · CardDAV iOS compatibility — why: **change request** · how: **redirected**
+  > I added my Thundermail address book to my iPhone via CardDAV, but nothing appears after a synchronization. After some digging, it appears iOS chokes on vCard 4.0 formats when…
 
 ### Pricing — annual-only inquiry — 2 tickets
 
@@ -597,7 +597,7 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - [12164](https://tbpro.zendesk.com/agent/tickets/12164) · [pending] · 2026-12-04T07:44 · Refund
 - [12173](https://tbpro.zendesk.com/agent/tickets/12173) · [pending] · 2026-12-04T14:45 · About the plans and subscription.
 - [12175](https://tbpro.zendesk.com/agent/tickets/12175) · [open] · 2026-12-04T15:48 · Synchronisation of calenders
-- [12176](https://tbpro.zendesk.com/agent/tickets/12176) · [pending] · 2026-12-04T16:13 · Custom domain instructions don't work for Cloudflare
+- [12176](https://tbpro.zendesk.com/agent/tickets/12176) · [open] · 2026-12-04T16:13 · Custom domain instructions don't work for Cloudflare
 - [12180](https://tbpro.zendesk.com/agent/tickets/12180) · [pending] · 2026-12-04T19:08 · Please remove my name from your waiting list
 
 ## Solved — last 24h
