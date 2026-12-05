@@ -1,20 +1,20 @@
 # Thundermail — Flight 8 Live Report · 2026-12-05
 
-_Updated: **2026-12-05 09:14 ET** · refreshes hourly_  
+_Updated: **2026-12-05 10:13 ET** · refreshes hourly_  
 _24h window: 2026-12-04T16:00 → 2026-12-05T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
 
-Flight 8 is **day 118** of rollout — **35,000 invitees**, **1542 tickets** so far (4.4% contact rate). CSAT since launch: **95%**. Top theme: **Aliases**. **24 known problem(s)** being tracked.
+Flight 8 is **day 118** of rollout — **35,000 invitees**, **1543 tickets** so far (4.4% contact rate). CSAT since launch: **95%**. Top theme: **Aliases**. **24 known problem(s)** being tracked.
 
 ## At a glance
 
-- **8** new tickets in last 24h · **0** solved in last 24h
-- **1542** tickets total since launch · contact rate **4%** of 35000 invitees
+- **9** new tickets in last 24h · **2** solved in last 24h
+- **1543** tickets total since launch · contact rate **4%** of 35000 invitees
 - **CSAT (24h)**: 80%  (4 good / 1 bad)
 - **CSAT (since launch)**: 95%  (250 good / 14 bad)
 - **New FeatureOS ideas (24h)**: 1 · **since launch**: 100
-- **Median AHT**: 175.5h · mean 173.3h (proxy: updated_at − created_at, 41 solved tickets)
+- **Median AHT**: 175.5h · mean 177.0h (proxy: updated_at − created_at, 43 solved tickets)
 
 ## Known problems — 24 problem(s), 218 incident(s)
 
@@ -276,7 +276,7 @@ Flight 8 is **day 118** of rollout — **35,000 invitees**, **1542 tickets** so 
 - ✅ GitHub: [thunderbird/thunderbird-accounts#1513](https://github.com/thunderbird/thunderbird-accounts/issues/1513) · _Adding an alias can result in ""You cannot use this email address"_
 - 5 incident(s):
   - [#11511](https://tbpro.zendesk.com/agent/tickets/11511) · [pending] · 2026-11-20 · _cannot send emails with my domain_
-  - [#11532](https://tbpro.zendesk.com/agent/tickets/11532) · [pending] · 2026-11-20 · _Alias on verified custom domain disappeared, cannot be recreated, sending rejected_
+  - [#11532](https://tbpro.zendesk.com/agent/tickets/11532) · [solved] · 2026-11-20 · _Alias on verified custom domain disappeared, cannot be recreated, sending rejected_
   - [#11573](https://tbpro.zendesk.com/agent/tickets/11573) · [closed] · 2026-11-22 · _Cannot create [email] or a catch-all - "You cannot use this email address", while other aliases on the same domain work_
   - [#11662](https://tbpro.zendesk.com/agent/tickets/11662) · [hold] · 2026-11-24 · _Delivered-To headers are inconsistent for custom domain_
   - [#11678](https://tbpro.zendesk.com/agent/tickets/11678) · [solved] · 2026-11-24 · _After recent maintenance can't send emails from Thunderbird (desktop, Android)_
@@ -431,16 +431,16 @@ _(none in last 24h)_
 ## Status breakdown (cumulative)
 
 - **closed**: 1326
-- **pending**: 111
-- **solved**: 41
+- **pending**: 109
+- **solved**: 43
 - **hold**: 33
 - **open**: 23
-- **new**: 8
+- **new**: 9
 
 ## Service (cumulative)
 
 - **Account Hub**: 848
-- **Thundermail**: 571
+- **Thundermail**: 572
 - **Send**: 32
 - **Appointment**: 20
 
@@ -510,8 +510,10 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 
 ## Tickets in last 24h — by theme
 
-### Other / uncategorized — 5 tickets
+### Other / uncategorized — 6 tickets
 
+- **[#12207](https://tbpro.zendesk.com/agent/tickets/12207)** · HIPAA
+  > I'm curious to know if Thundermail is/will be HIPAA compliant?
 - **[#12192](https://tbpro.zendesk.com/agent/tickets/12192)** · 行代
   > password が違うと言ってる
 - **[#12191](https://tbpro.zendesk.com/agent/tickets/12191)** · Password 
@@ -548,10 +550,12 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - [12197](https://tbpro.zendesk.com/agent/tickets/12197) · [new] · 2026-12-05T09:26 · Own Domain number of eMail addresses
 - [12199](https://tbpro.zendesk.com/agent/tickets/12199) · [new] · 2026-12-05T10:35 · What is my address
 - [12205](https://tbpro.zendesk.com/agent/tickets/12205) · [new] · 2026-12-05T14:14 · Forwarding all emails from thunder mail to google or apple, how?
+- [12207](https://tbpro.zendesk.com/agent/tickets/12207) · [new] · 2026-12-05T14:51 · HIPAA
 
 ## Solved — last 24h
 
-_(none)_
+- · [11906](https://tbpro.zendesk.com/agent/tickets/11906) · 2026-12-05T15:01 · warum kann ich mehr auf mein konto zugreifen
+- · [11532](https://tbpro.zendesk.com/agent/tickets/11532) · 2026-12-05T15:09 · Alias on verified custom domain disappeared, cannot be recreated, sending rejected
 
 ---
 _**Legend:** 🔎 emerging pattern · 🔧 open GitHub issue · ✅ closed GitHub issue · 🔗 linked issue · 👍 positive CSAT · 👎 negative CSAT_
