@@ -1,16 +1,16 @@
 # Thundermail — Flight 8 Live Report · 2026-12-05
 
-_Updated: **2026-12-05 13:17 ET** · refreshes hourly_  
+_Updated: **2026-12-05 14:12 ET** · refreshes hourly_  
 _24h window: 2026-12-04T16:00 → 2026-12-05T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
 
-Flight 8 is **day 118** of rollout — **35,000 invitees**, **1546 tickets** so far (4.4% contact rate). CSAT since launch: **95%**. Top theme: **Aliases**. **24 known problem(s)** being tracked.
+Flight 8 is **day 118** of rollout — **35,000 invitees**, **1548 tickets** so far (4.4% contact rate). CSAT since launch: **95%**. Top theme: **Aliases**. **24 known problem(s)** being tracked.
 
 ## At a glance
 
-- **12** new tickets in last 24h · **11** solved in last 24h
-- **1546** tickets total since launch · contact rate **4%** of 35000 invitees
+- **14** new tickets in last 24h · **11** solved in last 24h
+- **1548** tickets total since launch · contact rate **4%** of 35000 invitees
 - **CSAT (24h)**: 80%  (4 good / 1 bad)
 - **CSAT (since launch)**: 95%  (250 good / 14 bad)
 - **New FeatureOS ideas (24h)**: 7 · **since launch**: 100
@@ -443,16 +443,16 @@ _(none in last 24h)_
 ## Status breakdown (cumulative)
 
 - **closed**: 1334
-- **pending**: 102
+- **pending**: 101
 - **solved**: 42
 - **hold**: 33
-- **open**: 23
-- **new**: 12
+- **open**: 24
+- **new**: 14
 
 ## Service (cumulative)
 
-- **Account Hub**: 848
-- **Thundermail**: 574
+- **Account Hub**: 849
+- **Thundermail**: 575
 - **Send**: 32
 - **Appointment**: 20
 
@@ -546,6 +546,16 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - **[#12197](https://tbpro.zendesk.com/agent/tickets/12197)** · Own Domain number of eMail addresses
   > If I have my own domain how many eMail addresses (not aliases) can I have?
 
+### App setup / configuration — 1 tickets
+
+- **[#12220](https://tbpro.zendesk.com/agent/tickets/12220)** · Trouble signing in
+  > I think I have multiple passwords: thundermail seems to require two. There also is an app password. I use dashlane and am trying to get set up.
+
+### Thunderbird for Android + Thundermail — 1 tickets
+
+- **[#12219](https://tbpro.zendesk.com/agent/tickets/12219)** · Settings?
+  > Thundermail and thunderbird android were working fine, then I got this message. It doesn't explain what is wrong. I'd love to be able to see logs as I've got frequent "cannot…
+
 ### Account access issues — 1 tickets
 
 - **[#12212](https://tbpro.zendesk.com/agent/tickets/12212)** · Thundermail sign up
@@ -575,6 +585,8 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - [12212](https://tbpro.zendesk.com/agent/tickets/12212) · [new] · 2026-12-05T16:05 · Thundermail sign up
 - [12215](https://tbpro.zendesk.com/agent/tickets/12215) · [new] · 2026-12-05T16:44 · Alias
 - [12216](https://tbpro.zendesk.com/agent/tickets/12216) · [new] · 2026-12-05T17:09 · connexion 
+- [12219](https://tbpro.zendesk.com/agent/tickets/12219) · [new] · 2026-12-05T18:27 · Settings?
+- [12220](https://tbpro.zendesk.com/agent/tickets/12220) · [new] · 2026-12-05T19:06 · Trouble signing in
 
 ## Solved — last 24h
 
