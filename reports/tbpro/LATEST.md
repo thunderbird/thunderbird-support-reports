@@ -1,6 +1,6 @@
 # Thundermail — Flight 8 Live Report · 2026-12-06
 
-_Updated: **2026-12-06 14:12 ET** · refreshes hourly_  
+_Updated: **2026-12-06 15:14 ET** · refreshes hourly_  
 _24h window: 2026-12-05T16:00 → 2026-12-06T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
@@ -595,11 +595,11 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - · [11945](https://tbpro.zendesk.com/agent/tickets/11945) · 2026-12-06T19:01 · Account page not loading
 - · [11918](https://tbpro.zendesk.com/agent/tickets/11918) · 2026-12-06T19:01 · forgot password
 - · [12008](https://tbpro.zendesk.com/agent/tickets/12008) · 2026-12-06T19:01 · kan niet inloggen in thunderbird heb thunderbird al opnieuw geïnstalleerd
-- · [11953](https://tbpro.zendesk.com/agent/tickets/11953) · 2026-12-06T19:01 · not receiving email
 - · [12004](https://tbpro.zendesk.com/agent/tickets/12004) · 2026-12-06T19:01 · esqueci a password
 - · [11872](https://tbpro.zendesk.com/agent/tickets/11872) · 2026-12-06T19:08 · trouble with first log in attemps
 - · [11618](https://tbpro.zendesk.com/agent/tickets/11618) · 2026-12-06T19:08 · Critical: Catch-all alias disappeared and cannot be recreated – 550 Mailbox does not exist
 - · [11987](https://tbpro.zendesk.com/agent/tickets/11987) · 2026-12-06T19:11 · Custom Domain Alias Inquiry
+- · [11953](https://tbpro.zendesk.com/agent/tickets/11953) · 2026-12-06T19:12 · not receiving email
 
 ---
 _**Legend:** 🔎 emerging pattern · 🔧 open GitHub issue · ✅ closed GitHub issue · 🔗 linked issue · 👍 positive CSAT · 👎 negative CSAT_
