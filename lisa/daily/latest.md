@@ -1,6 +1,6 @@
 # Thundermail — Flight 8 Live Report · 2026-12-06
 
-_Updated: **2026-12-06 17:14 ET** · refreshes hourly_  
+_Updated: **2026-12-06 18:13 ET** · refreshes hourly_  
 _24h window: 2026-12-05T16:00 → 2026-12-06T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
@@ -9,12 +9,12 @@ Flight 8 is **day 119** of rollout — **35,000 invitees**, **1560 tickets** so 
 
 ## At a glance
 
-- **9** new tickets in last 24h · **33** solved in last 24h
+- **9** new tickets in last 24h · **31** solved in last 24h
 - **1560** tickets total since launch · contact rate **4%** of 35000 invitees
 - **CSAT (24h)**: 100%  (3 good / 0 bad)
 - **CSAT (since launch)**: 95%  (250 good / 14 bad)
 - **New FeatureOS ideas (24h)**: 1 · **since launch**: 100
-- **Median AHT**: 149.5h · mean 167.8h (proxy: updated_at − created_at, 65 solved tickets)
+- **Median AHT**: 151.9h · mean 166.8h (proxy: updated_at − created_at, 68 solved tickets)
 
 ## Known problems — 24 problem(s), 217 incident(s)
 
@@ -433,8 +433,8 @@ Herb Lippe
 ## Status breakdown (cumulative)
 
 - **closed**: 1344
-- **pending**: 65
-- **solved**: 65
+- **solved**: 68
+- **pending**: 62
 - **open**: 31
 - **hold**: 29
 - **new**: 26
@@ -562,8 +562,6 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 
 ## Solved — last 24h
 
-- · [11939](https://tbpro.zendesk.com/agent/tickets/11939) · 2026-12-05T22:11 · SMTP unauthorised for alias
-- · [11927](https://tbpro.zendesk.com/agent/tickets/11927) · 2026-12-05T22:11 · google integration
 - · [11967](https://tbpro.zendesk.com/agent/tickets/11967) · 2026-12-05T23:01 · Cancel Subscription
 - · [11964](https://tbpro.zendesk.com/agent/tickets/11964) · 2026-12-05T23:01 · sub
 - · [11962](https://tbpro.zendesk.com/agent/tickets/11962) · 2026-12-05T23:03 · refund request
