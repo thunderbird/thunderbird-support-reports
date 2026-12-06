@@ -1,6 +1,6 @@
 # Thundermail — Flight 8 Live Report · 2026-12-06
 
-_Updated: **2026-12-06 11:15 ET** · refreshes hourly_  
+_Updated: **2026-12-06 12:13 ET** · refreshes hourly_  
 _24h window: 2026-12-05T16:00 → 2026-12-06T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
@@ -9,12 +9,12 @@ Flight 8 is **day 119** of rollout — **35,000 invitees**, **1558 tickets** so 
 
 ## At a glance
 
-- **8** new tickets in last 24h · **16** solved in last 24h
+- **8** new tickets in last 24h · **24** solved in last 24h
 - **1558** tickets total since launch · contact rate **4%** of 35000 invitees
 - **CSAT (24h)**: 100%  (2 good / 0 bad)
 - **CSAT (since launch)**: 95%  (250 good / 14 bad)
 - **New FeatureOS ideas (24h)**: 1 · **since launch**: 100
-- **Median AHT**: 152.6h · mean 161.0h (proxy: updated_at − created_at, 49 solved tickets)
+- **Median AHT**: 149.1h · mean 159.6h (proxy: updated_at − created_at, 55 solved tickets)
 
 ## Known problems — 24 problem(s), 218 incident(s)
 
@@ -28,7 +28,7 @@ Flight 8 is **day 119** of rollout — **35,000 invitees**, **1558 tickets** so 
   - [#10641](https://tbpro.zendesk.com/agent/tickets/10641) · [closed] · 2026-10-31 · _Thundermail acces_
   - [#10848](https://tbpro.zendesk.com/agent/tickets/10848) · [closed] · 2026-11-05 · _password_
   - [#12103](https://tbpro.zendesk.com/agent/tickets/12103) · [pending] · 2026-12-02 · _How do I verify my account_
-  - [#12144](https://tbpro.zendesk.com/agent/tickets/12144) · [pending] · 2026-12-03 · _Can't sign in after setting up my password_
+  - [#12144](https://tbpro.zendesk.com/agent/tickets/12144) · [open] · 2026-12-03 · _Can't sign in after setting up my password_
 
 ### [#6905](https://tbpro.zendesk.com/agent/tickets/6905) · [closed] · [stormbox/60] Missing Custom Aliases from 'From' dropdown in Webmail
 - ✅ GitHub: [thunderbird/stormbox#60](https://github.com/thunderbird/stormbox/issues/60) · _Webmail - no mail from own domain_
@@ -180,7 +180,7 @@ Flight 8 is **day 119** of rollout — **35,000 invitees**, **1558 tickets** so 
   - [#11956](https://tbpro.zendesk.com/agent/tickets/11956) · [solved] · 2026-11-30 · _Thundermail annual subscription refund request_
   - [#11962](https://tbpro.zendesk.com/agent/tickets/11962) · [solved] · 2026-11-30 · _refund request_
   - [#11968](https://tbpro.zendesk.com/agent/tickets/11968) · [pending] · 2026-11-30 · _Please cancel my subscription to Thundermail and issue a refund_
-  - [#11972](https://tbpro.zendesk.com/agent/tickets/11972) · [pending] · 2026-11-30 · _Cancellation & Refund_
+  - [#11972](https://tbpro.zendesk.com/agent/tickets/11972) · [solved] · 2026-11-30 · _Cancellation & Refund_
   - [#12034](https://tbpro.zendesk.com/agent/tickets/12034) · [pending] · 2026-12-01 · _Cancel account, refund_
   - [#12088](https://tbpro.zendesk.com/agent/tickets/12088) · [pending] · 2026-12-02 · _Cancel Account _
   - [#12146](https://tbpro.zendesk.com/agent/tickets/12146) · [pending] · 2026-12-03 · _Cancel Thundermail_
@@ -432,10 +432,10 @@ Herb Lippe
 ## Status breakdown (cumulative)
 
 - **closed**: 1342
-- **pending**: 85
-- **solved**: 49
+- **pending**: 77
+- **solved**: 55
 - **hold**: 31
-- **open**: 27
+- **open**: 29
 - **new**: 24
 
 ## Service (cumulative)
@@ -574,6 +574,14 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - · [11798](https://tbpro.zendesk.com/agent/tickets/11798) · 2026-12-06T06:02 · Inundaed by emails
 - · [11906](https://tbpro.zendesk.com/agent/tickets/11906) · 2026-12-06T16:01 · warum kann ich mehr auf mein konto zugreifen
 - · [11532](https://tbpro.zendesk.com/agent/tickets/11532) · 2026-12-06T16:01 · Alias on verified custom domain disappeared, cannot be recreated, sending rejected
+- · [11898](https://tbpro.zendesk.com/agent/tickets/11898) · 2026-12-06T17:01 · Connect thundermail in Iphone app
+- · [11511](https://tbpro.zendesk.com/agent/tickets/11511) · 2026-12-06T17:01 · cannot send emails with my domain
+- · [11973](https://tbpro.zendesk.com/agent/tickets/11973) · 2026-12-06T17:07 · thundermail says this name is taken !,, this is my thunderbird name,.. can you fix this ?,,[email] i
+- · [11925](https://tbpro.zendesk.com/agent/tickets/11925) · 2026-12-06T17:07 · Thunder mail VAT number and business invoice
+- · [11972](https://tbpro.zendesk.com/agent/tickets/11972) · 2026-12-06T17:09 · Cancellation & Refund
+- · [12000](https://tbpro.zendesk.com/agent/tickets/12000) · 2026-12-06T17:09 · Custom Domain Verification
+- · [11963](https://tbpro.zendesk.com/agent/tickets/11963) · 2026-12-06T17:10 · Can't access new accoutn
+- · [11984](https://tbpro.zendesk.com/agent/tickets/11984) · 2026-12-06T17:11 · US-based - data from Canada transferred to US
 
 ---
 _**Legend:** 🔎 emerging pattern · 🔧 open GitHub issue · ✅ closed GitHub issue · 🔗 linked issue · 👍 positive CSAT · 👎 negative CSAT_
