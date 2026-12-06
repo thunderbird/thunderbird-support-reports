@@ -1,16 +1,16 @@
 # Thundermail — Flight 8 Live Report · 2026-12-06
 
-_Updated: **2026-12-06 02:15 ET** · refreshes hourly_  
+_Updated: **2026-12-06 03:18 ET** · refreshes hourly_  
 _24h window: 2026-12-05T16:00 → 2026-12-06T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
 
-Flight 8 is **day 119** of rollout — **35,000 invitees**, **1553 tickets** so far (4.4% contact rate). CSAT since launch: **95%**. Top theme: **Aliases**. **24 known problem(s)** being tracked.
+Flight 8 is **day 119** of rollout — **35,000 invitees**, **1555 tickets** so far (4.4% contact rate). CSAT since launch: **95%**. Top theme: **Aliases**. **24 known problem(s)** being tracked.
 
 ## At a glance
 
-- **3** new tickets in last 24h · **14** solved in last 24h
-- **1553** tickets total since launch · contact rate **4%** of 35000 invitees
+- **5** new tickets in last 24h · **14** solved in last 24h
+- **1555** tickets total since launch · contact rate **4%** of 35000 invitees
 - **CSAT (24h)**: 100%  (2 good / 0 bad)
 - **CSAT (since launch)**: 95%  (250 good / 14 bad)
 - **New FeatureOS ideas (24h)**: 1 · **since launch**: 100
@@ -417,9 +417,10 @@ Finally, I have been using FireFox for years because I love the browser.
 Herb Lippe
  still need help? …_
 
-## Refund & cancellation tickets (last 24h) — 0
+## Refund & cancellation tickets (last 24h) — 1
 
-_(none in last 24h)_
+- [12232](https://tbpro.zendesk.com/agent/tickets/12232) · [new] · _Refund on subscription_
+  > Hi, I had subscribed to Thunderbird Pro few days ago and I have been having few issues that is stopping me from using thundermail as my daily driver.. Calendar is quite important for me and since its not available as of…
 
 ## New ideas on FeatureOS
 
@@ -435,12 +436,12 @@ _(none in last 24h)_
 - **solved**: 50
 - **hold**: 33
 - **open**: 25
-- **new**: 19
+- **new**: 21
 
 ## Service (cumulative)
 
 - **Account Hub**: 850
-- **Thundermail**: 578
+- **Thundermail**: 580
 - **Send**: 32
 - **Appointment**: 20
 
@@ -510,6 +511,18 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 
 ## Tickets in last 24h — by theme
 
+### Account access issues — 2 tickets
+
+- **[#12231](https://tbpro.zendesk.com/agent/tickets/12231)** · Forgot Password
+  > Cannot change password
+- **[#12225](https://tbpro.zendesk.com/agent/tickets/12225)** · Registered [email] but can't log in now
+  > I registered this email, but didn't pay right away. Now I can't log in to pay you.
+
+### Pricing / monthly plan / free tier — 1 tickets
+
+- **[#12232](https://tbpro.zendesk.com/agent/tickets/12232)** · Refund on subscription
+  > Hi, I had subscribed to Thunderbird Pro few days ago and I have been having few issues that is stopping me from using thundermail as my daily driver.. Calendar is quite important…
+
 ### Subscription / billing / refund / cancel — 1 tickets
 
 - **[#12229](https://tbpro.zendesk.com/agent/tickets/12229)** · Trying to set up Thundermail account
@@ -520,16 +533,13 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - **[#12228](https://tbpro.zendesk.com/agent/tickets/12228)** · Account cancellation
   > I understand that Thundermail is in a rather early stage of development. But I think it doesn’t meet my expectations yet. So I’d like you to close my account and delete all data…
 
-### Account access issues — 1 tickets
-
-- **[#12225](https://tbpro.zendesk.com/agent/tickets/12225)** · Registered [email] but can't log in now
-  > I registered this email, but didn't pay right away. Now I can't log in to pay you.
-
 ## New tickets — last 24h
 
 - [12225](https://tbpro.zendesk.com/agent/tickets/12225) · [new] · 2026-12-05T21:34 · Registered [email] but can't log in now
 - [12228](https://tbpro.zendesk.com/agent/tickets/12228) · [new] · 2026-12-05T22:55 · Account cancellation
 - [12229](https://tbpro.zendesk.com/agent/tickets/12229) · [new] · 2026-12-06T00:04 · Trying to set up Thundermail account
+- [12231](https://tbpro.zendesk.com/agent/tickets/12231) · [new] · 2026-12-06T07:40 · Forgot Password
+- [12232](https://tbpro.zendesk.com/agent/tickets/12232) · [new] · 2026-12-06T07:58 · Refund on subscription
 
 ## Solved — last 24h
 
