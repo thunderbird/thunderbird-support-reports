@@ -1,6 +1,6 @@
 # Thundermail — Flight 8 Live Report · 2026-12-05
 
-_Updated: **2026-12-05 20:15 ET** · refreshes hourly_  
+_Updated: **2026-12-05 21:21 ET** · refreshes hourly_  
 _24h window: 2026-12-04T16:00 → 2026-12-05T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
@@ -184,7 +184,7 @@ Flight 8 is **day 118** of rollout — **35,000 invitees**, **1553 tickets** so 
   - [#12034](https://tbpro.zendesk.com/agent/tickets/12034) · [pending] · 2026-12-01 · _Cancel account, refund_
   - [#12088](https://tbpro.zendesk.com/agent/tickets/12088) · [pending] · 2026-12-02 · _Cancel Account _
   - [#12146](https://tbpro.zendesk.com/agent/tickets/12146) · [pending] · 2026-12-03 · _Cancel Thundermail_
-  - [#12155](https://tbpro.zendesk.com/agent/tickets/12155) · [pending] · 2026-12-03 · _Early Bird Subscription Refund Request_
+  - [#12155](https://tbpro.zendesk.com/agent/tickets/12155) · [open] · 2026-12-03 · _Early Bird Subscription Refund Request_
 
 ### [#8686](https://tbpro.zendesk.com/agent/tickets/8686) · [hold] · [stormbox/131] Aliases are not tied to JMAP identities
 - ✅ GitHub: [thunderbird/stormbox#131](https://github.com/thunderbird/stormbox/issues/131) · _Aliases are not tied to JMAP identities_
@@ -444,10 +444,10 @@ Herb Lippe
 ## Status breakdown (cumulative)
 
 - **closed**: 1341
-- **pending**: 87
+- **pending**: 86
 - **solved**: 49
 - **hold**: 33
-- **open**: 24
+- **open**: 25
 - **new**: 19
 
 ## Service (cumulative)
