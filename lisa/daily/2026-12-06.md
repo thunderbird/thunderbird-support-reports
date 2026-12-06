@@ -1,6 +1,6 @@
 # Thundermail — Flight 8 Live Report · 2026-12-06
 
-_Updated: **2026-12-06 00:15 ET** · refreshes hourly_  
+_Updated: **2026-12-06 01:23 ET** · refreshes hourly_  
 _24h window: 2026-12-05T16:00 → 2026-12-06T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
@@ -9,12 +9,12 @@ Flight 8 is **day 119** of rollout — **35,000 invitees**, **1553 tickets** so 
 
 ## At a glance
 
-- **3** new tickets in last 24h · **13** solved in last 24h
+- **3** new tickets in last 24h · **14** solved in last 24h
 - **1553** tickets total since launch · contact rate **4%** of 35000 invitees
 - **CSAT (24h)**: 100%  (2 good / 0 bad)
 - **CSAT (since launch)**: 95%  (250 good / 14 bad)
 - **New FeatureOS ideas (24h)**: 1 · **since launch**: 100
-- **Median AHT**: 149.1h · mean 156.0h (proxy: updated_at − created_at, 49 solved tickets)
+- **Median AHT**: 149.8h · mean 157.6h (proxy: updated_at − created_at, 50 solved tickets)
 
 ## Known problems — 24 problem(s), 218 incident(s)
 
@@ -431,8 +431,8 @@ _(none in last 24h)_
 ## Status breakdown (cumulative)
 
 - **closed**: 1341
-- **pending**: 86
-- **solved**: 49
+- **pending**: 85
+- **solved**: 50
 - **hold**: 33
 - **open**: 25
 - **new**: 19
@@ -546,6 +546,7 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - · [11959](https://tbpro.zendesk.com/agent/tickets/11959) · 2026-12-05T23:03 · Paddle Subscription Email Update
 - · [11978](https://tbpro.zendesk.com/agent/tickets/11978) · 2026-12-06T01:03 · Email Reminder
 - · [11969](https://tbpro.zendesk.com/agent/tickets/11969) · 2026-12-06T01:03 · Stuck on payment processing screen
+- · [11798](https://tbpro.zendesk.com/agent/tickets/11798) · 2026-12-06T06:02 · Inundaed by emails
 
 ---
 _**Legend:** 🔎 emerging pattern · 🔧 open GitHub issue · ✅ closed GitHub issue · 🔗 linked issue · 👍 positive CSAT · 👎 negative CSAT_
