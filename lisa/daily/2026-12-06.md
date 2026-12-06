@@ -1,6 +1,6 @@
 # Thundermail — Flight 8 Live Report · 2026-12-06
 
-_Updated: **2026-12-06 12:13 ET** · refreshes hourly_  
+_Updated: **2026-12-06 13:16 ET** · refreshes hourly_  
 _24h window: 2026-12-05T16:00 → 2026-12-06T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
@@ -9,12 +9,12 @@ Flight 8 is **day 119** of rollout — **35,000 invitees**, **1558 tickets** so 
 
 ## At a glance
 
-- **8** new tickets in last 24h · **24** solved in last 24h
+- **8** new tickets in last 24h · **29** solved in last 24h
 - **1558** tickets total since launch · contact rate **4%** of 35000 invitees
-- **CSAT (24h)**: 100%  (2 good / 0 bad)
+- **CSAT (24h)**: 100%  (3 good / 0 bad)
 - **CSAT (since launch)**: 95%  (250 good / 14 bad)
 - **New FeatureOS ideas (24h)**: 1 · **since launch**: 100
-- **Median AHT**: 149.1h · mean 159.6h (proxy: updated_at − created_at, 55 solved tickets)
+- **Median AHT**: 149.8h · mean 161.9h (proxy: updated_at − created_at, 56 solved tickets)
 
 ## Known problems — 24 problem(s), 218 incident(s)
 
@@ -431,11 +431,11 @@ Herb Lippe
 
 ## Status breakdown (cumulative)
 
-- **closed**: 1342
-- **pending**: 77
-- **solved**: 55
+- **closed**: 1343
+- **pending**: 74
+- **solved**: 56
 - **hold**: 31
-- **open**: 29
+- **open**: 30
 - **new**: 24
 
 ## Service (cumulative)
@@ -582,6 +582,11 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - · [12000](https://tbpro.zendesk.com/agent/tickets/12000) · 2026-12-06T17:09 · Custom Domain Verification
 - · [11963](https://tbpro.zendesk.com/agent/tickets/11963) · 2026-12-06T17:10 · Can't access new accoutn
 - · [11984](https://tbpro.zendesk.com/agent/tickets/11984) · 2026-12-06T17:11 · US-based - data from Canada transferred to US
+- · [11908](https://tbpro.zendesk.com/agent/tickets/11908) · 2026-12-06T18:01 · Expired Waitlist Token?
+- · [11894](https://tbpro.zendesk.com/agent/tickets/11894) · 2026-12-06T18:01 · Re: [Thundermail] Re: set up filter for a folder
+- · [11875](https://tbpro.zendesk.com/agent/tickets/11875) · 2026-12-06T18:01 · oubli du mot de passe
+- · [12009](https://tbpro.zendesk.com/agent/tickets/12009) · 2026-12-06T18:03 · Didn't have a choice between [domain] and [domain]
+- · [11980](https://tbpro.zendesk.com/agent/tickets/11980) · 2026-12-06T18:04 · email and video
 
 ---
 _**Legend:** 🔎 emerging pattern · 🔧 open GitHub issue · ✅ closed GitHub issue · 🔗 linked issue · 👍 positive CSAT · 👎 negative CSAT_
