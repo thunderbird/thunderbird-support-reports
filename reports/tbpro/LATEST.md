@@ -1,6 +1,6 @@
 # Thundermail — Flight 8 Live Report · 2026-12-05
 
-_Updated: **2026-12-05 19:38 ET** · refreshes hourly_  
+_Updated: **2026-12-05 20:15 ET** · refreshes hourly_  
 _24h window: 2026-12-04T16:00 → 2026-12-05T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
@@ -14,7 +14,7 @@ Flight 8 is **day 118** of rollout — **35,000 invitees**, **1553 tickets** so 
 - **CSAT (24h)**: 67%  (4 good / 2 bad)
 - **CSAT (since launch)**: 95%  (250 good / 14 bad)
 - **New FeatureOS ideas (24h)**: 7 · **since launch**: 100
-- **Median AHT**: 150.6h · mean 157.4h (proxy: updated_at − created_at, 47 solved tickets)
+- **Median AHT**: 149.1h · mean 156.0h (proxy: updated_at − created_at, 49 solved tickets)
 
 ## Known problems — 24 problem(s), 218 incident(s)
 
@@ -304,9 +304,9 @@ Flight 8 is **day 118** of rollout — **35,000 invitees**, **1553 tickets** so 
 - 5 incident(s):
   - [#11961](https://tbpro.zendesk.com/agent/tickets/11961) · [solved] · 2026-11-30 · _Account setup not completing_
   - [#11965](https://tbpro.zendesk.com/agent/tickets/11965) · [open] · 2026-11-30 · _Paid Early Bird account still shows "payment is being processed"_
-  - [#11969](https://tbpro.zendesk.com/agent/tickets/11969) · [pending] · 2026-11-30 · _Stuck on payment processing screen_
+  - [#11969](https://tbpro.zendesk.com/agent/tickets/11969) · [solved] · 2026-11-30 · _Stuck on payment processing screen_
   - [#11975](https://tbpro.zendesk.com/agent/tickets/11975) · [solved] · 2026-11-30 · _"Your payment is being processed."_
-  - [#11978](https://tbpro.zendesk.com/agent/tickets/11978) · [pending] · 2026-11-30 · _Email Reminder_
+  - [#11978](https://tbpro.zendesk.com/agent/tickets/11978) · [solved] · 2026-11-30 · _Email Reminder_
 
 ### [#12087](https://tbpro.zendesk.com/agent/tickets/12087) · [hold] · [thunderbird-accounts/1542] Fix sending from addresses covered by a catchall/wildcard
 - 🔧 GitHub: [thunderbird/thunderbird-accounts#1517](https://github.com/thunderbird/thunderbird-accounts/issues/1517) · _Stalwart 0.16 regression: Sending from an address covered only by a catch-all fa_
@@ -444,8 +444,8 @@ Herb Lippe
 ## Status breakdown (cumulative)
 
 - **closed**: 1341
-- **pending**: 89
-- **solved**: 47
+- **pending**: 87
+- **solved**: 49
 - **hold**: 33
 - **open**: 24
 - **new**: 19
