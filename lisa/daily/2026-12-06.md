@@ -1,20 +1,20 @@
 # Thundermail — Flight 8 Live Report · 2026-12-06
 
-_Updated: **2026-12-06 10:13 ET** · refreshes hourly_  
+_Updated: **2026-12-06 11:15 ET** · refreshes hourly_  
 _24h window: 2026-12-05T16:00 → 2026-12-06T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
 
-Flight 8 is **day 119** of rollout — **35,000 invitees**, **1557 tickets** so far (4.4% contact rate). CSAT since launch: **95%**. Top theme: **Aliases**. **24 known problem(s)** being tracked.
+Flight 8 is **day 119** of rollout — **35,000 invitees**, **1558 tickets** so far (4.5% contact rate). CSAT since launch: **95%**. Top theme: **Aliases**. **24 known problem(s)** being tracked.
 
 ## At a glance
 
-- **7** new tickets in last 24h · **14** solved in last 24h
-- **1557** tickets total since launch · contact rate **4%** of 35000 invitees
+- **8** new tickets in last 24h · **16** solved in last 24h
+- **1558** tickets total since launch · contact rate **4%** of 35000 invitees
 - **CSAT (24h)**: 100%  (2 good / 0 bad)
 - **CSAT (since launch)**: 95%  (250 good / 14 bad)
 - **New FeatureOS ideas (24h)**: 1 · **since launch**: 100
-- **Median AHT**: 150.6h · mean 159.9h (proxy: updated_at − created_at, 49 solved tickets)
+- **Median AHT**: 152.6h · mean 161.0h (proxy: updated_at − created_at, 49 solved tickets)
 
 ## Known problems — 24 problem(s), 218 incident(s)
 
@@ -436,12 +436,12 @@ Herb Lippe
 - **solved**: 49
 - **hold**: 31
 - **open**: 27
-- **new**: 23
+- **new**: 24
 
 ## Service (cumulative)
 
 - **Account Hub**: 851
-- **Thundermail**: 580
+- **Thundermail**: 581
 - **Send**: 33
 - **Appointment**: 20
 
@@ -525,6 +525,11 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - **[#12225](https://tbpro.zendesk.com/agent/tickets/12225)** · Registered [email] but can't log in now
   > I registered this email, but didn't pay right away. Now I can't log in to pay you.
 
+### Custom domain / DKIM / DNS — 1 tickets
+
+- **[#12243](https://tbpro.zendesk.com/agent/tickets/12243)** · Setting up custom domain
+  > Network solutions requires IP address to be entered for the email to be setup
+
 ### Aliases — 1 tickets
 
 - **[#12234](https://tbpro.zendesk.com/agent/tickets/12234)** · Can not send e-mail from account
@@ -549,6 +554,7 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - [12232](https://tbpro.zendesk.com/agent/tickets/12232) · [new] · 2026-12-06T07:58 · Refund on subscription
 - [12234](https://tbpro.zendesk.com/agent/tickets/12234) · [new] · 2026-12-06T10:34 · Can not send e-mail from account
 - [12236](https://tbpro.zendesk.com/agent/tickets/12236) · [new] · 2026-12-06T13:59 · change recovery email address
+- [12243](https://tbpro.zendesk.com/agent/tickets/12243) · [new] · 2026-12-06T16:06 · Setting up custom domain
 
 ## Solved — last 24h
 
@@ -566,6 +572,8 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - · [11978](https://tbpro.zendesk.com/agent/tickets/11978) · 2026-12-06T01:03 · Email Reminder
 - · [11969](https://tbpro.zendesk.com/agent/tickets/11969) · 2026-12-06T01:03 · Stuck on payment processing screen
 - · [11798](https://tbpro.zendesk.com/agent/tickets/11798) · 2026-12-06T06:02 · Inundaed by emails
+- · [11906](https://tbpro.zendesk.com/agent/tickets/11906) · 2026-12-06T16:01 · warum kann ich mehr auf mein konto zugreifen
+- · [11532](https://tbpro.zendesk.com/agent/tickets/11532) · 2026-12-06T16:01 · Alias on verified custom domain disappeared, cannot be recreated, sending rejected
 
 ---
 _**Legend:** 🔎 emerging pattern · 🔧 open GitHub issue · ✅ closed GitHub issue · 🔗 linked issue · 👍 positive CSAT · 👎 negative CSAT_
