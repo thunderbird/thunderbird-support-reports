@@ -1,20 +1,20 @@
 # Thundermail — Flight 8 Live Report · 2026-12-06
 
-_Updated: **2026-12-06 08:13 ET** · refreshes hourly_  
+_Updated: **2026-12-06 09:14 ET** · refreshes hourly_  
 _24h window: 2026-12-05T16:00 → 2026-12-06T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
 
-Flight 8 is **day 119** of rollout — **35,000 invitees**, **1556 tickets** so far (4.4% contact rate). CSAT since launch: **95%**. Top theme: **Aliases**. **24 known problem(s)** being tracked.
+Flight 8 is **day 119** of rollout — **35,000 invitees**, **1557 tickets** so far (4.4% contact rate). CSAT since launch: **95%**. Top theme: **Aliases**. **24 known problem(s)** being tracked.
 
 ## At a glance
 
-- **6** new tickets in last 24h · **14** solved in last 24h
-- **1556** tickets total since launch · contact rate **4%** of 35000 invitees
+- **7** new tickets in last 24h · **14** solved in last 24h
+- **1557** tickets total since launch · contact rate **4%** of 35000 invitees
 - **CSAT (24h)**: 100%  (2 good / 0 bad)
 - **CSAT (since launch)**: 95%  (250 good / 14 bad)
 - **New FeatureOS ideas (24h)**: 1 · **since launch**: 100
-- **Median AHT**: 149.8h · mean 157.6h (proxy: updated_at − created_at, 50 solved tickets)
+- **Median AHT**: 150.6h · mean 159.9h (proxy: updated_at − created_at, 49 solved tickets)
 
 ## Known problems — 24 problem(s), 218 incident(s)
 
@@ -302,7 +302,7 @@ Flight 8 is **day 119** of rollout — **35,000 invitees**, **1556 tickets** so 
 
 ### [#11979](https://tbpro.zendesk.com/agent/tickets/11979) · [hold] · Paid Early Bird account still shows "payment is being processed"
 - 5 incident(s):
-  - [#11961](https://tbpro.zendesk.com/agent/tickets/11961) · [solved] · 2026-11-30 · _Account setup not completing_
+  - [#11961](https://tbpro.zendesk.com/agent/tickets/11961) · [closed] · 2026-11-30 · _Account setup not completing_
   - [#11965](https://tbpro.zendesk.com/agent/tickets/11965) · [open] · 2026-11-30 · _Paid Early Bird account still shows "payment is being processed"_
   - [#11969](https://tbpro.zendesk.com/agent/tickets/11969) · [solved] · 2026-11-30 · _Stuck on payment processing screen_
   - [#11975](https://tbpro.zendesk.com/agent/tickets/11975) · [solved] · 2026-11-30 · _"Your payment is being processed."_
@@ -431,16 +431,16 @@ Herb Lippe
 
 ## Status breakdown (cumulative)
 
-- **closed**: 1341
+- **closed**: 1342
 - **pending**: 85
-- **solved**: 50
-- **hold**: 32
-- **open**: 26
-- **new**: 22
+- **solved**: 49
+- **hold**: 31
+- **open**: 27
+- **new**: 23
 
 ## Service (cumulative)
 
-- **Account Hub**: 850
+- **Account Hub**: 851
 - **Thundermail**: 580
 - **Send**: 33
 - **Appointment**: 20
@@ -511,6 +511,13 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 
 ## Tickets in last 24h — by theme
 
+### Other / uncategorized — 2 tickets
+
+- **[#12236](https://tbpro.zendesk.com/agent/tickets/12236)** · change recovery email address
+  > Hi, I'd like to change my recovery email address from my old address ([email]) to a new one ([email]). Could you do this for me, or let me know how I can do it myself? Thank you!
+- **[#12228](https://tbpro.zendesk.com/agent/tickets/12228)** · Account cancellation
+  > I understand that Thundermail is in a rather early stage of development. But I think it doesn’t meet my expectations yet. So I’d like you to close my account and delete all data…
+
 ### Account access issues — 2 tickets
 
 - **[#12231](https://tbpro.zendesk.com/agent/tickets/12231)** · Forgot Password
@@ -533,11 +540,6 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - **[#12229](https://tbpro.zendesk.com/agent/tickets/12229)** · Trying to set up Thundermail account
   > I am trying to set up a TM account for my wife. The 1st request asked for an email but it was not clear if ..... 1. that requested address is one presently used with Thunderbird,…
 
-### Other / uncategorized — 1 tickets
-
-- **[#12228](https://tbpro.zendesk.com/agent/tickets/12228)** · Account cancellation
-  > I understand that Thundermail is in a rather early stage of development. But I think it doesn’t meet my expectations yet. So I’d like you to close my account and delete all data…
-
 ## New tickets — last 24h
 
 - [12225](https://tbpro.zendesk.com/agent/tickets/12225) · [new] · 2026-12-05T21:34 · Registered [email] but can't log in now
@@ -546,6 +548,7 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - [12231](https://tbpro.zendesk.com/agent/tickets/12231) · [new] · 2026-12-06T07:40 · Forgot Password
 - [12232](https://tbpro.zendesk.com/agent/tickets/12232) · [new] · 2026-12-06T07:58 · Refund on subscription
 - [12234](https://tbpro.zendesk.com/agent/tickets/12234) · [new] · 2026-12-06T10:34 · Can not send e-mail from account
+- [12236](https://tbpro.zendesk.com/agent/tickets/12236) · [new] · 2026-12-06T13:59 · change recovery email address
 
 ## Solved — last 24h
 
