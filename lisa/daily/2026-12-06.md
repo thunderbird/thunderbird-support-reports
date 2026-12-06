@@ -1,16 +1,16 @@
 # Thundermail — Flight 8 Live Report · 2026-12-06
 
-_Updated: **2026-12-06 05:14 ET** · refreshes hourly_  
+_Updated: **2026-12-06 06:13 ET** · refreshes hourly_  
 _24h window: 2026-12-05T16:00 → 2026-12-06T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
 
-Flight 8 is **day 119** of rollout — **35,000 invitees**, **1555 tickets** so far (4.4% contact rate). CSAT since launch: **95%**. Top theme: **Aliases**. **24 known problem(s)** being tracked.
+Flight 8 is **day 119** of rollout — **35,000 invitees**, **1556 tickets** so far (4.4% contact rate). CSAT since launch: **95%**. Top theme: **Aliases**. **24 known problem(s)** being tracked.
 
 ## At a glance
 
-- **5** new tickets in last 24h · **14** solved in last 24h
-- **1555** tickets total since launch · contact rate **4%** of 35000 invitees
+- **6** new tickets in last 24h · **14** solved in last 24h
+- **1556** tickets total since launch · contact rate **4%** of 35000 invitees
 - **CSAT (24h)**: 100%  (2 good / 0 bad)
 - **CSAT (since launch)**: 95%  (250 good / 14 bad)
 - **New FeatureOS ideas (24h)**: 1 · **since launch**: 100
@@ -436,13 +436,13 @@ Herb Lippe
 - **solved**: 50
 - **hold**: 32
 - **open**: 26
-- **new**: 21
+- **new**: 22
 
 ## Service (cumulative)
 
 - **Account Hub**: 850
 - **Thundermail**: 580
-- **Send**: 32
+- **Send**: 33
 - **Appointment**: 20
 
 ## Why × How (cumulative)
@@ -518,6 +518,11 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - **[#12225](https://tbpro.zendesk.com/agent/tickets/12225)** · Registered [email] but can't log in now
   > I registered this email, but didn't pay right away. Now I can't log in to pay you.
 
+### Aliases — 1 tickets
+
+- **[#12234](https://tbpro.zendesk.com/agent/tickets/12234)** · Can not send e-mail from account
+  > I have just filled a survey for you and put down my problem in it so you may get two accounts of this problem. I cannot send e-mail from my [email] account. I already used…
+
 ### Pricing / monthly plan / free tier — 1 tickets
 
 - **[#12232](https://tbpro.zendesk.com/agent/tickets/12232)** · Refund on subscription
@@ -540,6 +545,7 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - [12229](https://tbpro.zendesk.com/agent/tickets/12229) · [new] · 2026-12-06T00:04 · Trying to set up Thundermail account
 - [12231](https://tbpro.zendesk.com/agent/tickets/12231) · [new] · 2026-12-06T07:40 · Forgot Password
 - [12232](https://tbpro.zendesk.com/agent/tickets/12232) · [new] · 2026-12-06T07:58 · Refund on subscription
+- [12234](https://tbpro.zendesk.com/agent/tickets/12234) · [new] · 2026-12-06T10:34 · Can not send e-mail from account
 
 ## Solved — last 24h
 
