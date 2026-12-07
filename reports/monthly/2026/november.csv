@@ -3,13 +3,13 @@ November,2026,Support Metrics,Private Support,Overall CSAT,,94.9,,-0.7,down,,,,Z
 November,2026,Support Metrics,Private Support,CSAT Donor Support,,76.9,,0.4,up,,,,Zendesk,
 November,2026,Support Metrics,Private Support,CSAT Thundermail,,100,,,flat,,,,Zendesk,
 November,2026,Support Metrics,Private Support,Total Tickets,1315,,324,32.7,up,,,,Zendesk,
-November,2026,Android Reviews,Overview,Total Reviews,494,,,,,3.89,442,52,Play Store,
-November,2026,Android Reviews,Overview,TB Reviews,442,,,,,3.9,442,,Play Store,
-November,2026,Android Reviews,Overview,K-9 Reviews,52,,,,,3.87,,52,Play Store,
+November,2026,Android Reviews,Overview,Total Reviews,509,,,,,3.88,454,55,Play Store,
+November,2026,Android Reviews,Overview,TB Reviews,454,,,,,3.88,454,,Play Store,
+November,2026,Android Reviews,Overview,K-9 Reviews,55,,,,,3.85,,55,Play Store,
 November,2026,Android Reviews,Overview,Play Store Tickets (incoming),157,,,,,,,,Play Store,
-November,2026,Android Reviews,Friction,Push / Notification Sync,40,,,,,2.95,36,4,Play Store,neg:25
+November,2026,Android Reviews,Friction,Push / Notification Sync,42,,,,,2.86,38,4,Play Store,neg:27
 November,2026,Android Reviews,Friction,Spam Filter Absent,8,,,,,3.0,8,0,Play Store,neg:5
-November,2026,Android Reviews,Friction,Crashes & Freezes,4,,,,,2.25,3,1,Play Store,neg:3
+November,2026,Android Reviews,Friction,Crashes & Freezes,3,,,,,2.67,2,1,Play Store,neg:2
 November,2026,Android Reviews,Friction,Calendar Missing,10,,,,,2.6,10,0,Play Store,neg:8
 November,2026,Android Reviews,Friction,Stuck Outbox / Send Failure,1,,,,,2.0,1,0,Play Store,neg:1
 November,2026,Android Reviews,Friction,QR / Settings Import,1,,,,,3.0,0,1,Play Store,neg:1

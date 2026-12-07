@@ -39,17 +39,17 @@ Overall CSAT 94.9% adjusted (raw 93.4%, down 0.7 pts).
 ---
 ## Android Reviews
 - **Engagement:** 157 incoming Play Store review tickets (up from 153 in October)
-- **Impact:** 1 improved · 6 unchanged · 3 decreased *(of 10 reviews active in both months — see footnote)*. Average monthly rating — TB 3.90★ (-0.17 from October ↓) · K-9 3.87★ (+0.29 from October ↑) · Combined 3.89★ *(simple weighted mean: each review counts once regardless of app)*
-- **Volume:** 494 total reviews — TB 442 (402 stable + 40 beta), K-9 52. 31 languages.
+- **Impact:** 1 improved · 6 unchanged · 3 decreased *(of 10 reviews active in both months — see footnote)*. Average monthly rating — TB 3.88★ (-0.19 from October ↓) · K-9 3.85★ (+0.27 from October ↑) · Combined 3.88★ *(simple weighted mean: each review counts once regardless of app)*
+- **Volume:** 509 total reviews — TB 454 (417 stable + 37 beta), K-9 55. 32 languages.
 
 ### Top 3 Friction Points
-*Sourced from 494 Play Store reviews (TB + Beta + K-9, same codebase). Analyzed with AI.*
+*Sourced from 509 Play Store reviews (TB + Beta + K-9, same codebase). Analyzed with AI.*
 
 **1. Push / Notification Sync**
-- 40 mentions · 25 negative · avg rating 2.95★ · **TB:** 36 reviews, **K-9:** 4 reviews
+- 42 mentions · 27 negative · avg rating 2.86★ · **TB:** 38 reviews, **K-9:** 4 reviews
 - Reports delayed or missing notifications; sync often requires manual refresh.
 - Devices: m3q (2), OnePlus 11 (2), garnet (2) · Languages: English, German, Dutch
-- 3-month trend: 25 → 17 → 25 negative mentions 🔴 Accelerating
+- 3-month trend: 25 → 17 → 27 negative mentions 🔴 Accelerating
 
 **2. Calendar Missing**
 - 10 mentions · 8 negative · avg rating 2.60★ · **TB:** 10 reviews, **K-9:** 0 reviews
@@ -62,6 +62,7 @@ Overall CSAT 94.9% adjusted (raw 93.4%, down 0.7 pts).
 - Reports no way to mark mail as spam or junk.
 - Devices: bangkk (1), emerald (1), LGR (1) · Languages: Polish, Spanish, German
 - 3-month trend: 7 → 5 → 5 negative mentions ➡️ Stable
+
 
 ---
 
