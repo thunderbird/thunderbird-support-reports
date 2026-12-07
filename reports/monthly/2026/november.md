@@ -63,11 +63,6 @@ Overall CSAT 94.9% adjusted (raw 93.4%, down 0.7 pts).
 - Devices: bangkk (1), emerald (1), LGR (1) · Languages: Polish, Spanish, German
 - 3-month trend: 7 → 5 → 5 negative mentions ➡️ Stable
 
-### Meeting Our ⭐⭐⭐⭐+ Goal: What We Need to Do
-- [Priority 1]: [stat] · [trend] · [why it matters]
-- [Priority 2]: [stat] · [trend] · [why it matters]
-- [Priority 3]: [stat] · [trend] · [why it matters]
-
 ---
 
 ---
