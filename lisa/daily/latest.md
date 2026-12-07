@@ -1,6 +1,6 @@
 # Thundermail — Flight 8 Live Report · 2026-12-07
 
-_Updated: **2026-12-07 07:22 ET** · refreshes hourly_  
+_Updated: **2026-12-07 08:17 ET** · refreshes hourly_  
 _24h window: 2026-12-06T16:00 → 2026-12-07T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
@@ -9,7 +9,7 @@ Flight 8 is **day 120** of rollout — **35,000 invitees**, **1567 tickets** so 
 
 ## At a glance
 
-- **8** new tickets in last 24h · **20** solved in last 24h
+- **9** new tickets in last 24h · **20** solved in last 24h
 - **1567** tickets total since launch · contact rate **4%** of 35000 invitees
 - **CSAT (24h)**: 71%  (5 good / 2 bad)
 - **CSAT (since launch)**: 94%  (252 good / 15 bad)
@@ -20,7 +20,7 @@ Flight 8 is **day 120** of rollout — **35,000 invitees**, **1567 tickets** so 
 
 _Phrases appearing in 24h tickets at significantly above-baseline rates. If a row points at multiple new tickets and the phrase doesn't match an existing known problem, it's a candidate for a new one._
 
-- **"version mint"** — 2 tickets in 24h (new; baseline 0 cum) — [#12261](https://tbpro.zendesk.com/agent/tickets/12261), [#12268](https://tbpro.zendesk.com/agent/tickets/12268)
+- **"mint which"** — 2 tickets in 24h (new; baseline 0 cum) — [#12261](https://tbpro.zendesk.com/agent/tickets/12261), [#12268](https://tbpro.zendesk.com/agent/tickets/12268)
 - **"domain porkbun"** — 2 tickets in 24h (new; baseline 0 cum) — [#12257](https://tbpro.zendesk.com/agent/tickets/12257), [#12263](https://tbpro.zendesk.com/agent/tickets/12263)
 
 ## Known problems — 24 problem(s), 217 incident(s)
@@ -441,15 +441,15 @@ Herb Lippe
 - **closed**: 1346
 - **solved**: 66
 - **pending**: 59
-- **open**: 46
+- **open**: 45
 - **hold**: 29
-- **new**: 21
+- **new**: 22
 
 ## Service (cumulative)
 
-- **Account Hub**: 854
+- **Account Hub**: 855
 - **Thundermail**: 584
-- **Send**: 33
+- **Send**: 32
 - **Appointment**: 20
 
 ## Why × How (cumulative)
@@ -518,6 +518,13 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 
 ## Tickets in last 24h — by theme
 
+### Other / uncategorized — 2 tickets
+
+- **[#12269](https://tbpro.zendesk.com/agent/tickets/12269)** · Tentativo recupero mail.
+  > Buongiorno, vi scrivo per chiedere supporto nel tentativo di recuperare un'email importante che mi è stata inviata tra ottobre e novembre 2026, ma che attualmente non riesco più a…
+- **[#12257](https://tbpro.zendesk.com/agent/tickets/12257)** · Domain adding
+  > Have added domain( from Porkbun) to Thundermail. Verify is happy with most but there is 1 issue. I don't understand what it wants. It says Txt record is missing. It does exist. I…
+
 ### Account creation / signup confusion — 2 tickets
 
 - **[#12261](https://tbpro.zendesk.com/agent/tickets/12261)** · Can't send
@@ -540,11 +547,6 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - **[#12263](https://tbpro.zendesk.com/agent/tickets/12263)** · MX record conflicting, despite no apparent conflict?
   > Hello! I'm attempting to change the DNS records of my domain on Porkbun to set up a custom domain with Thundermail. I had previously used Proton Mail and made sure to remove all…
 
-### Other / uncategorized — 1 tickets
-
-- **[#12257](https://tbpro.zendesk.com/agent/tickets/12257)** · Domain adding
-  > Have added domain( from Porkbun) to Thundermail. Verify is happy with most but there is 1 issue. I don't understand what it wants. It says Txt record is missing. It does exist. I…
-
 ### Account access issues — 1 tickets
 
 - **[#12254](https://tbpro.zendesk.com/agent/tickets/12254)** · Can't login in
@@ -565,6 +567,7 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - [12263](https://tbpro.zendesk.com/agent/tickets/12263) · [new] · 2026-12-07T10:34 · MX record conflicting, despite no apparent conflict?
 - [12267](https://tbpro.zendesk.com/agent/tickets/12267) · [new] · 2026-12-07T11:02 · Refund / Close account
 - [12268](https://tbpro.zendesk.com/agent/tickets/12268) · [new] · 2026-12-07T11:07 · Can't send
+- [12269](https://tbpro.zendesk.com/agent/tickets/12269) · [new] · 2026-12-07T12:54 · Tentativo recupero mail.
 
 ## Solved — last 24h
 
