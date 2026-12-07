@@ -1,20 +1,20 @@
 # Thundermail — Flight 8 Live Report · 2026-12-07
 
-_Updated: **2026-12-07 02:21 ET** · refreshes hourly_  
+_Updated: **2026-12-07 03:23 ET** · refreshes hourly_  
 _24h window: 2026-12-06T16:00 → 2026-12-07T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
 
-Flight 8 is **day 120** of rollout — **35,000 invitees**, **1562 tickets** so far (4.5% contact rate). CSAT since launch: **95%**. Top theme: **Aliases**. **24 known problem(s)** being tracked.
+Flight 8 is **day 120** of rollout — **35,000 invitees**, **1563 tickets** so far (4.5% contact rate). CSAT since launch: **94%**. Top theme: **Aliases**. **24 known problem(s)** being tracked.
 
 ## At a glance
 
-- **3** new tickets in last 24h · **21** solved in last 24h
-- **1562** tickets total since launch · contact rate **4%** of 35000 invitees
-- **CSAT (24h)**: 83%  (5 good / 1 bad)
-- **CSAT (since launch)**: 95%  (252 good / 14 bad)
+- **4** new tickets in last 24h · **20** solved in last 24h
+- **1563** tickets total since launch · contact rate **4%** of 35000 invitees
+- **CSAT (24h)**: 71%  (5 good / 2 bad)
+- **CSAT (since launch)**: 94%  (252 good / 15 bad)
 - **New FeatureOS ideas (24h)**: 0 · **since launch**: 100
-- **Median AHT**: 161.9h · mean 173.1h (proxy: updated_at − created_at, 67 solved tickets)
+- **Median AHT**: 158.0h · mean 173.1h (proxy: updated_at − created_at, 66 solved tickets)
 
 ## Known problems — 24 problem(s), 217 incident(s)
 
@@ -397,6 +397,8 @@ Wenn ich da das gleiche Passwort verwenden, wie bei Thunderbird auf dem Mac-PC, 
 Danke für Ihr Hilfe. 
 Mfg
 Henning Gerken_
+- 👎 [11914](https://tbpro.zendesk.com/agent/tickets/11914) · _comment retouver mot de passe_  
+  - Reason: **My issue wasn't resolved** · Comment: _Bonjour. Je sais pas installé j'ai perdu mon mot de passe Merci de m'aider_
 - 👎 [11549](https://tbpro.zendesk.com/agent/tickets/11549) · _CalDAV-Synchronisierung fehlerhaft – Thunderbird, DAVx⁵ und Appointment_  
   - Reason: **My issue wasn't resolved** · Comment: _musste mir alleine helfen und ein anderem weg nehmen aber das problem wurde nicht gelösst und es hat sich auch keiner gemeldet._
 - 👎 [11346](https://tbpro.zendesk.com/agent/tickets/11346) · _How Can I create a Contact List like for a mailing list for a club?_  
@@ -429,16 +431,16 @@ _(none in last 24h)_
 ## Status breakdown (cumulative)
 
 - **closed**: 1346
-- **solved**: 67
+- **solved**: 66
 - **pending**: 59
-- **open**: 33
+- **open**: 46
 - **hold**: 29
-- **new**: 28
+- **new**: 17
 
 ## Service (cumulative)
 
 - **Account Hub**: 853
-- **Thundermail**: 582
+- **Thundermail**: 583
 - **Send**: 33
 - **Appointment**: 20
 
@@ -508,6 +510,11 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 
 ## Tickets in last 24h — by theme
 
+### Other / uncategorized — 1 tickets
+
+- **[#12257](https://tbpro.zendesk.com/agent/tickets/12257)** · Domain adding
+  > Have added domain( from Porkbun) to Thundermail. Verify is happy with most but there is 1 issue. I don't understand what it wants. It says Txt record is missing. It does exist. I…
+
 ### Account access issues — 1 tickets
 
 - **[#12254](https://tbpro.zendesk.com/agent/tickets/12254)** · Can't login in
@@ -527,14 +534,14 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 
 - [12251](https://tbpro.zendesk.com/agent/tickets/12251) · [new] · 2026-12-06T21:57 · Blank Payment Screen
 - [12252](https://tbpro.zendesk.com/agent/tickets/12252) · [new] · 2026-12-07T00:18 · Update requested for Thundermail FAQ - re: Security issues
-- [12254](https://tbpro.zendesk.com/agent/tickets/12254) · [new] · 2026-12-07T02:09 · Can't login in
+- [12254](https://tbpro.zendesk.com/agent/tickets/12254) · [open] · 2026-12-07T02:09 · Can't login in
+- [12257](https://tbpro.zendesk.com/agent/tickets/12257) · [new] · 2026-12-07T07:55 · Domain adding
 
 ## Solved — last 24h
 
 - · [11811](https://tbpro.zendesk.com/agent/tickets/11811) · 2026-12-06T21:04 · DNS Verification
 - · [11956](https://tbpro.zendesk.com/agent/tickets/11956) · 2026-12-06T22:01 · Thundermail annual subscription refund request
 - · [11955](https://tbpro.zendesk.com/agent/tickets/11955) · 2026-12-06T22:01 · Can't log in 
-- · [11914](https://tbpro.zendesk.com/agent/tickets/11914) · 2026-12-06T22:01 · comment retouver mot de passe
 - · [11907](https://tbpro.zendesk.com/agent/tickets/11907) · 2026-12-06T22:01 · konto öffnen
 - · [12034](https://tbpro.zendesk.com/agent/tickets/12034) · 2026-12-06T22:11 · Cancel account, refund
 - · [11986](https://tbpro.zendesk.com/agent/tickets/11986) · 2026-12-06T22:13 · how do I set up my current email address  
