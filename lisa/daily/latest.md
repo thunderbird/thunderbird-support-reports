@@ -1,20 +1,20 @@
 # Thundermail — Flight 8 Live Report · 2026-12-06
 
-_Updated: **2026-12-06 20:18 ET** · refreshes hourly_  
+_Updated: **2026-12-06 21:22 ET** · refreshes hourly_  
 _24h window: 2026-12-05T16:00 → 2026-12-06T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
 
-Flight 8 is **day 119** of rollout — **35,000 invitees**, **1561 tickets** so far (4.5% contact rate). CSAT since launch: **95%**. Top theme: **Aliases**. **24 known problem(s)** being tracked.
+Flight 8 is **day 119** of rollout — **35,000 invitees**, **1562 tickets** so far (4.5% contact rate). CSAT since launch: **95%**. Top theme: **Aliases**. **24 known problem(s)** being tracked.
 
 ## At a glance
 
-- **9** new tickets in last 24h · **27** solved in last 24h
-- **1561** tickets total since launch · contact rate **4%** of 35000 invitees
+- **9** new tickets in last 24h · **25** solved in last 24h
+- **1562** tickets total since launch · contact rate **4%** of 35000 invitees
 - **CSAT (24h)**: 100%  (3 good / 0 bad)
 - **CSAT (since launch)**: 95%  (250 good / 14 bad)
 - **New FeatureOS ideas (24h)**: 1 · **since launch**: 100
-- **Median AHT**: 151.9h · mean 168.3h (proxy: updated_at − created_at, 68 solved tickets)
+- **Median AHT**: 158.0h · mean 171.9h (proxy: updated_at − created_at, 70 solved tickets)
 
 ## Known problems — 24 problem(s), 217 incident(s)
 
@@ -433,11 +433,11 @@ Herb Lippe
 ## Status breakdown (cumulative)
 
 - **closed**: 1344
-- **solved**: 68
-- **pending**: 61
-- **open**: 32
+- **solved**: 70
+- **pending**: 60
+- **open**: 31
 - **hold**: 29
-- **new**: 27
+- **new**: 28
 
 ## Service (cumulative)
 
@@ -562,8 +562,6 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 
 ## Solved — last 24h
 
-- · [11978](https://tbpro.zendesk.com/agent/tickets/11978) · 2026-12-06T01:03 · Email Reminder
-- · [11969](https://tbpro.zendesk.com/agent/tickets/11969) · 2026-12-06T01:03 · Stuck on payment processing screen
 - · [11798](https://tbpro.zendesk.com/agent/tickets/11798) · 2026-12-06T06:02 · Inundaed by emails
 - · [11906](https://tbpro.zendesk.com/agent/tickets/11906) · 2026-12-06T16:01 · warum kann ich mehr auf mein konto zugreifen
 - · [11532](https://tbpro.zendesk.com/agent/tickets/11532) · 2026-12-06T16:01 · Alias on verified custom domain disappeared, cannot be recreated, sending rejected
