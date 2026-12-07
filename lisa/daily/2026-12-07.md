@@ -1,20 +1,27 @@
 # Thundermail — Flight 8 Live Report · 2026-12-07
 
-_Updated: **2026-12-07 05:17 ET** · refreshes hourly_  
+_Updated: **2026-12-07 06:15 ET** · refreshes hourly_  
 _24h window: 2026-12-06T16:00 → 2026-12-07T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
 
-Flight 8 is **day 120** of rollout — **35,000 invitees**, **1563 tickets** so far (4.5% contact rate). CSAT since launch: **94%**. Top theme: **Aliases**. **24 known problem(s)** being tracked.
+Flight 8 is **day 120** of rollout — **35,000 invitees**, **1567 tickets** so far (4.5% contact rate). CSAT since launch: **94%**. Top theme: **Aliases**. **24 known problem(s)** being tracked.
 
 ## At a glance
 
-- **4** new tickets in last 24h · **20** solved in last 24h
-- **1563** tickets total since launch · contact rate **4%** of 35000 invitees
+- **8** new tickets in last 24h · **20** solved in last 24h
+- **1567** tickets total since launch · contact rate **4%** of 35000 invitees
 - **CSAT (24h)**: 71%  (5 good / 2 bad)
 - **CSAT (since launch)**: 94%  (252 good / 15 bad)
 - **New FeatureOS ideas (24h)**: 0 · **since launch**: 100
 - **Median AHT**: 158.0h · mean 173.1h (proxy: updated_at − created_at, 66 solved tickets)
+
+## 🔎 Emerging patterns to investigate
+
+_Phrases appearing in 24h tickets at significantly above-baseline rates. If a row points at multiple new tickets and the phrase doesn't match an existing known problem, it's a candidate for a new one._
+
+- **"linux mint which"** — 2 tickets in 24h (new; baseline 0 cum) — [#12261](https://tbpro.zendesk.com/agent/tickets/12261), [#12268](https://tbpro.zendesk.com/agent/tickets/12268)
+- **"domain porkbun"** — 2 tickets in 24h (new; baseline 0 cum) — [#12257](https://tbpro.zendesk.com/agent/tickets/12257), [#12263](https://tbpro.zendesk.com/agent/tickets/12263)
 
 ## Known problems — 24 problem(s), 217 incident(s)
 
@@ -418,9 +425,10 @@ Finally, I have been using FireFox for years because I love the browser.
 Herb Lippe
  still need help? …_
 
-## Refund & cancellation tickets (last 24h) — 0
+## Refund & cancellation tickets (last 24h) — 1
 
-_(none in last 24h)_
+- [12267](https://tbpro.zendesk.com/agent/tickets/12267) · [new] · _Refund / Close account_
+  > I'm looking forward to the future as you continue to build an email service. But for now it is no where near what I need for daily use for such a high price. Obviously didn't know this until I paid and was able to look…
 
 ## New ideas on FeatureOS
 
@@ -435,12 +443,12 @@ _(none in last 24h)_
 - **pending**: 59
 - **open**: 46
 - **hold**: 29
-- **new**: 17
+- **new**: 21
 
 ## Service (cumulative)
 
-- **Account Hub**: 853
-- **Thundermail**: 583
+- **Account Hub**: 854
+- **Thundermail**: 584
 - **Send**: 33
 - **Appointment**: 20
 
@@ -510,6 +518,28 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 
 ## Tickets in last 24h — by theme
 
+### Account creation / signup confusion — 2 tickets
+
+- **[#12261](https://tbpro.zendesk.com/agent/tickets/12261)** · Can't send
+  > In reference to an e-mail message sent to you. I have already signed up with you and my e-mail address is [email]. The e-mail was about not being able to send from my Thundermail…
+- **[#12251](https://tbpro.zendesk.com/agent/tickets/12251)** · Blank Payment Screen
+  > I am trying to sign up for Thundermail with the above email address; however, every time the payment screen is supposed to come up - it doesn't. It just waivers and acts like it…
+
+### Aliases — 1 tickets
+
+- **[#12268](https://tbpro.zendesk.com/agent/tickets/12268)** · Can't send
+  > I have a feeling I have just e-mailed you using my Thundermail account which was silly because it don't send which is why I am sending this e-mail to you. I can receive messages…
+
+### Subscription / billing / refund / cancel — 1 tickets
+
+- **[#12267](https://tbpro.zendesk.com/agent/tickets/12267)** · Refund / Close account
+  > I'm looking forward to the future as you continue to build an email service. But for now it is no where near what I need for daily use for such a high price. Obviously didn't know…
+
+### Custom domain / DKIM / DNS — 1 tickets
+
+- **[#12263](https://tbpro.zendesk.com/agent/tickets/12263)** · MX record conflicting, despite no apparent conflict?
+  > Hello! I'm attempting to change the DNS records of my domain on Porkbun to set up a custom domain with Thundermail. I had previously used Proton Mail and made sure to remove all…
+
 ### Other / uncategorized — 1 tickets
 
 - **[#12257](https://tbpro.zendesk.com/agent/tickets/12257)** · Domain adding
@@ -525,17 +555,16 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - **[#12252](https://tbpro.zendesk.com/agent/tickets/12252)** · Update requested for Thundermail FAQ - re: Security issues
   > I'd like to see you update the FAQ with information on the privacy concerns that most of us have: - Where are Thundermails servers hosted? - what (national) privacy…
 
-### Account creation / signup confusion — 1 tickets
-
-- **[#12251](https://tbpro.zendesk.com/agent/tickets/12251)** · Blank Payment Screen
-  > I am trying to sign up for Thundermail with the above email address; however, every time the payment screen is supposed to come up - it doesn't. It just waivers and acts like it…
-
 ## New tickets — last 24h
 
 - [12251](https://tbpro.zendesk.com/agent/tickets/12251) · [new] · 2026-12-06T21:57 · Blank Payment Screen
 - [12252](https://tbpro.zendesk.com/agent/tickets/12252) · [new] · 2026-12-07T00:18 · Update requested for Thundermail FAQ - re: Security issues
 - [12254](https://tbpro.zendesk.com/agent/tickets/12254) · [open] · 2026-12-07T02:09 · Can't login in
 - [12257](https://tbpro.zendesk.com/agent/tickets/12257) · [new] · 2026-12-07T07:55 · Domain adding
+- [12261](https://tbpro.zendesk.com/agent/tickets/12261) · [new] · 2026-12-07T10:26 · Can't send
+- [12263](https://tbpro.zendesk.com/agent/tickets/12263) · [new] · 2026-12-07T10:34 · MX record conflicting, despite no apparent conflict?
+- [12267](https://tbpro.zendesk.com/agent/tickets/12267) · [new] · 2026-12-07T11:02 · Refund / Close account
+- [12268](https://tbpro.zendesk.com/agent/tickets/12268) · [new] · 2026-12-07T11:07 · Can't send
 
 ## Solved — last 24h
 
