@@ -1,6 +1,6 @@
 # Thundermail — Flight 8 Live Report · 2026-12-07
 
-_Updated: **2026-12-07 09:18 ET** · refreshes hourly_  
+_Updated: **2026-12-07 10:16 ET** · refreshes hourly_  
 _24h window: 2026-12-06T16:00 → 2026-12-07T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
@@ -9,21 +9,21 @@ Flight 8 is **day 120** of rollout — **35,000 invitees**, **1567 tickets** so 
 
 ## At a glance
 
-- **9** new tickets in last 24h · **20** solved in last 24h
+- **9** new tickets in last 24h · **22** solved in last 24h
 - **1567** tickets total since launch · contact rate **4%** of 35000 invitees
-- **CSAT (24h)**: 71%  (5 good / 2 bad)
+- **CSAT (24h)**: 75%  (6 good / 2 bad)
 - **CSAT (since launch)**: 94%  (252 good / 15 bad)
 - **New FeatureOS ideas (24h)**: 0 · **since launch**: 100
-- **Median AHT**: 158.0h · mean 173.1h (proxy: updated_at − created_at, 66 solved tickets)
+- **Median AHT**: 154.2h · mean 173.1h (proxy: updated_at − created_at, 67 solved tickets)
 
 ## 🔎 Emerging patterns to investigate
 
 _Phrases appearing in 24h tickets at significantly above-baseline rates. If a row points at multiple new tickets and the phrase doesn't match an existing known problem, it's a candidate for a new one._
 
-- **"linux mint which"** — 2 tickets in 24h (new; baseline 0 cum) — [#12261](https://tbpro.zendesk.com/agent/tickets/12261), [#12268](https://tbpro.zendesk.com/agent/tickets/12268)
+- **"removing google"** — 2 tickets in 24h (new; baseline 0 cum) — [#12261](https://tbpro.zendesk.com/agent/tickets/12261), [#12268](https://tbpro.zendesk.com/agent/tickets/12268)
 - **"domain porkbun"** — 2 tickets in 24h (new; baseline 0 cum) — [#12257](https://tbpro.zendesk.com/agent/tickets/12257), [#12263](https://tbpro.zendesk.com/agent/tickets/12263)
 
-## Known problems — 24 problem(s), 217 incident(s)
+## Known problems — 24 problem(s), 218 incident(s)
 
 ### [#6712](https://tbpro.zendesk.com/agent/tickets/6712) · [hold] · [Tracker] Who did we have to manually verify email for?
 - 🔧 GitHub: [thunderbird/mailstrom#255](https://github.com/thunderbird/mailstrom/issues/255) · _Reach out to Mailfence to delist our sending IPs_
@@ -43,7 +43,7 @@ _Phrases appearing in 24h tickets at significantly above-baseline rates. If a ro
   - [#7714](https://tbpro.zendesk.com/agent/tickets/7714) · [closed] · 2026-08-17 · _Unable to Send From Custom Domain in Thundermail Webmail_
 
 ### [#7053](https://tbpro.zendesk.com/agent/tickets/7053) · [hold] · [Tracker] Account refunded and canceled, purge queue
-- 148 incident(s):
+- 149 incident(s):
   - [#7558](https://tbpro.zendesk.com/agent/tickets/7558) · [closed] · 2026-08-10 · _Delete Account and Refund Request_
   - [#7572](https://tbpro.zendesk.com/agent/tickets/7572) · [closed] · 2026-08-10 · _Refund request_
   - [#7580](https://tbpro.zendesk.com/agent/tickets/7580) · [closed] · 2026-08-10 · _Refund and account deletion_
@@ -189,6 +189,7 @@ _Phrases appearing in 24h tickets at significantly above-baseline rates. If a ro
   - [#11968](https://tbpro.zendesk.com/agent/tickets/11968) · [pending] · 2026-11-30 · _Please cancel my subscription to Thundermail and issue a refund_
   - [#11972](https://tbpro.zendesk.com/agent/tickets/11972) · [solved] · 2026-11-30 · _Cancellation & Refund_
   - [#12034](https://tbpro.zendesk.com/agent/tickets/12034) · [solved] · 2026-12-01 · _Cancel account, refund_
+  - [#12083](https://tbpro.zendesk.com/agent/tickets/12083) · [pending] · 2026-12-02 · _Personal Domain_
   - [#12088](https://tbpro.zendesk.com/agent/tickets/12088) · [pending] · 2026-12-02 · _Cancel Account _
   - [#12146](https://tbpro.zendesk.com/agent/tickets/12146) · [pending] · 2026-12-03 · _Cancel Thundermail_
   - [#12155](https://tbpro.zendesk.com/agent/tickets/12155) · [open] · 2026-12-03 · _Early Bird Subscription Refund Request_
@@ -311,7 +312,7 @@ _Phrases appearing in 24h tickets at significantly above-baseline rates. If a ro
 - 4 incident(s):
   - [#11961](https://tbpro.zendesk.com/agent/tickets/11961) · [closed] · 2026-11-30 · _Account setup not completing_
   - [#11969](https://tbpro.zendesk.com/agent/tickets/11969) · [solved] · 2026-11-30 · _Stuck on payment processing screen_
-  - [#11975](https://tbpro.zendesk.com/agent/tickets/11975) · [solved] · 2026-11-30 · _"Your payment is being processed."_
+  - [#11975](https://tbpro.zendesk.com/agent/tickets/11975) · [closed] · 2026-11-30 · _"Your payment is being processed."_
   - [#11978](https://tbpro.zendesk.com/agent/tickets/11978) · [solved] · 2026-11-30 · _Email Reminder_
 
 ### [#12087](https://tbpro.zendesk.com/agent/tickets/12087) · [hold] · [thunderbird-accounts/1542] Fix sending from addresses covered by a catchall/wildcard
@@ -327,8 +328,8 @@ _Phrases appearing in 24h tickets at significantly above-baseline rates. If a ro
 ### [#12142](https://tbpro.zendesk.com/agent/tickets/12142) · [hold] · [Tracker] Custom Domain DKIM Public Keys Not Provisioned on `[domain]`
 - 3 incident(s):
   - [#12092](https://tbpro.zendesk.com/agent/tickets/12092) · [open] · 2026-12-02 · _DKIM keys missing for saidani.tn_
-  - [#12126](https://tbpro.zendesk.com/agent/tickets/12126) · [open] · 2026-12-03 · _Custom domain DKIM authentication failure. Public keys unavailable ([domain])_
-  - [#12160](https://tbpro.zendesk.com/agent/tickets/12160) · [open] · 2026-12-04 · _tm2 No DKIM key_
+  - [#12126](https://tbpro.zendesk.com/agent/tickets/12126) · [pending] · 2026-12-03 · _Custom domain DKIM authentication failure. Public keys unavailable ([domain])_
+  - [#12160](https://tbpro.zendesk.com/agent/tickets/12160) · [pending] · 2026-12-04 · _tm2 No DKIM key_
 
 ## Other tickets linked to GitHub — 12 ticket(s) → 13 issue(s)
 
@@ -438,17 +439,17 @@ Herb Lippe
 
 ## Status breakdown (cumulative)
 
-- **closed**: 1346
-- **solved**: 66
-- **pending**: 60
-- **open**: 44
+- **closed**: 1347
+- **solved**: 67
+- **pending**: 63
+- **open**: 39
 - **hold**: 29
 - **new**: 22
 
 ## Service (cumulative)
 
-- **Account Hub**: 855
-- **Thundermail**: 584
+- **Account Hub**: 856
+- **Thundermail**: 583
 - **Send**: 32
 - **Appointment**: 20
 
@@ -457,12 +458,12 @@ Herb Lippe
 _How the user arrived (why) and how we resolved it (how) — agent-assigned per ticket._
 
 - **curious** + **explained**: 290
-- **change request** + **actioned**: 202
+- **change request** + **actioned**: 203
 - **blocked** + **explained**: 133
 - **confused** + **explained**: 127
 - **curious** + **informed**: 80
 - **confused** + **redirected**: 80
-- **confused** + **informed**: 72
+- **confused** + **informed**: 71
 - **blocked** + **redirected**: 67
 - **blocked** + **investigated**: 64
 - **blocked** + **escalated**: 55
@@ -591,6 +592,8 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - 👍 [11733](https://tbpro.zendesk.com/agent/tickets/11733) · 2026-12-07T02:17 · Uploads schlagen in Thunderbird und Firefox fehl
 - 👍 [11969](https://tbpro.zendesk.com/agent/tickets/11969) · 2026-12-07T02:48 · Stuck on payment processing screen
 - · [11798](https://tbpro.zendesk.com/agent/tickets/11798) · 2026-12-07T07:01 · Inundaed by emails
+- · [12110](https://tbpro.zendesk.com/agent/tickets/12110) · 2026-12-07T14:42 · setting it up on iOS
+- · [12111](https://tbpro.zendesk.com/agent/tickets/12111) · 2026-12-07T14:56 · Contact Sync iOS
 
 ---
 _**Legend:** 🔎 emerging pattern · 🔧 open GitHub issue · ✅ closed GitHub issue · 🔗 linked issue · 👍 positive CSAT · 👎 negative CSAT_
