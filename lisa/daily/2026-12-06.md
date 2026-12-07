@@ -1,20 +1,20 @@
 # Thundermail — Flight 8 Live Report · 2026-12-06
 
-_Updated: **2026-12-06 18:13 ET** · refreshes hourly_  
+_Updated: **2026-12-06 19:38 ET** · refreshes hourly_  
 _24h window: 2026-12-05T16:00 → 2026-12-06T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
 
-Flight 8 is **day 119** of rollout — **35,000 invitees**, **1560 tickets** so far (4.5% contact rate). CSAT since launch: **95%**. Top theme: **Aliases**. **24 known problem(s)** being tracked.
+Flight 8 is **day 119** of rollout — **35,000 invitees**, **1561 tickets** so far (4.5% contact rate). CSAT since launch: **95%**. Top theme: **Aliases**. **24 known problem(s)** being tracked.
 
 ## At a glance
 
-- **9** new tickets in last 24h · **31** solved in last 24h
-- **1560** tickets total since launch · contact rate **4%** of 35000 invitees
+- **9** new tickets in last 24h · **27** solved in last 24h
+- **1561** tickets total since launch · contact rate **4%** of 35000 invitees
 - **CSAT (24h)**: 100%  (3 good / 0 bad)
 - **CSAT (since launch)**: 95%  (250 good / 14 bad)
 - **New FeatureOS ideas (24h)**: 1 · **since launch**: 100
-- **Median AHT**: 151.9h · mean 166.8h (proxy: updated_at − created_at, 68 solved tickets)
+- **Median AHT**: 151.9h · mean 168.3h (proxy: updated_at − created_at, 68 solved tickets)
 
 ## Known problems — 24 problem(s), 217 incident(s)
 
@@ -321,7 +321,7 @@ Flight 8 is **day 119** of rollout — **35,000 invitees**, **1560 tickets** so 
 - 3 incident(s):
   - [#12092](https://tbpro.zendesk.com/agent/tickets/12092) · [open] · 2026-12-02 · _DKIM keys missing for saidani.tn_
   - [#12126](https://tbpro.zendesk.com/agent/tickets/12126) · [open] · 2026-12-03 · _Custom domain DKIM authentication failure. Public keys unavailable ([domain])_
-  - [#12160](https://tbpro.zendesk.com/agent/tickets/12160) · [pending] · 2026-12-04 · _tm2 No DKIM key_
+  - [#12160](https://tbpro.zendesk.com/agent/tickets/12160) · [open] · 2026-12-04 · _tm2 No DKIM key_
 
 ## Other tickets linked to GitHub — 12 ticket(s) → 13 issue(s)
 
@@ -434,14 +434,14 @@ Herb Lippe
 
 - **closed**: 1344
 - **solved**: 68
-- **pending**: 62
-- **open**: 31
+- **pending**: 61
+- **open**: 32
 - **hold**: 29
-- **new**: 26
+- **new**: 27
 
 ## Service (cumulative)
 
-- **Account Hub**: 852
+- **Account Hub**: 853
 - **Thundermail**: 582
 - **Send**: 33
 - **Appointment**: 20
@@ -562,10 +562,6 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 
 ## Solved — last 24h
 
-- · [11967](https://tbpro.zendesk.com/agent/tickets/11967) · 2026-12-05T23:01 · Cancel Subscription
-- · [11964](https://tbpro.zendesk.com/agent/tickets/11964) · 2026-12-05T23:01 · sub
-- · [11962](https://tbpro.zendesk.com/agent/tickets/11962) · 2026-12-05T23:03 · refund request
-- · [11959](https://tbpro.zendesk.com/agent/tickets/11959) · 2026-12-05T23:03 · Paddle Subscription Email Update
 - · [11978](https://tbpro.zendesk.com/agent/tickets/11978) · 2026-12-06T01:03 · Email Reminder
 - · [11969](https://tbpro.zendesk.com/agent/tickets/11969) · 2026-12-06T01:03 · Stuck on payment processing screen
 - · [11798](https://tbpro.zendesk.com/agent/tickets/11798) · 2026-12-06T06:02 · Inundaed by emails
