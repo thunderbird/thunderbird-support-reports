@@ -1,27 +1,27 @@
 # Thundermail — Flight 8 Live Report · 2026-12-07
 
-_Updated: **2026-12-07 15:15 ET** · refreshes hourly_  
+_Updated: **2026-12-07 16:15 ET** · refreshes hourly_  
 _24h window: 2026-12-06T16:00 → 2026-12-07T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
 
-Flight 8 is **day 120** of rollout — **35,000 invitees**, **1584 tickets** so far (4.5% contact rate). CSAT since launch: **94%**. Top theme: **Aliases**. **24 known problem(s)** being tracked.
+Flight 8 is **day 120** of rollout — **35,000 invitees**, **1585 tickets** so far (4.5% contact rate). CSAT since launch: **94%**. Top theme: **Aliases**. **24 known problem(s)** being tracked.
 
 ## At a glance
 
 - **26** new tickets in last 24h · **51** solved in last 24h
-- **1584** tickets total since launch · contact rate **5%** of 35000 invitees
+- **1585** tickets total since launch · contact rate **5%** of 35000 invitees
 - **CSAT (24h)**: 86%  (12 good / 2 bad)
 - **CSAT (since launch)**: 94%  (255 good / 15 bad)
 - **New FeatureOS ideas (24h)**: 2 · **since launch**: 100
-- **Median AHT**: 163.6h · mean 184.6h (proxy: updated_at − created_at, 74 solved tickets)
+- **Median AHT**: 157.6h · mean 180.6h (proxy: updated_at − created_at, 80 solved tickets)
 
 ## 🔎 Emerging patterns to investigate
 
 _Phrases appearing in 24h tickets at significantly above-baseline rates. If a row points at multiple new tickets and the phrase doesn't match an existing known problem, it's a candidate for a new one._
 
 - **"still getting"** — 2 tickets in 24h (new; baseline 0 cum) — [#12263](https://tbpro.zendesk.com/agent/tickets/12263), [#12282](https://tbpro.zendesk.com/agent/tickets/12282)
-- **"removing google"** — 2 tickets in 24h (new; baseline 0 cum) — [#12261](https://tbpro.zendesk.com/agent/tickets/12261), [#12268](https://tbpro.zendesk.com/agent/tickets/12268)
+- **"change over"** — 2 tickets in 24h (new; baseline 0 cum) — [#12261](https://tbpro.zendesk.com/agent/tickets/12261), [#12268](https://tbpro.zendesk.com/agent/tickets/12268)
 - **"domain porkbun"** — 2 tickets in 24h (new; baseline 0 cum) — [#12257](https://tbpro.zendesk.com/agent/tickets/12257), [#12263](https://tbpro.zendesk.com/agent/tickets/12263)
 
 ## Known problems — 24 problem(s), 219 incident(s)
@@ -329,7 +329,7 @@ _Phrases appearing in 24h tickets at significantly above-baseline rates. If a ro
 
 ### [#12142](https://tbpro.zendesk.com/agent/tickets/12142) · [hold] · [Tracker] Custom Domain DKIM Public Keys Not Provisioned on `[domain]`
 - 3 incident(s):
-  - [#12092](https://tbpro.zendesk.com/agent/tickets/12092) · [pending] · 2026-12-02 · _DKIM keys missing for saidani.tn_
+  - [#12092](https://tbpro.zendesk.com/agent/tickets/12092) · [open] · 2026-12-02 · _DKIM keys missing for saidani.tn_
   - [#12126](https://tbpro.zendesk.com/agent/tickets/12126) · [pending] · 2026-12-03 · _Custom domain DKIM authentication failure. Public keys unavailable ([domain])_
   - [#12160](https://tbpro.zendesk.com/agent/tickets/12160) · [solved] · 2026-12-04 · _tm2 No DKIM key_
 
@@ -447,16 +447,16 @@ Herb Lippe
 ## Status breakdown (cumulative)
 
 - **closed**: 1354
-- **pending**: 75
-- **solved**: 74
-- **open**: 40
+- **solved**: 80
+- **pending**: 72
+- **open**: 38
 - **hold**: 32
 - **new**: 9
 
 ## Service (cumulative)
 
-- **Account Hub**: 867
-- **Thundermail**: 587
+- **Account Hub**: 870
+- **Thundermail**: 585
 - **Send**: 33
 - **Appointment**: 20
 
@@ -464,17 +464,17 @@ Herb Lippe
 
 _How the user arrived (why) and how we resolved it (how) — agent-assigned per ticket._
 
-- **curious** + **explained**: 293
+- **curious** + **explained**: 295
 - **change request** + **actioned**: 204
 - **blocked** + **explained**: 136
-- **confused** + **explained**: 127
+- **confused** + **explained**: 128
 - **confused** + **redirected**: 80
 - **curious** + **informed**: 79
 - **confused** + **informed**: 73
 - **blocked** + **redirected**: 68
 - **blocked** + **investigated**: 66
 - **blocked** + **escalated**: 55
-- **request** + **redirected**: 54
+- **request** + **redirected**: 55
 - **concerned** + **explained**: 40
 - **blocked** + **informed**: 31
 - **confused** + **—**: 18
@@ -543,17 +543,6 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - **[#12257](https://tbpro.zendesk.com/agent/tickets/12257)** · Domain adding — why: **concerned** · how: **explained**
   > Have added domain( from Porkbun) to Thundermail. Verify is happy with most but there is 1 issue. I don't understand what it wants. It says Txt record is missing. It does exist. I…
 
-### Account creation / signup confusion — 4 tickets
-
-- **[#12287](https://tbpro.zendesk.com/agent/tickets/12287)** · Paid Thundermail
-  > Before I sign up for the paid service, I need to know if there will be any hanges to the current format for the sending and receiving, and retention of email, as well as the…
-- **[#12282](https://tbpro.zendesk.com/agent/tickets/12282)** · Keep getting emails that subscription not finished but I made the payment and have the invoice 
-  > Hello, I signed up for Thundermail account and made the payment on 6th December 2026. The invoice reference number is 9312-17653 (attached invoice too). But I am still getting…
-- **[#12261](https://tbpro.zendesk.com/agent/tickets/12261)** · Can't send
-  > In reference to an e-mail message sent to you. I have already signed up with you and my e-mail address is [email]. The e-mail was about not being able to send from my Thundermail…
-- **[#12251](https://tbpro.zendesk.com/agent/tickets/12251)** · Blank Payment Screen
-  > I am trying to sign up for Thundermail with the above email address; however, every time the payment screen is supposed to come up - it doesn't. It just waivers and acts like it…
-
 ### Subscription / billing / refund / cancel — 3 tickets
 
 - **[#12294](https://tbpro.zendesk.com/agent/tickets/12294)** · Email [domain]
@@ -571,6 +560,15 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
   > Thunderbird won't install even thoughni have it on my desktop
 - **[#12281](https://tbpro.zendesk.com/agent/tickets/12281)** · Inbox vs email address
   > “**1** Inbox, **15** Email Addresses” Please elaborate… Can different addresses be set up as different accounts in Thunderbird with individual inboxes, or is all mail delivered to…
+
+### Account creation / signup confusion — 3 tickets
+
+- **[#12287](https://tbpro.zendesk.com/agent/tickets/12287)** · Paid Thundermail
+  > Before I sign up for the paid service, I need to know if there will be any hanges to the current format for the sending and receiving, and retention of email, as well as the…
+- **[#12282](https://tbpro.zendesk.com/agent/tickets/12282)** · Keep getting emails that subscription not finished but I made the payment and have the invoice 
+  > Hello, I signed up for Thundermail account and made the payment on 6th December 2026. The invoice reference number is 9312-17653 (attached invoice too). But I am still getting…
+- **[#12261](https://tbpro.zendesk.com/agent/tickets/12261)** · Can't send
+  > In reference to an e-mail message sent to you. I have already signed up with you and my e-mail address is [email]. The e-mail was about not being able to send from my Thundermail…
 
 ### Custom domain / DKIM / DNS — 2 tickets
 
@@ -611,9 +609,14 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - **[#12252](https://tbpro.zendesk.com/agent/tickets/12252)** · Update requested for Thundermail FAQ - re: Security issues
   > I'd like to see you update the FAQ with information on the privacy concerns that most of us have: - Where are Thundermails servers hosted? - what (national) privacy…
 
+### Early bird signup — 1 tickets
+
+- **[#12251](https://tbpro.zendesk.com/agent/tickets/12251)** · Blank Payment Screen — why: **curious** · how: **explained**
+  > I am trying to sign up for Thundermail with the above email address; however, every time the payment screen is supposed to come up - it doesn't. It just waivers and acts like it…
+
 ## New tickets — last 24h
 
-- [12251](https://tbpro.zendesk.com/agent/tickets/12251) · [open] · 2026-12-06T21:57 · Blank Payment Screen
+- [12251](https://tbpro.zendesk.com/agent/tickets/12251) · [pending] · 2026-12-06T21:57 · Blank Payment Screen
 - [12252](https://tbpro.zendesk.com/agent/tickets/12252) · [open] · 2026-12-07T00:18 · Update requested for Thundermail FAQ - re: Security issues
 - [12254](https://tbpro.zendesk.com/agent/tickets/12254) · [open] · 2026-12-07T02:09 · Can't login in
 - [12257](https://tbpro.zendesk.com/agent/tickets/12257) · [pending] · 2026-12-07T07:55 · Domain adding
@@ -635,7 +638,7 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - [12294](https://tbpro.zendesk.com/agent/tickets/12294) · [new] · 2026-12-07T19:33 · Email [domain]
 - [12295](https://tbpro.zendesk.com/agent/tickets/12295) · [new] · 2026-12-07T19:45 · my entree to my emails
 - [12296](https://tbpro.zendesk.com/agent/tickets/12296) · [open] · 2026-12-07T19:48 · Identities
-- [12297](https://tbpro.zendesk.com/agent/tickets/12297) · [new] · 2026-12-07T19:49 · Connecting my 2 domains....
+- [12297](https://tbpro.zendesk.com/agent/tickets/12297) · [open] · 2026-12-07T19:49 · Connecting my 2 domains....
 - [12298](https://tbpro.zendesk.com/agent/tickets/12298) · [open] · 2026-12-07T19:50 · toegang tot thunderbird
 - [12301](https://tbpro.zendesk.com/agent/tickets/12301) · [new] · 2026-12-07T20:03 · Can't upload files to "Send" from Firefox Developer Edition
 - [12303](https://tbpro.zendesk.com/agent/tickets/12303) · [new] · 2026-12-07T20:11 · trying to understand thundermail
