@@ -1173,6 +1173,9 @@ def build_report(config, analysis, month_cap, year, prev_idea_snapshot=None):
             return '🆕 New signal' if (len(hist) > 2 and hist[-3] == 0) else ''
         return '📉 Improving' if hist[-1] < hist[-2] else '➡️ Stable'
 
+    # Goal section is written only when the YAML has goal_bullets; no placeholder text.
+    goal_text = (narrative.get('goal_bullets') or '').strip()
+    goal_md = (f"### Meeting Our ⭐⭐⭐⭐+ Goal: What We Need to Do\n{goal_text}\n" if goal_text else '')
     friction_detail = analysis.get('friction_detail', {})
     friction_md = ''
     for i, (theme, s) in enumerate(top3, 1):
@@ -1328,9 +1331,7 @@ def build_report(config, analysis, month_cap, year, prev_idea_snapshot=None):
 ### Top 3 Friction Points
 *Sourced from {analysis['total_count']} Play Store reviews (TB{' + Beta' if config.get('csv_tb_beta') else ''} + K-9, same codebase). Analyzed with AI.*
 {friction_md}
-### Meeting Our ⭐⭐⭐⭐+ Goal: What We Need to Do
-{narrative.get('goal_bullets') or "- [Priority 1]: [stat] · [trend] · [why it matters]\n- [Priority 2]: [stat] · [trend] · [why it matters]\n- [Priority 3]: [stat] · [trend] · [why it matters]"}
-
+{goal_md}
 ---
 {coming_section}
 ---
