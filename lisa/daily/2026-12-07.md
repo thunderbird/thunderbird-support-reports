@@ -1,27 +1,27 @@
 # Thundermail — Flight 8 Live Report · 2026-12-07
 
-_Updated: **2026-12-07 22:18 ET** · refreshes hourly_  
+_Updated: **2026-12-07 23:17 ET** · refreshes hourly_  
 _24h window: 2026-12-06T16:00 → 2026-12-07T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
 
-Flight 8 is **day 120** of rollout — **35,000 invitees**, **1595 tickets** so far (4.6% contact rate). CSAT since launch: **94%**. Top theme: **Aliases**. **24 known problem(s)** being tracked.
+Flight 8 is **day 120** of rollout — **35,000 invitees**, **1596 tickets** so far (4.6% contact rate). CSAT since launch: **94%**. Top theme: **Aliases**. **24 known problem(s)** being tracked.
 
 ## At a glance
 
 - **26** new tickets in last 24h · **43** solved in last 24h
-- **1595** tickets total since launch · contact rate **5%** of 35000 invitees
+- **1596** tickets total since launch · contact rate **5%** of 35000 invitees
 - **CSAT (24h)**: 86%  (12 good / 2 bad)
 - **CSAT (since launch)**: 94%  (255 good / 16 bad)
 - **New FeatureOS ideas (24h)**: 2 · **since launch**: 100
-- **Median AHT**: 153.2h · mean 176.8h (proxy: updated_at − created_at, 81 solved tickets)
+- **Median AHT**: 150.5h · mean 178.2h (proxy: updated_at − created_at, 81 solved tickets)
 
 ## 🔎 Emerging patterns to investigate
 
 _Phrases appearing in 24h tickets at significantly above-baseline rates. If a row points at multiple new tickets and the phrase doesn't match an existing known problem, it's a candidate for a new one._
 
 - **"still getting"** — 2 tickets in 24h (new; baseline 0 cum) — [#12263](https://tbpro.zendesk.com/agent/tickets/12263), [#12282](https://tbpro.zendesk.com/agent/tickets/12282)
-- **"removing google"** — 2 tickets in 24h (new; baseline 0 cum) — [#12261](https://tbpro.zendesk.com/agent/tickets/12261), [#12268](https://tbpro.zendesk.com/agent/tickets/12268)
+- **"found information"** — 2 tickets in 24h (new; baseline 0 cum) — [#12261](https://tbpro.zendesk.com/agent/tickets/12261), [#12268](https://tbpro.zendesk.com/agent/tickets/12268)
 - **"domain porkbun"** — 2 tickets in 24h (new; baseline 0 cum) — [#12257](https://tbpro.zendesk.com/agent/tickets/12257), [#12263](https://tbpro.zendesk.com/agent/tickets/12263)
 
 ## Known problems — 24 problem(s), 221 incident(s)
@@ -184,7 +184,7 @@ _Phrases appearing in 24h tickets at significantly above-baseline rates. If a ro
   - [#11572](https://tbpro.zendesk.com/agent/tickets/11572) · [closed] · 2026-11-22 · _Account cancellation and refund_
   - [#11601](https://tbpro.zendesk.com/agent/tickets/11601) · [closed] · 2026-11-22 · _Refund request_
   - [#11844](https://tbpro.zendesk.com/agent/tickets/11844) · [closed] · 2026-11-27 · _cancel my subscription for a full refund and Account deletion_
-  - [#11847](https://tbpro.zendesk.com/agent/tickets/11847) · [solved] · 2026-11-27 · _Account deletion and refund request_
+  - [#11847](https://tbpro.zendesk.com/agent/tickets/11847) · [closed] · 2026-11-27 · _Account deletion and refund request_
   - [#11956](https://tbpro.zendesk.com/agent/tickets/11956) · [solved] · 2026-11-30 · _Thundermail annual subscription refund request_
   - [#11962](https://tbpro.zendesk.com/agent/tickets/11962) · [solved] · 2026-11-30 · _refund request_
   - [#11968](https://tbpro.zendesk.com/agent/tickets/11968) · [pending] · 2026-11-30 · _Please cancel my subscription to Thundermail and issue a refund_
@@ -461,17 +461,17 @@ Herb Lippe
 
 ## Status breakdown (cumulative)
 
-- **closed**: 1360
-- **pending**: 82
+- **closed**: 1363
 - **solved**: 81
+- **pending**: 79
 - **hold**: 33
 - **open**: 32
-- **new**: 7
+- **new**: 8
 
 ## Service (cumulative)
 
 - **Account Hub**: 874
-- **Thundermail**: 592
+- **Thundermail**: 593
 - **Send**: 33
 - **Appointment**: 20
 
