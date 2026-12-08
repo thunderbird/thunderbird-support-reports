@@ -1,16 +1,16 @@
 # Thundermail — Flight 8 Live Report · 2026-12-08
 
-_Updated: **2026-12-08 04:17 ET** · refreshes hourly_  
+_Updated: **2026-12-08 05:16 ET** · refreshes hourly_  
 _24h window: 2026-12-07T16:00 → 2026-12-08T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
 
-Flight 8 is **day 121** of rollout — **35,000 invitees**, **1598 tickets** so far (4.6% contact rate). CSAT since launch: **94%**. Top theme: **Aliases**. **24 known problem(s)** being tracked.
+Flight 8 is **day 121** of rollout — **35,000 invitees**, **1599 tickets** so far (4.6% contact rate). CSAT since launch: **94%**. Top theme: **Aliases**. **24 known problem(s)** being tracked.
 
 ## At a glance
 
-- **14** new tickets in last 24h · **24** solved in last 24h
-- **1598** tickets total since launch · contact rate **5%** of 35000 invitees
+- **15** new tickets in last 24h · **24** solved in last 24h
+- **1599** tickets total since launch · contact rate **5%** of 35000 invitees
 - **CSAT (24h)**: 0%  (0 good / 1 bad)
 - **CSAT (since launch)**: 94%  (255 good / 16 bad)
 - **New FeatureOS ideas (24h)**: 2 · **since launch**: 100
@@ -459,17 +459,17 @@ Herb Lippe
 
 - **closed**: 1364
 - **solved**: 80
-- **pending**: 75
-- **open**: 39
+- **pending**: 74
+- **open**: 40
 - **hold**: 33
-- **new**: 7
+- **new**: 8
 
 ## Service (cumulative)
 
 - **Account Hub**: 876
 - **Thundermail**: 593
 - **Send**: 33
-- **Appointment**: 20
+- **Appointment**: 21
 
 ## Why × How (cumulative)
 
@@ -548,6 +548,13 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - **[#12310](https://tbpro.zendesk.com/agent/tickets/12310)** · Thunder Bird Mail account
   > If I sign up and do not like ThunderMail. Can I cancel and get a refund?
 
+### Other / uncategorized — 2 tickets
+
+- **[#12337](https://tbpro.zendesk.com/agent/tickets/12337)** · NON riesco ad inviare mail a tutti, perche'???
+  > NON RIESCO ad inviare mail in uscita cosa devo fare???? Urgente Sandro
+- **[#12326](https://tbpro.zendesk.com/agent/tickets/12326)** · No puedo acceder al centro de pago, por ende al correo de thundermail
+  > Cómo acceder al centro de pago
+
 ### Email Protocols (IMAP/SMTP/POP) — 2 tickets
 
 - **[#12321](https://tbpro.zendesk.com/agent/tickets/12321)** · Migration to Thundermail
@@ -566,11 +573,6 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 
 - **[#12328](https://tbpro.zendesk.com/agent/tickets/12328)** · Re: Account deletion and refund request: still need help? — why: **change request** · how: **actioned**
   > This is a follow-up to your previous request #11847 "Account deletion and refund..." Hi, Thank you. I appreciate that. To be honest, I had a good experience with the service. I’m…
-
-### Other / uncategorized — 1 tickets
-
-- **[#12326](https://tbpro.zendesk.com/agent/tickets/12326)** · No puedo acceder al centro de pago, por ende al correo de thundermail
-  > Cómo acceder al centro de pago
 
 ### Spam / Junk Filtering — 1 tickets
 
@@ -608,6 +610,7 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - [12326](https://tbpro.zendesk.com/agent/tickets/12326) · [new] · 2026-12-08T03:34 · No puedo acceder al centro de pago, por ende al correo de thundermail
 - [12328](https://tbpro.zendesk.com/agent/tickets/12328) · [open] · 2026-12-08T05:37 · Re: Account deletion and refund request: still need help?
 - [12331](https://tbpro.zendesk.com/agent/tickets/12331) · [new] · 2026-12-08T08:54 · subscription at sign up
+- [12337](https://tbpro.zendesk.com/agent/tickets/12337) · [new] · 2026-12-08T10:07 · NON riesco ad inviare mail a tutti, perche'???
 
 ## Solved — last 24h
 
