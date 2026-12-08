@@ -1,16 +1,16 @@
 # Thundermail — Flight 8 Live Report · 2026-12-08
 
-_Updated: **2026-12-08 00:16 ET** · refreshes hourly_  
+_Updated: **2026-12-08 01:24 ET** · refreshes hourly_  
 _24h window: 2026-12-07T16:00 → 2026-12-08T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
 
-Flight 8 is **day 121** of rollout — **35,000 invitees**, **1596 tickets** so far (4.6% contact rate). CSAT since launch: **94%**. Top theme: **Aliases**. **24 known problem(s)** being tracked.
+Flight 8 is **day 121** of rollout — **35,000 invitees**, **1597 tickets** so far (4.6% contact rate). CSAT since launch: **94%**. Top theme: **Aliases**. **24 known problem(s)** being tracked.
 
 ## At a glance
 
-- **12** new tickets in last 24h · **24** solved in last 24h
-- **1596** tickets total since launch · contact rate **5%** of 35000 invitees
+- **13** new tickets in last 24h · **24** solved in last 24h
+- **1597** tickets total since launch · contact rate **5%** of 35000 invitees
 - **CSAT (24h)**: 0%  (0 good / 1 bad)
 - **CSAT (since launch)**: 94%  (255 good / 16 bad)
 - **New FeatureOS ideas (24h)**: 2 · **since launch**: 100
@@ -441,9 +441,10 @@ Finally, I have been using FireFox for years because I love the browser.
 Herb Lippe
  still need help? …_
 
-## Refund & cancellation tickets (last 24h) — 0
+## Refund & cancellation tickets (last 24h) — 1
 
-_(none in last 24h)_
+- [12328](https://tbpro.zendesk.com/agent/tickets/12328) · [open] · _Re: Account deletion and refund request: still need help?_
+  > This is a follow-up to your previous request #11847 "Account deletion and refund..." Hi, Thank you. I appreciate that. To be honest, I had a good experience with the service. I’m cancelling because I’m concerned about…
 
 ## New ideas on FeatureOS
 
@@ -458,14 +459,14 @@ _(none in last 24h)_
 
 - **closed**: 1364
 - **solved**: 80
-- **pending**: 79
+- **pending**: 76
+- **open**: 36
 - **hold**: 33
-- **open**: 32
 - **new**: 8
 
 ## Service (cumulative)
 
-- **Account Hub**: 874
+- **Account Hub**: 875
 - **Thundermail**: 593
 - **Send**: 33
 - **Appointment**: 20
@@ -475,7 +476,7 @@ _(none in last 24h)_
 _How the user arrived (why) and how we resolved it (how) — agent-assigned per ticket._
 
 - **curious** + **explained**: 298
-- **change request** + **actioned**: 207
+- **change request** + **actioned**: 208
 - **blocked** + **explained**: 138
 - **confused** + **explained**: 128
 - **confused** + **redirected**: 83
@@ -559,6 +560,11 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - **[#12314](https://tbpro.zendesk.com/agent/tickets/12314)** · Forgot password
   > send instructions to [email]
 
+### Security / hacked — 1 tickets
+
+- **[#12328](https://tbpro.zendesk.com/agent/tickets/12328)** · Re: Account deletion and refund request: still need help? — why: **change request** · how: **actioned**
+  > This is a follow-up to your previous request #11847 "Account deletion and refund..." Hi, Thank you. I appreciate that. To be honest, I had a good experience with the service. I’m…
+
 ### Other / uncategorized — 1 tickets
 
 - **[#12326](https://tbpro.zendesk.com/agent/tickets/12326)** · No puedo acceder al centro de pago, por ende al correo de thundermail
@@ -598,6 +604,7 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - [12321](https://tbpro.zendesk.com/agent/tickets/12321) · [new] · 2026-12-08T02:19 · Migration to Thundermail
 - [12323](https://tbpro.zendesk.com/agent/tickets/12323) · [new] · 2026-12-08T02:45 · Account confirmation email never received – unable to log in
 - [12326](https://tbpro.zendesk.com/agent/tickets/12326) · [new] · 2026-12-08T03:34 · No puedo acceder al centro de pago, por ende al correo de thundermail
+- [12328](https://tbpro.zendesk.com/agent/tickets/12328) · [open] · 2026-12-08T05:37 · Re: Account deletion and refund request: still need help?
 
 ## Solved — last 24h
 
