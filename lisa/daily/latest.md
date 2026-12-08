@@ -1,27 +1,27 @@
 # Thundermail — Flight 8 Live Report · 2026-12-07
 
-_Updated: **2026-12-07 21:21 ET** · refreshes hourly_  
+_Updated: **2026-12-07 22:18 ET** · refreshes hourly_  
 _24h window: 2026-12-06T16:00 → 2026-12-07T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
 
-Flight 8 is **day 120** of rollout — **35,000 invitees**, **1594 tickets** so far (4.6% contact rate). CSAT since launch: **94%**. Top theme: **Aliases**. **24 known problem(s)** being tracked.
+Flight 8 is **day 120** of rollout — **35,000 invitees**, **1595 tickets** so far (4.6% contact rate). CSAT since launch: **94%**. Top theme: **Aliases**. **24 known problem(s)** being tracked.
 
 ## At a glance
 
-- **26** new tickets in last 24h · **44** solved in last 24h
-- **1594** tickets total since launch · contact rate **5%** of 35000 invitees
+- **26** new tickets in last 24h · **43** solved in last 24h
+- **1595** tickets total since launch · contact rate **5%** of 35000 invitees
 - **CSAT (24h)**: 86%  (12 good / 2 bad)
 - **CSAT (since launch)**: 94%  (255 good / 16 bad)
 - **New FeatureOS ideas (24h)**: 2 · **since launch**: 100
-- **Median AHT**: 153.5h · mean 179.1h (proxy: updated_at − created_at, 79 solved tickets)
+- **Median AHT**: 153.2h · mean 176.8h (proxy: updated_at − created_at, 81 solved tickets)
 
 ## 🔎 Emerging patterns to investigate
 
 _Phrases appearing in 24h tickets at significantly above-baseline rates. If a row points at multiple new tickets and the phrase doesn't match an existing known problem, it's a candidate for a new one._
 
 - **"still getting"** — 2 tickets in 24h (new; baseline 0 cum) — [#12263](https://tbpro.zendesk.com/agent/tickets/12263), [#12282](https://tbpro.zendesk.com/agent/tickets/12282)
-- **"change over"** — 2 tickets in 24h (new; baseline 0 cum) — [#12261](https://tbpro.zendesk.com/agent/tickets/12261), [#12268](https://tbpro.zendesk.com/agent/tickets/12268)
+- **"removing google"** — 2 tickets in 24h (new; baseline 0 cum) — [#12261](https://tbpro.zendesk.com/agent/tickets/12261), [#12268](https://tbpro.zendesk.com/agent/tickets/12268)
 - **"domain porkbun"** — 2 tickets in 24h (new; baseline 0 cum) — [#12257](https://tbpro.zendesk.com/agent/tickets/12257), [#12263](https://tbpro.zendesk.com/agent/tickets/12263)
 
 ## Known problems — 24 problem(s), 221 incident(s)
@@ -462,16 +462,16 @@ Herb Lippe
 ## Status breakdown (cumulative)
 
 - **closed**: 1360
-- **pending**: 83
-- **solved**: 79
+- **pending**: 82
+- **solved**: 81
 - **hold**: 33
-- **open**: 33
-- **new**: 6
+- **open**: 32
+- **new**: 7
 
 ## Service (cumulative)
 
-- **Account Hub**: 873
-- **Thundermail**: 591
+- **Account Hub**: 874
+- **Thundermail**: 592
 - **Send**: 33
 - **Appointment**: 20
 
@@ -486,7 +486,7 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - **confused** + **redirected**: 83
 - **curious** + **informed**: 80
 - **confused** + **informed**: 73
-- **blocked** + **redirected**: 68
+- **blocked** + **redirected**: 69
 - **blocked** + **investigated**: 66
 - **blocked** + **escalated**: 55
 - **request** + **redirected**: 55
@@ -494,7 +494,7 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - **blocked** + **informed**: 31
 - **confused** + **—**: 18
 - **change request** + **explained**: 17
-- **blocked** + **—**: 14
+- **blocked** + **—**: 15
 - **concerned** + **investigated**: 14
 - **concerned** + **—**: 12
 - **request** + **explained**: 11
@@ -558,10 +558,10 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 
 - **[#12296](https://tbpro.zendesk.com/agent/tickets/12296)** · Identities
   > I tried creating a new identity ([email]) but was not successful. The message in red said that I needed to add this to my account. Can you please explain? I thought we could…
-- **[#12268](https://tbpro.zendesk.com/agent/tickets/12268)** · Can't send
-  > I have a feeling I have just e-mailed you using my Thundermail account which was silly because it don't send which is why I am sending this e-mail to you. I can receive messages…
 - **[#12281](https://tbpro.zendesk.com/agent/tickets/12281)** · Inbox vs email address — why: **curious** · how: **informed**
   > “**1** Inbox, **15** Email Addresses” Please elaborate… Can different addresses be set up as different accounts in Thunderbird with individual inboxes, or is all mail delivered to…
+- **[#12268](https://tbpro.zendesk.com/agent/tickets/12268)** · Can't send — why: **blocked** · how: **redirected**
+  > I have a feeling I have just e-mailed you using my Thundermail account which was silly because it don't send which is why I am sending this e-mail to you. I can receive messages…
 
 ### Subscription / billing / refund / cancel — 3 tickets
 
@@ -644,7 +644,7 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - [12261](https://tbpro.zendesk.com/agent/tickets/12261) · [open] · 2026-12-07T10:26 · Can't send
 - [12263](https://tbpro.zendesk.com/agent/tickets/12263) · [pending] · 2026-12-07T10:34 · MX record conflicting, despite no apparent conflict?
 - [12267](https://tbpro.zendesk.com/agent/tickets/12267) · [pending] · 2026-12-07T11:02 · Refund / Close account
-- [12268](https://tbpro.zendesk.com/agent/tickets/12268) · [open] · 2026-12-07T11:07 · Can't send
+- [12268](https://tbpro.zendesk.com/agent/tickets/12268) · [solved] · 2026-12-07T11:07 · Can't send
 - [12269](https://tbpro.zendesk.com/agent/tickets/12269) · [pending] · 2026-12-07T12:54 · Tentativo recupero mail.
 - [12274](https://tbpro.zendesk.com/agent/tickets/12274) · [open] · 2026-12-07T15:47 · Server-side Filters & Fowarding?
 - [12280](https://tbpro.zendesk.com/agent/tickets/12280) · [open] · 2026-12-07T16:46 · Has my request to join been received ?
@@ -674,7 +674,6 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - · [11962](https://tbpro.zendesk.com/agent/tickets/11962) · 2026-12-07T00:01 · refund request
 - · [11959](https://tbpro.zendesk.com/agent/tickets/11959) · 2026-12-07T00:01 · Paddle Subscription Email Update
 - · [11978](https://tbpro.zendesk.com/agent/tickets/11978) · 2026-12-07T02:01 · Email Reminder
-- · [11765](https://tbpro.zendesk.com/agent/tickets/11765) · 2026-12-07T02:03 · high payment
 - 👍 [11733](https://tbpro.zendesk.com/agent/tickets/11733) · 2026-12-07T02:17 · Uploads schlagen in Thunderbird und Firefox fehl
 - 👍 [11969](https://tbpro.zendesk.com/agent/tickets/11969) · 2026-12-07T02:48 · Stuck on payment processing screen
 - · [12110](https://tbpro.zendesk.com/agent/tickets/12110) · 2026-12-07T14:42 · setting it up on iOS
