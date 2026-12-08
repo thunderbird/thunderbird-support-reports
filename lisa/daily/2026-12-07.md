@@ -1,6 +1,6 @@
 # Thundermail — Flight 8 Live Report · 2026-12-07
 
-_Updated: **2026-12-07 19:34 ET** · refreshes hourly_  
+_Updated: **2026-12-07 20:17 ET** · refreshes hourly_  
 _24h window: 2026-12-06T16:00 → 2026-12-07T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
@@ -21,7 +21,7 @@ Flight 8 is **day 120** of rollout — **35,000 invitees**, **1589 tickets** so 
 _Phrases appearing in 24h tickets at significantly above-baseline rates. If a row points at multiple new tickets and the phrase doesn't match an existing known problem, it's a candidate for a new one._
 
 - **"still getting"** — 2 tickets in 24h (new; baseline 0 cum) — [#12263](https://tbpro.zendesk.com/agent/tickets/12263), [#12282](https://tbpro.zendesk.com/agent/tickets/12282)
-- **"google system"** — 2 tickets in 24h (new; baseline 0 cum) — [#12261](https://tbpro.zendesk.com/agent/tickets/12261), [#12268](https://tbpro.zendesk.com/agent/tickets/12268)
+- **"version mint"** — 2 tickets in 24h (new; baseline 0 cum) — [#12261](https://tbpro.zendesk.com/agent/tickets/12261), [#12268](https://tbpro.zendesk.com/agent/tickets/12268)
 - **"domain porkbun"** — 2 tickets in 24h (new; baseline 0 cum) — [#12257](https://tbpro.zendesk.com/agent/tickets/12257), [#12263](https://tbpro.zendesk.com/agent/tickets/12263)
 
 ## Known problems — 24 problem(s), 221 incident(s)
@@ -484,7 +484,7 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - **blocked** + **explained**: 138
 - **confused** + **explained**: 128
 - **confused** + **redirected**: 83
-- **curious** + **informed**: 79
+- **curious** + **informed**: 80
 - **confused** + **informed**: 73
 - **blocked** + **redirected**: 68
 - **blocked** + **investigated**: 66
@@ -554,6 +554,15 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - **[#12257](https://tbpro.zendesk.com/agent/tickets/12257)** · Domain adding — why: **concerned** · how: **explained**
   > Have added domain( from Porkbun) to Thundermail. Verify is happy with most but there is 1 issue. I don't understand what it wants. It says Txt record is missing. It does exist. I…
 
+### Aliases — 3 tickets
+
+- **[#12296](https://tbpro.zendesk.com/agent/tickets/12296)** · Identities
+  > I tried creating a new identity ([email]) but was not successful. The message in red said that I needed to add this to my account. Can you please explain? I thought we could…
+- **[#12268](https://tbpro.zendesk.com/agent/tickets/12268)** · Can't send
+  > I have a feeling I have just e-mailed you using my Thundermail account which was silly because it don't send which is why I am sending this e-mail to you. I can receive messages…
+- **[#12281](https://tbpro.zendesk.com/agent/tickets/12281)** · Inbox vs email address — why: **curious** · how: **informed**
+  > “**1** Inbox, **15** Email Addresses” Please elaborate… Can different addresses be set up as different accounts in Thunderbird with individual inboxes, or is all mail delivered to…
+
 ### Subscription / billing / refund / cancel — 3 tickets
 
 - **[#12294](https://tbpro.zendesk.com/agent/tickets/12294)** · Email [domain]
@@ -562,15 +571,6 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
   > Hello. I have changed my mind about using the service. Is it possible please to request a full refund of the annual subscription fee that I just paid? The account is under [email]…
 - **[#12267](https://tbpro.zendesk.com/agent/tickets/12267)** · Refund / Close account — why: **change request** · how: **actioned**
   > I'm looking forward to the future as you continue to build an email service. But for now it is no where near what I need for daily use for such a high price. Obviously didn't know…
-
-### App setup / configuration — 3 tickets
-
-- **[#12293](https://tbpro.zendesk.com/agent/tickets/12293)** · Setup custom email hosting
-  > I have an email address I need to keep, how do I move that the thunderbird?
-- **[#12291](https://tbpro.zendesk.com/agent/tickets/12291)** · Getting app on my tablet
-  > Thunderbird won't install even thoughni have it on my desktop
-- **[#12281](https://tbpro.zendesk.com/agent/tickets/12281)** · Inbox vs email address
-  > “**1** Inbox, **15** Email Addresses” Please elaborate… Can different addresses be set up as different accounts in Thunderbird with individual inboxes, or is all mail delivered to…
 
 ### Account creation / signup confusion — 3 tickets
 
@@ -581,12 +581,12 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - **[#12261](https://tbpro.zendesk.com/agent/tickets/12261)** · Can't send
   > In reference to an e-mail message sent to you. I have already signed up with you and my e-mail address is [email]. The e-mail was about not being able to send from my Thundermail…
 
-### Aliases — 2 tickets
+### App setup / configuration — 2 tickets
 
-- **[#12296](https://tbpro.zendesk.com/agent/tickets/12296)** · Identities
-  > I tried creating a new identity ([email]) but was not successful. The message in red said that I needed to add this to my account. Can you please explain? I thought we could…
-- **[#12268](https://tbpro.zendesk.com/agent/tickets/12268)** · Can't send
-  > I have a feeling I have just e-mailed you using my Thundermail account which was silly because it don't send which is why I am sending this e-mail to you. I can receive messages…
+- **[#12293](https://tbpro.zendesk.com/agent/tickets/12293)** · Setup custom email hosting
+  > I have an email address I need to keep, how do I move that the thunderbird?
+- **[#12291](https://tbpro.zendesk.com/agent/tickets/12291)** · Getting app on my tablet
+  > Thunderbird won't install even thoughni have it on my desktop
 
 ### Account access issues — Account Hub trouble — 2 tickets
 
@@ -648,7 +648,7 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - [12269](https://tbpro.zendesk.com/agent/tickets/12269) · [pending] · 2026-12-07T12:54 · Tentativo recupero mail.
 - [12274](https://tbpro.zendesk.com/agent/tickets/12274) · [open] · 2026-12-07T15:47 · Server-side Filters & Fowarding?
 - [12280](https://tbpro.zendesk.com/agent/tickets/12280) · [open] · 2026-12-07T16:46 · Has my request to join been received ?
-- [12281](https://tbpro.zendesk.com/agent/tickets/12281) · [open] · 2026-12-07T17:07 · Inbox vs email address
+- [12281](https://tbpro.zendesk.com/agent/tickets/12281) · [pending] · 2026-12-07T17:07 · Inbox vs email address
 - [12282](https://tbpro.zendesk.com/agent/tickets/12282) · [open] · 2026-12-07T17:39 · Keep getting emails that subscription not finished but I made the payment and have the invoice 
 - [12284](https://tbpro.zendesk.com/agent/tickets/12284) · [open] · 2026-12-07T18:06 · Connexion impossible à Thundermail
 - [12287](https://tbpro.zendesk.com/agent/tickets/12287) · [open] · 2026-12-07T18:28 · Paid Thundermail
