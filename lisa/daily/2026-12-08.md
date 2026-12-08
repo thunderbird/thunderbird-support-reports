@@ -1,6 +1,6 @@
 # Thundermail — Flight 8 Live Report · 2026-12-08
 
-_Updated: **2026-12-08 01:24 ET** · refreshes hourly_  
+_Updated: **2026-12-08 02:16 ET** · refreshes hourly_  
 _24h window: 2026-12-07T16:00 → 2026-12-08T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
@@ -460,9 +460,9 @@ Herb Lippe
 - **closed**: 1364
 - **solved**: 80
 - **pending**: 76
-- **open**: 36
+- **open**: 38
 - **hold**: 33
-- **new**: 8
+- **new**: 6
 
 ## Service (cumulative)
 
@@ -598,8 +598,8 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - [12312](https://tbpro.zendesk.com/agent/tickets/12312) · [open] · 2026-12-07T22:11 · account
 - [12314](https://tbpro.zendesk.com/agent/tickets/12314) · [open] · 2026-12-07T23:11 · Forgot password
 - [12316](https://tbpro.zendesk.com/agent/tickets/12316) · [new] · 2026-12-08T01:32 · Paying for plan. 
-- [12317](https://tbpro.zendesk.com/agent/tickets/12317) · [new] · 2026-12-08T01:41 · Mailing address 
-- [12318](https://tbpro.zendesk.com/agent/tickets/12318) · [new] · 2026-12-08T01:55 · custom domain SRV record
+- [12317](https://tbpro.zendesk.com/agent/tickets/12317) · [open] · 2026-12-08T01:41 · Mailing address 
+- [12318](https://tbpro.zendesk.com/agent/tickets/12318) · [open] · 2026-12-08T01:55 · custom domain SRV record
 - [12319](https://tbpro.zendesk.com/agent/tickets/12319) · [new] · 2026-12-08T02:01 · Help updating primary subscription email?
 - [12321](https://tbpro.zendesk.com/agent/tickets/12321) · [new] · 2026-12-08T02:19 · Migration to Thundermail
 - [12323](https://tbpro.zendesk.com/agent/tickets/12323) · [new] · 2026-12-08T02:45 · Account confirmation email never received – unable to log in
