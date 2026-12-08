@@ -1,6 +1,6 @@
 # Thundermail — Flight 8 Live Report · 2026-12-08
 
-_Updated: **2026-12-08 02:16 ET** · refreshes hourly_  
+_Updated: **2026-12-08 03:19 ET** · refreshes hourly_  
 _24h window: 2026-12-07T16:00 → 2026-12-08T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
@@ -459,8 +459,8 @@ Herb Lippe
 
 - **closed**: 1364
 - **solved**: 80
-- **pending**: 76
-- **open**: 38
+- **pending**: 75
+- **open**: 39
 - **hold**: 33
 - **new**: 6
 
