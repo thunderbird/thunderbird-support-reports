@@ -1,16 +1,16 @@
 # Thundermail — Flight 8 Live Report · 2026-12-08
 
-_Updated: **2026-12-08 03:19 ET** · refreshes hourly_  
+_Updated: **2026-12-08 04:17 ET** · refreshes hourly_  
 _24h window: 2026-12-07T16:00 → 2026-12-08T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
 
-Flight 8 is **day 121** of rollout — **35,000 invitees**, **1597 tickets** so far (4.6% contact rate). CSAT since launch: **94%**. Top theme: **Aliases**. **24 known problem(s)** being tracked.
+Flight 8 is **day 121** of rollout — **35,000 invitees**, **1598 tickets** so far (4.6% contact rate). CSAT since launch: **94%**. Top theme: **Aliases**. **24 known problem(s)** being tracked.
 
 ## At a glance
 
-- **13** new tickets in last 24h · **24** solved in last 24h
-- **1597** tickets total since launch · contact rate **5%** of 35000 invitees
+- **14** new tickets in last 24h · **24** solved in last 24h
+- **1598** tickets total since launch · contact rate **5%** of 35000 invitees
 - **CSAT (24h)**: 0%  (0 good / 1 bad)
 - **CSAT (since launch)**: 94%  (255 good / 16 bad)
 - **New FeatureOS ideas (24h)**: 2 · **since launch**: 100
@@ -462,11 +462,11 @@ Herb Lippe
 - **pending**: 75
 - **open**: 39
 - **hold**: 33
-- **new**: 6
+- **new**: 7
 
 ## Service (cumulative)
 
-- **Account Hub**: 875
+- **Account Hub**: 876
 - **Thundermail**: 593
 - **Send**: 33
 - **Appointment**: 20
@@ -537,8 +537,10 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 
 ## Tickets in last 24h — by theme
 
-### Account creation / signup confusion — 3 tickets
+### Account creation / signup confusion — 4 tickets
 
+- **[#12331](https://tbpro.zendesk.com/agent/tickets/12331)** · subscription at sign up
+  > I have been invited to use thundermail, which sounds interesting, but to test a beta I am required to pay for the testing? This is not very encouraging.
 - **[#12316](https://tbpro.zendesk.com/agent/tickets/12316)** · Paying for plan. 
   > I created an account and now it won't let me pay it says my password is incorrect.
 - **[#12312](https://tbpro.zendesk.com/agent/tickets/12312)** · account
@@ -605,6 +607,7 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - [12323](https://tbpro.zendesk.com/agent/tickets/12323) · [new] · 2026-12-08T02:45 · Account confirmation email never received – unable to log in
 - [12326](https://tbpro.zendesk.com/agent/tickets/12326) · [new] · 2026-12-08T03:34 · No puedo acceder al centro de pago, por ende al correo de thundermail
 - [12328](https://tbpro.zendesk.com/agent/tickets/12328) · [open] · 2026-12-08T05:37 · Re: Account deletion and refund request: still need help?
+- [12331](https://tbpro.zendesk.com/agent/tickets/12331) · [new] · 2026-12-08T08:54 · subscription at sign up
 
 ## Solved — last 24h
 
