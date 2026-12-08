@@ -1,16 +1,16 @@
 # Thundermail — Flight 8 Live Report · 2026-12-08
 
-_Updated: **2026-12-08 06:15 ET** · refreshes hourly_  
+_Updated: **2026-12-08 07:21 ET** · refreshes hourly_  
 _24h window: 2026-12-07T16:00 → 2026-12-08T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
 
-Flight 8 is **day 121** of rollout — **35,000 invitees**, **1599 tickets** so far (4.6% contact rate). CSAT since launch: **94%**. Top theme: **Aliases**. **24 known problem(s)** being tracked.
+Flight 8 is **day 121** of rollout — **35,000 invitees**, **1600 tickets** so far (4.6% contact rate). CSAT since launch: **94%**. Top theme: **Aliases**. **24 known problem(s)** being tracked.
 
 ## At a glance
 
-- **15** new tickets in last 24h · **24** solved in last 24h
-- **1599** tickets total since launch · contact rate **5%** of 35000 invitees
+- **16** new tickets in last 24h · **24** solved in last 24h
+- **1600** tickets total since launch · contact rate **5%** of 35000 invitees
 - **CSAT (24h)**: 0%  (0 good / 1 bad)
 - **CSAT (since launch)**: 94%  (255 good / 16 bad)
 - **New FeatureOS ideas (24h)**: 2 · **since launch**: 100
@@ -462,11 +462,11 @@ Herb Lippe
 - **pending**: 74
 - **open**: 40
 - **hold**: 33
-- **new**: 8
+- **new**: 9
 
 ## Service (cumulative)
 
-- **Account Hub**: 876
+- **Account Hub**: 877
 - **Thundermail**: 593
 - **Send**: 33
 - **Appointment**: 21
@@ -569,6 +569,11 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - **[#12314](https://tbpro.zendesk.com/agent/tickets/12314)** · Forgot password
   > send instructions to [email]
 
+### Privacy / data / jurisdiction concerns — 1 tickets
+
+- **[#12341](https://tbpro.zendesk.com/agent/tickets/12341)** · Account deletion
+  > Please delete my account! BR JAn
+
 ### Security / hacked — 1 tickets
 
 - **[#12328](https://tbpro.zendesk.com/agent/tickets/12328)** · Re: Account deletion and refund request: still need help? — why: **change request** · how: **actioned**
@@ -611,6 +616,7 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - [12328](https://tbpro.zendesk.com/agent/tickets/12328) · [open] · 2026-12-08T05:37 · Re: Account deletion and refund request: still need help?
 - [12331](https://tbpro.zendesk.com/agent/tickets/12331) · [new] · 2026-12-08T08:54 · subscription at sign up
 - [12337](https://tbpro.zendesk.com/agent/tickets/12337) · [new] · 2026-12-08T10:07 · NON riesco ad inviare mail a tutti, perche'???
+- [12341](https://tbpro.zendesk.com/agent/tickets/12341) · [new] · 2026-12-08T12:15 · Account deletion
 
 ## Solved — last 24h
 
