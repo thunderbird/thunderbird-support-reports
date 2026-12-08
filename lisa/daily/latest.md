@@ -1,20 +1,20 @@
 # Thundermail — Flight 8 Live Report · 2026-12-08
 
-_Updated: **2026-12-08 10:22 ET** · refreshes hourly_  
+_Updated: **2026-12-08 11:18 ET** · refreshes hourly_  
 _24h window: 2026-12-07T16:00 → 2026-12-08T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
 
-Flight 8 is **day 121** of rollout — **35,000 invitees**, **1605 tickets** so far (4.6% contact rate). CSAT since launch: **94%**. Top theme: **Aliases**. **24 known problem(s)** being tracked.
+Flight 8 is **day 121** of rollout — **35,000 invitees**, **1606 tickets** so far (4.6% contact rate). CSAT since launch: **94%**. Top theme: **Aliases**. **24 known problem(s)** being tracked.
 
 ## At a glance
 
-- **21** new tickets in last 24h · **43** solved in last 24h
-- **1605** tickets total since launch · contact rate **5%** of 35000 invitees
+- **22** new tickets in last 24h · **44** solved in last 24h
+- **1606** tickets total since launch · contact rate **5%** of 35000 invitees
 - **CSAT (24h)**: 67%  (6 good / 3 bad)
 - **CSAT (since launch)**: 94%  (256 good / 16 bad)
 - **New FeatureOS ideas (24h)**: 2 · **since launch**: 100
-- **Median AHT**: 156.0h · mean 187.1h (proxy: updated_at − created_at, 82 solved tickets)
+- **Median AHT**: 154.4h · mean 185.3h (proxy: updated_at − created_at, 83 solved tickets)
 
 ## 🔎 Emerging patterns to investigate
 
@@ -330,7 +330,7 @@ _Phrases appearing in 24h tickets at significantly above-baseline rates. If a ro
 
 ### [#12142](https://tbpro.zendesk.com/agent/tickets/12142) · [hold] · [Tracker] Custom Domain DKIM Public Keys Not Provisioned on `[domain]`
 - 3 incident(s):
-  - [#12092](https://tbpro.zendesk.com/agent/tickets/12092) · [open] · 2026-12-02 · _DKIM keys missing for saidani.tn_
+  - [#12092](https://tbpro.zendesk.com/agent/tickets/12092) · [pending] · 2026-12-02 · _DKIM keys missing for saidani.tn_
   - [#12126](https://tbpro.zendesk.com/agent/tickets/12126) · [pending] · 2026-12-03 · _Custom domain DKIM authentication failure. Public keys unavailable ([domain])_
   - [#12160](https://tbpro.zendesk.com/agent/tickets/12160) · [solved] · 2026-12-04 · _tm2 No DKIM key_
 
@@ -459,16 +459,16 @@ Herb Lippe
 ## Status breakdown (cumulative)
 
 - **closed**: 1364
-- **solved**: 82
-- **pending**: 76
-- **open**: 38
+- **solved**: 83
+- **pending**: 81
+- **open**: 33
 - **hold**: 32
 - **new**: 13
 
 ## Service (cumulative)
 
 - **Account Hub**: 878
-- **Thundermail**: 596
+- **Thundermail**: 597
 - **Send**: 33
 - **Appointment**: 21
 
@@ -481,8 +481,8 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - **blocked** + **explained**: 138
 - **confused** + **explained**: 128
 - **confused** + **redirected**: 83
-- **curious** + **informed**: 80
-- **confused** + **informed**: 73
+- **curious** + **informed**: 81
+- **confused** + **informed**: 74
 - **blocked** + **redirected**: 69
 - **blocked** + **investigated**: 66
 - **request** + **redirected**: 56
@@ -511,13 +511,13 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - **curious** + **n/a**: 4
 - **telling us** + **n/a**: 4
 - **telling us** + **—**: 4
+- **change request** + **redirected**: 4
 - **change request** + **investigated**: 3
 - **change request** + **escalated**: 3
 - **concerned** + **redirected**: 3
 - **other** + **escalated**: 3
 - **curious** + **redirected**: 3
 - **confused** + **n/a**: 3
-- **change request** + **redirected**: 3
 - **confused** + **escalated**: 2
 - **praise** + **n/a**: 2
 - **request** + **escalated**: 2
@@ -558,6 +558,13 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - **[#12326](https://tbpro.zendesk.com/agent/tickets/12326)** · No puedo acceder al centro de pago, por ende al correo de thundermail
   > Cómo acceder al centro de pago
 
+### Custom domain / DKIM / DNS — 2 tickets
+
+- **[#12348](https://tbpro.zendesk.com/agent/tickets/12348)** · DNS
+  > followed instructions three times to set up DNS settings in GoDaddy. Failed each time.
+- **[#12347](https://tbpro.zendesk.com/agent/tickets/12347)** · DNS Verification - custom domain
+  > So I had previously validated the aught.dev domain as a custom domain, but then migrated NS records to Route53. I migrated back, and the correct DNS records are in place in my…
+
 ### Early bird / invite / waitlist — 2 tickets
 
 - **[#12346](https://tbpro.zendesk.com/agent/tickets/12346)** · early bird
@@ -592,11 +599,6 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
   > send instructions to [email]
 - **[#12307](https://tbpro.zendesk.com/agent/tickets/12307)** · Forgot my address — why: **blocked** · how: **informed**
   > This is embarrassing. I recently did the early bird sign up for Thundermail and didn't set it up right away. Now I can't remember what my Thundermail address was. I registered…
-
-### Custom domain / DKIM / DNS — 1 tickets
-
-- **[#12347](https://tbpro.zendesk.com/agent/tickets/12347)** · DNS Verification - custom domain
-  > So I had previously validated the aught.dev domain as a custom domain, but then migrated NS records to Route53. I migrated back, and the correct DNS records are in place in my…
 
 ### Privacy / data / jurisdiction concerns — 1 tickets
 
@@ -635,7 +637,8 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - [12344](https://tbpro.zendesk.com/agent/tickets/12344) · [new] · 2026-12-08T13:24 · Cannot sign in
 - [12345](https://tbpro.zendesk.com/agent/tickets/12345) · [open] · 2026-12-08T13:28 · Can't send e-mails
 - [12346](https://tbpro.zendesk.com/agent/tickets/12346) · [new] · 2026-12-08T14:47 · early bird
-- [12347](https://tbpro.zendesk.com/agent/tickets/12347) · [new] · 2026-12-08T15:17 · DNS Verification - custom domain
+- [12347](https://tbpro.zendesk.com/agent/tickets/12347) · [open] · 2026-12-08T15:17 · DNS Verification - custom domain
+- [12348](https://tbpro.zendesk.com/agent/tickets/12348) · [new] · 2026-12-08T15:42 · DNS
 
 ## Solved — last 24h
 
@@ -674,7 +677,6 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - · [12013](https://tbpro.zendesk.com/agent/tickets/12013) · 2026-12-08T12:48 · Thunder
 - · [12080](https://tbpro.zendesk.com/agent/tickets/12080) · 2026-12-08T12:48 · question about the use of . and _ in email addresses
 - · [12219](https://tbpro.zendesk.com/agent/tickets/12219) · 2026-12-08T12:48 · Settings?
-- · [10498](https://tbpro.zendesk.com/agent/tickets/10498) · 2026-12-08T12:50 · UX TEST/ Scenario: Export my data
 - · [11978](https://tbpro.zendesk.com/agent/tickets/11978) · 2026-12-08T12:50 · Email Reminder
 - 👍 [11969](https://tbpro.zendesk.com/agent/tickets/11969) · 2026-12-08T12:50 · Stuck on payment processing screen
 - · [11979](https://tbpro.zendesk.com/agent/tickets/11979) · 2026-12-08T12:50 · Paid Early Bird account still shows "payment is being processed"
@@ -682,6 +684,8 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - · [11968](https://tbpro.zendesk.com/agent/tickets/11968) · 2026-12-08T15:02 · Please cancel my subscription to Thundermail and issue a refund
 - · [12111](https://tbpro.zendesk.com/agent/tickets/12111) · 2026-12-08T15:02 · Contact Sync iOS
 - · [12110](https://tbpro.zendesk.com/agent/tickets/12110) · 2026-12-08T15:02 · setting it up on iOS
+- · [10498](https://tbpro.zendesk.com/agent/tickets/10498) · 2026-12-08T16:01 · UX TEST/ Scenario: Export my data
+- · [12257](https://tbpro.zendesk.com/agent/tickets/12257) · 2026-12-08T16:03 · Domain adding
 
 ---
 _**Legend:** 🔎 emerging pattern · 🔧 open GitHub issue · ✅ closed GitHub issue · 🔗 linked issue · 👍 positive CSAT · 👎 negative CSAT_
