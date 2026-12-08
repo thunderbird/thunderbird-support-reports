@@ -1,20 +1,20 @@
 # Thundermail — Flight 8 Live Report · 2026-12-08
 
-_Updated: **2026-12-08 14:13 ET** · refreshes hourly_  
+_Updated: **2026-12-08 15:15 ET** · refreshes hourly_  
 _24h window: 2026-12-07T16:00 → 2026-12-08T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
 
-Flight 8 is **day 121** of rollout — **35,000 invitees**, **1606 tickets** so far (4.6% contact rate). CSAT since launch: **94%**. Top theme: **Aliases**. **24 known problem(s)** being tracked.
+Flight 8 is **day 121** of rollout — **35,000 invitees**, **1609 tickets** so far (4.6% contact rate). CSAT since launch: **94%**. Top theme: **Aliases**. **24 known problem(s)** being tracked.
 
 ## At a glance
 
-- **22** new tickets in last 24h · **56** solved in last 24h
-- **1606** tickets total since launch · contact rate **5%** of 35000 invitees
+- **25** new tickets in last 24h · **58** solved in last 24h
+- **1609** tickets total since launch · contact rate **5%** of 35000 invitees
 - **CSAT (24h)**: 67%  (6 good / 3 bad)
 - **CSAT (since launch)**: 94%  (256 good / 16 bad)
-- **New FeatureOS ideas (24h)**: 3 · **since launch**: 100
-- **Median AHT**: 152.2h · mean 190.1h (proxy: updated_at − created_at, 92 solved tickets)
+- **New FeatureOS ideas (24h)**: 4 · **since launch**: 100
+- **Median AHT**: 153.0h · mean 190.6h (proxy: updated_at − created_at, 92 solved tickets)
 
 ## 🔎 Emerging patterns to investigate
 
@@ -448,8 +448,10 @@ Herb Lippe
 
 ## New ideas on FeatureOS
 
-**Last 24h** — 3 new:
+**Last 24h** — 4 new:
 
+- [Mark Folder Read](https://ideas.tb.pro/p/mark-folder-read) · 1 votes · _untagged_
+  > Right-click a folder in the left sidebar folder list, options to mark entire thing as Read or Delete (whole folder). Saves a lot of time (ZohoMail has the feature in its webmail interface if wanting…
 - [Proper PGP support](https://ideas.tb.pro/p/proper-pgp-support) · 1 votes · _Thundermail, Privacy & Security, New Feature_
   > What you’d like to see Please support automatic encryption of incoming mails. Also encrypt the subject, this is supported by Thunderbird. It’d also be great if Thunderbird would have an indicator to…
 - [Download emails from webmail](https://ideas.tb.pro/p/download-emails-from-webmail) · 1 votes · _New Feature, Webmail_
@@ -460,15 +462,16 @@ Herb Lippe
 ## Status breakdown (cumulative)
 
 - **closed**: 1364
+- **pending**: 93
 - **solved**: 92
-- **pending**: 91
 - **hold**: 32
 - **open**: 27
+- **new**: 1
 
 ## Service (cumulative)
 
 - **Account Hub**: 885
-- **Thundermail**: 594
+- **Thundermail**: 597
 - **Send**: 33
 - **Appointment**: 20
 
@@ -479,7 +482,7 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - **curious** + **explained**: 302
 - **change request** + **actioned**: 210
 - **blocked** + **explained**: 139
-- **confused** + **explained**: 129
+- **confused** + **explained**: 130
 - **confused** + **redirected**: 85
 - **curious** + **informed**: 82
 - **confused** + **informed**: 74
@@ -559,6 +562,13 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - **[#12316](https://tbpro.zendesk.com/agent/tickets/12316)** · Paying for plan.  — why: **blocked** · how: **investigated**
   > I created an account and now it won't let me pay it says my password is incorrect.
 
+### Other / uncategorized — 2 tickets
+
+- **[#12359](https://tbpro.zendesk.com/agent/tickets/12359)** · Request for IP Delisting — [ip] and [ip]
+  > Dear [name], We are writing to request the removal of two of our IP addresses from your blocking list: [ip] (residential connection) [ip] (cloud server) Both addresses currently…
+- **[#12354](https://tbpro.zendesk.com/agent/tickets/12354)** · new user experience
+  > so, right off the bat, after paying my new subscription fee, I notice that my initials on the 'mail' page aren't mine - it should be "SL" as I am "Sam Landes". They are correctly…
+
 ### Early bird / invite / waitlist — 2 tickets
 
 - **[#12346](https://tbpro.zendesk.com/agent/tickets/12346)** · early bird
@@ -586,6 +596,11 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
   > I have been invited to use thundermail, which sounds interesting, but to test a beta I am required to pay for the testing? This is not very encouraging.
 - **[#12310](https://tbpro.zendesk.com/agent/tickets/12310)** · Thunder Bird Mail account — why: **curious** · how: **explained**
   > If I sign up and do not like ThunderMail. Can I cancel and get a refund?
+
+### Subscription / billing / refund / cancel — 1 tickets
+
+- **[#12352](https://tbpro.zendesk.com/agent/tickets/12352)** · MTA-STS for custom domains: is the _mta-sts TXT record needed?
+  > My custom domain mimirkeep.cloud is verified and mail works both ways. Your DNS instructions include a _mta-sts TXT record (v=STSv1; id=[number]), but no mta-sts host serves a…
 
 ### Account access issues — 1 tickets
 
@@ -646,6 +661,9 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - [12347](https://tbpro.zendesk.com/agent/tickets/12347) · [pending] · 2026-12-08T15:17 · DNS Verification - custom domain
 - [12348](https://tbpro.zendesk.com/agent/tickets/12348) · [pending] · 2026-12-08T15:42 · DNS
 - [12351](https://tbpro.zendesk.com/agent/tickets/12351) · [open] · 2026-12-08T18:27 · Emails flagged as spam
+- [12352](https://tbpro.zendesk.com/agent/tickets/12352) · [open] · 2026-12-08T19:25 · MTA-STS for custom domains: is the _mta-sts TXT record needed?
+- [12354](https://tbpro.zendesk.com/agent/tickets/12354) · [open] · 2026-12-08T19:26 · new user experience
+- [12359](https://tbpro.zendesk.com/agent/tickets/12359) · [new] · 2026-12-08T20:11 · Request for IP Delisting — [ip] and [ip]
 
 ## Solved — last 24h
 
@@ -705,6 +723,8 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - · [12091](https://tbpro.zendesk.com/agent/tickets/12091) · 2026-12-08T18:02 · Informational: Samsung does not support @[domain] addresses
 - · [12155](https://tbpro.zendesk.com/agent/tickets/12155) · 2026-12-08T19:02 · Early Bird Subscription Refund Request
 - · [12064](https://tbpro.zendesk.com/agent/tickets/12064) · 2026-12-08T19:02 · Help with domain report from google
+- · [11966](https://tbpro.zendesk.com/agent/tickets/11966) · 2026-12-08T20:02 · Link activation
+- · [12046](https://tbpro.zendesk.com/agent/tickets/12046) · 2026-12-08T20:02 · [domain] autoconfig: [domain] fails TLS, .well-known returns a generic password-only config, no SRV 
 
 ---
 _**Legend:** 🔎 emerging pattern · 🔧 open GitHub issue · ✅ closed GitHub issue · 🔗 linked issue · 👍 positive CSAT · 👎 negative CSAT_
