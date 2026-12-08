@@ -1,16 +1,16 @@
 # Thundermail — Flight 8 Live Report · 2026-12-08
 
-_Updated: **2026-12-08 08:16 ET** · refreshes hourly_  
+_Updated: **2026-12-08 09:17 ET** · refreshes hourly_  
 _24h window: 2026-12-07T16:00 → 2026-12-08T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
 
-Flight 8 is **day 121** of rollout — **35,000 invitees**, **1601 tickets** so far (4.6% contact rate). CSAT since launch: **94%**. Top theme: **Aliases**. **24 known problem(s)** being tracked.
+Flight 8 is **day 121** of rollout — **35,000 invitees**, **1603 tickets** so far (4.6% contact rate). CSAT since launch: **94%**. Top theme: **Aliases**. **24 known problem(s)** being tracked.
 
 ## At a glance
 
-- **17** new tickets in last 24h · **39** solved in last 24h
-- **1601** tickets total since launch · contact rate **5%** of 35000 invitees
+- **19** new tickets in last 24h · **39** solved in last 24h
+- **1603** tickets total since launch · contact rate **5%** of 35000 invitees
 - **CSAT (24h)**: 67%  (6 good / 3 bad)
 - **CSAT (since launch)**: 94%  (256 good / 16 bad)
 - **New FeatureOS ideas (24h)**: 2 · **since launch**: 100
@@ -221,7 +221,7 @@ _Phrases appearing in 24h tickets at significantly above-baseline rates. If a ro
   - [#11053](https://tbpro.zendesk.com/agent/tickets/11053) · [hold] · 2026-11-10 · _Send large files_
   - [#11137](https://tbpro.zendesk.com/agent/tickets/11137) · [hold] · 2026-11-11 · _Thundermail Send_
   - [#11280](https://tbpro.zendesk.com/agent/tickets/11280) · [closed] · 2026-11-13 · _Thunderbird Sent not uploading from Thunderbird Desktop App_
-  - [#12085](https://tbpro.zendesk.com/agent/tickets/12085) · [pending] · 2026-12-02 · _Unable to upload items with Send_
+  - [#12085](https://tbpro.zendesk.com/agent/tickets/12085) · [open] · 2026-12-02 · _Unable to upload items with Send_
 
 ### [#9298](https://tbpro.zendesk.com/agent/tickets/9298) · [closed] · [stormbox/202] Stars misaligned in message list with blank message body
 - ✅ GitHub: [thunderbird/stormbox#202](https://github.com/thunderbird/stormbox/issues/202) · _[stormbox] Stars misaligned in message list with blank message body_
@@ -459,15 +459,15 @@ Herb Lippe
 
 - **closed**: 1364
 - **solved**: 80
-- **pending**: 74
-- **open**: 40
+- **pending**: 73
+- **open**: 42
 - **hold**: 33
-- **new**: 10
+- **new**: 11
 
 ## Service (cumulative)
 
 - **Account Hub**: 877
-- **Thundermail**: 594
+- **Thundermail**: 595
 - **Send**: 33
 - **Appointment**: 21
 
@@ -548,6 +548,24 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - **[#12310](https://tbpro.zendesk.com/agent/tickets/12310)** · Thunder Bird Mail account
   > If I sign up and do not like ThunderMail. Can I cancel and get a refund?
 
+### Account access issues — 3 tickets
+
+- **[#12345](https://tbpro.zendesk.com/agent/tickets/12345)** · Can't send e-mails
+  > In reference to your e-mail about can't send.…
+- **[#12319](https://tbpro.zendesk.com/agent/tickets/12319)** · Help updating primary subscription email?
+  > Hello, I’m a new annual subscriber and excited to use Thundermail! I signed up with [email] and created several aliases, including [email]. Could you please grant me an exception…
+- **[#12314](https://tbpro.zendesk.com/agent/tickets/12314)** · Forgot password
+  > send instructions to [email]
+
+### Other / uncategorized — 3 tickets
+
+- **[#12344](https://tbpro.zendesk.com/agent/tickets/12344)** · Cannot sign in
+  > Cannot sign in once I set email and password
+- **[#12337](https://tbpro.zendesk.com/agent/tickets/12337)** · NON riesco ad inviare mail a tutti, perche'???
+  > NON RIESCO ad inviare mail in uscita cosa devo fare???? Urgente Sandro
+- **[#12326](https://tbpro.zendesk.com/agent/tickets/12326)** · No puedo acceder al centro de pago, por ende al correo de thundermail
+  > Cómo acceder al centro de pago
+
 ### App setup / configuration — 2 tickets
 
 - **[#12342](https://tbpro.zendesk.com/agent/tickets/12342)** · contacts
@@ -555,26 +573,12 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - **[#12308](https://tbpro.zendesk.com/agent/tickets/12308)** · Emails Not Showing
   > Hi! First, thank you for Thunderbird, it's a wonderful email client! It's made my life easier in keeping track of all my emails attached to my website domain. That said, I'm…
 
-### Other / uncategorized — 2 tickets
-
-- **[#12337](https://tbpro.zendesk.com/agent/tickets/12337)** · NON riesco ad inviare mail a tutti, perche'???
-  > NON RIESCO ad inviare mail in uscita cosa devo fare???? Urgente Sandro
-- **[#12326](https://tbpro.zendesk.com/agent/tickets/12326)** · No puedo acceder al centro de pago, por ende al correo de thundermail
-  > Cómo acceder al centro de pago
-
 ### Email Protocols (IMAP/SMTP/POP) — 2 tickets
 
 - **[#12321](https://tbpro.zendesk.com/agent/tickets/12321)** · Migration to Thundermail
   > Hello, I already use Thunderbird and I am interested in migrating to Thundermail from my current email provider (Hostek). I use IMAP for my Hostek email. Do you provide migration…
 - **[#12318](https://tbpro.zendesk.com/agent/tickets/12318)** · custom domain SRV record
   > I am setting up a custom domain. my domain is through namecheap. when attempting to set up the SRV records, I don't quite understand what part of the provided SRV record provided…
-
-### Account access issues — 2 tickets
-
-- **[#12319](https://tbpro.zendesk.com/agent/tickets/12319)** · Help updating primary subscription email?
-  > Hello, I’m a new annual subscriber and excited to use Thundermail! I signed up with [email] and created several aliases, including [email]. Could you please grant me an exception…
-- **[#12314](https://tbpro.zendesk.com/agent/tickets/12314)** · Forgot password
-  > send instructions to [email]
 
 ### Privacy / data / jurisdiction concerns — 1 tickets
 
@@ -620,6 +624,8 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - [12337](https://tbpro.zendesk.com/agent/tickets/12337) · [new] · 2026-12-08T10:07 · NON riesco ad inviare mail a tutti, perche'???
 - [12341](https://tbpro.zendesk.com/agent/tickets/12341) · [new] · 2026-12-08T12:15 · Account deletion
 - [12342](https://tbpro.zendesk.com/agent/tickets/12342) · [new] · 2026-12-08T12:55 · contacts
+- [12344](https://tbpro.zendesk.com/agent/tickets/12344) · [new] · 2026-12-08T13:24 · Cannot sign in
+- [12345](https://tbpro.zendesk.com/agent/tickets/12345) · [open] · 2026-12-08T13:28 · Can't send e-mails
 
 ## Solved — last 24h
 
