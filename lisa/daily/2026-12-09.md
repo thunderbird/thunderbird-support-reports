@@ -1,32 +1,32 @@
 # Thundermail — Flight 8 Live Report · 2026-12-09
 
-_Updated: **2026-12-09 15:18 ET** · refreshes hourly_  
+_Updated: **2026-12-09 16:16 ET** · refreshes hourly_  
 _24h window: 2026-12-08T16:00 → 2026-12-09T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
 
-Flight 8 is **day 122** of rollout — **35,000 invitees**, **1637 tickets** so far (4.7% contact rate). CSAT since launch: **94%**. Top theme: **Aliases**. **26 known problem(s)** being tracked.
+Flight 8 is **day 122** of rollout — **35,000 invitees**, **1637 tickets** so far (4.7% contact rate). CSAT since launch: **94%**. Top theme: **Aliases**. **27 known problem(s)** being tracked.
 
 ## At a glance
 
-- **27** new tickets in last 24h · **58** solved in last 24h
+- **27** new tickets in last 24h · **57** solved in last 24h
 - **1637** tickets total since launch · contact rate **5%** of 35000 invitees
 - **CSAT (24h)**: 83%  (10 good / 2 bad)
-- **CSAT (since launch)**: 94%  (263 good / 16 bad)
+- **CSAT (since launch)**: 94%  (264 good / 16 bad)
 - **New FeatureOS ideas (24h)**: 3 · **since launch**: 100
-- **Median AHT**: 161.3h · mean 202.8h (proxy: updated_at − created_at, 109 solved tickets)
+- **Median AHT**: 161.3h · mean 203.6h (proxy: updated_at − created_at, 109 solved tickets)
 
 ## 🔎 Emerging patterns to investigate
 
 _Phrases appearing in 24h tickets at significantly above-baseline rates. If a row points at multiple new tickets and the phrase doesn't match an existing known problem, it's a candidate for a new one._
 
-- **"affected product"** — 3 tickets in 24h (new; baseline 0 cum) — [#12450](https://tbpro.zendesk.com/agent/tickets/12450), [#12460](https://tbpro.zendesk.com/agent/tickets/12460), [#12465](https://tbpro.zendesk.com/agent/tickets/12465)
+- **"affected platforms"** — 3 tickets in 24h (new; baseline 0 cum) — [#12450](https://tbpro.zendesk.com/agent/tickets/12450), [#12460](https://tbpro.zendesk.com/agent/tickets/12460), [#12465](https://tbpro.zendesk.com/agent/tickets/12465)
 - **"best paul"** — 2 tickets in 24h (new; baseline 0 cum) — [#12361](https://tbpro.zendesk.com/agent/tickets/12361), [#12362](https://tbpro.zendesk.com/agent/tickets/12362)
 - **"webmail send"** — 2 tickets in 24h (242.0× baseline; baseline 1 cum) — [#12391](https://tbpro.zendesk.com/agent/tickets/12391), [#12433](https://tbpro.zendesk.com/agent/tickets/12433)
 - **"access signed"** — 2 tickets in 24h (242.0× baseline; baseline 1 cum) — [#12362](https://tbpro.zendesk.com/agent/tickets/12362), [#12418](https://tbpro.zendesk.com/agent/tickets/12418)
 - **"send receive"** — 2 tickets in 24h (16.1× baseline; baseline 15 cum) — [#12391](https://tbpro.zendesk.com/agent/tickets/12391), [#12438](https://tbpro.zendesk.com/agent/tickets/12438)
 
-## Known problems — 26 problem(s), 224 incident(s)
+## Known problems — 27 problem(s), 225 incident(s)
 
 ### [#6712](https://tbpro.zendesk.com/agent/tickets/6712) · [hold] · [Tracker] Who did we have to manually verify email for?
 - 🔧 GitHub: [thunderbird/mailstrom#255](https://github.com/thunderbird/mailstrom/issues/255) · _Reach out to Mailfence to delist our sending IPs_
@@ -348,6 +348,11 @@ _Phrases appearing in 24h tickets at significantly above-baseline rates. If a ro
 - 1 incident(s):
   - [#11502](https://tbpro.zendesk.com/agent/tickets/11502) · [hold] · 2026-11-20 · _Mails display_
 
+### [#12465](https://tbpro.zendesk.com/agent/tickets/12465) · [hold] · [thunderbird-accounts/1570] Adding a custom domain fails with a raw JSON SyntaxError instead of an error message
+- 🔧 GitHub: [thunderbird/thunderbird-accounts#1570](https://github.com/thunderbird/thunderbird-accounts/issues/1570) · _Title: Adding a custom domain shows a raw JSON SyntaxError instead of an error m_
+- 1 incident(s):
+  - [#12297](https://tbpro.zendesk.com/agent/tickets/12297) · [hold] · 2026-12-07 · _Connecting my 2 domains...._
+
 ## Other tickets linked to GitHub — 12 ticket(s) → 13 issue(s)
 
 - 🔧 [zd #12361](https://tbpro.zendesk.com/agent/tickets/12361) → [thunderbird/thunderbird-accounts#1565](https://github.com/thunderbird/thunderbird-accounts/issues/1565) · _OAuth client for JMAP Connect, a JMAP mail app for iPhone, iPad and Mac_
@@ -462,9 +467,9 @@ Herb Lippe
   > I have cancelled my account and require a full refund under your 14 day refund condition.
 - [12448](https://tbpro.zendesk.com/agent/tickets/12448) · [open] · _want to cancel_
   > Hi! Sorry but I didn't realize what I was signing up for and don't think this is the right fit for my need. Possible to cancel and refund? Thanks!
-- [12451](https://tbpro.zendesk.com/agent/tickets/12451) · [new] · _Cancellation and Refund_
+- [12451](https://tbpro.zendesk.com/agent/tickets/12451) · [open] · _Cancellation and Refund_
   > Your service looks promising, but I did not realize the servers were maintained in a 14 Eyes EU country and I don't want an international intermediary processing charges on my account. Please cancel my account and issue…
-- [12462](https://tbpro.zendesk.com/agent/tickets/12462) · [new] · _Questions before paying: refund window, trial, and name reservation_
+- [12462](https://tbpro.zendesk.com/agent/tickets/12462) · [open] · _Questions before paying: refund window, trial, and name reservation_
   > Hello, I received an invite to Thundermail and reserved my address. The reservation shows a 5-day window, and I'd like to subscribe but have a few questions first: 1. Is there a refund window or money-back guarantee on…
 
 ## New ideas on FeatureOS
@@ -482,10 +487,10 @@ Herb Lippe
 
 - **closed**: 1367
 - **solved**: 109
-- **pending**: 100
-- **hold**: 34
-- **open**: 22
-- **new**: 5
+- **pending**: 97
+- **hold**: 35
+- **open**: 27
+- **new**: 2
 
 ## Service (cumulative)
 
@@ -569,7 +574,7 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
   > Hi! Sorry but I didn't realize what I was signing up for and don't think this is the right fit for my need. Possible to cancel and refund? Thanks!
 - **[#12419](https://tbpro.zendesk.com/agent/tickets/12419)** · I have cancelled my account and require a full refund under your 14 day refund condition.
   > I have cancelled my account and require a full refund under your 14 day refund condition.
-- **[#12465](https://tbpro.zendesk.com/agent/tickets/12465)** · [thunderbird-accounts ####] Adding a custom domain fails with a raw JSON SyntaxError instead of an error message — why: **blocked** · how: **escalated**
+- **[#12465](https://tbpro.zendesk.com/agent/tickets/12465)** · [thunderbird-accounts/1570] Adding a custom domain fails with a raw JSON SyntaxError instead of an error message — why: **blocked** · how: **escalated** · 🔗 [thunderbird/thunderbird-accounts#1570](https://github.com/thunderbird/thunderbird-accounts/issues/1570)
   > **First reported**: 2026-12-07 (customer screenshot SNAP [number] 14.32.40); escalated to us 2026-12-09 **Affected product**: Thundermail Accounts dashboard — Custom domains card…
 - **[#12409](https://tbpro.zendesk.com/agent/tickets/12409)** · Security and Privacy — why: **telling us**
   > You asked for feedback. The short version is that as your privacy policy and your legal terms stand, I will not be using Slender mail. You say that the mail is stored in Germany,…
@@ -672,14 +677,14 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - [12433](https://tbpro.zendesk.com/agent/tickets/12433) · [open] · 2026-12-09T14:17 · Synchronization between Thunderbird and Thunderbird Webmail
 - [12438](https://tbpro.zendesk.com/agent/tickets/12438) · [open] · 2026-12-09T14:49 · Profile pictures + address question
 - [12441](https://tbpro.zendesk.com/agent/tickets/12441) · [open] · 2026-12-09T15:14 · Cannot sign in on new laptop, my password is gone
-- [12443](https://tbpro.zendesk.com/agent/tickets/12443) · [new] · 2026-12-09T15:48 · como rescatar el correo hecho por invitación
+- [12443](https://tbpro.zendesk.com/agent/tickets/12443) · [open] · 2026-12-09T15:48 · como rescatar el correo hecho por invitación
 - [12448](https://tbpro.zendesk.com/agent/tickets/12448) · [open] · 2026-12-09T17:10 · want to cancel
 - [12450](https://tbpro.zendesk.com/agent/tickets/12450) · [hold] · 2026-12-09T17:18 · [thunderbird-accounts 1141] /tos-privacy shows "Failed to load legal documents" and won't record acc 🔗 [thunderbird/thunderbird-accounts#1141](https://github.com/thunderbird/thunderbird-accounts/issues/1141)
-- [12451](https://tbpro.zendesk.com/agent/tickets/12451) · [new] · 2026-12-09T17:33 · Cancellation and Refund
+- [12451](https://tbpro.zendesk.com/agent/tickets/12451) · [open] · 2026-12-09T17:33 · Cancellation and Refund
 - [12460](https://tbpro.zendesk.com/agent/tickets/12460) · [hold] · 2026-12-09T19:17 · [stormbox 268] Folder panel stays open after switching folders on mobile webmail 🔗 [thunderbird/stormbox#268](https://github.com/thunderbird/stormbox/issues/268)
-- [12462](https://tbpro.zendesk.com/agent/tickets/12462) · [new] · 2026-12-09T19:19 · Questions before paying: refund window, trial, and name reservation
+- [12462](https://tbpro.zendesk.com/agent/tickets/12462) · [open] · 2026-12-09T19:19 · Questions before paying: refund window, trial, and name reservation
 - [12463](https://tbpro.zendesk.com/agent/tickets/12463) · [new] · 2026-12-09T19:50 · My iphone 13 pro will not work using your instructions , when I get to the outgoing server It wont a
-- [12465](https://tbpro.zendesk.com/agent/tickets/12465) · [hold] · 2026-12-09T20:07 · [thunderbird-accounts ####] Adding a custom domain fails with a raw JSON SyntaxError instead of an e
+- [12465](https://tbpro.zendesk.com/agent/tickets/12465) · [hold] · 2026-12-09T20:07 · [thunderbird-accounts/1570] Adding a custom domain fails with a raw JSON SyntaxError instead of an e 🔗 [thunderbird/thunderbird-accounts#1570](https://github.com/thunderbird/thunderbird-accounts/issues/1570)
 
 ## Solved — last 24h
 
@@ -723,7 +728,6 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - · [11009](https://tbpro.zendesk.com/agent/tickets/11009) · 2026-12-09T16:01 · New ticket request
 - 👍 [11968](https://tbpro.zendesk.com/agent/tickets/11968) · 2026-12-09T16:52 · Please cancel my subscription to Thundermail and issue a refund
 - · [12328](https://tbpro.zendesk.com/agent/tickets/12328) · 2026-12-09T17:02 · Re: Account deletion and refund request: still need help?
-- · [12257](https://tbpro.zendesk.com/agent/tickets/12257) · 2026-12-09T17:02 · Domain adding
 - · [10598](https://tbpro.zendesk.com/agent/tickets/10598) · 2026-12-09T17:02 · Delete Account
 - · [12141](https://tbpro.zendesk.com/agent/tickets/12141) · 2026-12-09T17:02 · Cannot Subscribe
 - · [12130](https://tbpro.zendesk.com/agent/tickets/12130) · 2026-12-09T17:02 · Verificación de correo
