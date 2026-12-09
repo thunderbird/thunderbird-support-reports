@@ -1,16 +1,16 @@
 # Thundermail — Flight 8 Live Report · 2026-12-09
 
-_Updated: **2026-12-09 01:29 ET** · refreshes hourly_  
+_Updated: **2026-12-09 02:21 ET** · refreshes hourly_  
 _24h window: 2026-12-08T16:00 → 2026-12-09T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
 
-Flight 8 is **day 122** of rollout — **35,000 invitees**, **1617 tickets** so far (4.6% contact rate). CSAT since launch: **94%**. Top theme: **Aliases**. **24 known problem(s)** being tracked.
+Flight 8 is **day 122** of rollout — **35,000 invitees**, **1618 tickets** so far (4.6% contact rate). CSAT since launch: **94%**. Top theme: **Aliases**. **24 known problem(s)** being tracked.
 
 ## At a glance
 
-- **7** new tickets in last 24h · **34** solved in last 24h
-- **1617** tickets total since launch · contact rate **5%** of 35000 invitees
+- **8** new tickets in last 24h · **34** solved in last 24h
+- **1618** tickets total since launch · contact rate **5%** of 35000 invitees
 - **CSAT (24h)**: 75%  (3 good / 1 bad)
 - **CSAT (since launch)**: 94%  (259 good / 16 bad)
 - **New FeatureOS ideas (24h)**: 0 · **since launch**: 100
@@ -459,12 +459,12 @@ _(none in last 24h)_
 - **solved**: 100
 - **hold**: 31
 - **open**: 14
-- **new**: 2
+- **new**: 3
 
 ## Service (cumulative)
 
 - **Account Hub**: 895
-- **Thundermail**: 596
+- **Thundermail**: 597
 - **Send**: 33
 - **Appointment**: 20
 
@@ -542,6 +542,11 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - **[#12370](https://tbpro.zendesk.com/agent/tickets/12370)** · WIX does NOT allow the use of _jmap service in mail....I cannot use Thundermail!   
   > FIX or provide REAL HELP on this....ASAP. No response from my last request for help!
 
+### Privacy / data / jurisdiction concerns — 1 tickets
+
+- **[#12383](https://tbpro.zendesk.com/agent/tickets/12383)** · Please delete Account Subscription
+  > I would like to delete my Account
+
 ### Webmail — 1 tickets
 
 - **[#12367](https://tbpro.zendesk.com/agent/tickets/12367)** · Setup issues — why: **change request** · how: **investigated**
@@ -576,6 +581,7 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - [12367](https://tbpro.zendesk.com/agent/tickets/12367) · [pending] · 2026-12-08T22:52 · Setup issues
 - [12370](https://tbpro.zendesk.com/agent/tickets/12370) · [new] · 2026-12-09T04:04 · WIX does NOT allow the use of _jmap service in mail....I cannot use Thundermail!   
 - [12372](https://tbpro.zendesk.com/agent/tickets/12372) · [new] · 2026-12-09T04:32 · Thunderbirdmaill
+- [12383](https://tbpro.zendesk.com/agent/tickets/12383) · [new] · 2026-12-09T07:16 · Please delete Account Subscription
 
 ## Solved — last 24h
 
