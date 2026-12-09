@@ -1,6 +1,6 @@
 # Thundermail — Flight 8 Live Report · 2026-12-08
 
-_Updated: **2026-12-08 18:14 ET** · refreshes hourly_  
+_Updated: **2026-12-08 19:35 ET** · refreshes hourly_  
 _24h window: 2026-12-07T16:00 → 2026-12-08T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
@@ -9,12 +9,12 @@ Flight 8 is **day 121** of rollout — **35,000 invitees**, **1615 tickets** so 
 
 ## At a glance
 
-- **26** new tickets in last 24h · **47** solved in last 24h
+- **26** new tickets in last 24h · **45** solved in last 24h
 - **1615** tickets total since launch · contact rate **5%** of 35000 invitees
 - **CSAT (24h)**: 75%  (6 good / 2 bad)
 - **CSAT (since launch)**: 94%  (258 good / 16 bad)
 - **New FeatureOS ideas (24h)**: 4 · **since launch**: 100
-- **Median AHT**: 157.3h · mean 191.9h (proxy: updated_at − created_at, 98 solved tickets)
+- **Median AHT**: 156.0h · mean 188.8h (proxy: updated_at − created_at, 100 solved tickets)
 
 ## 🔎 Emerging patterns to investigate
 
@@ -22,7 +22,7 @@ _Phrases appearing in 24h tickets at significantly above-baseline rates. If a ro
 
 - **"bird sign"** — 2 tickets in 24h (240.0× baseline; baseline 1 cum) — [#12307](https://tbpro.zendesk.com/agent/tickets/12307), [#12310](https://tbpro.zendesk.com/agent/tickets/12310)
 
-## Known problems — 24 problem(s), 220 incident(s)
+## Known problems — 24 problem(s), 221 incident(s)
 
 ### [#6712](https://tbpro.zendesk.com/agent/tickets/6712) · [hold] · [Tracker] Who did we have to manually verify email for?
 - 🔧 GitHub: [thunderbird/mailstrom#255](https://github.com/thunderbird/mailstrom/issues/255) · _Reach out to Mailfence to delist our sending IPs_
@@ -42,7 +42,7 @@ _Phrases appearing in 24h tickets at significantly above-baseline rates. If a ro
   - [#7714](https://tbpro.zendesk.com/agent/tickets/7714) · [closed] · 2026-08-17 · _Unable to Send From Custom Domain in Thundermail Webmail_
 
 ### [#7053](https://tbpro.zendesk.com/agent/tickets/7053) · [hold] · [Tracker] Account refunded and canceled, purge queue
-- 151 incident(s):
+- 152 incident(s):
   - [#7558](https://tbpro.zendesk.com/agent/tickets/7558) · [closed] · 2026-08-10 · _Delete Account and Refund Request_
   - [#7572](https://tbpro.zendesk.com/agent/tickets/7572) · [closed] · 2026-08-10 · _Refund request_
   - [#7580](https://tbpro.zendesk.com/agent/tickets/7580) · [closed] · 2026-08-10 · _Refund and account deletion_
@@ -194,6 +194,7 @@ _Phrases appearing in 24h tickets at significantly above-baseline rates. If a ro
   - [#12155](https://tbpro.zendesk.com/agent/tickets/12155) · [solved] · 2026-12-03 · _Early Bird Subscription Refund Request_
   - [#12248](https://tbpro.zendesk.com/agent/tickets/12248) · [pending] · 2026-12-06 · _Refund and Cancel_
   - [#12267](https://tbpro.zendesk.com/agent/tickets/12267) · [pending] · 2026-12-07 · _Refund / Close account_
+  - [#12365](https://tbpro.zendesk.com/agent/tickets/12365) · [pending] · 2026-12-08 · _Refund for Subscription for thunderbird beta_
 
 ### [#8686](https://tbpro.zendesk.com/agent/tickets/8686) · [hold] · [stormbox/131] Aliases are not tied to JMAP identities
 - ✅ GitHub: [thunderbird/stormbox#131](https://github.com/thunderbird/stormbox/issues/131) · _Aliases are not tied to JMAP identities_
@@ -240,7 +241,7 @@ _Phrases appearing in 24h tickets at significantly above-baseline rates. If a ro
   - [#9638](https://tbpro.zendesk.com/agent/tickets/9638) · [closed] · 2026-10-11 · _Mails coming from Firefox Relax are always marked as Spam_
   - [#10076](https://tbpro.zendesk.com/agent/tickets/10076) · [pending] · 2026-10-15 · _Thundermail Spam Filter Not Recognizing Firefox Relay Addresses _
   - [#11584](https://tbpro.zendesk.com/agent/tickets/11584) · [hold] · 2026-11-22 · _Firefox Relay emails to spam_
-  - [#11649](https://tbpro.zendesk.com/agent/tickets/11649) · [hold] · 2026-11-23 · _my relay forwarded emails keep going to junk._
+  - [#11649](https://tbpro.zendesk.com/agent/tickets/11649) · [open] · 2026-11-23 · _my relay forwarded emails keep going to junk._
   - [#11855](https://tbpro.zendesk.com/agent/tickets/11855) · [closed] · 2026-11-27 · _Firefox Relay_
 
 ### [#10009](https://tbpro.zendesk.com/agent/tickets/10009) · [hold] · [mailstrom/265] Apple Contacts ignores vCard 4 contacts over CardDAV
@@ -332,8 +333,9 @@ _Phrases appearing in 24h tickets at significantly above-baseline rates. If a ro
   - [#12126](https://tbpro.zendesk.com/agent/tickets/12126) · [pending] · 2026-12-03 · _Custom domain DKIM authentication failure. Public keys unavailable ([domain])_
   - [#12160](https://tbpro.zendesk.com/agent/tickets/12160) · [solved] · 2026-12-04 · _tm2 No DKIM key_
 
-## Other tickets linked to GitHub — 12 ticket(s) → 13 issue(s)
+## Other tickets linked to GitHub — 13 ticket(s) → 14 issue(s)
 
+- 🔧 [zd #12361](https://tbpro.zendesk.com/agent/tickets/12361) → [thunderbird/thunderbird-accounts#1565](https://github.com/thunderbird/thunderbird-accounts/issues/1565) · _OAuth client for JMAP Connect, a JMAP mail app for iPhone, iPad and Mac_
 - 🔧 [zd #11502](https://tbpro.zendesk.com/agent/tickets/11502) → [thunderbird/stormbox#268](https://github.com/thunderbird/stormbox/issues/268) · _Mails display_
 - 🔧 [zd #11454](https://tbpro.zendesk.com/agent/tickets/11454) → [thunderbird/stormbox#120](https://github.com/thunderbird/stormbox/issues/120) · _HTML Tags Appear in Message Preview_
 - 🔧 [zd #10078](https://tbpro.zendesk.com/agent/tickets/10078) → [thunderbird/stormbox#208](https://github.com/thunderbird/stormbox/issues/208) · _Thundermail Spam Filter Does Not Recognize Emails Forwarded Through Firefox Rela_
@@ -444,7 +446,7 @@ Herb Lippe
 
 - [12328](https://tbpro.zendesk.com/agent/tickets/12328) · [solved] · _Re: Account deletion and refund request: still need help?_
   > This is a follow-up to your previous request #11847 "Account deletion and refund..." Hi, Thank you. I appreciate that. To be honest, I had a good experience with the service. I’m cancelling because I’m concerned about…
-- [12365](https://tbpro.zendesk.com/agent/tickets/12365) · [open] · _Refund for Subscription for thunderbird beta_
+- [12365](https://tbpro.zendesk.com/agent/tickets/12365) · [pending] · _Refund for Subscription for thunderbird beta_
   > Would like a refund for thunderbird pro right now (finances are tight currently) and it said to contact support. Unsure where to or if this is the correct place but its the only place i can see. Added invoice and…
 
 ## New ideas on FeatureOS
@@ -463,16 +465,15 @@ Herb Lippe
 ## Status breakdown (cumulative)
 
 - **closed**: 1364
-- **solved**: 98
-- **pending**: 97
-- **hold**: 32
-- **open**: 23
-- **new**: 1
+- **pending**: 107
+- **solved**: 100
+- **hold**: 31
+- **open**: 13
 
 ## Service (cumulative)
 
-- **Account Hub**: 889
-- **Thundermail**: 598
+- **Account Hub**: 895
+- **Thundermail**: 594
 - **Send**: 33
 - **Appointment**: 20
 
@@ -480,14 +481,14 @@ Herb Lippe
 
 _How the user arrived (why) and how we resolved it (how) — agent-assigned per ticket._
 
-- **curious** + **explained**: 303
-- **change request** + **actioned**: 210
+- **curious** + **explained**: 304
+- **change request** + **actioned**: 211
 - **blocked** + **explained**: 140
 - **confused** + **explained**: 131
 - **confused** + **redirected**: 86
-- **curious** + **informed**: 82
-- **confused** + **informed**: 75
-- **blocked** + **redirected**: 69
+- **curious** + **informed**: 84
+- **confused** + **informed**: 78
+- **blocked** + **redirected**: 70
 - **blocked** + **investigated**: 68
 - **blocked** + **escalated**: 56
 - **request** + **redirected**: 56
@@ -513,11 +514,12 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - **curious** + **escalated**: 4
 - **other** + **n/a**: 4
 - **curious** + **n/a**: 4
+- **change request** + **investigated**: 4
 - **telling us** + **n/a**: 4
 - **telling us** + **—**: 4
 - **confused** + **n/a**: 4
 - **change request** + **redirected**: 4
-- **change request** + **investigated**: 3
+- **request** + **escalated**: 3
 - **change request** + **escalated**: 3
 - **concerned** + **redirected**: 3
 - **other** + **escalated**: 3
@@ -525,7 +527,6 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - **curious** + **redirected**: 3
 - **confused** + **escalated**: 2
 - **praise** + **n/a**: 2
-- **request** + **escalated**: 2
 - **other** + **—**: 2
 - **other** + **explained**: 2
 - **telling us** + **escalated**: 2
@@ -565,26 +566,12 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - **[#12316](https://tbpro.zendesk.com/agent/tickets/12316)** · Paying for plan.  — why: **blocked** · how: **investigated**
   > I created an account and now it won't let me pay it says my password is incorrect.
 
-### Account access issues — 2 tickets
-
-- **[#12360](https://tbpro.zendesk.com/agent/tickets/12360)** · Thunderbird not letting me sign in
-  > So I opted into the Thundermail Account (I don't know if Thunderbird accounts are also this) and Today I finished up setting it up and I went to go login to Thunderbird on my…
-- **[#12319](https://tbpro.zendesk.com/agent/tickets/12319)** · Help updating primary subscription email?
-  > Hello, I’m a new annual subscriber and excited to use Thundermail! I signed up with [email] and created several aliases, including [email]. Could you please grant me an exception…
-
 ### Other / uncategorized — 2 tickets
 
 - **[#12354](https://tbpro.zendesk.com/agent/tickets/12354)** · new user experience
   > so, right off the bat, after paying my new subscription fee, I notice that my initials on the 'mail' page aren't mine - it should be "SL" as I am "Sam Landes". They are correctly…
 - **[#12359](https://tbpro.zendesk.com/agent/tickets/12359)** · Request for IP Delisting — [ip] and [ip] — why: **blocked** · how: **escalated**
   > Dear [name], We are writing to request the removal of two of our IP addresses from your blocking list: [ip] (residential connection) [ip] (cloud server) Both addresses currently…
-
-### Early bird / invite / waitlist — 2 tickets
-
-- **[#12346](https://tbpro.zendesk.com/agent/tickets/12346)** · early bird
-  > Dear [name], I´ve enrolled for the early bird subscription but two things were not how I expected. I´d understood there´d be a @[domain] address available but that didn´t show up…
-- **[#12317](https://tbpro.zendesk.com/agent/tickets/12317)** · Mailing address 
-  > I received the invitation but cannot sign up
 
 ### Custom domain / DKIM / DNS — 2 tickets
 
@@ -600,15 +587,25 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - **[#12310](https://tbpro.zendesk.com/agent/tickets/12310)** · Thunder Bird Mail account — why: **curious** · how: **explained**
   > If I sign up and do not like ThunderMail. Can I cancel and get a refund?
 
-### App setup / configuration — 1 tickets
+### Account access issues — 1 tickets
 
-- **[#12342](https://tbpro.zendesk.com/agent/tickets/12342)** · contacts
-  > how can i import my address book from the thunderbird email ?
+- **[#12360](https://tbpro.zendesk.com/agent/tickets/12360)** · Thunderbird not letting me sign in
+  > So I opted into the Thundermail Account (I don't know if Thunderbird accounts are also this) and Today I finished up setting it up and I went to go login to Thunderbird on my…
 
 ### Subscription / billing / refund / cancel — 1 tickets
 
 - **[#12352](https://tbpro.zendesk.com/agent/tickets/12352)** · MTA-STS for custom domains: is the _mta-sts TXT record needed? — why: **concerned** · how: **informed**
   > My custom domain mimirkeep.cloud is verified and mail works both ways. Your DNS instructions include a _mta-sts TXT record (v=STSv1; id=[number]), but no mta-sts host serves a…
+
+### Request or complaint — 1 tickets
+
+- **[#12346](https://tbpro.zendesk.com/agent/tickets/12346)** · early bird — why: **curious** · how: **explained**
+  > Dear [name], I´ve enrolled for the early bird subscription but two things were not how I expected. I´d understood there´d be a @[domain] address available but that didn´t show up…
+
+### App setup / configuration — 1 tickets
+
+- **[#12342](https://tbpro.zendesk.com/agent/tickets/12342)** · contacts — why: **confused** · how: **informed**
+  > how can i import my address book from the thunderbird email ?
 
 ### Privacy / data / jurisdiction concerns — 1 tickets
 
@@ -630,10 +627,20 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - **[#12321](https://tbpro.zendesk.com/agent/tickets/12321)** · Migration to Thundermail — why: **curious** · how: **informed**
   > Hello, I already use Thunderbird and I am interested in migrating to Thundermail from my current email provider (Hostek). I use IMAP for my Hostek email. Do you provide migration…
 
+### Aliases — 1 tickets
+
+- **[#12319](https://tbpro.zendesk.com/agent/tickets/12319)** · Help updating primary subscription email? — why: **curious** · how: **informed**
+  > Hello, I’m a new annual subscriber and excited to use Thundermail! I signed up with [email] and created several aliases, including [email]. Could you please grant me an exception…
+
 ### Email Protocols (IMAP/SMTP/POP) — 1 tickets
 
 - **[#12318](https://tbpro.zendesk.com/agent/tickets/12318)** · custom domain SRV record — why: **confused** · how: **explained**
   > I am setting up a custom domain. my domain is through namecheap. when attempting to set up the SRV records, I don't quite understand what part of the provided SRV record provided…
+
+### Early bird / invite / waitlist — 1 tickets
+
+- **[#12317](https://tbpro.zendesk.com/agent/tickets/12317)** · Mailing address  — why: **confused** · how: **informed**
+  > I received the invitation but cannot sign up
 
 ### Account creation / signup confusion — 1 tickets
 
@@ -648,9 +655,9 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - [12312](https://tbpro.zendesk.com/agent/tickets/12312) · [pending] · 2026-12-07T22:11 · account
 - [12314](https://tbpro.zendesk.com/agent/tickets/12314) · [pending] · 2026-12-07T23:11 · Forgot password
 - [12316](https://tbpro.zendesk.com/agent/tickets/12316) · [pending] · 2026-12-08T01:32 · Paying for plan. 
-- [12317](https://tbpro.zendesk.com/agent/tickets/12317) · [open] · 2026-12-08T01:41 · Mailing address 
+- [12317](https://tbpro.zendesk.com/agent/tickets/12317) · [pending] · 2026-12-08T01:41 · Mailing address 
 - [12318](https://tbpro.zendesk.com/agent/tickets/12318) · [pending] · 2026-12-08T01:55 · custom domain SRV record
-- [12319](https://tbpro.zendesk.com/agent/tickets/12319) · [open] · 2026-12-08T02:01 · Help updating primary subscription email?
+- [12319](https://tbpro.zendesk.com/agent/tickets/12319) · [pending] · 2026-12-08T02:01 · Help updating primary subscription email?
 - [12321](https://tbpro.zendesk.com/agent/tickets/12321) · [pending] · 2026-12-08T02:19 · Migration to Thundermail
 - [12323](https://tbpro.zendesk.com/agent/tickets/12323) · [pending] · 2026-12-08T02:45 · Account confirmation email never received – unable to log in
 - [12326](https://tbpro.zendesk.com/agent/tickets/12326) · [pending] · 2026-12-08T03:34 · No puedo acceder al centro de pago, por ende al correo de thundermail
@@ -658,9 +665,9 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - [12331](https://tbpro.zendesk.com/agent/tickets/12331) · [pending] · 2026-12-08T08:54 · subscription at sign up
 - [12337](https://tbpro.zendesk.com/agent/tickets/12337) · [pending] · 2026-12-08T10:07 · NON riesco ad inviare mail a tutti, perche'???
 - [12341](https://tbpro.zendesk.com/agent/tickets/12341) · [pending] · 2026-12-08T12:15 · Account deletion
-- [12342](https://tbpro.zendesk.com/agent/tickets/12342) · [open] · 2026-12-08T12:55 · contacts
+- [12342](https://tbpro.zendesk.com/agent/tickets/12342) · [pending] · 2026-12-08T12:55 · contacts
 - [12344](https://tbpro.zendesk.com/agent/tickets/12344) · [pending] · 2026-12-08T13:24 · Cannot sign in
-- [12346](https://tbpro.zendesk.com/agent/tickets/12346) · [open] · 2026-12-08T14:47 · early bird
+- [12346](https://tbpro.zendesk.com/agent/tickets/12346) · [pending] · 2026-12-08T14:47 · early bird
 - [12347](https://tbpro.zendesk.com/agent/tickets/12347) · [pending] · 2026-12-08T15:17 · DNS Verification - custom domain
 - [12348](https://tbpro.zendesk.com/agent/tickets/12348) · [pending] · 2026-12-08T15:42 · DNS
 - [12351](https://tbpro.zendesk.com/agent/tickets/12351) · [open] · 2026-12-08T18:27 · Emails flagged as spam
@@ -673,7 +680,6 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 
 - · [12034](https://tbpro.zendesk.com/agent/tickets/12034) · 2026-12-07T23:01 · Cancel account, refund
 - · [11986](https://tbpro.zendesk.com/agent/tickets/11986) · 2026-12-07T23:01 · how do I set up my current email address  
-- · [12089](https://tbpro.zendesk.com/agent/tickets/12089) · 2026-12-07T23:01 · Domain name with new Thundermail
 - · [12014](https://tbpro.zendesk.com/agent/tickets/12014) · 2026-12-08T00:01 · File Uploads
 - · [12011](https://tbpro.zendesk.com/agent/tickets/12011) · 2026-12-08T00:01 · Monthly Payment
 - · [12079](https://tbpro.zendesk.com/agent/tickets/12079) · 2026-12-08T02:01 · following up to my email just now...
@@ -695,7 +701,6 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - · [11927](https://tbpro.zendesk.com/agent/tickets/11927) · 2026-12-08T12:48 · google integration
 - · [11918](https://tbpro.zendesk.com/agent/tickets/11918) · 2026-12-08T12:48 · forgot password
 - · [12013](https://tbpro.zendesk.com/agent/tickets/12013) · 2026-12-08T12:48 · Thunder
-- · [12080](https://tbpro.zendesk.com/agent/tickets/12080) · 2026-12-08T12:48 · question about the use of . and _ in email addresses
 - · [11978](https://tbpro.zendesk.com/agent/tickets/11978) · 2026-12-08T12:50 · Email Reminder
 - 👍 [11969](https://tbpro.zendesk.com/agent/tickets/11969) · 2026-12-08T12:50 · Stuck on payment processing screen
 - · [11979](https://tbpro.zendesk.com/agent/tickets/11979) · 2026-12-08T12:50 · Paid Early Bird account still shows "payment is being processed"
