@@ -1,26 +1,27 @@
 # Thundermail — Flight 8 Live Report · 2026-12-09
 
-_Updated: **2026-12-09 03:23 ET** · refreshes hourly_  
+_Updated: **2026-12-09 04:20 ET** · refreshes hourly_  
 _24h window: 2026-12-08T16:00 → 2026-12-09T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
 
-Flight 8 is **day 122** of rollout — **35,000 invitees**, **1621 tickets** so far (4.6% contact rate). CSAT since launch: **94%**. Top theme: **Aliases**. **24 known problem(s)** being tracked.
+Flight 8 is **day 122** of rollout — **35,000 invitees**, **1623 tickets** so far (4.6% contact rate). CSAT since launch: **94%**. Top theme: **Aliases**. **24 known problem(s)** being tracked.
 
 ## At a glance
 
-- **11** new tickets in last 24h · **34** solved in last 24h
-- **1621** tickets total since launch · contact rate **5%** of 35000 invitees
-- **CSAT (24h)**: 75%  (3 good / 1 bad)
-- **CSAT (since launch)**: 94%  (259 good / 16 bad)
+- **13** new tickets in last 24h · **33** solved in last 24h
+- **1623** tickets total since launch · contact rate **5%** of 35000 invitees
+- **CSAT (24h)**: 80%  (4 good / 1 bad)
+- **CSAT (since launch)**: 94%  (260 good / 16 bad)
 - **New FeatureOS ideas (24h)**: 0 · **since launch**: 100
-- **Median AHT**: 157.3h · mean 189.9h (proxy: updated_at − created_at, 100 solved tickets)
+- **Median AHT**: 157.5h · mean 190.3h (proxy: updated_at − created_at, 99 solved tickets)
 
 ## 🔎 Emerging patterns to investigate
 
 _Phrases appearing in 24h tickets at significantly above-baseline rates. If a row points at multiple new tickets and the phrase doesn't match an existing known problem, it's a candidate for a new one._
 
 - **"best paul"** — 2 tickets in 24h (new; baseline 0 cum) — [#12361](https://tbpro.zendesk.com/agent/tickets/12361), [#12362](https://tbpro.zendesk.com/agent/tickets/12362)
+- **"cancel refund"** — 2 tickets in 24h (9.7× baseline; baseline 25 cum) — [#12398](https://tbpro.zendesk.com/agent/tickets/12398), [#12400](https://tbpro.zendesk.com/agent/tickets/12400)
 
 ## Known problems — 24 problem(s), 221 incident(s)
 
@@ -442,9 +443,12 @@ Finally, I have been using FireFox for years because I love the browser.
 Herb Lippe
  still need help? …_
 
-## Refund & cancellation tickets (last 24h) — 0
+## Refund & cancellation tickets (last 24h) — 2
 
-_(none in last 24h)_
+- [12398](https://tbpro.zendesk.com/agent/tickets/12398) · [new] · _CANCEL and REFUND_
+  > I am not happy with the current state of this service.. Kindly Cancel and REFUND.. Kevin
+- [12400](https://tbpro.zendesk.com/agent/tickets/12400) · [new] · _Please Cancel and Refund_
+  > I would greatly appreciate to Cancel my account and get a refund (within the 14 days). Thanks, [name]
 
 ## New ideas on FeatureOS
 
@@ -456,14 +460,14 @@ _(none in last 24h)_
 
 - **closed**: 1364
 - **pending**: 106
-- **solved**: 100
+- **solved**: 99
 - **hold**: 31
-- **open**: 14
-- **new**: 6
+- **open**: 15
+- **new**: 8
 
 ## Service (cumulative)
 
-- **Account Hub**: 896
+- **Account Hub**: 898
 - **Thundermail**: 599
 - **Send**: 33
 - **Appointment**: 20
@@ -535,6 +539,15 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 
 ## Tickets in last 24h — by theme
 
+### Subscription / billing / refund / cancel — 3 tickets
+
+- **[#12400](https://tbpro.zendesk.com/agent/tickets/12400)** · Please Cancel and Refund
+  > I would greatly appreciate to Cancel my account and get a refund (within the 14 days). Thanks, [name]
+- **[#12398](https://tbpro.zendesk.com/agent/tickets/12398)** · CANCEL and REFUND
+  > I am not happy with the current state of this service.. Kindly Cancel and REFUND.. Kevin
+- **[#12365](https://tbpro.zendesk.com/agent/tickets/12365)** · Refund for Subscription for thunderbird beta — why: **change request** · how: **actioned**
+  > Would like a refund for thunderbird pro right now (finances are tight currently) and it said to contact support. Unsure where to or if this is the correct place but its the only…
+
 ### Aliases — 2 tickets
 
 - **[#12393](https://tbpro.zendesk.com/agent/tickets/12393)** · manage identies ?
@@ -566,11 +579,6 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - **[#12383](https://tbpro.zendesk.com/agent/tickets/12383)** · Please delete Account Subscription
   > I would like to delete my Account
 
-### Subscription / billing / refund / cancel — 1 tickets
-
-- **[#12365](https://tbpro.zendesk.com/agent/tickets/12365)** · Refund for Subscription for thunderbird beta — why: **change request** · how: **actioned**
-  > Would like a refund for thunderbird pro right now (finances are tight currently) and it said to contact support. Unsure where to or if this is the correct place but its the only…
-
 ### Account creation / signup confusion — 1 tickets
 
 - **[#12362](https://tbpro.zendesk.com/agent/tickets/12362)** · Question — why: **blocked** · how: **explained**
@@ -594,6 +602,8 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - [12386](https://tbpro.zendesk.com/agent/tickets/12386) · [new] · 2026-12-09T07:45 · import contacts
 - [12391](https://tbpro.zendesk.com/agent/tickets/12391) · [new] · 2026-12-09T08:11 · I have installed in my long-standing Thunderbird & via webmail send/receive not happening
 - [12393](https://tbpro.zendesk.com/agent/tickets/12393) · [new] · 2026-12-09T08:19 · manage identies ?
+- [12398](https://tbpro.zendesk.com/agent/tickets/12398) · [new] · 2026-12-09T08:36 · CANCEL and REFUND
+- [12400](https://tbpro.zendesk.com/agent/tickets/12400) · [new] · 2026-12-09T08:51 · Please Cancel and Refund
 
 ## Solved — last 24h
 
@@ -612,7 +622,6 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - · [12095](https://tbpro.zendesk.com/agent/tickets/12095) · 2026-12-08T22:02 · Adding my Comcast email account. 
 - · [12093](https://tbpro.zendesk.com/agent/tickets/12093) · 2026-12-08T22:02 · changing primary email
 - · [12082](https://tbpro.zendesk.com/agent/tickets/12082) · 2026-12-08T22:02 · Thundermail Account 
-- · [12054](https://tbpro.zendesk.com/agent/tickets/12054) · 2026-12-08T22:02 · invalid password error
 - · [12048](https://tbpro.zendesk.com/agent/tickets/12048) · 2026-12-08T22:02 · forgot my recovery email and password for my thundermail account
 - · [12017](https://tbpro.zendesk.com/agent/tickets/12017) · 2026-12-08T22:02 · username not available?
 - · [12133](https://tbpro.zendesk.com/agent/tickets/12133) · 2026-12-08T22:02 · Changing appointments
