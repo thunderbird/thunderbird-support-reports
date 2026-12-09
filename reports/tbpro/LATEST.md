@@ -1,16 +1,16 @@
 # Thundermail — Flight 8 Live Report · 2026-12-09
 
-_Updated: **2026-12-09 02:21 ET** · refreshes hourly_  
+_Updated: **2026-12-09 03:23 ET** · refreshes hourly_  
 _24h window: 2026-12-08T16:00 → 2026-12-09T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
 
-Flight 8 is **day 122** of rollout — **35,000 invitees**, **1618 tickets** so far (4.6% contact rate). CSAT since launch: **94%**. Top theme: **Aliases**. **24 known problem(s)** being tracked.
+Flight 8 is **day 122** of rollout — **35,000 invitees**, **1621 tickets** so far (4.6% contact rate). CSAT since launch: **94%**. Top theme: **Aliases**. **24 known problem(s)** being tracked.
 
 ## At a glance
 
-- **8** new tickets in last 24h · **34** solved in last 24h
-- **1618** tickets total since launch · contact rate **5%** of 35000 invitees
+- **11** new tickets in last 24h · **34** solved in last 24h
+- **1621** tickets total since launch · contact rate **5%** of 35000 invitees
 - **CSAT (24h)**: 75%  (3 good / 1 bad)
 - **CSAT (since launch)**: 94%  (259 good / 16 bad)
 - **New FeatureOS ideas (24h)**: 0 · **since launch**: 100
@@ -459,12 +459,12 @@ _(none in last 24h)_
 - **solved**: 100
 - **hold**: 31
 - **open**: 14
-- **new**: 3
+- **new**: 6
 
 ## Service (cumulative)
 
-- **Account Hub**: 895
-- **Thundermail**: 597
+- **Account Hub**: 896
+- **Thundermail**: 599
 - **Send**: 33
 - **Appointment**: 20
 
@@ -535,6 +535,20 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 
 ## Tickets in last 24h — by theme
 
+### Aliases — 2 tickets
+
+- **[#12393](https://tbpro.zendesk.com/agent/tickets/12393)** · manage identies ?
+  > I checked your help files. I have added a custom domain nt.gy however I can not find the *Manage Identities* where to add the new email address and set it to default. ps: yes I…
+- **[#12363](https://tbpro.zendesk.com/agent/tickets/12363)** · Can't make email alias default — why: **curious** · how: **explained**
+  > Let me change email alias.
+
+### Webmail — 2 tickets
+
+- **[#12391](https://tbpro.zendesk.com/agent/tickets/12391)** · I have installed in my long-standing Thunderbird & via webmail send/receive not happening
+  > I have installed in my long-standing Thunderbird & via webmail send/receive not happening
+- **[#12367](https://tbpro.zendesk.com/agent/tickets/12367)** · Setup issues — why: **change request** · how: **investigated**
+  > Just starting setting up Thunder mail and ran into issues. I have dark mode on Firefox on Linux. The first two e-mails from thundermail are in dark blue text on a black…
+
 ### Other / uncategorized — 2 tickets
 
 - **[#12372](https://tbpro.zendesk.com/agent/tickets/12372)** · Thunderbirdmaill
@@ -542,25 +556,20 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - **[#12370](https://tbpro.zendesk.com/agent/tickets/12370)** · WIX does NOT allow the use of _jmap service in mail....I cannot use Thundermail!   
   > FIX or provide REAL HELP on this....ASAP. No response from my last request for help!
 
+### App setup / configuration — 1 tickets
+
+- **[#12386](https://tbpro.zendesk.com/agent/tickets/12386)** · import contacts
+  > I love it so far! How do I import contacts or is that still to come? I couldn't import files to send. Could be my browser
+
 ### Privacy / data / jurisdiction concerns — 1 tickets
 
 - **[#12383](https://tbpro.zendesk.com/agent/tickets/12383)** · Please delete Account Subscription
   > I would like to delete my Account
 
-### Webmail — 1 tickets
-
-- **[#12367](https://tbpro.zendesk.com/agent/tickets/12367)** · Setup issues — why: **change request** · how: **investigated**
-  > Just starting setting up Thunder mail and ran into issues. I have dark mode on Firefox on Linux. The first two e-mails from thundermail are in dark blue text on a black…
-
 ### Subscription / billing / refund / cancel — 1 tickets
 
 - **[#12365](https://tbpro.zendesk.com/agent/tickets/12365)** · Refund for Subscription for thunderbird beta — why: **change request** · how: **actioned**
   > Would like a refund for thunderbird pro right now (finances are tight currently) and it said to contact support. Unsure where to or if this is the correct place but its the only…
-
-### Aliases — 1 tickets
-
-- **[#12363](https://tbpro.zendesk.com/agent/tickets/12363)** · Can't make email alias default — why: **curious** · how: **explained**
-  > Let me change email alias.
 
 ### Account creation / signup confusion — 1 tickets
 
@@ -582,6 +591,9 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - [12370](https://tbpro.zendesk.com/agent/tickets/12370) · [new] · 2026-12-09T04:04 · WIX does NOT allow the use of _jmap service in mail....I cannot use Thundermail!   
 - [12372](https://tbpro.zendesk.com/agent/tickets/12372) · [new] · 2026-12-09T04:32 · Thunderbirdmaill
 - [12383](https://tbpro.zendesk.com/agent/tickets/12383) · [new] · 2026-12-09T07:16 · Please delete Account Subscription
+- [12386](https://tbpro.zendesk.com/agent/tickets/12386) · [new] · 2026-12-09T07:45 · import contacts
+- [12391](https://tbpro.zendesk.com/agent/tickets/12391) · [new] · 2026-12-09T08:11 · I have installed in my long-standing Thunderbird & via webmail send/receive not happening
+- [12393](https://tbpro.zendesk.com/agent/tickets/12393) · [new] · 2026-12-09T08:19 · manage identies ?
 
 ## Solved — last 24h
 
