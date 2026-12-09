@@ -1,16 +1,16 @@
 # Thundermail — Flight 8 Live Report · 2026-12-09
 
-_Updated: **2026-12-09 06:17 ET** · refreshes hourly_  
+_Updated: **2026-12-09 07:27 ET** · refreshes hourly_  
 _24h window: 2026-12-08T16:00 → 2026-12-09T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
 
-Flight 8 is **day 122** of rollout — **35,000 invitees**, **1625 tickets** so far (4.6% contact rate). CSAT since launch: **94%**. Top theme: **Aliases**. **24 known problem(s)** being tracked.
+Flight 8 is **day 122** of rollout — **35,000 invitees**, **1626 tickets** so far (4.6% contact rate). CSAT since launch: **94%**. Top theme: **Aliases**. **24 known problem(s)** being tracked.
 
 ## At a glance
 
-- **15** new tickets in last 24h · **33** solved in last 24h
-- **1625** tickets total since launch · contact rate **5%** of 35000 invitees
+- **16** new tickets in last 24h · **33** solved in last 24h
+- **1626** tickets total since launch · contact rate **5%** of 35000 invitees
 - **CSAT (24h)**: 80%  (4 good / 1 bad)
 - **CSAT (since launch)**: 94%  (260 good / 16 bad)
 - **New FeatureOS ideas (24h)**: 0 · **since launch**: 100
@@ -21,6 +21,7 @@ Flight 8 is **day 122** of rollout — **35,000 invitees**, **1625 tickets** so 
 _Phrases appearing in 24h tickets at significantly above-baseline rates. If a row points at multiple new tickets and the phrase doesn't match an existing known problem, it's a candidate for a new one._
 
 - **"best paul"** — 2 tickets in 24h (new; baseline 0 cum) — [#12361](https://tbpro.zendesk.com/agent/tickets/12361), [#12362](https://tbpro.zendesk.com/agent/tickets/12362)
+- **"access signed"** — 2 tickets in 24h (242.0× baseline; baseline 1 cum) — [#12362](https://tbpro.zendesk.com/agent/tickets/12362), [#12418](https://tbpro.zendesk.com/agent/tickets/12418)
 - **"cancel refund"** — 2 tickets in 24h (9.7× baseline; baseline 25 cum) — [#12398](https://tbpro.zendesk.com/agent/tickets/12398), [#12400](https://tbpro.zendesk.com/agent/tickets/12400)
 
 ## Known problems — 24 problem(s), 221 incident(s)
@@ -459,16 +460,16 @@ Herb Lippe
 ## Status breakdown (cumulative)
 
 - **closed**: 1364
-- **pending**: 104
+- **pending**: 103
 - **solved**: 99
 - **hold**: 31
-- **open**: 17
-- **new**: 10
+- **open**: 18
+- **new**: 11
 
 ## Service (cumulative)
 
 - **Account Hub**: 898
-- **Thundermail**: 601
+- **Thundermail**: 602
 - **Send**: 33
 - **Appointment**: 20
 
@@ -571,6 +572,11 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - **[#12370](https://tbpro.zendesk.com/agent/tickets/12370)** · WIX does NOT allow the use of _jmap service in mail....I cannot use Thundermail!   
   > FIX or provide REAL HELP on this....ASAP. No response from my last request for help!
 
+### Security / hacked — 1 tickets
+
+- **[#12418](https://tbpro.zendesk.com/agent/tickets/12418)** · Lost email
+  > Hi there, In mid-November, I signed up to be on the waiting list for Thundermail. I recently received an email saying I was now eligible to proceed and join Thundermail, however,…
+
 ### Early bird / invite / waitlist — 1 tickets
 
 - **[#12411](https://tbpro.zendesk.com/agent/tickets/12411)** · Gmail deliverability issues despite successful SPF, DKIM, and DMARC authentication
@@ -613,6 +619,7 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - [12400](https://tbpro.zendesk.com/agent/tickets/12400) · [new] · 2026-12-09T08:51 · Please Cancel and Refund
 - [12409](https://tbpro.zendesk.com/agent/tickets/12409) · [new] · 2026-12-09T10:21 · Security and Privacy
 - [12411](https://tbpro.zendesk.com/agent/tickets/12411) · [new] · 2026-12-09T10:33 · Gmail deliverability issues despite successful SPF, DKIM, and DMARC authentication
+- [12418](https://tbpro.zendesk.com/agent/tickets/12418) · [new] · 2026-12-09T12:01 · Lost email
 
 ## Solved — last 24h
 
