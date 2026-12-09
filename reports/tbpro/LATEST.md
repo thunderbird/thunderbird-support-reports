@@ -1,16 +1,16 @@
 # Thundermail — Flight 8 Live Report · 2026-12-09
 
-_Updated: **2026-12-09 07:27 ET** · refreshes hourly_  
+_Updated: **2026-12-09 08:19 ET** · refreshes hourly_  
 _24h window: 2026-12-08T16:00 → 2026-12-09T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
 
-Flight 8 is **day 122** of rollout — **35,000 invitees**, **1626 tickets** so far (4.6% contact rate). CSAT since launch: **94%**. Top theme: **Aliases**. **24 known problem(s)** being tracked.
+Flight 8 is **day 122** of rollout — **35,000 invitees**, **1628 tickets** so far (4.7% contact rate). CSAT since launch: **94%**. Top theme: **Aliases**. **24 known problem(s)** being tracked.
 
 ## At a glance
 
-- **16** new tickets in last 24h · **33** solved in last 24h
-- **1626** tickets total since launch · contact rate **5%** of 35000 invitees
+- **18** new tickets in last 24h · **33** solved in last 24h
+- **1628** tickets total since launch · contact rate **5%** of 35000 invitees
 - **CSAT (24h)**: 80%  (4 good / 1 bad)
 - **CSAT (since launch)**: 94%  (260 good / 16 bad)
 - **New FeatureOS ideas (24h)**: 0 · **since launch**: 100
@@ -444,12 +444,14 @@ Finally, I have been using FireFox for years because I love the browser.
 Herb Lippe
  still need help? …_
 
-## Refund & cancellation tickets (last 24h) — 2
+## Refund & cancellation tickets (last 24h) — 3
 
 - [12398](https://tbpro.zendesk.com/agent/tickets/12398) · [new] · _CANCEL and REFUND_
   > I am not happy with the current state of this service.. Kindly Cancel and REFUND.. Kevin
 - [12400](https://tbpro.zendesk.com/agent/tickets/12400) · [new] · _Please Cancel and Refund_
   > I would greatly appreciate to Cancel my account and get a refund (within the 14 days). Thanks, [name]
+- [12419](https://tbpro.zendesk.com/agent/tickets/12419) · [new] · _I have cancelled my account and require a full refund under your 14 day refund condition._
+  > I have cancelled my account and require a full refund under your 14 day refund condition.
 
 ## New ideas on FeatureOS
 
@@ -464,12 +466,12 @@ Herb Lippe
 - **solved**: 99
 - **hold**: 31
 - **open**: 18
-- **new**: 11
+- **new**: 13
 
 ## Service (cumulative)
 
-- **Account Hub**: 898
-- **Thundermail**: 602
+- **Account Hub**: 899
+- **Thundermail**: 603
 - **Send**: 33
 - **Appointment**: 20
 
@@ -540,8 +542,10 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 
 ## Tickets in last 24h — by theme
 
-### Subscription / billing / refund / cancel — 4 tickets
+### Subscription / billing / refund / cancel — 5 tickets
 
+- **[#12419](https://tbpro.zendesk.com/agent/tickets/12419)** · I have cancelled my account and require a full refund under your 14 day refund condition.
+  > I have cancelled my account and require a full refund under your 14 day refund condition.
 - **[#12409](https://tbpro.zendesk.com/agent/tickets/12409)** · Security and Privacy
   > You asked for feedback. The short version is that as your privacy policy and your legal terms stand, I will not be using Slender mail. You say that the mail is stored in Germany,…
 - **[#12400](https://tbpro.zendesk.com/agent/tickets/12400)** · Please Cancel and Refund
@@ -550,6 +554,15 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
   > I am not happy with the current state of this service.. Kindly Cancel and REFUND.. Kevin
 - **[#12365](https://tbpro.zendesk.com/agent/tickets/12365)** · Refund for Subscription for thunderbird beta — why: **change request** · how: **actioned**
   > Would like a refund for thunderbird pro right now (finances are tight currently) and it said to contact support. Unsure where to or if this is the correct place but its the only…
+
+### Other / uncategorized — 3 tickets
+
+- **[#12420](https://tbpro.zendesk.com/agent/tickets/12420)** · J'ai changé de fournisseur internet et je n'arrive plus à me connecter 
+  > J'ai changé de fournisseur internet et je n'arrive plus à me connecter je ne retrouve pas le mot de passe
+- **[#12372](https://tbpro.zendesk.com/agent/tickets/12372)** · Thunderbirdmaill
+  > Can you give me a link to download your mail app
+- **[#12370](https://tbpro.zendesk.com/agent/tickets/12370)** · WIX does NOT allow the use of _jmap service in mail....I cannot use Thundermail!   
+  > FIX or provide REAL HELP on this....ASAP. No response from my last request for help!
 
 ### Aliases — 2 tickets
 
@@ -564,13 +577,6 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
   > I have installed in my long-standing Thunderbird & via webmail send/receive not happening
 - **[#12367](https://tbpro.zendesk.com/agent/tickets/12367)** · Setup issues — why: **change request** · how: **investigated**
   > Just starting setting up Thunder mail and ran into issues. I have dark mode on Firefox on Linux. The first two e-mails from thundermail are in dark blue text on a black…
-
-### Other / uncategorized — 2 tickets
-
-- **[#12372](https://tbpro.zendesk.com/agent/tickets/12372)** · Thunderbirdmaill
-  > Can you give me a link to download your mail app
-- **[#12370](https://tbpro.zendesk.com/agent/tickets/12370)** · WIX does NOT allow the use of _jmap service in mail....I cannot use Thundermail!   
-  > FIX or provide REAL HELP on this....ASAP. No response from my last request for help!
 
 ### Security / hacked — 1 tickets
 
@@ -620,6 +626,8 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - [12409](https://tbpro.zendesk.com/agent/tickets/12409) · [new] · 2026-12-09T10:21 · Security and Privacy
 - [12411](https://tbpro.zendesk.com/agent/tickets/12411) · [new] · 2026-12-09T10:33 · Gmail deliverability issues despite successful SPF, DKIM, and DMARC authentication
 - [12418](https://tbpro.zendesk.com/agent/tickets/12418) · [new] · 2026-12-09T12:01 · Lost email
+- [12419](https://tbpro.zendesk.com/agent/tickets/12419) · [new] · 2026-12-09T12:31 · I have cancelled my account and require a full refund under your 14 day refund condition.
+- [12420](https://tbpro.zendesk.com/agent/tickets/12420) · [new] · 2026-12-09T12:38 · J'ai changé de fournisseur internet et je n'arrive plus à me connecter 
 
 ## Solved — last 24h
 
