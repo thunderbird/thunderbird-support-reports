@@ -1,6 +1,6 @@
 # Thundermail — Flight 8 Live Report · 2026-12-08
 
-_Updated: **2026-12-08 21:20 ET** · refreshes hourly_  
+_Updated: **2026-12-08 22:22 ET** · refreshes hourly_  
 _24h window: 2026-12-07T16:00 → 2026-12-08T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
@@ -9,12 +9,12 @@ Flight 8 is **day 121** of rollout — **35,000 invitees**, **1615 tickets** so 
 
 ## At a glance
 
-- **26** new tickets in last 24h · **45** solved in last 24h
+- **26** new tickets in last 24h · **43** solved in last 24h
 - **1615** tickets total since launch · contact rate **5%** of 35000 invitees
 - **CSAT (24h)**: 75%  (6 good / 2 bad)
 - **CSAT (since launch)**: 94%  (259 good / 16 bad)
 - **New FeatureOS ideas (24h)**: 4 · **since launch**: 100
-- **Median AHT**: 156.0h · mean 188.8h (proxy: updated_at − created_at, 100 solved tickets)
+- **Median AHT**: 156.0h · mean 189.2h (proxy: updated_at − created_at, 100 solved tickets)
 
 ## 🔎 Emerging patterns to investigate
 
@@ -465,10 +465,10 @@ Herb Lippe
 ## Status breakdown (cumulative)
 
 - **closed**: 1364
-- **pending**: 107
+- **pending**: 106
 - **solved**: 100
 - **hold**: 31
-- **open**: 13
+- **open**: 14
 
 ## Service (cumulative)
 
@@ -682,7 +682,6 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - · [11986](https://tbpro.zendesk.com/agent/tickets/11986) · 2026-12-07T23:01 · how do I set up my current email address  
 - · [12014](https://tbpro.zendesk.com/agent/tickets/12014) · 2026-12-08T00:01 · File Uploads
 - · [12011](https://tbpro.zendesk.com/agent/tickets/12011) · 2026-12-08T00:01 · Monthly Payment
-- · [12079](https://tbpro.zendesk.com/agent/tickets/12079) · 2026-12-08T02:01 · following up to my email just now...
 - · [12100](https://tbpro.zendesk.com/agent/tickets/12100) · 2026-12-08T03:01 · Custom Domains
 - · [12094](https://tbpro.zendesk.com/agent/tickets/12094) · 2026-12-08T04:01 · can't sign 
 - · [12042](https://tbpro.zendesk.com/agent/tickets/12042) · 2026-12-08T04:01 · Not receiving forgotten password emails (nothing in spam)
@@ -693,7 +692,6 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - 👍 [11637](https://tbpro.zendesk.com/agent/tickets/11637) · 2026-12-08T12:47 · 'Too many mailboxes'?
 - 👍 [11820](https://tbpro.zendesk.com/agent/tickets/11820) · 2026-12-08T12:47 · Plus addressing
 - · [11811](https://tbpro.zendesk.com/agent/tickets/11811) · 2026-12-08T12:47 · DNS Verification
-- · [12268](https://tbpro.zendesk.com/agent/tickets/12268) · 2026-12-08T12:47 · Can't send
 - 👎 [11549](https://tbpro.zendesk.com/agent/tickets/11549) · 2026-12-08T12:47 · CalDAV-Synchronisierung fehlerhaft – Thunderbird, DAVx⁵ und Appointment
 - · [11908](https://tbpro.zendesk.com/agent/tickets/11908) · 2026-12-08T12:48 · Expired Waitlist Token?
 - · [11894](https://tbpro.zendesk.com/agent/tickets/11894) · 2026-12-08T12:48 · Re: [Thundermail] Re: set up filter for a folder
