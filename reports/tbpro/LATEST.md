@@ -1,20 +1,20 @@
 # Thundermail — Flight 8 Live Report · 2026-12-09
 
-_Updated: **2026-12-09 09:20 ET** · refreshes hourly_  
+_Updated: **2026-12-09 10:18 ET** · refreshes hourly_  
 _24h window: 2026-12-08T16:00 → 2026-12-09T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
 
-Flight 8 is **day 122** of rollout — **35,000 invitees**, **1628 tickets** so far (4.7% contact rate). CSAT since launch: **94%**. Top theme: **Aliases**. **24 known problem(s)** being tracked.
+Flight 8 is **day 122** of rollout — **35,000 invitees**, **1630 tickets** so far (4.7% contact rate). CSAT since launch: **94%**. Top theme: **Aliases**. **24 known problem(s)** being tracked.
 
 ## At a glance
 
-- **18** new tickets in last 24h · **33** solved in last 24h
-- **1628** tickets total since launch · contact rate **5%** of 35000 invitees
+- **20** new tickets in last 24h · **37** solved in last 24h
+- **1630** tickets total since launch · contact rate **5%** of 35000 invitees
 - **CSAT (24h)**: 80%  (4 good / 1 bad)
 - **CSAT (since launch)**: 94%  (260 good / 16 bad)
 - **New FeatureOS ideas (24h)**: 0 · **since launch**: 100
-- **Median AHT**: 157.5h · mean 190.3h (proxy: updated_at − created_at, 99 solved tickets)
+- **Median AHT**: 157.6h · mean 188.7h (proxy: updated_at − created_at, 102 solved tickets)
 
 ## 🔎 Emerging patterns to investigate
 
@@ -23,6 +23,7 @@ _Phrases appearing in 24h tickets at significantly above-baseline rates. If a ro
 - **"best paul"** — 2 tickets in 24h (new; baseline 0 cum) — [#12361](https://tbpro.zendesk.com/agent/tickets/12361), [#12362](https://tbpro.zendesk.com/agent/tickets/12362)
 - **"webmail send"** — 2 tickets in 24h (242.0× baseline; baseline 1 cum) — [#12391](https://tbpro.zendesk.com/agent/tickets/12391), [#12433](https://tbpro.zendesk.com/agent/tickets/12433)
 - **"access signed"** — 2 tickets in 24h (242.0× baseline; baseline 1 cum) — [#12362](https://tbpro.zendesk.com/agent/tickets/12362), [#12418](https://tbpro.zendesk.com/agent/tickets/12418)
+- **"send receive"** — 2 tickets in 24h (16.1× baseline; baseline 15 cum) — [#12391](https://tbpro.zendesk.com/agent/tickets/12391), [#12438](https://tbpro.zendesk.com/agent/tickets/12438)
 
 ## Known problems — 24 problem(s), 221 incident(s)
 
@@ -458,16 +459,16 @@ Herb Lippe
 ## Status breakdown (cumulative)
 
 - **closed**: 1364
-- **pending**: 103
-- **solved**: 99
+- **pending**: 102
+- **solved**: 102
 - **hold**: 31
-- **open**: 18
-- **new**: 13
+- **open**: 20
+- **new**: 11
 
 ## Service (cumulative)
 
 - **Account Hub**: 897
-- **Thundermail**: 605
+- **Thundermail**: 607
 - **Send**: 33
 - **Appointment**: 20
 
@@ -538,6 +539,19 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 
 ## Tickets in last 24h — by theme
 
+### Other / uncategorized — 5 tickets
+
+- **[#12441](https://tbpro.zendesk.com/agent/tickets/12441)** · Cannot sign in on new laptop, my password is gone
+  > I submited a note for a new password - but I never recieved any - I tried several times. I need the mail for a third new laptop, as the others are almost worn out, but are used at…
+- **[#12438](https://tbpro.zendesk.com/agent/tickets/12438)** · Profile pictures + address question
+  > Hello, Is there a way to set a profile picture for my Thundermail address? Also, are my [domain] and [domain] email addresses the same, or are they two separate domains going to…
+- **[#12420](https://tbpro.zendesk.com/agent/tickets/12420)** · J'ai changé de fournisseur internet et je n'arrive plus à me connecter 
+  > J'ai changé de fournisseur internet et je n'arrive plus à me connecter je ne retrouve pas le mot de passe
+- **[#12372](https://tbpro.zendesk.com/agent/tickets/12372)** · Thunderbirdmaill
+  > Can you give me a link to download your mail app
+- **[#12370](https://tbpro.zendesk.com/agent/tickets/12370)** · WIX does NOT allow the use of _jmap service in mail....I cannot use Thundermail!   
+  > FIX or provide REAL HELP on this....ASAP. No response from my last request for help!
+
 ### Webmail — 3 tickets
 
 - **[#12433](https://tbpro.zendesk.com/agent/tickets/12433)** · Synchronization between Thunderbird and Thunderbird Webmail
@@ -546,15 +560,6 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
   > I have installed in my long-standing Thunderbird & via webmail send/receive not happening
 - **[#12367](https://tbpro.zendesk.com/agent/tickets/12367)** · Setup issues — why: **change request** · how: **investigated**
   > Just starting setting up Thunder mail and ran into issues. I have dark mode on Firefox on Linux. The first two e-mails from thundermail are in dark blue text on a black…
-
-### Other / uncategorized — 3 tickets
-
-- **[#12420](https://tbpro.zendesk.com/agent/tickets/12420)** · J'ai changé de fournisseur internet et je n'arrive plus à me connecter 
-  > J'ai changé de fournisseur internet et je n'arrive plus à me connecter je ne retrouve pas le mot de passe
-- **[#12372](https://tbpro.zendesk.com/agent/tickets/12372)** · Thunderbirdmaill
-  > Can you give me a link to download your mail app
-- **[#12370](https://tbpro.zendesk.com/agent/tickets/12370)** · WIX does NOT allow the use of _jmap service in mail....I cannot use Thundermail!   
-  > FIX or provide REAL HELP on this....ASAP. No response from my last request for help!
 
 ### Subscription / billing / refund / cancel — 3 tickets
 
@@ -611,11 +616,11 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - [12363](https://tbpro.zendesk.com/agent/tickets/12363) · [pending] · 2026-12-08T21:54 · Can't make email alias default
 - [12365](https://tbpro.zendesk.com/agent/tickets/12365) · [pending] · 2026-12-08T22:40 · Refund for Subscription for thunderbird beta
 - [12367](https://tbpro.zendesk.com/agent/tickets/12367) · [pending] · 2026-12-08T22:52 · Setup issues
-- [12370](https://tbpro.zendesk.com/agent/tickets/12370) · [new] · 2026-12-09T04:04 · WIX does NOT allow the use of _jmap service in mail....I cannot use Thundermail!   
+- [12370](https://tbpro.zendesk.com/agent/tickets/12370) · [open] · 2026-12-09T04:04 · WIX does NOT allow the use of _jmap service in mail....I cannot use Thundermail!   
 - [12372](https://tbpro.zendesk.com/agent/tickets/12372) · [new] · 2026-12-09T04:32 · Thunderbirdmaill
-- [12383](https://tbpro.zendesk.com/agent/tickets/12383) · [new] · 2026-12-09T07:16 · Please delete Account Subscription
-- [12386](https://tbpro.zendesk.com/agent/tickets/12386) · [new] · 2026-12-09T07:45 · import contacts
-- [12391](https://tbpro.zendesk.com/agent/tickets/12391) · [new] · 2026-12-09T08:11 · I have installed in my long-standing Thunderbird & via webmail send/receive not happening
+- [12383](https://tbpro.zendesk.com/agent/tickets/12383) · [open] · 2026-12-09T07:16 · Please delete Account Subscription
+- [12386](https://tbpro.zendesk.com/agent/tickets/12386) · [open] · 2026-12-09T07:45 · import contacts
+- [12391](https://tbpro.zendesk.com/agent/tickets/12391) · [open] · 2026-12-09T08:11 · I have installed in my long-standing Thunderbird & via webmail send/receive not happening
 - [12393](https://tbpro.zendesk.com/agent/tickets/12393) · [new] · 2026-12-09T08:19 · manage identies ?
 - [12409](https://tbpro.zendesk.com/agent/tickets/12409) · [new] · 2026-12-09T10:21 · Security and Privacy
 - [12411](https://tbpro.zendesk.com/agent/tickets/12411) · [new] · 2026-12-09T10:33 · Gmail deliverability issues despite successful SPF, DKIM, and DMARC authentication
@@ -624,6 +629,8 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - [12420](https://tbpro.zendesk.com/agent/tickets/12420) · [new] · 2026-12-09T12:38 · J'ai changé de fournisseur internet et je n'arrive plus à me connecter 
 - [12425](https://tbpro.zendesk.com/agent/tickets/12425) · [new] · 2026-12-09T13:22 · Changing my email
 - [12433](https://tbpro.zendesk.com/agent/tickets/12433) · [new] · 2026-12-09T14:17 · Synchronization between Thunderbird and Thunderbird Webmail
+- [12438](https://tbpro.zendesk.com/agent/tickets/12438) · [new] · 2026-12-09T14:49 · Profile pictures + address question
+- [12441](https://tbpro.zendesk.com/agent/tickets/12441) · [new] · 2026-12-09T15:14 · Cannot sign in on new laptop, my password is gone
 
 ## Solved — last 24h
 
@@ -660,6 +667,10 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - · [12100](https://tbpro.zendesk.com/agent/tickets/12100) · 2026-12-09T04:01 · Custom Domains
 - · [12094](https://tbpro.zendesk.com/agent/tickets/12094) · 2026-12-09T05:01 · can't sign 
 - · [12042](https://tbpro.zendesk.com/agent/tickets/12042) · 2026-12-09T05:01 · Not receiving forgotten password emails (nothing in spam)
+- · [12301](https://tbpro.zendesk.com/agent/tickets/12301) · 2026-12-09T14:35 · Can't upload files to "Send" from Firefox Developer Edition
+- · [12077](https://tbpro.zendesk.com/agent/tickets/12077) · 2026-12-09T15:02 · Thundermail Set-up
+- · [12108](https://tbpro.zendesk.com/agent/tickets/12108) · 2026-12-09T15:02 · Email verification step
+- · [12025](https://tbpro.zendesk.com/agent/tickets/12025) · 2026-12-09T15:02 · Thundermail accont verification
 
 ---
 _**Legend:** 🔎 emerging pattern · 🔧 open GitHub issue · ✅ closed GitHub issue · 🔗 linked issue · 👍 positive CSAT · 👎 negative CSAT_
