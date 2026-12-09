@@ -1,20 +1,20 @@
 # Thundermail — Flight 8 Live Report · 2026-12-09
 
-_Updated: **2026-12-09 17:16 ET** · refreshes hourly_  
+_Updated: **2026-12-09 18:15 ET** · refreshes hourly_  
 _24h window: 2026-12-08T16:00 → 2026-12-09T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
 
-Flight 8 is **day 122** of rollout — **35,000 invitees**, **1637 tickets** so far (4.7% contact rate). CSAT since launch: **94%**. Top theme: **Aliases**. **27 known problem(s)** being tracked.
+Flight 8 is **day 122** of rollout — **35,000 invitees**, **1638 tickets** so far (4.7% contact rate). CSAT since launch: **94%**. Top theme: **Aliases**. **27 known problem(s)** being tracked.
 
 ## At a glance
 
-- **27** new tickets in last 24h · **55** solved in last 24h
-- **1637** tickets total since launch · contact rate **5%** of 35000 invitees
+- **27** new tickets in last 24h · **54** solved in last 24h
+- **1638** tickets total since launch · contact rate **5%** of 35000 invitees
 - **CSAT (24h)**: 83%  (10 good / 2 bad)
 - **CSAT (since launch)**: 94%  (264 good / 16 bad)
 - **New FeatureOS ideas (24h)**: 3 · **since launch**: 100
-- **Median AHT**: 161.5h · mean 203.4h (proxy: updated_at − created_at, 110 solved tickets)
+- **Median AHT**: 161.1h · mean 202.2h (proxy: updated_at − created_at, 112 solved tickets)
 
 ## 🔎 Emerging patterns to investigate
 
@@ -487,15 +487,15 @@ Herb Lippe
 ## Status breakdown (cumulative)
 
 - **closed**: 1367
-- **solved**: 110
-- **pending**: 102
+- **solved**: 112
+- **pending**: 104
 - **hold**: 34
-- **open**: 22
-- **new**: 2
+- **open**: 18
+- **new**: 3
 
 ## Service (cumulative)
 
-- **Account Hub**: 902
+- **Account Hub**: 903
 - **Thundermail**: 608
 - **Send**: 33
 - **Appointment**: 20
@@ -504,7 +504,7 @@ Herb Lippe
 
 _How the user arrived (why) and how we resolved it (how) — agent-assigned per ticket._
 
-- **curious** + **explained**: 308
+- **curious** + **explained**: 309
 - **change request** + **actioned**: 213
 - **blocked** + **explained**: 140
 - **confused** + **explained**: 133
@@ -585,12 +585,12 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 
 - **[#12443](https://tbpro.zendesk.com/agent/tickets/12443)** · como rescatar el correo hecho por invitación
   > Buenos días, hace días me llegó la invitación para hacer un correo de thunderbird, la vdd no apunte bien el correo y contraseña, pero me sigue llegando la invitación, me podría…
-- **[#12441](https://tbpro.zendesk.com/agent/tickets/12441)** · Cannot sign in on new laptop, my password is gone
-  > I submited a note for a new password - but I never recieved any - I tried several times. I need the mail for a third new laptop, as the others are almost worn out, but are used at…
 - **[#12420](https://tbpro.zendesk.com/agent/tickets/12420)** · J'ai changé de fournisseur internet et je n'arrive plus à me connecter 
   > J'ai changé de fournisseur internet et je n'arrive plus à me connecter je ne retrouve pas le mot de passe
 - **[#12372](https://tbpro.zendesk.com/agent/tickets/12372)** · Thunderbirdmaill
   > Can you give me a link to download your mail app
+- **[#12441](https://tbpro.zendesk.com/agent/tickets/12441)** · Cannot sign in on new laptop, my password is gone — why: **curious** · how: **explained**
+  > I submited a note for a new password - but I never recieved any - I tried several times. I need the mail for a third new laptop, as the others are almost worn out, but are used at…
 
 ### Webmail — 4 tickets
 
@@ -676,7 +676,7 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - [12425](https://tbpro.zendesk.com/agent/tickets/12425) · [pending] · 2026-12-09T13:22 · Changing my email
 - [12433](https://tbpro.zendesk.com/agent/tickets/12433) · [pending] · 2026-12-09T14:17 · Synchronization between Thunderbird and Thunderbird Webmail
 - [12438](https://tbpro.zendesk.com/agent/tickets/12438) · [pending] · 2026-12-09T14:49 · Profile pictures + address question
-- [12441](https://tbpro.zendesk.com/agent/tickets/12441) · [open] · 2026-12-09T15:14 · Cannot sign in on new laptop, my password is gone
+- [12441](https://tbpro.zendesk.com/agent/tickets/12441) · [pending] · 2026-12-09T15:14 · Cannot sign in on new laptop, my password is gone
 - [12443](https://tbpro.zendesk.com/agent/tickets/12443) · [open] · 2026-12-09T15:48 · como rescatar el correo hecho por invitación
 - [12448](https://tbpro.zendesk.com/agent/tickets/12448) · [open] · 2026-12-09T17:10 · want to cancel
 - [12450](https://tbpro.zendesk.com/agent/tickets/12450) · [hold] · 2026-12-09T17:18 · [thunderbird-accounts 1141] /tos-privacy shows "Failed to load legal documents" and won't record acc 🔗 [thunderbird/thunderbird-accounts#1141](https://github.com/thunderbird/thunderbird-accounts/issues/1141)
@@ -703,7 +703,6 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - · [12082](https://tbpro.zendesk.com/agent/tickets/12082) · 2026-12-08T22:02 · Thundermail Account 
 - · [12048](https://tbpro.zendesk.com/agent/tickets/12048) · 2026-12-08T22:02 · forgot my recovery email and password for my thundermail account
 - · [12017](https://tbpro.zendesk.com/agent/tickets/12017) · 2026-12-08T22:02 · username not available?
-- · [12133](https://tbpro.zendesk.com/agent/tickets/12133) · 2026-12-08T22:02 · Changing appointments
 - · [12078](https://tbpro.zendesk.com/agent/tickets/12078) · 2026-12-08T23:01 · just registered! glad to be here.  question ....
 - · [12146](https://tbpro.zendesk.com/agent/tickets/12146) · 2026-12-08T23:01 · Cancel Thundermail
 - · [12145](https://tbpro.zendesk.com/agent/tickets/12145) · 2026-12-08T23:01 · Thunderbird Email
