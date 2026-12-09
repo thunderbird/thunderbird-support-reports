@@ -1,6 +1,6 @@
 # Thundermail — Flight 8 Live Report · 2026-12-09
 
-_Updated: **2026-12-09 08:19 ET** · refreshes hourly_  
+_Updated: **2026-12-09 09:20 ET** · refreshes hourly_  
 _24h window: 2026-12-08T16:00 → 2026-12-09T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
@@ -21,8 +21,8 @@ Flight 8 is **day 122** of rollout — **35,000 invitees**, **1628 tickets** so 
 _Phrases appearing in 24h tickets at significantly above-baseline rates. If a row points at multiple new tickets and the phrase doesn't match an existing known problem, it's a candidate for a new one._
 
 - **"best paul"** — 2 tickets in 24h (new; baseline 0 cum) — [#12361](https://tbpro.zendesk.com/agent/tickets/12361), [#12362](https://tbpro.zendesk.com/agent/tickets/12362)
+- **"webmail send"** — 2 tickets in 24h (242.0× baseline; baseline 1 cum) — [#12391](https://tbpro.zendesk.com/agent/tickets/12391), [#12433](https://tbpro.zendesk.com/agent/tickets/12433)
 - **"access signed"** — 2 tickets in 24h (242.0× baseline; baseline 1 cum) — [#12362](https://tbpro.zendesk.com/agent/tickets/12362), [#12418](https://tbpro.zendesk.com/agent/tickets/12418)
-- **"cancel refund"** — 2 tickets in 24h (9.7× baseline; baseline 25 cum) — [#12398](https://tbpro.zendesk.com/agent/tickets/12398), [#12400](https://tbpro.zendesk.com/agent/tickets/12400)
 
 ## Known problems — 24 problem(s), 221 incident(s)
 
@@ -444,12 +444,8 @@ Finally, I have been using FireFox for years because I love the browser.
 Herb Lippe
  still need help? …_
 
-## Refund & cancellation tickets (last 24h) — 3
+## Refund & cancellation tickets (last 24h) — 1
 
-- [12398](https://tbpro.zendesk.com/agent/tickets/12398) · [new] · _CANCEL and REFUND_
-  > I am not happy with the current state of this service.. Kindly Cancel and REFUND.. Kevin
-- [12400](https://tbpro.zendesk.com/agent/tickets/12400) · [new] · _Please Cancel and Refund_
-  > I would greatly appreciate to Cancel my account and get a refund (within the 14 days). Thanks, [name]
 - [12419](https://tbpro.zendesk.com/agent/tickets/12419) · [new] · _I have cancelled my account and require a full refund under your 14 day refund condition._
   > I have cancelled my account and require a full refund under your 14 day refund condition.
 
@@ -470,8 +466,8 @@ Herb Lippe
 
 ## Service (cumulative)
 
-- **Account Hub**: 899
-- **Thundermail**: 603
+- **Account Hub**: 897
+- **Thundermail**: 605
 - **Send**: 33
 - **Appointment**: 20
 
@@ -542,18 +538,14 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 
 ## Tickets in last 24h — by theme
 
-### Subscription / billing / refund / cancel — 5 tickets
+### Webmail — 3 tickets
 
-- **[#12419](https://tbpro.zendesk.com/agent/tickets/12419)** · I have cancelled my account and require a full refund under your 14 day refund condition.
-  > I have cancelled my account and require a full refund under your 14 day refund condition.
-- **[#12409](https://tbpro.zendesk.com/agent/tickets/12409)** · Security and Privacy
-  > You asked for feedback. The short version is that as your privacy policy and your legal terms stand, I will not be using Slender mail. You say that the mail is stored in Germany,…
-- **[#12400](https://tbpro.zendesk.com/agent/tickets/12400)** · Please Cancel and Refund
-  > I would greatly appreciate to Cancel my account and get a refund (within the 14 days). Thanks, [name]
-- **[#12398](https://tbpro.zendesk.com/agent/tickets/12398)** · CANCEL and REFUND
-  > I am not happy with the current state of this service.. Kindly Cancel and REFUND.. Kevin
-- **[#12365](https://tbpro.zendesk.com/agent/tickets/12365)** · Refund for Subscription for thunderbird beta — why: **change request** · how: **actioned**
-  > Would like a refund for thunderbird pro right now (finances are tight currently) and it said to contact support. Unsure where to or if this is the correct place but its the only…
+- **[#12433](https://tbpro.zendesk.com/agent/tickets/12433)** · Synchronization between Thunderbird and Thunderbird Webmail
+  > Hi, send an email via Thunderbird, did not see is "sent" item after sending. Thunderbird Webmail did capture event, but no feedback to Thunderbird application.
+- **[#12391](https://tbpro.zendesk.com/agent/tickets/12391)** · I have installed in my long-standing Thunderbird & via webmail send/receive not happening
+  > I have installed in my long-standing Thunderbird & via webmail send/receive not happening
+- **[#12367](https://tbpro.zendesk.com/agent/tickets/12367)** · Setup issues — why: **change request** · how: **investigated**
+  > Just starting setting up Thunder mail and ran into issues. I have dark mode on Firefox on Linux. The first two e-mails from thundermail are in dark blue text on a black…
 
 ### Other / uncategorized — 3 tickets
 
@@ -564,19 +556,28 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - **[#12370](https://tbpro.zendesk.com/agent/tickets/12370)** · WIX does NOT allow the use of _jmap service in mail....I cannot use Thundermail!   
   > FIX or provide REAL HELP on this....ASAP. No response from my last request for help!
 
+### Subscription / billing / refund / cancel — 3 tickets
+
+- **[#12419](https://tbpro.zendesk.com/agent/tickets/12419)** · I have cancelled my account and require a full refund under your 14 day refund condition.
+  > I have cancelled my account and require a full refund under your 14 day refund condition.
+- **[#12409](https://tbpro.zendesk.com/agent/tickets/12409)** · Security and Privacy
+  > You asked for feedback. The short version is that as your privacy policy and your legal terms stand, I will not be using Slender mail. You say that the mail is stored in Germany,…
+- **[#12365](https://tbpro.zendesk.com/agent/tickets/12365)** · Refund for Subscription for thunderbird beta — why: **change request** · how: **actioned**
+  > Would like a refund for thunderbird pro right now (finances are tight currently) and it said to contact support. Unsure where to or if this is the correct place but its the only…
+
+### Account access issues — 2 tickets
+
+- **[#12425](https://tbpro.zendesk.com/agent/tickets/12425)** · Changing my email
+  > Hello, I want to change my main-adress from [email] to [email]. So that the login also works via this new email address. Thanks in advance Lukas
+- **[#12361](https://tbpro.zendesk.com/agent/tickets/12361)** · OAuth client for JMAP Connect, a JMAP mail app for iPhone, iPad and Mac — why: **request** · how: **escalated** · 🔗 [thunderbird/thunderbird-accounts#1565](https://github.com/thunderbird/thunderbird-accounts/issues/1565)
+  > Hi, I'm Paul O'Brien and I make JMAP Connect (https://[domain] <https://[domain]>), a native JMAP mail, contacts and calendar app on the App Store for iPhone, iPad, Mac and Apple…
+
 ### Aliases — 2 tickets
 
 - **[#12393](https://tbpro.zendesk.com/agent/tickets/12393)** · manage identies ?
   > I checked your help files. I have added a custom domain nt.gy however I can not find the *Manage Identities* where to add the new email address and set it to default. ps: yes I…
 - **[#12363](https://tbpro.zendesk.com/agent/tickets/12363)** · Can't make email alias default — why: **curious** · how: **explained**
   > Let me change email alias.
-
-### Webmail — 2 tickets
-
-- **[#12391](https://tbpro.zendesk.com/agent/tickets/12391)** · I have installed in my long-standing Thunderbird & via webmail send/receive not happening
-  > I have installed in my long-standing Thunderbird & via webmail send/receive not happening
-- **[#12367](https://tbpro.zendesk.com/agent/tickets/12367)** · Setup issues — why: **change request** · how: **investigated**
-  > Just starting setting up Thunder mail and ran into issues. I have dark mode on Firefox on Linux. The first two e-mails from thundermail are in dark blue text on a black…
 
 ### Security / hacked — 1 tickets
 
@@ -603,11 +604,6 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - **[#12362](https://tbpro.zendesk.com/agent/tickets/12362)** · Question — why: **blocked** · how: **explained**
   > Hi, How do I access this https://matrix.to/#/#tb-pro-early-birds:mozilla.org I've signed up to account, downloaded the app and logged in, but nothing in there? -- All the best,…
 
-### Account access issues — 1 tickets
-
-- **[#12361](https://tbpro.zendesk.com/agent/tickets/12361)** · OAuth client for JMAP Connect, a JMAP mail app for iPhone, iPad and Mac — why: **request** · how: **escalated** · 🔗 [thunderbird/thunderbird-accounts#1565](https://github.com/thunderbird/thunderbird-accounts/issues/1565)
-  > Hi, I'm Paul O'Brien and I make JMAP Connect (https://[domain] <https://[domain]>), a native JMAP mail, contacts and calendar app on the App Store for iPhone, iPad, Mac and Apple…
-
 ## New tickets — last 24h
 
 - [12361](https://tbpro.zendesk.com/agent/tickets/12361) · [pending] · 2026-12-08T21:24 · OAuth client for JMAP Connect, a JMAP mail app for iPhone, iPad and Mac 🔗 [thunderbird/thunderbird-accounts#1565](https://github.com/thunderbird/thunderbird-accounts/issues/1565)
@@ -621,13 +617,13 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - [12386](https://tbpro.zendesk.com/agent/tickets/12386) · [new] · 2026-12-09T07:45 · import contacts
 - [12391](https://tbpro.zendesk.com/agent/tickets/12391) · [new] · 2026-12-09T08:11 · I have installed in my long-standing Thunderbird & via webmail send/receive not happening
 - [12393](https://tbpro.zendesk.com/agent/tickets/12393) · [new] · 2026-12-09T08:19 · manage identies ?
-- [12398](https://tbpro.zendesk.com/agent/tickets/12398) · [new] · 2026-12-09T08:36 · CANCEL and REFUND
-- [12400](https://tbpro.zendesk.com/agent/tickets/12400) · [new] · 2026-12-09T08:51 · Please Cancel and Refund
 - [12409](https://tbpro.zendesk.com/agent/tickets/12409) · [new] · 2026-12-09T10:21 · Security and Privacy
 - [12411](https://tbpro.zendesk.com/agent/tickets/12411) · [new] · 2026-12-09T10:33 · Gmail deliverability issues despite successful SPF, DKIM, and DMARC authentication
 - [12418](https://tbpro.zendesk.com/agent/tickets/12418) · [new] · 2026-12-09T12:01 · Lost email
 - [12419](https://tbpro.zendesk.com/agent/tickets/12419) · [new] · 2026-12-09T12:31 · I have cancelled my account and require a full refund under your 14 day refund condition.
 - [12420](https://tbpro.zendesk.com/agent/tickets/12420) · [new] · 2026-12-09T12:38 · J'ai changé de fournisseur internet et je n'arrive plus à me connecter 
+- [12425](https://tbpro.zendesk.com/agent/tickets/12425) · [new] · 2026-12-09T13:22 · Changing my email
+- [12433](https://tbpro.zendesk.com/agent/tickets/12433) · [new] · 2026-12-09T14:17 · Synchronization between Thunderbird and Thunderbird Webmail
 
 ## Solved — last 24h
 
