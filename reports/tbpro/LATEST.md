@@ -1,20 +1,20 @@
 # Thundermail — Flight 8 Live Report · 2026-12-08
 
-_Updated: **2026-12-08 22:22 ET** · refreshes hourly_  
+_Updated: **2026-12-08 23:21 ET** · refreshes hourly_  
 _24h window: 2026-12-07T16:00 → 2026-12-08T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
 
-Flight 8 is **day 121** of rollout — **35,000 invitees**, **1615 tickets** so far (4.6% contact rate). CSAT since launch: **94%**. Top theme: **Aliases**. **24 known problem(s)** being tracked.
+Flight 8 is **day 121** of rollout — **35,000 invitees**, **1616 tickets** so far (4.6% contact rate). CSAT since launch: **94%**. Top theme: **Aliases**. **24 known problem(s)** being tracked.
 
 ## At a glance
 
-- **26** new tickets in last 24h · **43** solved in last 24h
-- **1615** tickets total since launch · contact rate **5%** of 35000 invitees
+- **26** new tickets in last 24h · **42** solved in last 24h
+- **1616** tickets total since launch · contact rate **5%** of 35000 invitees
 - **CSAT (24h)**: 75%  (6 good / 2 bad)
 - **CSAT (since launch)**: 94%  (259 good / 16 bad)
 - **New FeatureOS ideas (24h)**: 4 · **since launch**: 100
-- **Median AHT**: 156.0h · mean 189.2h (proxy: updated_at − created_at, 100 solved tickets)
+- **Median AHT**: 156.0h · mean 189.4h (proxy: updated_at − created_at, 100 solved tickets)
 
 ## 🔎 Emerging patterns to investigate
 
@@ -408,6 +408,8 @@ Wenn ich da das gleiche Passwort verwenden, wie bei Thunderbird auf dem Mac-PC, 
 Danke für Ihr Hilfe. 
 Mfg
 Henning Gerken_
+- 👎 [11914](https://tbpro.zendesk.com/agent/tickets/11914) · _comment retouver mot de passe_  
+  - Reason: **My issue wasn't resolved** · Comment: _Bonjour. Je sais pas installé j'ai perdu mon mot de passe Merci de m'aider_
 - 👎 [11798](https://tbpro.zendesk.com/agent/tickets/11798) · _Inundaed by emails_  
   - Reason: **Other (please share more)** · Comment: _Hi there,
 
@@ -421,8 +423,6 @@ I'm now prepared to give you a more explicit description of my main Thunderbird 
 Question is: now the ticket is closed, where do I send this?
 
 Thanks, [name]_
-- 👎 [11914](https://tbpro.zendesk.com/agent/tickets/11914) · _comment retouver mot de passe_  
-  - Reason: **My issue wasn't resolved** · Comment: _Bonjour. Je sais pas installé j'ai perdu mon mot de passe Merci de m'aider_
 - 👎 [11549](https://tbpro.zendesk.com/agent/tickets/11549) · _CalDAV-Synchronisierung fehlerhaft – Thunderbird, DAVx⁵ und Appointment_  
   - Reason: **My issue wasn't resolved** · Comment: _musste mir alleine helfen und ein anderem weg nehmen aber das problem wurde nicht gelösst und es hat sich auch keiner gemeldet._
 - 👎 [11346](https://tbpro.zendesk.com/agent/tickets/11346) · _How Can I create a Contact List like for a mailing list for a club?_  
@@ -469,11 +469,12 @@ Herb Lippe
 - **solved**: 100
 - **hold**: 31
 - **open**: 14
+- **new**: 1
 
 ## Service (cumulative)
 
 - **Account Hub**: 895
-- **Thundermail**: 594
+- **Thundermail**: 595
 - **Send**: 33
 - **Appointment**: 20
 
@@ -682,7 +683,6 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - · [11986](https://tbpro.zendesk.com/agent/tickets/11986) · 2026-12-07T23:01 · how do I set up my current email address  
 - · [12014](https://tbpro.zendesk.com/agent/tickets/12014) · 2026-12-08T00:01 · File Uploads
 - · [12011](https://tbpro.zendesk.com/agent/tickets/12011) · 2026-12-08T00:01 · Monthly Payment
-- · [12100](https://tbpro.zendesk.com/agent/tickets/12100) · 2026-12-08T03:01 · Custom Domains
 - · [12094](https://tbpro.zendesk.com/agent/tickets/12094) · 2026-12-08T04:01 · can't sign 
 - · [12042](https://tbpro.zendesk.com/agent/tickets/12042) · 2026-12-08T04:01 · Not receiving forgotten password emails (nothing in spam)
 - · [11603](https://tbpro.zendesk.com/agent/tickets/11603) · 2026-12-08T04:01 · Multiple accounts
