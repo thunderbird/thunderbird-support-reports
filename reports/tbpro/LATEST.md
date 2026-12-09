@@ -1,16 +1,16 @@
 # Thundermail — Flight 8 Live Report · 2026-12-09
 
-_Updated: **2026-12-09 05:19 ET** · refreshes hourly_  
+_Updated: **2026-12-09 06:17 ET** · refreshes hourly_  
 _24h window: 2026-12-08T16:00 → 2026-12-09T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
 
-Flight 8 is **day 122** of rollout — **35,000 invitees**, **1623 tickets** so far (4.6% contact rate). CSAT since launch: **94%**. Top theme: **Aliases**. **24 known problem(s)** being tracked.
+Flight 8 is **day 122** of rollout — **35,000 invitees**, **1625 tickets** so far (4.6% contact rate). CSAT since launch: **94%**. Top theme: **Aliases**. **24 known problem(s)** being tracked.
 
 ## At a glance
 
-- **13** new tickets in last 24h · **33** solved in last 24h
-- **1623** tickets total since launch · contact rate **5%** of 35000 invitees
+- **15** new tickets in last 24h · **33** solved in last 24h
+- **1625** tickets total since launch · contact rate **5%** of 35000 invitees
 - **CSAT (24h)**: 80%  (4 good / 1 bad)
 - **CSAT (since launch)**: 94%  (260 good / 16 bad)
 - **New FeatureOS ideas (24h)**: 0 · **since launch**: 100
@@ -463,12 +463,12 @@ Herb Lippe
 - **solved**: 99
 - **hold**: 31
 - **open**: 17
-- **new**: 8
+- **new**: 10
 
 ## Service (cumulative)
 
 - **Account Hub**: 898
-- **Thundermail**: 599
+- **Thundermail**: 601
 - **Send**: 33
 - **Appointment**: 20
 
@@ -539,8 +539,10 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 
 ## Tickets in last 24h — by theme
 
-### Subscription / billing / refund / cancel — 3 tickets
+### Subscription / billing / refund / cancel — 4 tickets
 
+- **[#12409](https://tbpro.zendesk.com/agent/tickets/12409)** · Security and Privacy
+  > You asked for feedback. The short version is that as your privacy policy and your legal terms stand, I will not be using Slender mail. You say that the mail is stored in Germany,…
 - **[#12400](https://tbpro.zendesk.com/agent/tickets/12400)** · Please Cancel and Refund
   > I would greatly appreciate to Cancel my account and get a refund (within the 14 days). Thanks, [name]
 - **[#12398](https://tbpro.zendesk.com/agent/tickets/12398)** · CANCEL and REFUND
@@ -568,6 +570,11 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
   > Can you give me a link to download your mail app
 - **[#12370](https://tbpro.zendesk.com/agent/tickets/12370)** · WIX does NOT allow the use of _jmap service in mail....I cannot use Thundermail!   
   > FIX or provide REAL HELP on this....ASAP. No response from my last request for help!
+
+### Early bird / invite / waitlist — 1 tickets
+
+- **[#12411](https://tbpro.zendesk.com/agent/tickets/12411)** · Gmail deliverability issues despite successful SPF, DKIM, and DMARC authentication
+  > Hello, I subscribed to Thundermail Early Bird on December 9, 2026, and successfully configured my custom domain, sociologist.kr, using deSEC. Unfortunately, messages sent from…
 
 ### App setup / configuration — 1 tickets
 
@@ -604,6 +611,8 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - [12393](https://tbpro.zendesk.com/agent/tickets/12393) · [new] · 2026-12-09T08:19 · manage identies ?
 - [12398](https://tbpro.zendesk.com/agent/tickets/12398) · [new] · 2026-12-09T08:36 · CANCEL and REFUND
 - [12400](https://tbpro.zendesk.com/agent/tickets/12400) · [new] · 2026-12-09T08:51 · Please Cancel and Refund
+- [12409](https://tbpro.zendesk.com/agent/tickets/12409) · [new] · 2026-12-09T10:21 · Security and Privacy
+- [12411](https://tbpro.zendesk.com/agent/tickets/12411) · [new] · 2026-12-09T10:33 · Gmail deliverability issues despite successful SPF, DKIM, and DMARC authentication
 
 ## Solved — last 24h
 
