@@ -1,6 +1,6 @@
 # Thundermail — Flight 8 Live Report · 2026-12-10
 
-_Updated: **2026-12-10 09:20 ET** · refreshes hourly_  
+_Updated: **2026-12-10 10:19 ET** · refreshes hourly_  
 _24h window: 2026-12-09T16:00 → 2026-12-10T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
@@ -9,12 +9,12 @@ Flight 8 is **day 123** of rollout — **35,000 invitees**, **1646 tickets** so 
 
 ## At a glance
 
-- **9** new tickets in last 24h · **15** solved in last 24h
+- **9** new tickets in last 24h · **17** solved in last 24h
 - **1646** tickets total since launch · contact rate **5%** of 35000 invitees
 - **CSAT (24h)**: 75%  (3 good / 1 bad)
 - **CSAT (since launch)**: 94%  (266 good / 16 bad)
 - **New FeatureOS ideas (24h)**: 2 · **since launch**: 100
-- **Median AHT**: 161.7h · mean 208.0h (proxy: updated_at − created_at, 114 solved tickets)
+- **Median AHT**: 161.3h · mean 205.1h (proxy: updated_at − created_at, 113 solved tickets)
 
 ## 🔎 Emerging patterns to investigate
 
@@ -289,7 +289,7 @@ _Phrases appearing in 24h tickets at significantly above-baseline rates. If a ro
 - ✅ GitHub: [thunderbird/thunderbird-accounts#1513](https://github.com/thunderbird/thunderbird-accounts/issues/1513) · _Adding an alias can result in ""You cannot use this email address"_
 - 4 incident(s):
   - [#11511](https://tbpro.zendesk.com/agent/tickets/11511) · [solved] · 2026-11-20 · _cannot send emails with my domain_
-  - [#11532](https://tbpro.zendesk.com/agent/tickets/11532) · [solved] · 2026-11-20 · _Alias on verified custom domain disappeared, cannot be recreated, sending rejected_
+  - [#11532](https://tbpro.zendesk.com/agent/tickets/11532) · [closed] · 2026-11-20 · _Alias on verified custom domain disappeared, cannot be recreated, sending rejected_
   - [#11573](https://tbpro.zendesk.com/agent/tickets/11573) · [closed] · 2026-11-22 · _Cannot create [email] or a catch-all - "You cannot use this email address", while other aliases on the same domain work_
   - [#11678](https://tbpro.zendesk.com/agent/tickets/11678) · [closed] · 2026-11-24 · _After recent maintenance can't send emails from Thunderbird (desktop, Android)_
 
@@ -460,7 +460,7 @@ Herb Lippe
 
 ## Refund & cancellation tickets (last 24h) — 1
 
-- [12492](https://tbpro.zendesk.com/agent/tickets/12492) · [new] · _Cancellation and full refund request_
+- [12492](https://tbpro.zendesk.com/agent/tickets/12492) · [open] · _Cancellation and full refund request_
   > Hello, I registered a Thundermail account yesterday, 9 December 2026, and paid for an annual subscription via PayPal. Under Section 8(b) of the Terms of Service, I am entitled to cancel within 14 days of my initial…
 
 ## New ideas on FeatureOS
@@ -474,17 +474,16 @@ Herb Lippe
 
 ## Status breakdown (cumulative)
 
-- **closed**: 1367
-- **solved**: 114
-- **pending**: 98
+- **closed**: 1369
+- **solved**: 113
+- **pending**: 101
 - **hold**: 32
-- **open**: 28
-- **new**: 7
+- **open**: 31
 
 ## Service (cumulative)
 
-- **Account Hub**: 906
-- **Thundermail**: 613
+- **Account Hub**: 908
+- **Thundermail**: 611
 - **Send**: 33
 - **Appointment**: 20
 
@@ -496,11 +495,11 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - **change request** + **actioned**: 213
 - **blocked** + **explained**: 140
 - **confused** + **explained**: 133
+- **confused** + **redirected**: 87
 - **curious** + **informed**: 86
-- **confused** + **redirected**: 86
 - **confused** + **informed**: 79
 - **blocked** + **redirected**: 71
-- **blocked** + **investigated**: 69
+- **blocked** + **investigated**: 70
 - **blocked** + **escalated**: 58
 - **request** + **redirected**: 56
 - **concerned** + **explained**: 41
@@ -536,12 +535,12 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - **other** + **escalated**: 3
 - **concerned** + **actioned**: 3
 - **curious** + **redirected**: 3
+- **blocked** + **n/a**: 3
 - **confused** + **escalated**: 2
 - **praise** + **n/a**: 2
 - **other** + **—**: 2
 - **other** + **explained**: 2
 - **telling us** + **escalated**: 2
-- **blocked** + **n/a**: 2
 - **concerned** + **n/a**: 2
 - **change request** + **—**: 2
 - **telling us** + **informed**: 1
@@ -554,12 +553,10 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 
 ## Tickets in last 24h — by theme
 
-### Account access issues — 3 tickets
+### Account access issues — 2 tickets
 
 - **[#12496](https://tbpro.zendesk.com/agent/tickets/12496)** · Forgot login
   > Hello -- I purchased Thundermail Pro and I have forgotten my login info. Was waiting on new laptop to arrive before i set it all up. It arrived yesterday, but I cannot remember my…
-- **[#12495](https://tbpro.zendesk.com/agent/tickets/12495)** · Invited to thunderbirdmail, logged in but documents not loading to accept ToS and Privacy
-  > I just created my login to thundermail but the documents are not visible to accept the Terms of Service and the privacy agreement. [Image attached], Email address…
 - **[#12476](https://tbpro.zendesk.com/agent/tickets/12476)** · Forgot username
   > hi i forget username what i enter suddenly my broswer crashed and didnt save login i had password only [email] this is my recovery email kindly send me thunderbird username that i…
 
@@ -590,17 +587,22 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - **[#12472](https://tbpro.zendesk.com/agent/tickets/12472)** · Question about Hosting
   > Hi, I hope you're well. I was wondering about hosting, since on the page https://[domain]/en-US/ it says “Thundermail data is hosted on infrastructure located in Germany". I…
 
+### Early bird signup — 1 tickets
+
+- **[#12495](https://tbpro.zendesk.com/agent/tickets/12495)** · Invited to thunderbirdmail, logged in but documents not loading to accept ToS and Privacy — why: **blocked** · how: **n/a**
+  > I just created my login to thundermail but the documents are not visible to accept the Terms of Service and the privacy agreement. [Image attached], Email address…
+
 ## New tickets — last 24h
 
 - [12469](https://tbpro.zendesk.com/agent/tickets/12469) · [open] · 2026-12-09T22:59 · Custom domain for family setup
-- [12472](https://tbpro.zendesk.com/agent/tickets/12472) · [new] · 2026-12-10T01:01 · Question about Hosting
+- [12472](https://tbpro.zendesk.com/agent/tickets/12472) · [open] · 2026-12-10T01:01 · Question about Hosting
 - [12473](https://tbpro.zendesk.com/agent/tickets/12473) · [open] · 2026-12-10T01:01 · I accidently said I would sign up for thundermail
 - [12476](https://tbpro.zendesk.com/agent/tickets/12476) · [open] · 2026-12-10T06:08 · Forgot username
 - [12477](https://tbpro.zendesk.com/agent/tickets/12477) · [open] · 2026-12-10T06:32 · Change my recovery email
-- [12492](https://tbpro.zendesk.com/agent/tickets/12492) · [new] · 2026-12-10T12:06 · Cancellation and full refund request
-- [12493](https://tbpro.zendesk.com/agent/tickets/12493) · [new] · 2026-12-10T12:14 · Failing to received emails - never fixed
-- [12495](https://tbpro.zendesk.com/agent/tickets/12495) · [new] · 2026-12-10T13:56 · Invited to thunderbirdmail, logged in but documents not loading to accept ToS and Privacy
-- [12496](https://tbpro.zendesk.com/agent/tickets/12496) · [new] · 2026-12-10T13:57 · Forgot login
+- [12492](https://tbpro.zendesk.com/agent/tickets/12492) · [open] · 2026-12-10T12:06 · Cancellation and full refund request
+- [12493](https://tbpro.zendesk.com/agent/tickets/12493) · [open] · 2026-12-10T12:14 · Failing to received emails - never fixed
+- [12495](https://tbpro.zendesk.com/agent/tickets/12495) · [solved] · 2026-12-10T13:56 · Invited to thunderbirdmail, logged in but documents not loading to accept ToS and Privacy
+- [12496](https://tbpro.zendesk.com/agent/tickets/12496) · [open] · 2026-12-10T13:57 · Forgot login
 
 ## Solved — last 24h
 
@@ -619,6 +621,8 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - 👎 [11346](https://tbpro.zendesk.com/agent/tickets/11346) · 2026-12-10T01:01 · How Can I create a Contact List like for a mailing list for a club?
 - 👍 [12077](https://tbpro.zendesk.com/agent/tickets/12077) · 2026-12-10T01:35 · Thundermail Set-up
 - · [11778](https://tbpro.zendesk.com/agent/tickets/11778) · 2026-12-10T02:01 · Changement de téléphone 
+- · [12301](https://tbpro.zendesk.com/agent/tickets/12301) · 2026-12-10T15:02 · Can't upload files to "Send" from Firefox Developer Edition
+- · [12495](https://tbpro.zendesk.com/agent/tickets/12495) · 2026-12-10T15:11 · Invited to thunderbirdmail, logged in but documents not loading to accept ToS and Privacy
 
 ---
 _**Legend:** 🔎 emerging pattern · 🔧 open GitHub issue · ✅ closed GitHub issue · 🔗 linked issue · 👍 positive CSAT · 👎 negative CSAT_
