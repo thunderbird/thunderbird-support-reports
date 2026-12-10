@@ -1,6 +1,6 @@
 # Thundermail — Flight 8 Live Report · 2026-12-09
 
-_Updated: **2026-12-09 21:26 ET** · refreshes hourly_  
+_Updated: **2026-12-09 22:22 ET** · refreshes hourly_  
 _24h window: 2026-12-08T16:00 → 2026-12-09T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
@@ -20,7 +20,7 @@ Flight 8 is **day 122** of rollout — **35,000 invitees**, **1640 tickets** so 
 
 _Phrases appearing in 24h tickets at significantly above-baseline rates. If a row points at multiple new tickets and the phrase doesn't match an existing known problem, it's a candidate for a new one._
 
-- **"affected platforms"** — 3 tickets in 24h (new; baseline 0 cum) — [#12450](https://tbpro.zendesk.com/agent/tickets/12450), [#12460](https://tbpro.zendesk.com/agent/tickets/12460), [#12465](https://tbpro.zendesk.com/agent/tickets/12465)
+- **"affected product"** — 3 tickets in 24h (new; baseline 0 cum) — [#12450](https://tbpro.zendesk.com/agent/tickets/12450), [#12460](https://tbpro.zendesk.com/agent/tickets/12460), [#12465](https://tbpro.zendesk.com/agent/tickets/12465)
 - **"best paul"** — 2 tickets in 24h (new; baseline 0 cum) — [#12361](https://tbpro.zendesk.com/agent/tickets/12361), [#12362](https://tbpro.zendesk.com/agent/tickets/12362)
 - **"webmail send"** — 2 tickets in 24h (242.0× baseline; baseline 1 cum) — [#12391](https://tbpro.zendesk.com/agent/tickets/12391), [#12433](https://tbpro.zendesk.com/agent/tickets/12433)
 - **"access signed"** — 2 tickets in 24h (242.0× baseline; baseline 1 cum) — [#12362](https://tbpro.zendesk.com/agent/tickets/12362), [#12418](https://tbpro.zendesk.com/agent/tickets/12418)
@@ -488,9 +488,9 @@ Herb Lippe
 
 - **closed**: 1367
 - **solved**: 114
-- **pending**: 103
+- **pending**: 102
 - **hold**: 34
-- **open**: 18
+- **open**: 19
 - **new**: 4
 
 ## Service (cumulative)
