@@ -1,6 +1,6 @@
 # Thundermail — Flight 8 Live Report · 2026-12-09
 
-_Updated: **2026-12-09 22:22 ET** · refreshes hourly_  
+_Updated: **2026-12-09 23:22 ET** · refreshes hourly_  
 _24h window: 2026-12-08T16:00 → 2026-12-09T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
@@ -352,7 +352,7 @@ _Phrases appearing in 24h tickets at significantly above-baseline rates. If a ro
 ### [#12465](https://tbpro.zendesk.com/agent/tickets/12465) · [hold] · [thunderbird-accounts/1570] Adding a custom domain fails with a raw JSON SyntaxError instead of an error message
 - 🔧 GitHub: [thunderbird/thunderbird-accounts#1570](https://github.com/thunderbird/thunderbird-accounts/issues/1570) · _Title: Adding a custom domain shows a raw JSON SyntaxError instead of an error m_
 - 1 incident(s):
-  - [#12297](https://tbpro.zendesk.com/agent/tickets/12297) · [hold] · 2026-12-07 · _Connecting my 2 domains...._
+  - [#12297](https://tbpro.zendesk.com/agent/tickets/12297) · [open] · 2026-12-07 · _Connecting my 2 domains...._
 
 ## Other tickets linked to GitHub — 12 ticket(s) → 13 issue(s)
 
@@ -489,8 +489,8 @@ Herb Lippe
 - **closed**: 1367
 - **solved**: 114
 - **pending**: 102
-- **hold**: 34
-- **open**: 19
+- **hold**: 33
+- **open**: 20
 - **new**: 4
 
 ## Service (cumulative)
