@@ -1,16 +1,16 @@
 # Thundermail — Flight 8 Live Report · 2026-12-10
 
-_Updated: **2026-12-10 01:30 ET** · refreshes hourly_  
+_Updated: **2026-12-10 02:22 ET** · refreshes hourly_  
 _24h window: 2026-12-09T16:00 → 2026-12-10T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
 
-Flight 8 is **day 123** of rollout — **35,000 invitees**, **1641 tickets** so far (4.7% contact rate). CSAT since launch: **94%**. Top theme: **Aliases**. **27 known problem(s)** being tracked.
+Flight 8 is **day 123** of rollout — **35,000 invitees**, **1642 tickets** so far (4.7% contact rate). CSAT since launch: **94%**. Top theme: **Aliases**. **27 known problem(s)** being tracked.
 
 ## At a glance
 
-- **4** new tickets in last 24h · **15** solved in last 24h
-- **1641** tickets total since launch · contact rate **5%** of 35000 invitees
+- **5** new tickets in last 24h · **15** solved in last 24h
+- **1642** tickets total since launch · contact rate **5%** of 35000 invitees
 - **CSAT (24h)**: 75%  (3 good / 1 bad)
 - **CSAT (since launch)**: 94%  (266 good / 16 bad)
 - **New FeatureOS ideas (24h)**: 2 · **since launch**: 100
@@ -472,11 +472,11 @@ _(none in last 24h)_
 - **pending**: 102
 - **hold**: 33
 - **open**: 20
-- **new**: 5
+- **new**: 6
 
 ## Service (cumulative)
 
-- **Account Hub**: 905
+- **Account Hub**: 906
 - **Thundermail**: 609
 - **Send**: 33
 - **Appointment**: 20
@@ -547,6 +547,13 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 
 ## Tickets in last 24h — by theme
 
+### Custom domain / DKIM / DNS — 2 tickets
+
+- **[#12477](https://tbpro.zendesk.com/agent/tickets/12477)** · Change my recovery email
+  > I want to use my domain lxy.cc, but my recovery email is currently [email]. If I switch the email server of lxy.cc from my self-hosted one to thundermail, I am afraid it is…
+- **[#12469](https://tbpro.zendesk.com/agent/tickets/12469)** · Custom domain for family setup
+  > Hi- I know there may be plans to support a custom domain with mulitple accounts so families can have individual thundermail accounts under the same custom domain. This would allow…
+
 ### Account access issues — 1 tickets
 
 - **[#12476](https://tbpro.zendesk.com/agent/tickets/12476)** · Forgot username
@@ -562,17 +569,13 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - **[#12472](https://tbpro.zendesk.com/agent/tickets/12472)** · Question about Hosting
   > Hi, I hope you're well. I was wondering about hosting, since on the page https://[domain]/en-US/ it says “Thundermail data is hosted on infrastructure located in Germany". I…
 
-### Custom domain / DKIM / DNS — 1 tickets
-
-- **[#12469](https://tbpro.zendesk.com/agent/tickets/12469)** · Custom domain for family setup
-  > Hi- I know there may be plans to support a custom domain with mulitple accounts so families can have individual thundermail accounts under the same custom domain. This would allow…
-
 ## New tickets — last 24h
 
 - [12469](https://tbpro.zendesk.com/agent/tickets/12469) · [open] · 2026-12-09T22:59 · Custom domain for family setup
 - [12472](https://tbpro.zendesk.com/agent/tickets/12472) · [new] · 2026-12-10T01:01 · Question about Hosting
 - [12473](https://tbpro.zendesk.com/agent/tickets/12473) · [new] · 2026-12-10T01:01 · I accidently said I would sign up for thundermail
 - [12476](https://tbpro.zendesk.com/agent/tickets/12476) · [new] · 2026-12-10T06:08 · Forgot username
+- [12477](https://tbpro.zendesk.com/agent/tickets/12477) · [new] · 2026-12-10T06:32 · Change my recovery email
 
 ## Solved — last 24h
 
