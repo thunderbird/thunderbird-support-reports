@@ -1,20 +1,20 @@
 # Thundermail — Flight 8 Live Report · 2026-12-10
 
-_Updated: **2026-12-10 14:16 ET** · refreshes hourly_  
+_Updated: **2026-12-10 15:19 ET** · refreshes hourly_  
 _24h window: 2026-12-09T16:00 → 2026-12-10T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
 
-Flight 8 is **day 123** of rollout — **35,000 invitees**, **1647 tickets** so far (4.7% contact rate). CSAT since launch: **94%**. Top theme: **Aliases**. **27 known problem(s)** being tracked.
+Flight 8 is **day 123** of rollout — **35,000 invitees**, **1648 tickets** so far (4.7% contact rate). CSAT since launch: **94%**. Top theme: **Aliases**. **27 known problem(s)** being tracked.
 
 ## At a glance
 
-- **10** new tickets in last 24h · **27** solved in last 24h
-- **1647** tickets total since launch · contact rate **5%** of 35000 invitees
+- **11** new tickets in last 24h · **28** solved in last 24h
+- **1648** tickets total since launch · contact rate **5%** of 35000 invitees
 - **CSAT (24h)**: 80%  (4 good / 1 bad)
 - **CSAT (since launch)**: 94%  (267 good / 16 bad)
 - **New FeatureOS ideas (24h)**: 2 · **since launch**: 100
-- **Median AHT**: 161.3h · mean 201.2h (proxy: updated_at − created_at, 111 solved tickets)
+- **Median AHT**: 161.5h · mean 201.4h (proxy: updated_at − created_at, 111 solved tickets)
 
 ## 🔎 Emerging patterns to investigate
 
@@ -482,15 +482,15 @@ Herb Lippe
 ## Status breakdown (cumulative)
 
 - **closed**: 1376
+- **pending**: 111
 - **solved**: 111
-- **pending**: 110
 - **hold**: 33
 - **open**: 17
 
 ## Service (cumulative)
 
 - **Account Hub**: 912
-- **Thundermail**: 607
+- **Thundermail**: 608
 - **Send**: 33
 - **Appointment**: 20
 
@@ -560,6 +560,13 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 
 ## Tickets in last 24h — by theme
 
+### Account access issues — 2 tickets
+
+- **[#12510](https://tbpro.zendesk.com/agent/tickets/12510)** · Can't log in after registration
+  > Hello [name] team, I've just created account by invate sent by you, account - [email] The registration succeeded, but I can't login - Invalid username or password. I used password…
+- **[#12476](https://tbpro.zendesk.com/agent/tickets/12476)** · Forgot username — why: **confused** · how: **explained**
+  > hi i forget username what i enter suddenly my broswer crashed and didnt save login i had password only [email] this is my recovery email kindly send me thunderbird username that i…
+
 ### Custom domain / DKIM / DNS — 2 tickets
 
 - **[#12477](https://tbpro.zendesk.com/agent/tickets/12477)** · Change my recovery email
@@ -597,11 +604,6 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - **[#12492](https://tbpro.zendesk.com/agent/tickets/12492)** · Cancellation and full refund request — why: **change request** · how: **actioned**
   > Hello, I registered a Thundermail account yesterday, 9 December 2026, and paid for an annual subscription via PayPal. Under Section 8(b) of the Terms of Service, I am entitled to…
 
-### Account access issues — 1 tickets
-
-- **[#12476](https://tbpro.zendesk.com/agent/tickets/12476)** · Forgot username — why: **confused** · how: **explained**
-  > hi i forget username what i enter suddenly my broswer crashed and didnt save login i had password only [email] this is my recovery email kindly send me thunderbird username that i…
-
 ### Account creation / signup confusion — 1 tickets
 
 - **[#12473](https://tbpro.zendesk.com/agent/tickets/12473)** · I accidently said I would sign up for thundermail — why: **telling us** · how: **explained**
@@ -619,6 +621,7 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - [12495](https://tbpro.zendesk.com/agent/tickets/12495) · [solved] · 2026-12-10T13:56 · Invited to thunderbirdmail, logged in but documents not loading to accept ToS and Privacy
 - [12496](https://tbpro.zendesk.com/agent/tickets/12496) · [pending] · 2026-12-10T13:57 · Forgot login
 - [12503](https://tbpro.zendesk.com/agent/tickets/12503) · [open] · 2026-12-10T18:32 · cancel my membership
+- [12510](https://tbpro.zendesk.com/agent/tickets/12510) · [open] · 2026-12-10T20:05 · Can't log in after registration
 
 ## Solved — last 24h
 
@@ -649,6 +652,7 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - · [11009](https://tbpro.zendesk.com/agent/tickets/11009) · 2026-12-10T17:02 · New ticket request
 - · [12141](https://tbpro.zendesk.com/agent/tickets/12141) · 2026-12-10T18:02 · Cannot Subscribe
 - · [12130](https://tbpro.zendesk.com/agent/tickets/12130) · 2026-12-10T18:02 · Verificación de correo
+- · [12154](https://tbpro.zendesk.com/agent/tickets/12154) · 2026-12-10T20:02 · Personal Filters
 
 ---
 _**Legend:** 🔎 emerging pattern · 🔧 open GitHub issue · ✅ closed GitHub issue · 🔗 linked issue · 👍 positive CSAT · 👎 negative CSAT_
