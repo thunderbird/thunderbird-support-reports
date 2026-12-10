@@ -1,20 +1,20 @@
 # Thundermail — Flight 8 Live Report · 2026-12-09
 
-_Updated: **2026-12-09 19:41 ET** · refreshes hourly_  
+_Updated: **2026-12-09 20:23 ET** · refreshes hourly_  
 _24h window: 2026-12-08T16:00 → 2026-12-09T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
 
-Flight 8 is **day 122** of rollout — **35,000 invitees**, **1638 tickets** so far (4.7% contact rate). CSAT since launch: **94%**. Top theme: **Aliases**. **27 known problem(s)** being tracked.
+Flight 8 is **day 122** of rollout — **35,000 invitees**, **1640 tickets** so far (4.7% contact rate). CSAT since launch: **94%**. Top theme: **Aliases**. **27 known problem(s)** being tracked.
 
 ## At a glance
 
-- **27** new tickets in last 24h · **51** solved in last 24h
-- **1638** tickets total since launch · contact rate **5%** of 35000 invitees
+- **27** new tickets in last 24h · **49** solved in last 24h
+- **1640** tickets total since launch · contact rate **5%** of 35000 invitees
 - **CSAT (24h)**: 83%  (10 good / 2 bad)
 - **CSAT (since launch)**: 94%  (264 good / 16 bad)
 - **New FeatureOS ideas (24h)**: 3 · **since launch**: 100
-- **Median AHT**: 161.3h · mean 201.7h (proxy: updated_at − created_at, 113 solved tickets)
+- **Median AHT**: 161.4h · mean 205.4h (proxy: updated_at − created_at, 114 solved tickets)
 
 ## 🔎 Emerging patterns to investigate
 
@@ -487,16 +487,16 @@ Herb Lippe
 ## Status breakdown (cumulative)
 
 - **closed**: 1367
-- **solved**: 113
-- **pending**: 106
+- **solved**: 114
+- **pending**: 104
 - **hold**: 34
-- **open**: 16
-- **new**: 2
+- **open**: 17
+- **new**: 4
 
 ## Service (cumulative)
 
 - **Account Hub**: 904
-- **Thundermail**: 607
+- **Thundermail**: 609
 - **Send**: 33
 - **Appointment**: 20
 
@@ -707,8 +707,6 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - · [11631](https://tbpro.zendesk.com/agent/tickets/11631) · 2026-12-08T23:04 · [thunderbird-accounts/1513] Adding an alias can result in "You cannot use this email address"
 - · [12089](https://tbpro.zendesk.com/agent/tickets/12089) · 2026-12-09T00:01 · Domain name with new Thundermail
 - · [12080](https://tbpro.zendesk.com/agent/tickets/12080) · 2026-12-09T00:01 · question about the use of . and _ in email addresses
-- · [12362](https://tbpro.zendesk.com/agent/tickets/12362) · 2026-12-09T00:08 · Question
-- · [12290](https://tbpro.zendesk.com/agent/tickets/12290) · 2026-12-09T00:24 · Account cancellation
 - 👍 [12090](https://tbpro.zendesk.com/agent/tickets/12090) · 2026-12-09T01:50 · Additional E-mails not working
 - · [12268](https://tbpro.zendesk.com/agent/tickets/12268) · 2026-12-09T03:01 · Can't send
 - · [12079](https://tbpro.zendesk.com/agent/tickets/12079) · 2026-12-09T03:01 · following up to my email just now...
