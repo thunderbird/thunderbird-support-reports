@@ -1,16 +1,16 @@
 # Thundermail — Flight 8 Live Report · 2026-12-10
 
-_Updated: **2026-12-10 06:17 ET** · refreshes hourly_  
+_Updated: **2026-12-10 07:26 ET** · refreshes hourly_  
 _24h window: 2026-12-09T16:00 → 2026-12-10T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
 
-Flight 8 is **day 123** of rollout — **35,000 invitees**, **1642 tickets** so far (4.7% contact rate). CSAT since launch: **94%**. Top theme: **Aliases**. **27 known problem(s)** being tracked.
+Flight 8 is **day 123** of rollout — **35,000 invitees**, **1644 tickets** so far (4.7% contact rate). CSAT since launch: **94%**. Top theme: **Aliases**. **27 known problem(s)** being tracked.
 
 ## At a glance
 
-- **5** new tickets in last 24h · **15** solved in last 24h
-- **1642** tickets total since launch · contact rate **5%** of 35000 invitees
+- **7** new tickets in last 24h · **15** solved in last 24h
+- **1644** tickets total since launch · contact rate **5%** of 35000 invitees
 - **CSAT (24h)**: 75%  (3 good / 1 bad)
 - **CSAT (since launch)**: 94%  (266 good / 16 bad)
 - **New FeatureOS ideas (24h)**: 2 · **since launch**: 100
@@ -452,9 +452,10 @@ Finally, I have been using FireFox for years because I love the browser.
 Herb Lippe
  still need help? …_
 
-## Refund & cancellation tickets (last 24h) — 0
+## Refund & cancellation tickets (last 24h) — 1
 
-_(none in last 24h)_
+- [12492](https://tbpro.zendesk.com/agent/tickets/12492) · [new] · _Cancellation and full refund request_
+  > Hello, I registered a Thundermail account yesterday, 9 December 2026, and paid for an annual subscription via PayPal. Under Section 8(b) of the Terms of Service, I am entitled to cancel within 14 days of my initial…
 
 ## New ideas on FeatureOS
 
@@ -472,12 +473,12 @@ _(none in last 24h)_
 - **pending**: 99
 - **hold**: 32
 - **open**: 27
-- **new**: 3
+- **new**: 5
 
 ## Service (cumulative)
 
 - **Account Hub**: 906
-- **Thundermail**: 609
+- **Thundermail**: 611
 - **Send**: 33
 - **Appointment**: 20
 
@@ -554,6 +555,16 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - **[#12469](https://tbpro.zendesk.com/agent/tickets/12469)** · Custom domain for family setup
   > Hi- I know there may be plans to support a custom domain with mulitple accounts so families can have individual thundermail accounts under the same custom domain. This would allow…
 
+### Email sending / receiving / SMTP / IMAP — 1 tickets
+
+- **[#12493](https://tbpro.zendesk.com/agent/tickets/12493)** · Failing to received emails - never fixed
+  > Delivery Status Notification (Failure) Inbox Mail Delivery Subsystem <[email]> Sun, Dec 6, 12:13 AM (4 days ago) to me Error Icon Message not delivered There was a problem…
+
+### Email migration / import — 1 tickets
+
+- **[#12492](https://tbpro.zendesk.com/agent/tickets/12492)** · Cancellation and full refund request
+  > Hello, I registered a Thundermail account yesterday, 9 December 2026, and paid for an annual subscription via PayPal. Under Section 8(b) of the Terms of Service, I am entitled to…
+
 ### Account access issues — 1 tickets
 
 - **[#12476](https://tbpro.zendesk.com/agent/tickets/12476)** · Forgot username
@@ -576,6 +587,8 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - [12473](https://tbpro.zendesk.com/agent/tickets/12473) · [open] · 2026-12-10T01:01 · I accidently said I would sign up for thundermail
 - [12476](https://tbpro.zendesk.com/agent/tickets/12476) · [open] · 2026-12-10T06:08 · Forgot username
 - [12477](https://tbpro.zendesk.com/agent/tickets/12477) · [open] · 2026-12-10T06:32 · Change my recovery email
+- [12492](https://tbpro.zendesk.com/agent/tickets/12492) · [new] · 2026-12-10T12:06 · Cancellation and full refund request
+- [12493](https://tbpro.zendesk.com/agent/tickets/12493) · [new] · 2026-12-10T12:14 · Failing to received emails - never fixed
 
 ## Solved — last 24h
 
