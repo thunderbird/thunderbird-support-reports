@@ -1,6 +1,6 @@
 # Thundermail — Flight 8 Live Report · 2026-12-09
 
-_Updated: **2026-12-09 20:23 ET** · refreshes hourly_  
+_Updated: **2026-12-09 21:26 ET** · refreshes hourly_  
 _24h window: 2026-12-08T16:00 → 2026-12-09T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
@@ -9,12 +9,12 @@ Flight 8 is **day 122** of rollout — **35,000 invitees**, **1640 tickets** so 
 
 ## At a glance
 
-- **27** new tickets in last 24h · **49** solved in last 24h
+- **27** new tickets in last 24h · **48** solved in last 24h
 - **1640** tickets total since launch · contact rate **5%** of 35000 invitees
 - **CSAT (24h)**: 83%  (10 good / 2 bad)
-- **CSAT (since launch)**: 94%  (264 good / 16 bad)
+- **CSAT (since launch)**: 94%  (266 good / 16 bad)
 - **New FeatureOS ideas (24h)**: 3 · **since launch**: 100
-- **Median AHT**: 161.4h · mean 205.4h (proxy: updated_at − created_at, 114 solved tickets)
+- **Median AHT**: 161.7h · mean 208.0h (proxy: updated_at − created_at, 114 solved tickets)
 
 ## 🔎 Emerging patterns to investigate
 
@@ -488,9 +488,9 @@ Herb Lippe
 
 - **closed**: 1367
 - **solved**: 114
-- **pending**: 104
+- **pending**: 103
 - **hold**: 34
-- **open**: 17
+- **open**: 18
 - **new**: 4
 
 ## Service (cumulative)
@@ -714,7 +714,6 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - · [12094](https://tbpro.zendesk.com/agent/tickets/12094) · 2026-12-09T05:01 · can't sign 
 - · [12042](https://tbpro.zendesk.com/agent/tickets/12042) · 2026-12-09T05:01 · Not receiving forgotten password emails (nothing in spam)
 - · [12301](https://tbpro.zendesk.com/agent/tickets/12301) · 2026-12-09T14:35 · Can't upload files to "Send" from Firefox Developer Edition
-- · [12077](https://tbpro.zendesk.com/agent/tickets/12077) · 2026-12-09T15:02 · Thundermail Set-up
 - · [12108](https://tbpro.zendesk.com/agent/tickets/12108) · 2026-12-09T15:02 · Email verification step
 - · [12025](https://tbpro.zendesk.com/agent/tickets/12025) · 2026-12-09T15:02 · Thundermail accont verification
 - · [11009](https://tbpro.zendesk.com/agent/tickets/11009) · 2026-12-09T16:01 · New ticket request
