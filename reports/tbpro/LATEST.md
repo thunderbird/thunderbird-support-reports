@@ -1,6 +1,6 @@
 # Thundermail — Flight 8 Live Report · 2026-12-09
 
-_Updated: **2026-12-09 18:15 ET** · refreshes hourly_  
+_Updated: **2026-12-09 19:41 ET** · refreshes hourly_  
 _24h window: 2026-12-08T16:00 → 2026-12-09T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
@@ -9,12 +9,12 @@ Flight 8 is **day 122** of rollout — **35,000 invitees**, **1638 tickets** so 
 
 ## At a glance
 
-- **27** new tickets in last 24h · **54** solved in last 24h
+- **27** new tickets in last 24h · **51** solved in last 24h
 - **1638** tickets total since launch · contact rate **5%** of 35000 invitees
 - **CSAT (24h)**: 83%  (10 good / 2 bad)
 - **CSAT (since launch)**: 94%  (264 good / 16 bad)
 - **New FeatureOS ideas (24h)**: 3 · **since launch**: 100
-- **Median AHT**: 161.1h · mean 202.2h (proxy: updated_at − created_at, 112 solved tickets)
+- **Median AHT**: 161.3h · mean 201.7h (proxy: updated_at − created_at, 113 solved tickets)
 
 ## 🔎 Emerging patterns to investigate
 
@@ -487,16 +487,16 @@ Herb Lippe
 ## Status breakdown (cumulative)
 
 - **closed**: 1367
-- **solved**: 112
-- **pending**: 104
+- **solved**: 113
+- **pending**: 106
 - **hold**: 34
-- **open**: 18
-- **new**: 3
+- **open**: 16
+- **new**: 2
 
 ## Service (cumulative)
 
-- **Account Hub**: 903
-- **Thundermail**: 608
+- **Account Hub**: 904
+- **Thundermail**: 607
 - **Send**: 33
 - **Appointment**: 20
 
@@ -504,7 +504,7 @@ Herb Lippe
 
 _How the user arrived (why) and how we resolved it (how) — agent-assigned per ticket._
 
-- **curious** + **explained**: 309
+- **curious** + **explained**: 310
 - **change request** + **actioned**: 213
 - **blocked** + **explained**: 140
 - **confused** + **explained**: 133
@@ -581,17 +581,6 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - **[#12365](https://tbpro.zendesk.com/agent/tickets/12365)** · Refund for Subscription for thunderbird beta — why: **change request** · how: **actioned**
   > Would like a refund for thunderbird pro right now (finances are tight currently) and it said to contact support. Unsure where to or if this is the correct place but its the only…
 
-### Other / uncategorized — 4 tickets
-
-- **[#12443](https://tbpro.zendesk.com/agent/tickets/12443)** · como rescatar el correo hecho por invitación
-  > Buenos días, hace días me llegó la invitación para hacer un correo de thunderbird, la vdd no apunte bien el correo y contraseña, pero me sigue llegando la invitación, me podría…
-- **[#12420](https://tbpro.zendesk.com/agent/tickets/12420)** · J'ai changé de fournisseur internet et je n'arrive plus à me connecter 
-  > J'ai changé de fournisseur internet et je n'arrive plus à me connecter je ne retrouve pas le mot de passe
-- **[#12372](https://tbpro.zendesk.com/agent/tickets/12372)** · Thunderbirdmaill
-  > Can you give me a link to download your mail app
-- **[#12441](https://tbpro.zendesk.com/agent/tickets/12441)** · Cannot sign in on new laptop, my password is gone — why: **curious** · how: **explained**
-  > I submited a note for a new password - but I never recieved any - I tried several times. I need the mail for a third new laptop, as the others are almost worn out, but are used at…
-
 ### Webmail — 4 tickets
 
 - **[#12460](https://tbpro.zendesk.com/agent/tickets/12460)** · [stormbox 268] Folder panel stays open after switching folders on mobile webmail — why: **change request** · how: **escalated** · 🔗 [thunderbird/stormbox#268](https://github.com/thunderbird/stormbox/issues/268)
@@ -614,12 +603,28 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - **[#12363](https://tbpro.zendesk.com/agent/tickets/12363)** · Can't make email alias default — why: **curious** · how: **explained**
   > Let me change email alias.
 
+### Other / uncategorized — 3 tickets
+
+- **[#12420](https://tbpro.zendesk.com/agent/tickets/12420)** · J'ai changé de fournisseur internet et je n'arrive plus à me connecter 
+  > J'ai changé de fournisseur internet et je n'arrive plus à me connecter je ne retrouve pas le mot de passe
+- **[#12372](https://tbpro.zendesk.com/agent/tickets/12372)** · Thunderbirdmaill
+  > Can you give me a link to download your mail app
+- **[#12441](https://tbpro.zendesk.com/agent/tickets/12441)** · Cannot sign in on new laptop, my password is gone — why: **curious** · how: **explained**
+  > I submited a note for a new password - but I never recieved any - I tried several times. I need the mail for a third new laptop, as the others are almost worn out, but are used at…
+
 ### Account creation / signup confusion — 2 tickets
 
 - **[#12450](https://tbpro.zendesk.com/agent/tickets/12450)** · [thunderbird-accounts 1141] /tos-privacy shows "Failed to load legal documents" and won't record acceptance until reload — why: **blocked** · how: **escalated** · 🔗 [thunderbird/thunderbird-accounts#1141](https://github.com/thunderbird/thunderbird-accounts/issues/1141)
   > First reported: 2026-07-21 (GitHub Issue opened 2026-07-21 20:32 UTC) Affected product: Thundermail / Thunderbird Accounts ([domain]) — legal acceptance flow Affected platforms:…
 - **[#12362](https://tbpro.zendesk.com/agent/tickets/12362)** · Question — why: **blocked** · how: **explained**
   > Hi, How do I access this https://matrix.to/#/#tb-pro-early-birds:mozilla.org I've signed up to account, downloaded the app and logged in, but nothing in there? -- All the best,…
+
+### Early bird signup — 2 tickets
+
+- **[#12443](https://tbpro.zendesk.com/agent/tickets/12443)** · como rescatar el correo hecho por invitación — why: **curious** · how: **explained**
+  > Buenos días, hace días me llegó la invitación para hacer un correo de thunderbird, la vdd no apunte bien el correo y contraseña, pero me sigue llegando la invitación, me podría…
+- **[#12418](https://tbpro.zendesk.com/agent/tickets/12418)** · Lost email — why: **curious** · how: **informed**
+  > Hi there, In mid-November, I signed up to be on the waiting list for Thundermail. I recently received an email saying I was now eligible to proceed and join Thundermail, however,…
 
 ### Bug report / app crash / not working — 1 tickets
 
@@ -635,11 +640,6 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 
 - **[#12383](https://tbpro.zendesk.com/agent/tickets/12383)** · Please delete Account Subscription — why: **curious** · how: **explained**
   > I would like to delete my Account
-
-### Early bird signup — 1 tickets
-
-- **[#12418](https://tbpro.zendesk.com/agent/tickets/12418)** · Lost email — why: **curious** · how: **informed**
-  > Hi there, In mid-November, I signed up to be on the waiting list for Thundermail. I recently received an email saying I was now eligible to proceed and join Thundermail, however,…
 
 ### Spam / Junk Filtering — 1 tickets
 
@@ -677,7 +677,7 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - [12433](https://tbpro.zendesk.com/agent/tickets/12433) · [pending] · 2026-12-09T14:17 · Synchronization between Thunderbird and Thunderbird Webmail
 - [12438](https://tbpro.zendesk.com/agent/tickets/12438) · [pending] · 2026-12-09T14:49 · Profile pictures + address question
 - [12441](https://tbpro.zendesk.com/agent/tickets/12441) · [pending] · 2026-12-09T15:14 · Cannot sign in on new laptop, my password is gone
-- [12443](https://tbpro.zendesk.com/agent/tickets/12443) · [open] · 2026-12-09T15:48 · como rescatar el correo hecho por invitación
+- [12443](https://tbpro.zendesk.com/agent/tickets/12443) · [pending] · 2026-12-09T15:48 · como rescatar el correo hecho por invitación
 - [12448](https://tbpro.zendesk.com/agent/tickets/12448) · [open] · 2026-12-09T17:10 · want to cancel
 - [12450](https://tbpro.zendesk.com/agent/tickets/12450) · [hold] · 2026-12-09T17:18 · [thunderbird-accounts 1141] /tos-privacy shows "Failed to load legal documents" and won't record acc 🔗 [thunderbird/thunderbird-accounts#1141](https://github.com/thunderbird/thunderbird-accounts/issues/1141)
 - [12451](https://tbpro.zendesk.com/agent/tickets/12451) · [open] · 2026-12-09T17:33 · Cancellation and Refund
@@ -704,9 +704,6 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - · [12048](https://tbpro.zendesk.com/agent/tickets/12048) · 2026-12-08T22:02 · forgot my recovery email and password for my thundermail account
 - · [12017](https://tbpro.zendesk.com/agent/tickets/12017) · 2026-12-08T22:02 · username not available?
 - · [12078](https://tbpro.zendesk.com/agent/tickets/12078) · 2026-12-08T23:01 · just registered! glad to be here.  question ....
-- · [12146](https://tbpro.zendesk.com/agent/tickets/12146) · 2026-12-08T23:01 · Cancel Thundermail
-- · [12145](https://tbpro.zendesk.com/agent/tickets/12145) · 2026-12-08T23:01 · Thunderbird Email
-- · [12112](https://tbpro.zendesk.com/agent/tickets/12112) · 2026-12-08T23:01 · Thundermail Subscription
 - · [11631](https://tbpro.zendesk.com/agent/tickets/11631) · 2026-12-08T23:04 · [thunderbird-accounts/1513] Adding an alias can result in "You cannot use this email address"
 - · [12089](https://tbpro.zendesk.com/agent/tickets/12089) · 2026-12-09T00:01 · Domain name with new Thundermail
 - · [12080](https://tbpro.zendesk.com/agent/tickets/12080) · 2026-12-09T00:01 · question about the use of . and _ in email addresses
