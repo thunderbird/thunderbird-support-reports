@@ -1,6 +1,6 @@
 # Thundermail — Flight 8 Live Report · 2026-12-10
 
-_Updated: **2026-12-10 02:22 ET** · refreshes hourly_  
+_Updated: **2026-12-10 03:23 ET** · refreshes hourly_  
 _24h window: 2026-12-09T16:00 → 2026-12-10T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
@@ -313,8 +313,8 @@ Flight 8 is **day 123** of rollout — **35,000 invitees**, **1642 tickets** so 
   - [#11975](https://tbpro.zendesk.com/agent/tickets/11975) · [closed] · 2026-11-30 · _"Your payment is being processed."_
   - [#11978](https://tbpro.zendesk.com/agent/tickets/11978) · [solved] · 2026-11-30 · _Email Reminder_
 
-### [#12087](https://tbpro.zendesk.com/agent/tickets/12087) · [hold] · [thunderbird-accounts/1542] Fix sending from addresses covered by a catchall/wildcard
-- 🔧 GitHub: [thunderbird/thunderbird-accounts#1517](https://github.com/thunderbird/thunderbird-accounts/issues/1517) · _Stalwart 0.16 regression: Sending from an address covered only by a catch-all fa_
+### [#12087](https://tbpro.zendesk.com/agent/tickets/12087) · [open] · [thunderbird-accounts/1542] Fix sending from addresses covered by a catchall/wildcard
+- ✅ GitHub: [thunderbird/thunderbird-accounts#1517](https://github.com/thunderbird/thunderbird-accounts/issues/1517) · _Stalwart 0.16 regression: Sending from an address covered only by a catch-all fa_
 - 1 incident(s):
   - [#12031](https://tbpro.zendesk.com/agent/tickets/12031) · [hold] · 2026-12-01 · _Catch-all SMTP sending fails_
 
@@ -470,9 +470,9 @@ _(none in last 24h)_
 - **closed**: 1367
 - **solved**: 114
 - **pending**: 102
-- **hold**: 33
-- **open**: 20
-- **new**: 6
+- **hold**: 32
+- **open**: 24
+- **new**: 3
 
 ## Service (cumulative)
 
@@ -573,9 +573,9 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 
 - [12469](https://tbpro.zendesk.com/agent/tickets/12469) · [open] · 2026-12-09T22:59 · Custom domain for family setup
 - [12472](https://tbpro.zendesk.com/agent/tickets/12472) · [new] · 2026-12-10T01:01 · Question about Hosting
-- [12473](https://tbpro.zendesk.com/agent/tickets/12473) · [new] · 2026-12-10T01:01 · I accidently said I would sign up for thundermail
-- [12476](https://tbpro.zendesk.com/agent/tickets/12476) · [new] · 2026-12-10T06:08 · Forgot username
-- [12477](https://tbpro.zendesk.com/agent/tickets/12477) · [new] · 2026-12-10T06:32 · Change my recovery email
+- [12473](https://tbpro.zendesk.com/agent/tickets/12473) · [open] · 2026-12-10T01:01 · I accidently said I would sign up for thundermail
+- [12476](https://tbpro.zendesk.com/agent/tickets/12476) · [open] · 2026-12-10T06:08 · Forgot username
+- [12477](https://tbpro.zendesk.com/agent/tickets/12477) · [open] · 2026-12-10T06:32 · Change my recovery email
 
 ## Solved — last 24h
 
