@@ -1,20 +1,20 @@
 # Thundermail — Flight 8 Live Report · 2026-12-10
 
-_Updated: **2026-12-10 15:19 ET** · refreshes hourly_  
+_Updated: **2026-12-10 16:17 ET** · refreshes hourly_  
 _24h window: 2026-12-09T16:00 → 2026-12-10T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
 
-Flight 8 is **day 123** of rollout — **35,000 invitees**, **1648 tickets** so far (4.7% contact rate). CSAT since launch: **94%**. Top theme: **Aliases**. **27 known problem(s)** being tracked.
+Flight 8 is **day 123** of rollout — **35,000 invitees**, **1649 tickets** so far (4.7% contact rate). CSAT since launch: **94%**. Top theme: **Aliases**. **27 known problem(s)** being tracked.
 
 ## At a glance
 
-- **11** new tickets in last 24h · **28** solved in last 24h
-- **1648** tickets total since launch · contact rate **5%** of 35000 invitees
-- **CSAT (24h)**: 80%  (4 good / 1 bad)
-- **CSAT (since launch)**: 94%  (267 good / 16 bad)
-- **New FeatureOS ideas (24h)**: 2 · **since launch**: 100
-- **Median AHT**: 161.5h · mean 201.4h (proxy: updated_at − created_at, 111 solved tickets)
+- **12** new tickets in last 24h · **27** solved in last 24h
+- **1649** tickets total since launch · contact rate **5%** of 35000 invitees
+- **CSAT (24h)**: 67%  (4 good / 2 bad)
+- **CSAT (since launch)**: 94%  (268 good / 16 bad)
+- **New FeatureOS ideas (24h)**: 3 · **since launch**: 100
+- **Median AHT**: 161.5h · mean 199.6h (proxy: updated_at − created_at, 111 solved tickets)
 
 ## 🔎 Emerging patterns to investigate
 
@@ -444,8 +444,6 @@ I'm now prepared to give you a more explicit description of my main Thunderbird 
 Question is: now the ticket is closed, where do I send this?
 
 Thanks, [name]_
-- 👎 [11549](https://tbpro.zendesk.com/agent/tickets/11549) · _CalDAV-Synchronisierung fehlerhaft – Thunderbird, DAVx⁵ und Appointment_  
-  - Reason: **My issue wasn't resolved** · Comment: _musste mir alleine helfen und ein anderem weg nehmen aber das problem wurde nicht gelösst und es hat sich auch keiner gemeldet._
 - 👎 [11346](https://tbpro.zendesk.com/agent/tickets/11346) · _How Can I create a Contact List like for a mailing list for a club?_  
   - Reason: **The answer I got was unclear or unhelpful** · Comment: _Here is a copy of the message I was trying to send you. =Originally, I had 2 .jpg clips but I cannot get them to you from here.
  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -462,6 +460,8 @@ Finally, I have been using FireFox for years because I love the browser.
 
 Herb Lippe
  still need help? …_
+- 👎 [11549](https://tbpro.zendesk.com/agent/tickets/11549) · _CalDAV-Synchronisierung fehlerhaft – Thunderbird, DAVx⁵ und Appointment_  
+  - Reason: **My issue wasn't resolved** · Comment: _musste mir alleine helfen und ein anderem weg nehmen aber das problem wurde nicht gelösst und es hat sich auch keiner gemeldet._
 
 ## Refund & cancellation tickets (last 24h) — 2
 
@@ -472,8 +472,10 @@ Herb Lippe
 
 ## New ideas on FeatureOS
 
-**Last 24h** — 2 new:
+**Last 24h** — 3 new:
 
+- [Intent-based email: a dashboard instead of a pile](https://ideas.tb.pro/p/intent-based-email-a-dashboard-instead-of-a-pile) · 1 votes · _untagged_
+  > What you'd like to see I’ve had this wish for a long time. An idea for both client and service. A dashboard for email powered by intent. When I send a mail I pick what it is (request, invite, info,…
 - [Managing emails with folders.](https://ideas.tb.pro/p/managing-emails-with-folders) · 1 votes · _untagged_
   > What you’d like to see An icon for moving the email to a folder on the top bar when selecting an email on mobile web view. Why it matters Making it easier to manage emails into different folders.
 - [Profile pictures](https://ideas.tb.pro/p/profile-pictures) · 1 votes · _Thundermail, New Feature, Improvement_
@@ -481,7 +483,7 @@ Herb Lippe
 
 ## Status breakdown (cumulative)
 
-- **closed**: 1376
+- **closed**: 1377
 - **pending**: 111
 - **solved**: 111
 - **hold**: 33
@@ -490,7 +492,7 @@ Herb Lippe
 ## Service (cumulative)
 
 - **Account Hub**: 912
-- **Thundermail**: 608
+- **Thundermail**: 609
 - **Send**: 33
 - **Appointment**: 20
 
@@ -574,6 +576,11 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - **[#12469](https://tbpro.zendesk.com/agent/tickets/12469)** · Custom domain for family setup
   > Hi- I know there may be plans to support a custom domain with mulitple accounts so families can have individual thundermail accounts under the same custom domain. This would allow…
 
+### Other / uncategorized — 1 tickets
+
+- **[#12514](https://tbpro.zendesk.com/agent/tickets/12514)** · No puedo verificar mi correo de thundermail
+  > Necesito verificar mi cuenta [email] , pero no me llega ningún aviso al correo para poder verificarlo
+
 ### Subscription / billing / refund / cancel — 1 tickets
 
 - **[#12503](https://tbpro.zendesk.com/agent/tickets/12503)** · cancel my membership
@@ -622,6 +629,7 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - [12496](https://tbpro.zendesk.com/agent/tickets/12496) · [pending] · 2026-12-10T13:57 · Forgot login
 - [12503](https://tbpro.zendesk.com/agent/tickets/12503) · [open] · 2026-12-10T18:32 · cancel my membership
 - [12510](https://tbpro.zendesk.com/agent/tickets/12510) · [open] · 2026-12-10T20:05 · Can't log in after registration
+- [12514](https://tbpro.zendesk.com/agent/tickets/12514) · [open] · 2026-12-10T20:28 · No puedo verificar mi correo de thundermail
 
 ## Solved — last 24h
 
@@ -652,7 +660,6 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - · [11009](https://tbpro.zendesk.com/agent/tickets/11009) · 2026-12-10T17:02 · New ticket request
 - · [12141](https://tbpro.zendesk.com/agent/tickets/12141) · 2026-12-10T18:02 · Cannot Subscribe
 - · [12130](https://tbpro.zendesk.com/agent/tickets/12130) · 2026-12-10T18:02 · Verificación de correo
-- · [12154](https://tbpro.zendesk.com/agent/tickets/12154) · 2026-12-10T20:02 · Personal Filters
 
 ---
 _**Legend:** 🔎 emerging pattern · 🔧 open GitHub issue · ✅ closed GitHub issue · 🔗 linked issue · 👍 positive CSAT · 👎 negative CSAT_
