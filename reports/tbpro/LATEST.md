@@ -1,16 +1,16 @@
 # Thundermail — Flight 8 Live Report · 2026-12-10
 
-_Updated: **2026-12-10 00:20 ET** · refreshes hourly_  
+_Updated: **2026-12-10 01:30 ET** · refreshes hourly_  
 _24h window: 2026-12-09T16:00 → 2026-12-10T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
 
-Flight 8 is **day 123** of rollout — **35,000 invitees**, **1640 tickets** so far (4.7% contact rate). CSAT since launch: **94%**. Top theme: **Aliases**. **27 known problem(s)** being tracked.
+Flight 8 is **day 123** of rollout — **35,000 invitees**, **1641 tickets** so far (4.7% contact rate). CSAT since launch: **94%**. Top theme: **Aliases**. **27 known problem(s)** being tracked.
 
 ## At a glance
 
-- **3** new tickets in last 24h · **15** solved in last 24h
-- **1640** tickets total since launch · contact rate **5%** of 35000 invitees
+- **4** new tickets in last 24h · **15** solved in last 24h
+- **1641** tickets total since launch · contact rate **5%** of 35000 invitees
 - **CSAT (24h)**: 75%  (3 good / 1 bad)
 - **CSAT (since launch)**: 94%  (266 good / 16 bad)
 - **New FeatureOS ideas (24h)**: 2 · **since launch**: 100
@@ -472,11 +472,11 @@ _(none in last 24h)_
 - **pending**: 102
 - **hold**: 33
 - **open**: 20
-- **new**: 4
+- **new**: 5
 
 ## Service (cumulative)
 
-- **Account Hub**: 904
+- **Account Hub**: 905
 - **Thundermail**: 609
 - **Send**: 33
 - **Appointment**: 20
@@ -547,6 +547,11 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 
 ## Tickets in last 24h — by theme
 
+### Account access issues — 1 tickets
+
+- **[#12476](https://tbpro.zendesk.com/agent/tickets/12476)** · Forgot username
+  > hi i forget username what i enter suddenly my broswer crashed and didnt save login i had password only [email] this is my recovery email kindly send me thunderbird username that i…
+
 ### Account creation / signup confusion — 1 tickets
 
 - **[#12473](https://tbpro.zendesk.com/agent/tickets/12473)** · I accidently said I would sign up for thundermail
@@ -567,6 +572,7 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - [12469](https://tbpro.zendesk.com/agent/tickets/12469) · [open] · 2026-12-09T22:59 · Custom domain for family setup
 - [12472](https://tbpro.zendesk.com/agent/tickets/12472) · [new] · 2026-12-10T01:01 · Question about Hosting
 - [12473](https://tbpro.zendesk.com/agent/tickets/12473) · [new] · 2026-12-10T01:01 · I accidently said I would sign up for thundermail
+- [12476](https://tbpro.zendesk.com/agent/tickets/12476) · [new] · 2026-12-10T06:08 · Forgot username
 
 ## Solved — last 24h
 
