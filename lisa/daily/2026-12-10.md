@@ -1,20 +1,26 @@
 # Thundermail — Flight 8 Live Report · 2026-12-10
 
-_Updated: **2026-12-10 08:19 ET** · refreshes hourly_  
+_Updated: **2026-12-10 09:20 ET** · refreshes hourly_  
 _24h window: 2026-12-09T16:00 → 2026-12-10T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
 
-Flight 8 is **day 123** of rollout — **35,000 invitees**, **1644 tickets** so far (4.7% contact rate). CSAT since launch: **94%**. Top theme: **Aliases**. **27 known problem(s)** being tracked.
+Flight 8 is **day 123** of rollout — **35,000 invitees**, **1646 tickets** so far (4.7% contact rate). CSAT since launch: **94%**. Top theme: **Aliases**. **27 known problem(s)** being tracked.
 
 ## At a glance
 
-- **7** new tickets in last 24h · **15** solved in last 24h
-- **1644** tickets total since launch · contact rate **5%** of 35000 invitees
+- **9** new tickets in last 24h · **15** solved in last 24h
+- **1646** tickets total since launch · contact rate **5%** of 35000 invitees
 - **CSAT (24h)**: 75%  (3 good / 1 bad)
 - **CSAT (since launch)**: 94%  (266 good / 16 bad)
 - **New FeatureOS ideas (24h)**: 2 · **since launch**: 100
 - **Median AHT**: 161.7h · mean 208.0h (proxy: updated_at − created_at, 114 solved tickets)
+
+## 🔎 Emerging patterns to investigate
+
+_Phrases appearing in 24h tickets at significantly above-baseline rates. If a row points at multiple new tickets and the phrase doesn't match an existing known problem, it's a candidate for a new one._
+
+- **"terms service"** — 2 tickets in 24h (27.1× baseline; baseline 9 cum) — [#12492](https://tbpro.zendesk.com/agent/tickets/12492), [#12495](https://tbpro.zendesk.com/agent/tickets/12495)
 
 ## Known problems — 27 problem(s), 226 incident(s)
 
@@ -473,12 +479,12 @@ Herb Lippe
 - **pending**: 98
 - **hold**: 32
 - **open**: 28
-- **new**: 5
+- **new**: 7
 
 ## Service (cumulative)
 
 - **Account Hub**: 906
-- **Thundermail**: 611
+- **Thundermail**: 613
 - **Send**: 33
 - **Appointment**: 20
 
@@ -548,6 +554,15 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 
 ## Tickets in last 24h — by theme
 
+### Account access issues — 3 tickets
+
+- **[#12496](https://tbpro.zendesk.com/agent/tickets/12496)** · Forgot login
+  > Hello -- I purchased Thundermail Pro and I have forgotten my login info. Was waiting on new laptop to arrive before i set it all up. It arrived yesterday, but I cannot remember my…
+- **[#12495](https://tbpro.zendesk.com/agent/tickets/12495)** · Invited to thunderbirdmail, logged in but documents not loading to accept ToS and Privacy
+  > I just created my login to thundermail but the documents are not visible to accept the Terms of Service and the privacy agreement. [Image attached], Email address…
+- **[#12476](https://tbpro.zendesk.com/agent/tickets/12476)** · Forgot username
+  > hi i forget username what i enter suddenly my broswer crashed and didnt save login i had password only [email] this is my recovery email kindly send me thunderbird username that i…
+
 ### Custom domain / DKIM / DNS — 2 tickets
 
 - **[#12477](https://tbpro.zendesk.com/agent/tickets/12477)** · Change my recovery email
@@ -564,11 +579,6 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 
 - **[#12492](https://tbpro.zendesk.com/agent/tickets/12492)** · Cancellation and full refund request
   > Hello, I registered a Thundermail account yesterday, 9 December 2026, and paid for an annual subscription via PayPal. Under Section 8(b) of the Terms of Service, I am entitled to…
-
-### Account access issues — 1 tickets
-
-- **[#12476](https://tbpro.zendesk.com/agent/tickets/12476)** · Forgot username
-  > hi i forget username what i enter suddenly my broswer crashed and didnt save login i had password only [email] this is my recovery email kindly send me thunderbird username that i…
 
 ### Account creation / signup confusion — 1 tickets
 
@@ -589,6 +599,8 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - [12477](https://tbpro.zendesk.com/agent/tickets/12477) · [open] · 2026-12-10T06:32 · Change my recovery email
 - [12492](https://tbpro.zendesk.com/agent/tickets/12492) · [new] · 2026-12-10T12:06 · Cancellation and full refund request
 - [12493](https://tbpro.zendesk.com/agent/tickets/12493) · [new] · 2026-12-10T12:14 · Failing to received emails - never fixed
+- [12495](https://tbpro.zendesk.com/agent/tickets/12495) · [new] · 2026-12-10T13:56 · Invited to thunderbirdmail, logged in but documents not loading to accept ToS and Privacy
+- [12496](https://tbpro.zendesk.com/agent/tickets/12496) · [new] · 2026-12-10T13:57 · Forgot login
 
 ## Solved — last 24h
 
