@@ -1,6 +1,6 @@
 # Thundermail — Flight 8 Live Report · 2026-12-10
 
-_Updated: **2026-12-10 03:23 ET** · refreshes hourly_  
+_Updated: **2026-12-10 04:20 ET** · refreshes hourly_  
 _24h window: 2026-12-09T16:00 → 2026-12-10T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
@@ -332,7 +332,7 @@ Flight 8 is **day 123** of rollout — **35,000 invitees**, **1642 tickets** so 
 ### [#12450](https://tbpro.zendesk.com/agent/tickets/12450) · [hold] · [thunderbird-accounts 1141] /tos-privacy shows "Failed to load legal documents" and won't record acceptance until reload
 - 🔧 GitHub: [thunderbird/thunderbird-accounts#1141](https://github.com/thunderbird/thunderbird-accounts/issues/1141) · _`/tos-privacy` returned “Failed to load legal documents. Please try again later”_
 - 1 incident(s):
-  - [#12119](https://tbpro.zendesk.com/agent/tickets/12119) · [pending] · 2026-12-03 · _Re: [Thundermail] Re: Servers and support_
+  - [#12119](https://tbpro.zendesk.com/agent/tickets/12119) · [open] · 2026-12-03 · _Re: [Thundermail] Re: Servers and support_
 
 ### [#12460](https://tbpro.zendesk.com/agent/tickets/12460) · [hold] · [stormbox 268] Folder panel stays open after switching folders on mobile webmail
 - 🔧 GitHub: [thunderbird/stormbox#268](https://github.com/thunderbird/stormbox/issues/268) · _Mails display_
@@ -469,9 +469,9 @@ _(none in last 24h)_
 
 - **closed**: 1367
 - **solved**: 114
-- **pending**: 102
+- **pending**: 101
 - **hold**: 32
-- **open**: 24
+- **open**: 25
 - **new**: 3
 
 ## Service (cumulative)
