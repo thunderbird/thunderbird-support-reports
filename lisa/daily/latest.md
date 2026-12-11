@@ -1,27 +1,27 @@
 # Thundermail — Flight 8 Live Report · 2026-12-11
 
-_Updated: **2026-12-11 16:16 ET** · refreshes hourly_  
+_Updated: **2026-12-11 17:17 ET** · refreshes hourly_  
 _24h window: 2026-12-10T16:00 → 2026-12-11T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
 
-Flight 8 is **day 124** of rollout — **35,000 invitees**, **1667 tickets** so far (4.8% contact rate). CSAT since launch: **94%**. Top theme: **Aliases**. **27 known problem(s)** being tracked.
+Flight 8 is **day 124** of rollout — **35,000 invitees**, **1668 tickets** so far (4.8% contact rate). CSAT since launch: **94%**. Top theme: **Aliases**. **27 known problem(s)** being tracked.
 
 ## At a glance
 
-- **18** new tickets in last 24h · **23** solved in last 24h
-- **1667** tickets total since launch · contact rate **5%** of 35000 invitees
-- **CSAT (24h)**: 78%  (7 good / 2 bad)
+- **18** new tickets in last 24h · **21** solved in last 24h
+- **1668** tickets total since launch · contact rate **5%** of 35000 invitees
+- **CSAT (24h)**: 88%  (7 good / 1 bad)
 - **CSAT (since launch)**: 94%  (271 good / 17 bad)
 - **New FeatureOS ideas (24h)**: 0 · **since launch**: 100
-- **Median AHT**: 161.7h · mean 208.8h (proxy: updated_at − created_at, 92 solved tickets)
+- **Median AHT**: 161.5h · mean 210.9h (proxy: updated_at − created_at, 91 solved tickets)
 
 ## 🔎 Emerging patterns to investigate
 
 _Phrases appearing in 24h tickets at significantly above-baseline rates. If a row points at multiple new tickets and the phrase doesn't match an existing known problem, it's a candidate for a new one._
 
 - **"domain hosting"** — 2 tickets in 24h (123.0× baseline; baseline 2 cum) — [#12520](https://tbpro.zendesk.com/agent/tickets/12520), [#12541](https://tbpro.zendesk.com/agent/tickets/12541)
-- **"address correct"** — 2 tickets in 24h (49.2× baseline; baseline 5 cum) — [#12521](https://tbpro.zendesk.com/agent/tickets/12521), [#12543](https://tbpro.zendesk.com/agent/tickets/12543)
+- **"address correct settings"** — 2 tickets in 24h (49.2× baseline; baseline 5 cum) — [#12521](https://tbpro.zendesk.com/agent/tickets/12521), [#12543](https://tbpro.zendesk.com/agent/tickets/12543)
 
 ## Known problems — 27 problem(s), 237 incident(s)
 
@@ -485,11 +485,11 @@ _(none in last 24h)_
 
 ## Status breakdown (cumulative)
 
-- **closed**: 1401
+- **closed**: 1402
 - **pending**: 125
-- **solved**: 92
-- **hold**: 37
-- **open**: 12
+- **solved**: 91
+- **hold**: 36
+- **open**: 14
 
 ## Service (cumulative)
 
@@ -665,7 +665,6 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - · [10076](https://tbpro.zendesk.com/agent/tickets/10076) · 2026-12-10T21:01 · Thundermail Spam Filter Not Recognizing Firefox Relay Addresses 
 - · [11879](https://tbpro.zendesk.com/agent/tickets/11879) · 2026-12-10T21:01 · invitation to Join Account Creation
 - 👍 [12154](https://tbpro.zendesk.com/agent/tickets/12154) · 2026-12-10T21:14 · Personal Filters
-- · [11965](https://tbpro.zendesk.com/agent/tickets/11965) · 2026-12-10T21:39 · Paid Early Bird account still shows "payment is being processed"
 - · [12153](https://tbpro.zendesk.com/agent/tickets/12153) · 2026-12-10T22:02 · To Yousef : Verified email -> Gmail spam
 - · [12176](https://tbpro.zendesk.com/agent/tickets/12176) · 2026-12-10T23:01 · Custom domain instructions don't work for Cloudflare
 - · [12180](https://tbpro.zendesk.com/agent/tickets/12180) · 2026-12-11T00:01 · Please remove my name from your waiting list
@@ -679,7 +678,6 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - · [12312](https://tbpro.zendesk.com/agent/tickets/12312) · 2026-12-11T17:02 · account
 - · [11649](https://tbpro.zendesk.com/agent/tickets/11649) · 2026-12-11T17:02 · my relay forwarded emails keep going to junk.
 - 👍 [12261](https://tbpro.zendesk.com/agent/tickets/12261) · 2026-12-11T17:11 · Can't send
-- 👎 [12152](https://tbpro.zendesk.com/agent/tickets/12152) · 2026-12-11T19:13 · Can't afford $6/Mo
 - · [12224](https://tbpro.zendesk.com/agent/tickets/12224) · 2026-12-11T19:15 · E-Mail Name
 - · [12319](https://tbpro.zendesk.com/agent/tickets/12319) · 2026-12-11T19:34 · Help updating primary subscription email?
 - 👍 [12301](https://tbpro.zendesk.com/agent/tickets/12301) · 2026-12-11T19:55 · Can't upload files to "Send" from Firefox Developer Edition
