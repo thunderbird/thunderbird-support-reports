@@ -1,16 +1,16 @@
 # Thundermail — Flight 8 Live Report · 2026-12-11
 
-_Updated: **2026-12-11 04:20 ET** · refreshes hourly_  
+_Updated: **2026-12-11 05:18 ET** · refreshes hourly_  
 _24h window: 2026-12-10T16:00 → 2026-12-11T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
 
-Flight 8 is **day 124** of rollout — **35,000 invitees**, **1658 tickets** so far (4.7% contact rate). CSAT since launch: **94%**. Top theme: **Aliases**. **27 known problem(s)** being tracked.
+Flight 8 is **day 124** of rollout — **35,000 invitees**, **1660 tickets** so far (4.7% contact rate). CSAT since launch: **94%**. Top theme: **Aliases**. **27 known problem(s)** being tracked.
 
 ## At a glance
 
-- **9** new tickets in last 24h · **10** solved in last 24h
-- **1658** tickets total since launch · contact rate **5%** of 35000 invitees
+- **11** new tickets in last 24h · **10** solved in last 24h
+- **1660** tickets total since launch · contact rate **5%** of 35000 invitees
 - **CSAT (24h)**: 67%  (4 good / 2 bad)
 - **CSAT (since launch)**: 94%  (269 good / 17 bad)
 - **New FeatureOS ideas (24h)**: 0 · **since launch**: 100
@@ -478,13 +478,13 @@ _(none in last 24h)_
 - **solved**: 99
 - **hold**: 32
 - **open**: 23
-- **new**: 3
+- **new**: 5
 
 ## Service (cumulative)
 
 - **Account Hub**: 917
 - **Thundermail**: 612
-- **Send**: 34
+- **Send**: 35
 - **Appointment**: 20
 
 ## Why × How (cumulative)
@@ -560,6 +560,16 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - **[#12518](https://tbpro.zendesk.com/agent/tickets/12518)** · Domain Move — why: **confused** · how: **informed**
   > I need help moving my domain to this server for work.
 
+### App setup / configuration — 1 tickets
+
+- **[#12540](https://tbpro.zendesk.com/agent/tickets/12540)** · Send setup fails in TB Desktop
+  > Hello [name] I set up my Thundermail account in TB Desktop I get this error: "Thunderbird is blocking storage for Send." When I open it in a separate browser, it succeeds, but…
+
+### Other / uncategorized — 1 tickets
+
+- **[#12539](https://tbpro.zendesk.com/agent/tickets/12539)** · 技術士
+  > パスワード を教えてください
+
 ### Custom domain / DKIM / DNS — 1 tickets
 
 - **[#12533](https://tbpro.zendesk.com/agent/tickets/12533)** · Missing DKIM TXT record for [domain] causing dkim=permerror
@@ -606,6 +616,8 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - [12528](https://tbpro.zendesk.com/agent/tickets/12528) · [new] · 2026-12-11T01:55 · Account Deletion
 - [12532](https://tbpro.zendesk.com/agent/tickets/12532) · [new] · 2026-12-11T03:59 · One problem after the other
 - [12533](https://tbpro.zendesk.com/agent/tickets/12533) · [open] · 2026-12-11T04:44 · Missing DKIM TXT record for [domain] causing dkim=permerror
+- [12539](https://tbpro.zendesk.com/agent/tickets/12539) · [new] · 2026-12-11T10:05 · 技術士
+- [12540](https://tbpro.zendesk.com/agent/tickets/12540) · [new] · 2026-12-11T10:15 · Send setup fails in TB Desktop
 
 ## Solved — last 24h
 
