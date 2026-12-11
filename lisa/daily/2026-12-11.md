@@ -1,16 +1,16 @@
 # Thundermail — Flight 8 Live Report · 2026-12-11
 
-_Updated: **2026-12-11 07:25 ET** · refreshes hourly_  
+_Updated: **2026-12-11 08:19 ET** · refreshes hourly_  
 _24h window: 2026-12-10T16:00 → 2026-12-11T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
 
-Flight 8 is **day 124** of rollout — **35,000 invitees**, **1664 tickets** so far (4.8% contact rate). CSAT since launch: **94%**. Top theme: **Aliases**. **27 known problem(s)** being tracked.
+Flight 8 is **day 124** of rollout — **35,000 invitees**, **1663 tickets** so far (4.8% contact rate). CSAT since launch: **94%**. Top theme: **Aliases**. **27 known problem(s)** being tracked.
 
 ## At a glance
 
-- **15** new tickets in last 24h · **10** solved in last 24h
-- **1664** tickets total since launch · contact rate **5%** of 35000 invitees
+- **14** new tickets in last 24h · **10** solved in last 24h
+- **1663** tickets total since launch · contact rate **5%** of 35000 invitees
 - **CSAT (24h)**: 67%  (4 good / 2 bad)
 - **CSAT (since launch)**: 94%  (269 good / 17 bad)
 - **New FeatureOS ideas (24h)**: 0 · **since launch**: 100
@@ -21,7 +21,7 @@ Flight 8 is **day 124** of rollout — **35,000 invitees**, **1664 tickets** so 
 _Phrases appearing in 24h tickets at significantly above-baseline rates. If a row points at multiple new tickets and the phrase doesn't match an existing known problem, it's a candidate for a new one._
 
 - **"domain hosting"** — 2 tickets in 24h (123.0× baseline; baseline 2 cum) — [#12520](https://tbpro.zendesk.com/agent/tickets/12520), [#12541](https://tbpro.zendesk.com/agent/tickets/12541)
-- **"responded allowed send"** — 2 tickets in 24h (49.2× baseline; baseline 5 cum) — [#12521](https://tbpro.zendesk.com/agent/tickets/12521), [#12543](https://tbpro.zendesk.com/agent/tickets/12543)
+- **"address correct settings"** — 2 tickets in 24h (49.2× baseline; baseline 5 cum) — [#12521](https://tbpro.zendesk.com/agent/tickets/12521), [#12543](https://tbpro.zendesk.com/agent/tickets/12543)
 
 ## Known problems — 27 problem(s), 232 incident(s)
 
@@ -485,7 +485,7 @@ _(none in last 24h)_
 - **solved**: 99
 - **hold**: 32
 - **open**: 23
-- **new**: 9
+- **new**: 8
 
 ## Service (cumulative)
 
@@ -560,15 +560,6 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 
 ## Tickets in last 24h — by theme
 
-### Other / uncategorized — 3 tickets
-
-- **[#12545](https://tbpro.zendesk.com/agent/tickets/12545)** · 寄付をキャンセルしたい
-  > Windows8.1を使用中 早急にメールを受信したいが現在使用中のWindowsLiveMeilが受信できなくなったため、Thunderをダウンロードしようとしたところ寄付画面が出て、寄付をしないとダウンロードできなかった為クレジットで寄付をしてダウンロードしたら「Windous8.1ではダウンロードできない」となった為、寄付をキャンセルしてほしい。…
-- **[#12542](https://tbpro.zendesk.com/agent/tickets/12542)** · Depuis hier, l'appli réclame le mot de passe de mon adresse de courrier principale (ci-dessus). Refus systématique.
-  > Déblocage de mon compte.
-- **[#12539](https://tbpro.zendesk.com/agent/tickets/12539)** · 技術士
-  > パスワード を教えてください
-
 ### Aliases — 3 tickets
 
 - **[#12543](https://tbpro.zendesk.com/agent/tickets/12543)** · Cannot send from my Catch-All alias anymore
@@ -577,6 +568,13 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
   > I need to send and receive email from my custom domain but it does not work. I set was able to send and receive before setting up the alias, but now it does not work. The alias is…
 - **[#12518](https://tbpro.zendesk.com/agent/tickets/12518)** · Domain Move — why: **confused** · how: **informed**
   > I need help moving my domain to this server for work.
+
+### Other / uncategorized — 2 tickets
+
+- **[#12542](https://tbpro.zendesk.com/agent/tickets/12542)** · Depuis hier, l'appli réclame le mot de passe de mon adresse de courrier principale (ci-dessus). Refus systématique.
+  > Déblocage de mon compte.
+- **[#12539](https://tbpro.zendesk.com/agent/tickets/12539)** · 技術士
+  > パスワード を教えてください
 
 ### Custom domain / DKIM / DNS — 2 tickets
 
@@ -636,7 +634,6 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - [12541](https://tbpro.zendesk.com/agent/tickets/12541) · [new] · 2026-12-11T10:42 · Account Deletion
 - [12542](https://tbpro.zendesk.com/agent/tickets/12542) · [new] · 2026-12-11T11:01 · Depuis hier, l'appli réclame le mot de passe de mon adresse de courrier principale (ci-dessus). Refu
 - [12543](https://tbpro.zendesk.com/agent/tickets/12543) · [new] · 2026-12-11T11:28 · Cannot send from my Catch-All alias anymore
-- [12545](https://tbpro.zendesk.com/agent/tickets/12545) · [new] · 2026-12-11T11:46 · 寄付をキャンセルしたい
 
 ## Solved — last 24h
 
