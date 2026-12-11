@@ -1,6 +1,6 @@
 # Thundermail — Flight 8 Live Report · 2026-12-11
 
-_Updated: **2026-12-11 13:21 ET** · refreshes hourly_  
+_Updated: **2026-12-11 14:16 ET** · refreshes hourly_  
 _24h window: 2026-12-10T16:00 → 2026-12-11T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
@@ -9,19 +9,19 @@ Flight 8 is **day 124** of rollout — **35,000 invitees**, **1666 tickets** so 
 
 ## At a glance
 
-- **17** new tickets in last 24h · **19** solved in last 24h
+- **17** new tickets in last 24h · **21** solved in last 24h
 - **1666** tickets total since launch · contact rate **5%** of 35000 invitees
 - **CSAT (24h)**: 75%  (6 good / 2 bad)
 - **CSAT (since launch)**: 94%  (270 good / 17 bad)
 - **New FeatureOS ideas (24h)**: 0 · **since launch**: 100
-- **Median AHT**: 161.8h · mean 209.7h (proxy: updated_at − created_at, 95 solved tickets)
+- **Median AHT**: 161.8h · mean 208.8h (proxy: updated_at − created_at, 97 solved tickets)
 
 ## 🔎 Emerging patterns to investigate
 
 _Phrases appearing in 24h tickets at significantly above-baseline rates. If a row points at multiple new tickets and the phrase doesn't match an existing known problem, it's a candidate for a new one._
 
 - **"domain hosting"** — 2 tickets in 24h (123.0× baseline; baseline 2 cum) — [#12520](https://tbpro.zendesk.com/agent/tickets/12520), [#12541](https://tbpro.zendesk.com/agent/tickets/12541)
-- **"address correct"** — 2 tickets in 24h (49.2× baseline; baseline 5 cum) — [#12521](https://tbpro.zendesk.com/agent/tickets/12521), [#12543](https://tbpro.zendesk.com/agent/tickets/12543)
+- **"responded allowed send"** — 2 tickets in 24h (49.2× baseline; baseline 5 cum) — [#12521](https://tbpro.zendesk.com/agent/tickets/12521), [#12543](https://tbpro.zendesk.com/agent/tickets/12543)
 
 ## Known problems — 27 problem(s), 236 incident(s)
 
@@ -485,10 +485,10 @@ _(none in last 24h)_
 ## Status breakdown (cumulative)
 
 - **closed**: 1395
-- **pending**: 117
-- **solved**: 95
+- **pending**: 118
+- **solved**: 97
 - **hold**: 36
-- **open**: 23
+- **open**: 20
 
 ## Service (cumulative)
 
@@ -501,7 +501,7 @@ _(none in last 24h)_
 
 _How the user arrived (why) and how we resolved it (how) — agent-assigned per ticket._
 
-- **curious** + **explained**: 312
+- **curious** + **explained**: 313
 - **change request** + **actioned**: 219
 - **blocked** + **explained**: 141
 - **confused** + **explained**: 137
@@ -671,6 +671,8 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - · [12312](https://tbpro.zendesk.com/agent/tickets/12312) · 2026-12-11T17:02 · account
 - · [11649](https://tbpro.zendesk.com/agent/tickets/11649) · 2026-12-11T17:02 · my relay forwarded emails keep going to junk.
 - 👍 [12261](https://tbpro.zendesk.com/agent/tickets/12261) · 2026-12-11T17:11 · Can't send
+- 👎 [12152](https://tbpro.zendesk.com/agent/tickets/12152) · 2026-12-11T19:13 · Can't afford $6/Mo
+- · [12224](https://tbpro.zendesk.com/agent/tickets/12224) · 2026-12-11T19:15 · E-Mail Name
 
 ---
 _**Legend:** 🔎 emerging pattern · 🔧 open GitHub issue · ✅ closed GitHub issue · 🔗 linked issue · 👍 positive CSAT · 👎 negative CSAT_
