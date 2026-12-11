@@ -1,20 +1,20 @@
 # Thundermail — Flight 8 Live Report · 2026-12-10
 
-_Updated: **2026-12-10 20:22 ET** · refreshes hourly_  
+_Updated: **2026-12-10 21:25 ET** · refreshes hourly_  
 _24h window: 2026-12-09T16:00 → 2026-12-10T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
 
-Flight 8 is **day 123** of rollout — **35,000 invitees**, **1655 tickets** so far (4.7% contact rate). CSAT since launch: **94%**. Top theme: **Aliases**. **27 known problem(s)** being tracked.
+Flight 8 is **day 123** of rollout — **35,000 invitees**, **1656 tickets** so far (4.7% contact rate). CSAT since launch: **94%**. Top theme: **Aliases**. **27 known problem(s)** being tracked.
 
 ## At a glance
 
 - **12** new tickets in last 24h · **23** solved in last 24h
-- **1655** tickets total since launch · contact rate **5%** of 35000 invitees
+- **1656** tickets total since launch · contact rate **5%** of 35000 invitees
 - **CSAT (24h)**: 67%  (4 good / 2 bad)
 - **CSAT (since launch)**: 94%  (269 good / 17 bad)
 - **New FeatureOS ideas (24h)**: 3 · **since launch**: 100
-- **Median AHT**: 162.4h · mean 206.0h (proxy: updated_at − created_at, 101 solved tickets)
+- **Median AHT**: 162.0h · mean 206.5h (proxy: updated_at − created_at, 99 solved tickets)
 
 ## 🔎 Emerging patterns to investigate
 
@@ -321,9 +321,9 @@ _Phrases appearing in 24h tickets at significantly above-baseline rates. If a ro
 ### [#11979](https://tbpro.zendesk.com/agent/tickets/11979) · [solved] · Paid Early Bird account still shows "payment is being processed"
 - 4 incident(s):
   - [#11961](https://tbpro.zendesk.com/agent/tickets/11961) · [closed] · 2026-11-30 · _Account setup not completing_
-  - [#11969](https://tbpro.zendesk.com/agent/tickets/11969) · [solved] · 2026-11-30 · _Stuck on payment processing screen_
+  - [#11969](https://tbpro.zendesk.com/agent/tickets/11969) · [closed] · 2026-11-30 · _Stuck on payment processing screen_
   - [#11975](https://tbpro.zendesk.com/agent/tickets/11975) · [closed] · 2026-11-30 · _"Your payment is being processed."_
-  - [#11978](https://tbpro.zendesk.com/agent/tickets/11978) · [solved] · 2026-11-30 · _Email Reminder_
+  - [#11978](https://tbpro.zendesk.com/agent/tickets/11978) · [closed] · 2026-11-30 · _Email Reminder_
 
 ### [#12087](https://tbpro.zendesk.com/agent/tickets/12087) · [hold] · [thunderbird-accounts/1542] Fix sending from addresses covered by a catchall/wildcard
 - ✅ GitHub: [thunderbird/thunderbird-accounts#1517](https://github.com/thunderbird/thunderbird-accounts/issues/1517) · _Stalwart 0.16 regression: Sending from an address covered only by a catch-all fa_
@@ -487,16 +487,16 @@ Do I need this?  Cost too high.  In nursing home.  0 income._
 
 ## Status breakdown (cumulative)
 
-- **closed**: 1385
-- **pending**: 121
-- **solved**: 101
+- **closed**: 1387
+- **pending**: 120
+- **solved**: 99
 - **hold**: 32
-- **open**: 15
-- **new**: 1
+- **open**: 16
+- **new**: 2
 
 ## Service (cumulative)
 
-- **Account Hub**: 916
+- **Account Hub**: 917
 - **Thundermail**: 611
 - **Send**: 34
 - **Appointment**: 20
@@ -579,6 +579,11 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - **[#12514](https://tbpro.zendesk.com/agent/tickets/12514)** · No puedo verificar mi correo de thundermail
   > Necesito verificar mi cuenta [email] , pero no me llega ningún aviso al correo para poder verificarlo
 
+### Account access issues — account recovery — 1 tickets
+
+- **[#12477](https://tbpro.zendesk.com/agent/tickets/12477)** · Change my recovery email — why: **change request** · how: **explained**
+  > I want to use my domain lxy.cc, but my recovery email is currently [email]. If I switch the email server of lxy.cc from my self-hosted one to thundermail, I am afraid it is…
+
 ### Custom domain / DKIM / DNS — 1 tickets
 
 - **[#12469](https://tbpro.zendesk.com/agent/tickets/12469)** · Custom domain for family setup
@@ -609,11 +614,6 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - **[#12492](https://tbpro.zendesk.com/agent/tickets/12492)** · Cancellation and full refund request — why: **change request** · how: **actioned**
   > Hello, I registered a Thundermail account yesterday, 9 December 2026, and paid for an annual subscription via PayPal. Under Section 8(b) of the Terms of Service, I am entitled to…
 
-### Account access issues — account recovery — 1 tickets
-
-- **[#12477](https://tbpro.zendesk.com/agent/tickets/12477)** · Change my recovery email — why: **change request** · how: **explained**
-  > I want to use my domain lxy.cc, but my recovery email is currently [email]. If I switch the email server of lxy.cc from my self-hosted one to thundermail, I am afraid it is…
-
 ### Account creation / signup confusion — 1 tickets
 
 - **[#12473](https://tbpro.zendesk.com/agent/tickets/12473)** · I accidently said I would sign up for thundermail — why: **telling us** · how: **explained**
@@ -630,7 +630,7 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - [12472](https://tbpro.zendesk.com/agent/tickets/12472) · [pending] · 2026-12-10T01:01 · Question about Hosting
 - [12473](https://tbpro.zendesk.com/agent/tickets/12473) · [pending] · 2026-12-10T01:01 · I accidently said I would sign up for thundermail
 - [12476](https://tbpro.zendesk.com/agent/tickets/12476) · [pending] · 2026-12-10T06:08 · Forgot username
-- [12477](https://tbpro.zendesk.com/agent/tickets/12477) · [pending] · 2026-12-10T06:32 · Change my recovery email
+- [12477](https://tbpro.zendesk.com/agent/tickets/12477) · [open] · 2026-12-10T06:32 · Change my recovery email
 - [12492](https://tbpro.zendesk.com/agent/tickets/12492) · [pending] · 2026-12-10T12:06 · Cancellation and full refund request
 - [12493](https://tbpro.zendesk.com/agent/tickets/12493) · [pending] · 2026-12-10T12:14 · Failing to received emails - never fixed
 - [12495](https://tbpro.zendesk.com/agent/tickets/12495) · [solved] · 2026-12-10T13:56 · Invited to thunderbirdmail, logged in but documents not loading to accept ToS and Privacy
