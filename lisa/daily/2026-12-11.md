@@ -1,27 +1,27 @@
 # Thundermail — Flight 8 Live Report · 2026-12-11
 
-_Updated: **2026-12-11 14:16 ET** · refreshes hourly_  
+_Updated: **2026-12-11 15:18 ET** · refreshes hourly_  
 _24h window: 2026-12-10T16:00 → 2026-12-11T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
 
-Flight 8 is **day 124** of rollout — **35,000 invitees**, **1666 tickets** so far (4.8% contact rate). CSAT since launch: **94%**. Top theme: **Aliases**. **27 known problem(s)** being tracked.
+Flight 8 is **day 124** of rollout — **35,000 invitees**, **1667 tickets** so far (4.8% contact rate). CSAT since launch: **94%**. Top theme: **Aliases**. **27 known problem(s)** being tracked.
 
 ## At a glance
 
-- **17** new tickets in last 24h · **21** solved in last 24h
-- **1666** tickets total since launch · contact rate **5%** of 35000 invitees
-- **CSAT (24h)**: 75%  (6 good / 2 bad)
-- **CSAT (since launch)**: 94%  (270 good / 17 bad)
+- **18** new tickets in last 24h · **23** solved in last 24h
+- **1667** tickets total since launch · contact rate **5%** of 35000 invitees
+- **CSAT (24h)**: 78%  (7 good / 2 bad)
+- **CSAT (since launch)**: 94%  (271 good / 17 bad)
 - **New FeatureOS ideas (24h)**: 0 · **since launch**: 100
-- **Median AHT**: 161.8h · mean 208.8h (proxy: updated_at − created_at, 97 solved tickets)
+- **Median AHT**: 161.7h · mean 208.8h (proxy: updated_at − created_at, 92 solved tickets)
 
 ## 🔎 Emerging patterns to investigate
 
 _Phrases appearing in 24h tickets at significantly above-baseline rates. If a row points at multiple new tickets and the phrase doesn't match an existing known problem, it's a candidate for a new one._
 
 - **"domain hosting"** — 2 tickets in 24h (123.0× baseline; baseline 2 cum) — [#12520](https://tbpro.zendesk.com/agent/tickets/12520), [#12541](https://tbpro.zendesk.com/agent/tickets/12541)
-- **"responded allowed send"** — 2 tickets in 24h (49.2× baseline; baseline 5 cum) — [#12521](https://tbpro.zendesk.com/agent/tickets/12521), [#12543](https://tbpro.zendesk.com/agent/tickets/12543)
+- **"address correct settings"** — 2 tickets in 24h (49.2× baseline; baseline 5 cum) — [#12521](https://tbpro.zendesk.com/agent/tickets/12521), [#12543](https://tbpro.zendesk.com/agent/tickets/12543)
 
 ## Known problems — 27 problem(s), 236 incident(s)
 
@@ -310,7 +310,7 @@ _Phrases appearing in 24h tickets at significantly above-baseline rates. If a ro
   - [#11560](https://tbpro.zendesk.com/agent/tickets/11560) · [closed] · 2026-11-21 · _can't create catch all alias for custom domain_
   - [#11577](https://tbpro.zendesk.com/agent/tickets/11577) · [closed] · 2026-11-22 · _SMTP: catch-all addresses can no longer send since the Nov 19 Stalwart 0.16 migration (501 5.5.4)_
   - [#11589](https://tbpro.zendesk.com/agent/tickets/11589) · [closed] · 2026-11-22 · _Cannot create catch all alias for my custom domain._
-  - [#11618](https://tbpro.zendesk.com/agent/tickets/11618) · [solved] · 2026-11-23 · _Critical: Catch-all alias disappeared and cannot be recreated – 550 Mailbox does not exist_
+  - [#11618](https://tbpro.zendesk.com/agent/tickets/11618) · [closed] · 2026-11-23 · _Critical: Catch-all alias disappeared and cannot be recreated – 550 Mailbox does not exist_
   - [#11619](https://tbpro.zendesk.com/agent/tickets/11619) · [closed] · 2026-11-23 · _Catchall-Aliases for custom domains are gone and can't be re-added_
   - [#11645](https://tbpro.zendesk.com/agent/tickets/11645) · [closed] · 2026-11-23 · _Cannot add catch-all email address_
   - [#11682](https://tbpro.zendesk.com/agent/tickets/11682) · [closed] · 2026-11-24 · _"You are not allowed to send from this address" + Catch-All Aliases Vanished_
@@ -321,7 +321,7 @@ _Phrases appearing in 24h tickets at significantly above-baseline rates. If a ro
   - [#11928](https://tbpro.zendesk.com/agent/tickets/11928) · [closed] · 2026-11-30 · _vandelay import failing - I have about 800 "mailboxes" (IMAP folders)_
   - [#11954](https://tbpro.zendesk.com/agent/tickets/11954) · [closed] · 2026-11-30 · _vandelay import failing - I have about 800 "mailboxes" (IMAP folders)_
 
-### [#11979](https://tbpro.zendesk.com/agent/tickets/11979) · [solved] · Paid Early Bird account still shows "payment is being processed"
+### [#11979](https://tbpro.zendesk.com/agent/tickets/11979) · [closed] · Paid Early Bird account still shows "payment is being processed"
 - 4 incident(s):
   - [#11961](https://tbpro.zendesk.com/agent/tickets/11961) · [closed] · 2026-11-30 · _Account setup not completing_
   - [#11969](https://tbpro.zendesk.com/agent/tickets/11969) · [closed] · 2026-11-30 · _Stuck on payment processing screen_
@@ -484,17 +484,17 @@ _(none in last 24h)_
 
 ## Status breakdown (cumulative)
 
-- **closed**: 1395
-- **pending**: 118
-- **solved**: 97
+- **closed**: 1401
+- **pending**: 125
+- **solved**: 92
 - **hold**: 36
-- **open**: 20
+- **open**: 13
 
 ## Service (cumulative)
 
-- **Account Hub**: 922
+- **Account Hub**: 923
 - **Thundermail**: 615
-- **Send**: 34
+- **Send**: 35
 - **Appointment**: 20
 
 ## Why × How (cumulative)
@@ -503,7 +503,7 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 
 - **curious** + **explained**: 313
 - **change request** + **actioned**: 219
-- **blocked** + **explained**: 141
+- **blocked** + **explained**: 142
 - **confused** + **explained**: 137
 - **confused** + **redirected**: 90
 - **curious** + **informed**: 88
@@ -514,7 +514,7 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - **request** + **redirected**: 56
 - **concerned** + **explained**: 41
 - **blocked** + **informed**: 36
-- **confused** + **—**: 20
+- **confused** + **—**: 21
 - **change request** + **explained**: 18
 - **blocked** + **—**: 14
 - **concerned** + **investigated**: 14
@@ -560,6 +560,7 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - **request** + **n/a**: 1
 - **telling us** + **investigated**: 1
 - **telling us** + **actioned**: 1
+- **—** + **explained**: 1
 
 ## Tickets in last 24h — by theme
 
@@ -567,10 +568,10 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 
 - **[#12557](https://tbpro.zendesk.com/agent/tickets/12557)** · Custom domain DNS test failures
   > **I get the following errors on the DNS test site. Should I change these entries to “0 0 [###] [domain]”? The email is functional.** ## SRV: FAIL_jmap._tcp (optional)expected (any…
-- **[#12533](https://tbpro.zendesk.com/agent/tickets/12533)** · Missing DKIM TXT record for [domain] causing dkim=permerror
-  > Subject: Missing DKIM TXT record for [domain] causing dkim=permerror Hello [name], My custom domain ([domain]) is configured with the two DKIM CNAME records (tm1._domainkey and…
 - **[#12541](https://tbpro.zendesk.com/agent/tickets/12541)** · Account Deletion — why: **change request** · how: **actioned**
   > Hi there, I'd like my thundermail account to be deleted. It's not that the product is not good, but I already have my own domain + email hosting so I just don't really need this…
+- **[#12533](https://tbpro.zendesk.com/agent/tickets/12533)** · Missing DKIM TXT record for [domain] causing dkim=permerror — how: **explained**
+  > Subject: Missing DKIM TXT record for [domain] causing dkim=permerror Hello [name], My custom domain ([domain]) is configured with the two DKIM CNAME records (tm1._domainkey and…
 
 ### Account access issues — Account Hub trouble — 3 tickets
 
@@ -590,6 +591,11 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - **[#12521](https://tbpro.zendesk.com/agent/tickets/12521)** · can't send email — why: **blocked** · how: **escalated**
   > I need to send and receive email from my custom domain but it does not work. I set was able to send and receive before setting up the alias, but now it does not work. The alias is…
 
+### Appointment / calendar — 1 tickets
+
+- **[#12563](https://tbpro.zendesk.com/agent/tickets/12563)** · More than one Calendar
+  > I already read that its possible to create more than one calendar, but i dont know how to access that option as there is no way in thundermail web to create one.
+
 ### Pricing / monthly plan / free tier — 1 tickets
 
 - **[#12555](https://tbpro.zendesk.com/agent/tickets/12555)** · When, How much
@@ -602,13 +608,8 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 
 ### MFA / two-factor — 1 tickets
 
-- **[#12532](https://tbpro.zendesk.com/agent/tickets/12532)** · One problem after the other
+- **[#12532](https://tbpro.zendesk.com/agent/tickets/12532)** · One problem after the other — why: **blocked** · how: **explained**
   > Hi there, I am currently getting a bit upset. There is all the support you promise, and all the requests for feedback, but the support I am getting is pathetic. I replied to your…
-
-### Account access issues — 1 tickets
-
-- **[#12526](https://tbpro.zendesk.com/agent/tickets/12526)** · Registration gone awry
-  > First, WHICH EMAIL? I am trying to register and chose my first email [email]. You sent me a link to verify to my gmail account. I tried logging in the the thundermail and recently…
 
 ### App setup / configuration — 1 tickets
 
@@ -625,6 +626,11 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - **[#12527](https://tbpro.zendesk.com/agent/tickets/12527)** · Miffed at the Early Sign UP. — why: **confused**
   > Breathe. You sent me an invite. So I use link and add BenjaminEdenfield as an email and chose a password. Click next/register/whatev. You send me an email to Update Your Account.…
 
+### Account access issues — 1 tickets
+
+- **[#12526](https://tbpro.zendesk.com/agent/tickets/12526)** · Registration gone awry — why: **confused**
+  > First, WHICH EMAIL? I am trying to register and chose my first email [email]. You sent me a link to verify to my gmail account. I tried logging in the the thundermail and recently…
+
 ### Account creation / signup confusion — 1 tickets
 
 - **[#12520](https://tbpro.zendesk.com/agent/tickets/12520)** · Domain Hosting — why: **curious** · how: **informed**
@@ -636,11 +642,11 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - [12518](https://tbpro.zendesk.com/agent/tickets/12518) · [open] · 2026-12-10T22:16 · Domain Move
 - [12520](https://tbpro.zendesk.com/agent/tickets/12520) · [pending] · 2026-12-10T22:39 · Domain Hosting
 - [12521](https://tbpro.zendesk.com/agent/tickets/12521) · [hold] · 2026-12-10T22:49 · can't send email
-- [12526](https://tbpro.zendesk.com/agent/tickets/12526) · [open] · 2026-12-11T01:00 · Registration gone awry
+- [12526](https://tbpro.zendesk.com/agent/tickets/12526) · [pending] · 2026-12-11T01:00 · Registration gone awry
 - [12527](https://tbpro.zendesk.com/agent/tickets/12527) · [pending] · 2026-12-11T01:09 · Miffed at the Early Sign UP.
 - [12528](https://tbpro.zendesk.com/agent/tickets/12528) · [pending] · 2026-12-11T01:55 · Account Deletion
 - [12532](https://tbpro.zendesk.com/agent/tickets/12532) · [open] · 2026-12-11T03:59 · One problem after the other
-- [12533](https://tbpro.zendesk.com/agent/tickets/12533) · [open] · 2026-12-11T04:44 · Missing DKIM TXT record for [domain] causing dkim=permerror
+- [12533](https://tbpro.zendesk.com/agent/tickets/12533) · [pending] · 2026-12-11T04:44 · Missing DKIM TXT record for [domain] causing dkim=permerror
 - [12539](https://tbpro.zendesk.com/agent/tickets/12539) · [pending] · 2026-12-11T10:05 · 技術士
 - [12540](https://tbpro.zendesk.com/agent/tickets/12540) · [pending] · 2026-12-11T10:15 · Send setup fails in TB Desktop
 - [12541](https://tbpro.zendesk.com/agent/tickets/12541) · [pending] · 2026-12-11T10:42 · Account Deletion
@@ -649,6 +655,7 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - [12554](https://tbpro.zendesk.com/agent/tickets/12554) · [open] · 2026-12-11T16:13 · Thundermail anticipated fee structure
 - [12555](https://tbpro.zendesk.com/agent/tickets/12555) · [open] · 2026-12-11T16:17 · When, How much
 - [12557](https://tbpro.zendesk.com/agent/tickets/12557) · [open] · 2026-12-11T17:27 · Custom domain DNS test failures
+- [12563](https://tbpro.zendesk.com/agent/tickets/12563) · [open] · 2026-12-11T20:14 · More than one Calendar
 
 ## Solved — last 24h
 
@@ -673,6 +680,8 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - 👍 [12261](https://tbpro.zendesk.com/agent/tickets/12261) · 2026-12-11T17:11 · Can't send
 - 👎 [12152](https://tbpro.zendesk.com/agent/tickets/12152) · 2026-12-11T19:13 · Can't afford $6/Mo
 - · [12224](https://tbpro.zendesk.com/agent/tickets/12224) · 2026-12-11T19:15 · E-Mail Name
+- · [12319](https://tbpro.zendesk.com/agent/tickets/12319) · 2026-12-11T19:34 · Help updating primary subscription email?
+- 👍 [12301](https://tbpro.zendesk.com/agent/tickets/12301) · 2026-12-11T19:55 · Can't upload files to "Send" from Firefox Developer Edition
 
 ---
 _**Legend:** 🔎 emerging pattern · 🔧 open GitHub issue · ✅ closed GitHub issue · 🔗 linked issue · 👍 positive CSAT · 👎 negative CSAT_
