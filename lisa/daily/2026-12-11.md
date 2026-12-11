@@ -1,6 +1,6 @@
 # Thundermail — Flight 8 Live Report · 2026-12-11
 
-_Updated: **2026-12-11 01:29 ET** · refreshes hourly_  
+_Updated: **2026-12-11 02:20 ET** · refreshes hourly_  
 _24h window: 2026-12-10T16:00 → 2026-12-11T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
@@ -474,11 +474,11 @@ _(none in last 24h)_
 ## Status breakdown (cumulative)
 
 - **closed**: 1387
-- **pending**: 117
+- **pending**: 115
 - **solved**: 99
 - **hold**: 32
-- **open**: 19
-- **new**: 4
+- **open**: 22
+- **new**: 3
 
 ## Service (cumulative)
 
@@ -605,7 +605,7 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - [12527](https://tbpro.zendesk.com/agent/tickets/12527) · [new] · 2026-12-11T01:09 · Miffed at the Early Sign UP.
 - [12528](https://tbpro.zendesk.com/agent/tickets/12528) · [new] · 2026-12-11T01:55 · Account Deletion
 - [12532](https://tbpro.zendesk.com/agent/tickets/12532) · [new] · 2026-12-11T03:59 · One problem after the other
-- [12533](https://tbpro.zendesk.com/agent/tickets/12533) · [new] · 2026-12-11T04:44 · Missing DKIM TXT record for [domain] causing dkim=permerror
+- [12533](https://tbpro.zendesk.com/agent/tickets/12533) · [open] · 2026-12-11T04:44 · Missing DKIM TXT record for [domain] causing dkim=permerror
 
 ## Solved — last 24h
 
