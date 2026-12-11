@@ -1,6 +1,6 @@
 # Thundermail — Flight 8 Live Report · 2026-12-10
 
-_Updated: **2026-12-10 21:25 ET** · refreshes hourly_  
+_Updated: **2026-12-10 22:22 ET** · refreshes hourly_  
 _24h window: 2026-12-09T16:00 → 2026-12-10T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
@@ -9,12 +9,12 @@ Flight 8 is **day 123** of rollout — **35,000 invitees**, **1656 tickets** so 
 
 ## At a glance
 
-- **12** new tickets in last 24h · **23** solved in last 24h
+- **12** new tickets in last 24h · **22** solved in last 24h
 - **1656** tickets total since launch · contact rate **5%** of 35000 invitees
 - **CSAT (24h)**: 67%  (4 good / 2 bad)
 - **CSAT (since launch)**: 94%  (269 good / 17 bad)
 - **New FeatureOS ideas (24h)**: 3 · **since launch**: 100
-- **Median AHT**: 162.0h · mean 206.5h (proxy: updated_at − created_at, 99 solved tickets)
+- **Median AHT**: 162.0h · mean 206.7h (proxy: updated_at − created_at, 99 solved tickets)
 
 ## 🔎 Emerging patterns to investigate
 
@@ -488,10 +488,10 @@ Do I need this?  Cost too high.  In nursing home.  0 income._
 ## Status breakdown (cumulative)
 
 - **closed**: 1387
-- **pending**: 120
+- **pending**: 119
 - **solved**: 99
 - **hold**: 32
-- **open**: 16
+- **open**: 17
 - **new**: 2
 
 ## Service (cumulative)
@@ -650,7 +650,6 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - · [12362](https://tbpro.zendesk.com/agent/tickets/12362) · 2026-12-10T01:01 · Question
 - 👎 [11346](https://tbpro.zendesk.com/agent/tickets/11346) · 2026-12-10T01:01 · How Can I create a Contact List like for a mailing list for a club?
 - 👍 [12077](https://tbpro.zendesk.com/agent/tickets/12077) · 2026-12-10T01:35 · Thundermail Set-up
-- · [11778](https://tbpro.zendesk.com/agent/tickets/11778) · 2026-12-10T02:01 · Changement de téléphone 
 - · [12301](https://tbpro.zendesk.com/agent/tickets/12301) · 2026-12-10T15:02 · Can't upload files to "Send" from Firefox Developer Edition
 - · [12495](https://tbpro.zendesk.com/agent/tickets/12495) · 2026-12-10T15:11 · Invited to thunderbirdmail, logged in but documents not loading to accept ToS and Privacy
 - · [12108](https://tbpro.zendesk.com/agent/tickets/12108) · 2026-12-10T16:02 · Email verification step
