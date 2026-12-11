@@ -1,20 +1,26 @@
 # Thundermail — Flight 8 Live Report · 2026-12-11
 
-_Updated: **2026-12-11 05:18 ET** · refreshes hourly_  
+_Updated: **2026-12-11 06:17 ET** · refreshes hourly_  
 _24h window: 2026-12-10T16:00 → 2026-12-11T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
 
-Flight 8 is **day 124** of rollout — **35,000 invitees**, **1660 tickets** so far (4.7% contact rate). CSAT since launch: **94%**. Top theme: **Aliases**. **27 known problem(s)** being tracked.
+Flight 8 is **day 124** of rollout — **35,000 invitees**, **1662 tickets** so far (4.7% contact rate). CSAT since launch: **94%**. Top theme: **Aliases**. **27 known problem(s)** being tracked.
 
 ## At a glance
 
-- **11** new tickets in last 24h · **10** solved in last 24h
-- **1660** tickets total since launch · contact rate **5%** of 35000 invitees
+- **13** new tickets in last 24h · **10** solved in last 24h
+- **1662** tickets total since launch · contact rate **5%** of 35000 invitees
 - **CSAT (24h)**: 67%  (4 good / 2 bad)
 - **CSAT (since launch)**: 94%  (269 good / 17 bad)
 - **New FeatureOS ideas (24h)**: 0 · **since launch**: 100
 - **Median AHT**: 162.0h · mean 206.7h (proxy: updated_at − created_at, 99 solved tickets)
+
+## 🔎 Emerging patterns to investigate
+
+_Phrases appearing in 24h tickets at significantly above-baseline rates. If a row points at multiple new tickets and the phrase doesn't match an existing known problem, it's a candidate for a new one._
+
+- **"domain hosting"** — 2 tickets in 24h (123.0× baseline; baseline 2 cum) — [#12520](https://tbpro.zendesk.com/agent/tickets/12520), [#12541](https://tbpro.zendesk.com/agent/tickets/12541)
 
 ## Known problems — 27 problem(s), 232 incident(s)
 
@@ -478,12 +484,12 @@ _(none in last 24h)_
 - **solved**: 99
 - **hold**: 32
 - **open**: 23
-- **new**: 5
+- **new**: 7
 
 ## Service (cumulative)
 
-- **Account Hub**: 917
-- **Thundermail**: 612
+- **Account Hub**: 918
+- **Thundermail**: 613
 - **Send**: 35
 - **Appointment**: 20
 
@@ -553,6 +559,20 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 
 ## Tickets in last 24h — by theme
 
+### Other / uncategorized — 2 tickets
+
+- **[#12542](https://tbpro.zendesk.com/agent/tickets/12542)** · Depuis hier, l'appli réclame le mot de passe de mon adresse de courrier principale (ci-dessus). Refus systématique.
+  > Déblocage de mon compte.
+- **[#12539](https://tbpro.zendesk.com/agent/tickets/12539)** · 技術士
+  > パスワード を教えてください
+
+### Custom domain / DKIM / DNS — 2 tickets
+
+- **[#12541](https://tbpro.zendesk.com/agent/tickets/12541)** · Account Deletion
+  > Hi there, I'd like my thundermail account to be deleted. It's not that the product is not good, but I already have my own domain + email hosting so I just don't really need this…
+- **[#12533](https://tbpro.zendesk.com/agent/tickets/12533)** · Missing DKIM TXT record for [domain] causing dkim=permerror
+  > Subject: Missing DKIM TXT record for [domain] causing dkim=permerror Hello [name], My custom domain ([domain]) is configured with the two DKIM CNAME records (tm1._domainkey and…
+
 ### Aliases — 2 tickets
 
 - **[#12521](https://tbpro.zendesk.com/agent/tickets/12521)** · can't send email
@@ -564,16 +584,6 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 
 - **[#12540](https://tbpro.zendesk.com/agent/tickets/12540)** · Send setup fails in TB Desktop
   > Hello [name] I set up my Thundermail account in TB Desktop I get this error: "Thunderbird is blocking storage for Send." When I open it in a separate browser, it succeeds, but…
-
-### Other / uncategorized — 1 tickets
-
-- **[#12539](https://tbpro.zendesk.com/agent/tickets/12539)** · 技術士
-  > パスワード を教えてください
-
-### Custom domain / DKIM / DNS — 1 tickets
-
-- **[#12533](https://tbpro.zendesk.com/agent/tickets/12533)** · Missing DKIM TXT record for [domain] causing dkim=permerror
-  > Subject: Missing DKIM TXT record for [domain] causing dkim=permerror Hello [name], My custom domain ([domain]) is configured with the two DKIM CNAME records (tm1._domainkey and…
 
 ### MFA / two-factor — 1 tickets
 
@@ -618,6 +628,8 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - [12533](https://tbpro.zendesk.com/agent/tickets/12533) · [open] · 2026-12-11T04:44 · Missing DKIM TXT record for [domain] causing dkim=permerror
 - [12539](https://tbpro.zendesk.com/agent/tickets/12539) · [new] · 2026-12-11T10:05 · 技術士
 - [12540](https://tbpro.zendesk.com/agent/tickets/12540) · [new] · 2026-12-11T10:15 · Send setup fails in TB Desktop
+- [12541](https://tbpro.zendesk.com/agent/tickets/12541) · [new] · 2026-12-11T10:42 · Account Deletion
+- [12542](https://tbpro.zendesk.com/agent/tickets/12542) · [new] · 2026-12-11T11:01 · Depuis hier, l'appli réclame le mot de passe de mon adresse de courrier principale (ci-dessus). Refu
 
 ## Solved — last 24h
 
