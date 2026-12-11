@@ -1,16 +1,16 @@
 # Thundermail — Flight 8 Live Report · 2026-12-10
 
-_Updated: **2026-12-10 22:22 ET** · refreshes hourly_  
+_Updated: **2026-12-10 23:21 ET** · refreshes hourly_  
 _24h window: 2026-12-09T16:00 → 2026-12-10T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
 
-Flight 8 is **day 123** of rollout — **35,000 invitees**, **1656 tickets** so far (4.7% contact rate). CSAT since launch: **94%**. Top theme: **Aliases**. **27 known problem(s)** being tracked.
+Flight 8 is **day 123** of rollout — **35,000 invitees**, **1657 tickets** so far (4.7% contact rate). CSAT since launch: **94%**. Top theme: **Aliases**. **27 known problem(s)** being tracked.
 
 ## At a glance
 
 - **12** new tickets in last 24h · **22** solved in last 24h
-- **1656** tickets total since launch · contact rate **5%** of 35000 invitees
+- **1657** tickets total since launch · contact rate **5%** of 35000 invitees
 - **CSAT (24h)**: 67%  (4 good / 2 bad)
 - **CSAT (since launch)**: 94%  (269 good / 17 bad)
 - **New FeatureOS ideas (24h)**: 3 · **since launch**: 100
@@ -488,11 +488,11 @@ Do I need this?  Cost too high.  In nursing home.  0 income._
 ## Status breakdown (cumulative)
 
 - **closed**: 1387
-- **pending**: 119
+- **pending**: 118
 - **solved**: 99
 - **hold**: 32
-- **open**: 17
-- **new**: 2
+- **open**: 18
+- **new**: 3
 
 ## Service (cumulative)
 
@@ -579,6 +579,11 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - **[#12514](https://tbpro.zendesk.com/agent/tickets/12514)** · No puedo verificar mi correo de thundermail
   > Necesito verificar mi cuenta [email] , pero no me llega ningún aviso al correo para poder verificarlo
 
+### Email sending / receiving / SMTP / IMAP — 1 tickets
+
+- **[#12493](https://tbpro.zendesk.com/agent/tickets/12493)** · Failing to received emails - never fixed — why: **blocked** · how: **escalated**
+  > Delivery Status Notification (Failure) Inbox Mail Delivery Subsystem <[email]> Sun, Dec 6, 12:13 AM (4 days ago) to me Error Icon Message not delivered There was a problem…
+
 ### Account access issues — account recovery — 1 tickets
 
 - **[#12477](https://tbpro.zendesk.com/agent/tickets/12477)** · Change my recovery email — why: **change request** · how: **explained**
@@ -604,11 +609,6 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - **[#12495](https://tbpro.zendesk.com/agent/tickets/12495)** · Invited to thunderbirdmail, logged in but documents not loading to accept ToS and Privacy — why: **blocked** · how: **n/a**
   > I just created my login to thundermail but the documents are not visible to accept the Terms of Service and the privacy agreement. [Image attached], Email address…
 
-### Email sending / receiving / SMTP / IMAP — 1 tickets
-
-- **[#12493](https://tbpro.zendesk.com/agent/tickets/12493)** · Failing to received emails - never fixed — why: **blocked** · how: **escalated**
-  > Delivery Status Notification (Failure) Inbox Mail Delivery Subsystem <[email]> Sun, Dec 6, 12:13 AM (4 days ago) to me Error Icon Message not delivered There was a problem…
-
 ### Email migration / import — 1 tickets
 
 - **[#12492](https://tbpro.zendesk.com/agent/tickets/12492)** · Cancellation and full refund request — why: **change request** · how: **actioned**
@@ -632,7 +632,7 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - [12476](https://tbpro.zendesk.com/agent/tickets/12476) · [pending] · 2026-12-10T06:08 · Forgot username
 - [12477](https://tbpro.zendesk.com/agent/tickets/12477) · [open] · 2026-12-10T06:32 · Change my recovery email
 - [12492](https://tbpro.zendesk.com/agent/tickets/12492) · [pending] · 2026-12-10T12:06 · Cancellation and full refund request
-- [12493](https://tbpro.zendesk.com/agent/tickets/12493) · [pending] · 2026-12-10T12:14 · Failing to received emails - never fixed
+- [12493](https://tbpro.zendesk.com/agent/tickets/12493) · [open] · 2026-12-10T12:14 · Failing to received emails - never fixed
 - [12495](https://tbpro.zendesk.com/agent/tickets/12495) · [solved] · 2026-12-10T13:56 · Invited to thunderbirdmail, logged in but documents not loading to accept ToS and Privacy
 - [12496](https://tbpro.zendesk.com/agent/tickets/12496) · [pending] · 2026-12-10T13:57 · Forgot login
 - [12503](https://tbpro.zendesk.com/agent/tickets/12503) · [pending] · 2026-12-10T18:32 · cancel my membership
