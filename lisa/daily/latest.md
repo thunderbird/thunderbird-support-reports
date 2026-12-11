@@ -1,6 +1,6 @@
 # Thundermail — Flight 8 Live Report · 2026-12-11
 
-_Updated: **2026-12-11 11:20 ET** · refreshes hourly_  
+_Updated: **2026-12-11 12:17 ET** · refreshes hourly_  
 _24h window: 2026-12-10T16:00 → 2026-12-11T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
@@ -9,19 +9,19 @@ Flight 8 is **day 124** of rollout — **35,000 invitees**, **1665 tickets** so 
 
 ## At a glance
 
-- **16** new tickets in last 24h · **14** solved in last 24h
+- **16** new tickets in last 24h · **19** solved in last 24h
 - **1665** tickets total since launch · contact rate **5%** of 35000 invitees
-- **CSAT (24h)**: 67%  (4 good / 2 bad)
-- **CSAT (since launch)**: 94%  (269 good / 17 bad)
+- **CSAT (24h)**: 75%  (6 good / 2 bad)
+- **CSAT (since launch)**: 94%  (270 good / 17 bad)
 - **New FeatureOS ideas (24h)**: 0 · **since launch**: 100
-- **Median AHT**: 162.2h · mean 205.3h (proxy: updated_at − created_at, 102 solved tickets)
+- **Median AHT**: 161.8h · mean 208.6h (proxy: updated_at − created_at, 97 solved tickets)
 
 ## 🔎 Emerging patterns to investigate
 
 _Phrases appearing in 24h tickets at significantly above-baseline rates. If a row points at multiple new tickets and the phrase doesn't match an existing known problem, it's a candidate for a new one._
 
 - **"domain hosting"** — 2 tickets in 24h (123.0× baseline; baseline 2 cum) — [#12520](https://tbpro.zendesk.com/agent/tickets/12520), [#12541](https://tbpro.zendesk.com/agent/tickets/12541)
-- **"address correct"** — 2 tickets in 24h (49.2× baseline; baseline 5 cum) — [#12521](https://tbpro.zendesk.com/agent/tickets/12521), [#12543](https://tbpro.zendesk.com/agent/tickets/12543)
+- **"address verify address"** — 2 tickets in 24h (49.2× baseline; baseline 5 cum) — [#12521](https://tbpro.zendesk.com/agent/tickets/12521), [#12543](https://tbpro.zendesk.com/agent/tickets/12543)
 
 ## Known problems — 27 problem(s), 236 incident(s)
 
@@ -187,7 +187,7 @@ _Phrases appearing in 24h tickets at significantly above-baseline rates. If a ro
   - [#11956](https://tbpro.zendesk.com/agent/tickets/11956) · [closed] · 2026-11-30 · _Thundermail annual subscription refund request_
   - [#11962](https://tbpro.zendesk.com/agent/tickets/11962) · [closed] · 2026-11-30 · _refund request_
   - [#11968](https://tbpro.zendesk.com/agent/tickets/11968) · [solved] · 2026-11-30 · _Please cancel my subscription to Thundermail and issue a refund_
-  - [#11972](https://tbpro.zendesk.com/agent/tickets/11972) · [solved] · 2026-11-30 · _Cancellation & Refund_
+  - [#11972](https://tbpro.zendesk.com/agent/tickets/11972) · [closed] · 2026-11-30 · _Cancellation & Refund_
   - [#12034](https://tbpro.zendesk.com/agent/tickets/12034) · [solved] · 2026-12-01 · _Cancel account, refund_
   - [#12083](https://tbpro.zendesk.com/agent/tickets/12083) · [pending] · 2026-12-02 · _Personal Domain_
   - [#12088](https://tbpro.zendesk.com/agent/tickets/12088) · [solved] · 2026-12-02 · _Cancel Account _
@@ -349,7 +349,7 @@ _Phrases appearing in 24h tickets at significantly above-baseline rates. If a ro
 ### [#12450](https://tbpro.zendesk.com/agent/tickets/12450) · [hold] · [thunderbird-accounts 1141] /tos-privacy shows "Failed to load legal documents" and won't record acceptance until reload
 - 🔧 GitHub: [thunderbird/thunderbird-accounts#1141](https://github.com/thunderbird/thunderbird-accounts/issues/1141) · _`/tos-privacy` returned “Failed to load legal documents. Please try again later”_
 - 1 incident(s):
-  - [#12119](https://tbpro.zendesk.com/agent/tickets/12119) · [open] · 2026-12-03 · _Re: [Thundermail] Re: Servers and support_
+  - [#12119](https://tbpro.zendesk.com/agent/tickets/12119) · [solved] · 2026-12-03 · _Re: [Thundermail] Re: Servers and support_
 
 ### [#12460](https://tbpro.zendesk.com/agent/tickets/12460) · [hold] · [stormbox 268] Folder panel stays open after switching folders on mobile webmail
 - 🔧 GitHub: [thunderbird/stormbox#268](https://github.com/thunderbird/stormbox/issues/268) · _Mails display_
@@ -484,16 +484,16 @@ _(none in last 24h)_
 
 ## Status breakdown (cumulative)
 
-- **closed**: 1387
-- **pending**: 115
-- **solved**: 102
+- **closed**: 1393
+- **pending**: 116
+- **solved**: 97
 - **hold**: 36
-- **open**: 25
+- **open**: 23
 
 ## Service (cumulative)
 
-- **Account Hub**: 920
-- **Thundermail**: 616
+- **Account Hub**: 921
+- **Thundermail**: 615
 - **Send**: 34
 - **Appointment**: 20
 
@@ -514,7 +514,7 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - **request** + **redirected**: 56
 - **concerned** + **explained**: 41
 - **blocked** + **informed**: 35
-- **confused** + **—**: 19
+- **confused** + **—**: 20
 - **change request** + **explained**: 18
 - **blocked** + **—**: 14
 - **concerned** + **investigated**: 14
@@ -608,11 +608,6 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - **[#12532](https://tbpro.zendesk.com/agent/tickets/12532)** · One problem after the other
   > Hi there, I am currently getting a bit upset. There is all the support you promise, and all the requests for feedback, but the support I am getting is pathetic. I replied to your…
 
-### Early bird / invite / waitlist — 1 tickets
-
-- **[#12527](https://tbpro.zendesk.com/agent/tickets/12527)** · Miffed at the Early Sign UP.
-  > Breathe. You sent me an invite. So I use link and add BenjaminEdenfield as an email and chose a password. Click next/register/whatev. You send me an email to Update Your Account.…
-
 ### Account access issues — 1 tickets
 
 - **[#12526](https://tbpro.zendesk.com/agent/tickets/12526)** · Registration gone awry
@@ -622,6 +617,11 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 
 - **[#12528](https://tbpro.zendesk.com/agent/tickets/12528)** · Account Deletion — why: **change request** · how: **actioned**
   > Hi, Thundermail seems great but on reflection I really have no need for it, and the price seems fair for 30gb mail storage but I simply do not need anywhere near that much…
+
+### Early bird signup — 1 tickets
+
+- **[#12527](https://tbpro.zendesk.com/agent/tickets/12527)** · Miffed at the Early Sign UP. — why: **confused**
+  > Breathe. You sent me an invite. So I use link and add BenjaminEdenfield as an email and chose a password. Click next/register/whatev. You send me an email to Update Your Account.…
 
 ### Account creation / signup confusion — 1 tickets
 
@@ -635,7 +635,7 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - [12520](https://tbpro.zendesk.com/agent/tickets/12520) · [pending] · 2026-12-10T22:39 · Domain Hosting
 - [12521](https://tbpro.zendesk.com/agent/tickets/12521) · [hold] · 2026-12-10T22:49 · can't send email
 - [12526](https://tbpro.zendesk.com/agent/tickets/12526) · [open] · 2026-12-11T01:00 · Registration gone awry
-- [12527](https://tbpro.zendesk.com/agent/tickets/12527) · [open] · 2026-12-11T01:09 · Miffed at the Early Sign UP.
+- [12527](https://tbpro.zendesk.com/agent/tickets/12527) · [pending] · 2026-12-11T01:09 · Miffed at the Early Sign UP.
 - [12528](https://tbpro.zendesk.com/agent/tickets/12528) · [pending] · 2026-12-11T01:55 · Account Deletion
 - [12532](https://tbpro.zendesk.com/agent/tickets/12532) · [open] · 2026-12-11T03:59 · One problem after the other
 - [12533](https://tbpro.zendesk.com/agent/tickets/12533) · [open] · 2026-12-11T04:44 · Missing DKIM TXT record for [domain] causing dkim=permerror
@@ -663,6 +663,11 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - · [12274](https://tbpro.zendesk.com/agent/tickets/12274) · 2026-12-11T14:39 · Server-side Filters & Fowarding?
 - · [12162](https://tbpro.zendesk.com/agent/tickets/12162) · 2026-12-11T14:40 · Small nitpick/bug report - make the default 2FA account name more accurate
 - · [12495](https://tbpro.zendesk.com/agent/tickets/12495) · 2026-12-11T16:01 · Invited to thunderbirdmail, logged in but documents not loading to accept ToS and Privacy
+- · [12119](https://tbpro.zendesk.com/agent/tickets/12119) · 2026-12-11T16:34 · Re: [Thundermail] Re: Servers and support
+- · [12383](https://tbpro.zendesk.com/agent/tickets/12383) · 2026-12-11T17:02 · Please delete Account Subscription
+- · [12312](https://tbpro.zendesk.com/agent/tickets/12312) · 2026-12-11T17:02 · account
+- · [11649](https://tbpro.zendesk.com/agent/tickets/11649) · 2026-12-11T17:02 · my relay forwarded emails keep going to junk.
+- 👍 [12261](https://tbpro.zendesk.com/agent/tickets/12261) · 2026-12-11T17:11 · Can't send
 
 ---
 _**Legend:** 🔎 emerging pattern · 🔧 open GitHub issue · ✅ closed GitHub issue · 🔗 linked issue · 👍 positive CSAT · 👎 negative CSAT_
