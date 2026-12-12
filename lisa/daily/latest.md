@@ -1,20 +1,20 @@
 # Thundermail — Flight 8 Live Report · 2026-12-12
 
-_Updated: **2026-12-12 15:17 ET** · refreshes hourly_  
+_Updated: **2026-12-12 16:16 ET** · refreshes hourly_  
 _24h window: 2026-12-11T16:00 → 2026-12-12T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
 
-Flight 8 is **day 125** of rollout — **35,000 invitees**, **1672 tickets** so far (4.8% contact rate). CSAT since launch: **94%**. Top theme: **Aliases**. **27 known problem(s)** being tracked.
+Flight 8 is **day 125** of rollout — **35,000 invitees**, **1674 tickets** so far (4.8% contact rate). CSAT since launch: **94%**. Top theme: **Aliases**. **27 known problem(s)** being tracked.
 
 ## At a glance
 
-- **5** new tickets in last 24h · **25** solved in last 24h
-- **1672** tickets total since launch · contact rate **5%** of 35000 invitees
-- **CSAT (24h)**: 71%  (5 good / 2 bad)
-- **CSAT (since launch)**: 94%  (272 good / 17 bad)
+- **6** new tickets in last 24h · **24** solved in last 24h
+- **1674** tickets total since launch · contact rate **5%** of 35000 invitees
+- **CSAT (24h)**: 75%  (6 good / 2 bad)
+- **CSAT (since launch)**: 94%  (273 good / 17 bad)
 - **New FeatureOS ideas (24h)**: 0 · **since launch**: 100
-- **Median AHT**: 167.6h · mean 216.5h (proxy: updated_at − created_at, 85 solved tickets)
+- **Median AHT**: 169.8h · mean 219.2h (proxy: updated_at − created_at, 82 solved tickets)
 
 ## Known problems — 27 problem(s), 237 incident(s)
 
@@ -353,7 +353,7 @@ Flight 8 is **day 125** of rollout — **35,000 invitees**, **1672 tickets** so 
 ### [#12465](https://tbpro.zendesk.com/agent/tickets/12465) · [hold] · [thunderbird-accounts/1570] Adding a custom domain fails with a raw JSON SyntaxError instead of an error message
 - 🔧 GitHub: [thunderbird/thunderbird-accounts#1570](https://github.com/thunderbird/thunderbird-accounts/issues/1570) · _Title: Adding a custom domain shows a raw JSON SyntaxError instead of an error m_
 - 1 incident(s):
-  - [#12297](https://tbpro.zendesk.com/agent/tickets/12297) · [pending] · 2026-12-07 · _Connecting my 2 domains...._
+  - [#12297](https://tbpro.zendesk.com/agent/tickets/12297) · [open] · 2026-12-07 · _Connecting my 2 domains...._
 
 ## Other tickets linked to GitHub — 12 ticket(s) → 13 issue(s)
 
@@ -466,9 +466,10 @@ Herb Lippe
   - Reason: **I'm still waiting for a response** · Comment: _Hi,
 Do I need this?  Cost too high.  In nursing home.  0 income._
 
-## Refund & cancellation tickets (last 24h) — 0
+## Refund & cancellation tickets (last 24h) — 1
 
-_(none in last 24h)_
+- [12579](https://tbpro.zendesk.com/agent/tickets/12579) · [new] · _full refund within 14 days_
+  > I am on the last day of my eligibility to request a refund of Thundermail that is why i have logged this as urgent.
 
 ## New ideas on FeatureOS
 
@@ -478,16 +479,16 @@ _(none in last 24h)_
 
 ## Status breakdown (cumulative)
 
-- **closed**: 1425
-- **pending**: 107
-- **solved**: 86
+- **closed**: 1430
+- **pending**: 103
+- **solved**: 83
 - **hold**: 34
-- **open**: 16
-- **new**: 4
+- **open**: 18
+- **new**: 6
 
 ## Service (cumulative)
 
-- **Account Hub**: 927
+- **Account Hub**: 929
 - **Thundermail**: 616
 - **Send**: 35
 - **Appointment**: 20
@@ -566,6 +567,11 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - **[#12570](https://tbpro.zendesk.com/agent/tickets/12570)** · Necesito poder ingresar de mi equipo móvil 
   > Desde ingreso desde mi equipo móvil al aplicativo
 
+### Privacy / data / jurisdiction concerns — 1 tickets
+
+- **[#12578](https://tbpro.zendesk.com/agent/tickets/12578)** · Please delete my account
+  > I haven't been using this account at all. I'm happy to just leave the $72 as a donation to Mozilla/Thunderbird, since I have long used Thunderbird on the desktop. I've already…
+
 ### Subscription / billing / refund / cancel — 1 tickets
 
 - **[#12575](https://tbpro.zendesk.com/agent/tickets/12575)** · Cannot Subscribe to Thundermail
@@ -588,6 +594,7 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - [12571](https://tbpro.zendesk.com/agent/tickets/12571) · [open] · 2026-12-12T11:10 · Re: [Thundermail] Re: User-configurable Filters
 - [12575](https://tbpro.zendesk.com/agent/tickets/12575) · [new] · 2026-12-12T14:53 · Cannot Subscribe to Thundermail
 - [12577](https://tbpro.zendesk.com/agent/tickets/12577) · [new] · 2026-12-12T17:59 · resources to store data
+- [12578](https://tbpro.zendesk.com/agent/tickets/12578) · [new] · 2026-12-12T20:55 · Please delete my account
 
 ## Solved — last 24h
 
@@ -609,7 +616,6 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - · [12220](https://tbpro.zendesk.com/agent/tickets/12220) · 2026-12-12T19:02 · Trouble signing in
 - · [12156](https://tbpro.zendesk.com/agent/tickets/12156) · 2026-12-12T19:02 · having great difficulty just to simply open my email in THUNDERBIRD.....my prefer email account. why
 - · [12068](https://tbpro.zendesk.com/agent/tickets/12068) · 2026-12-12T19:02 · With out check 
-- · [12224](https://tbpro.zendesk.com/agent/tickets/12224) · 2026-12-12T20:01 · E-Mail Name
 - · [12231](https://tbpro.zendesk.com/agent/tickets/12231) · 2026-12-12T20:02 · Forgot Password
 - · [12212](https://tbpro.zendesk.com/agent/tickets/12212) · 2026-12-12T20:02 · Thundermail sign up
 - · [12175](https://tbpro.zendesk.com/agent/tickets/12175) · 2026-12-12T20:02 · Synchronisation of calenders
