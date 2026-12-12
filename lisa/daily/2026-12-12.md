@@ -1,20 +1,20 @@
 # Thundermail — Flight 8 Live Report · 2026-12-12
 
-_Updated: **2026-12-12 17:16 ET** · refreshes hourly_  
+_Updated: **2026-12-12 18:15 ET** · refreshes hourly_  
 _24h window: 2026-12-11T16:00 → 2026-12-12T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
 
-Flight 8 is **day 125** of rollout — **35,000 invitees**, **1674 tickets** so far (4.8% contact rate). CSAT since launch: **94%**. Top theme: **Aliases**. **27 known problem(s)** being tracked.
+Flight 8 is **day 125** of rollout — **35,000 invitees**, **1675 tickets** so far (4.8% contact rate). CSAT since launch: **94%**. Top theme: **Aliases**. **27 known problem(s)** being tracked.
 
 ## At a glance
 
 - **6** new tickets in last 24h · **24** solved in last 24h
-- **1674** tickets total since launch · contact rate **5%** of 35000 invitees
+- **1675** tickets total since launch · contact rate **5%** of 35000 invitees
 - **CSAT (24h)**: 75%  (6 good / 2 bad)
-- **CSAT (since launch)**: 94%  (273 good / 17 bad)
+- **CSAT (since launch)**: 94%  (274 good / 17 bad)
 - **New FeatureOS ideas (24h)**: 0 · **since launch**: 100
-- **Median AHT**: 171.9h · mean 221.2h (proxy: updated_at − created_at, 83 solved tickets)
+- **Median AHT**: 171.5h · mean 219.2h (proxy: updated_at − created_at, 86 solved tickets)
 
 ## Known problems — 27 problem(s), 237 incident(s)
 
@@ -186,8 +186,8 @@ Flight 8 is **day 125** of rollout — **35,000 invitees**, **1674 tickets** so 
   - [#12088](https://tbpro.zendesk.com/agent/tickets/12088) · [closed] · 2026-12-02 · _Cancel Account _
   - [#12146](https://tbpro.zendesk.com/agent/tickets/12146) · [solved] · 2026-12-03 · _Cancel Thundermail_
   - [#12155](https://tbpro.zendesk.com/agent/tickets/12155) · [closed] · 2026-12-03 · _Early Bird Subscription Refund Request_
-  - [#12248](https://tbpro.zendesk.com/agent/tickets/12248) · [pending] · 2026-12-06 · _Refund and Cancel_
-  - [#12267](https://tbpro.zendesk.com/agent/tickets/12267) · [pending] · 2026-12-07 · _Refund / Close account_
+  - [#12248](https://tbpro.zendesk.com/agent/tickets/12248) · [solved] · 2026-12-06 · _Refund and Cancel_
+  - [#12267](https://tbpro.zendesk.com/agent/tickets/12267) · [solved] · 2026-12-07 · _Refund / Close account_
   - [#12287](https://tbpro.zendesk.com/agent/tickets/12287) · [pending] · 2026-12-07 · _Paid Thundermail_
   - [#12312](https://tbpro.zendesk.com/agent/tickets/12312) · [solved] · 2026-12-07 · _account_
   - [#12365](https://tbpro.zendesk.com/agent/tickets/12365) · [pending] · 2026-12-08 · _Refund for Subscription for thunderbird beta_
@@ -466,10 +466,12 @@ Herb Lippe
   - Reason: **I'm still waiting for a response** · Comment: _Hi,
 Do I need this?  Cost too high.  In nursing home.  0 income._
 
-## Refund & cancellation tickets (last 24h) — 1
+## Refund & cancellation tickets (last 24h) — 2
 
 - [12579](https://tbpro.zendesk.com/agent/tickets/12579) · [new] · _full refund within 14 days_
   > I am on the last day of my eligibility to request a refund of Thundermail that is why i have logged this as urgent.
+- [12582](https://tbpro.zendesk.com/agent/tickets/12582) · [new] · _Account Cancellation and Refund_
+  > I signed up for the Thundermail Early Bird on December 3rd and have realized that, as good as the mission is, I'm not willing to wait for the user experience to mature enough to support it in the time being. I have…
 
 ## New ideas on FeatureOS
 
@@ -479,16 +481,16 @@ Do I need this?  Cost too high.  In nursing home.  0 income._
 
 ## Status breakdown (cumulative)
 
-- **closed**: 1433
-- **pending**: 99
-- **solved**: 84
+- **closed**: 1435
+- **pending**: 93
+- **solved**: 87
 - **hold**: 34
-- **open**: 18
-- **new**: 6
+- **open**: 19
+- **new**: 7
 
 ## Service (cumulative)
 
-- **Account Hub**: 929
+- **Account Hub**: 930
 - **Thundermail**: 616
 - **Send**: 35
 - **Appointment**: 20
