@@ -1,20 +1,20 @@
 # Thundermail — Flight 8 Live Report · 2026-12-12
 
-_Updated: **2026-12-12 09:16 ET** · refreshes hourly_  
+_Updated: **2026-12-12 10:16 ET** · refreshes hourly_  
 _24h window: 2026-12-11T16:00 → 2026-12-12T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
 
-Flight 8 is **day 125** of rollout — **35,000 invitees**, **1670 tickets** so far (4.8% contact rate). CSAT since launch: **94%**. Top theme: **Aliases**. **27 known problem(s)** being tracked.
+Flight 8 is **day 125** of rollout — **35,000 invitees**, **1671 tickets** so far (4.8% contact rate). CSAT since launch: **94%**. Top theme: **Aliases**. **27 known problem(s)** being tracked.
 
 ## At a glance
 
-- **3** new tickets in last 24h · **2** solved in last 24h
-- **1670** tickets total since launch · contact rate **5%** of 35000 invitees
+- **4** new tickets in last 24h · **6** solved in last 24h
+- **1671** tickets total since launch · contact rate **5%** of 35000 invitees
 - **CSAT (24h)**: 50%  (1 good / 1 bad)
 - **CSAT (since launch)**: 94%  (271 good / 17 bad)
 - **New FeatureOS ideas (24h)**: 0 · **since launch**: 100
-- **Median AHT**: 161.7h · mean 212.0h (proxy: updated_at − created_at, 84 solved tickets)
+- **Median AHT**: 162.0h · mean 213.8h (proxy: updated_at − created_at, 85 solved tickets)
 
 ## Known problems — 27 problem(s), 237 incident(s)
 
@@ -337,7 +337,7 @@ Flight 8 is **day 125** of rollout — **35,000 invitees**, **1670 tickets** so 
 ### [#12142](https://tbpro.zendesk.com/agent/tickets/12142) · [hold] · [Tracker] Custom Domain DKIM Public Keys Not Provisioned on `[domain]`
 - 3 incident(s):
   - [#12092](https://tbpro.zendesk.com/agent/tickets/12092) · [solved] · 2026-12-02 · _DKIM keys missing for saidani.tn_
-  - [#12126](https://tbpro.zendesk.com/agent/tickets/12126) · [pending] · 2026-12-03 · _Custom domain DKIM authentication failure. Public keys unavailable ([domain])_
+  - [#12126](https://tbpro.zendesk.com/agent/tickets/12126) · [solved] · 2026-12-03 · _Custom domain DKIM authentication failure. Public keys unavailable ([domain])_
   - [#12160](https://tbpro.zendesk.com/agent/tickets/12160) · [solved] · 2026-12-04 · _tm2 No DKIM key_
 
 ### [#12450](https://tbpro.zendesk.com/agent/tickets/12450) · [hold] · [thunderbird-accounts 1141] /tos-privacy shows "Failed to load legal documents" and won't record acceptance until reload
@@ -478,17 +478,17 @@ _(none in last 24h)_
 
 ## Status breakdown (cumulative)
 
-- **closed**: 1409
-- **pending**: 127
-- **solved**: 84
+- **closed**: 1410
+- **pending**: 125
+- **solved**: 85
 - **hold**: 35
 - **open**: 13
-- **new**: 2
+- **new**: 3
 
 ## Service (cumulative)
 
 - **Account Hub**: 926
-- **Thundermail**: 615
+- **Thundermail**: 616
 - **Send**: 35
 - **Appointment**: 20
 
@@ -559,6 +559,11 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 
 ## Tickets in last 24h — by theme
 
+### Subscription / billing / refund / cancel — 1 tickets
+
+- **[#12575](https://tbpro.zendesk.com/agent/tickets/12575)** · Cannot Subscribe to Thundermail
+  > When I try to subscribe to Thundermail, the payment screen is blank and does not load.
+
 ### Email Protocols (IMAP/SMTP/POP) — 1 tickets
 
 - **[#12571](https://tbpro.zendesk.com/agent/tickets/12571)** · Re: [Thundermail] Re: User-configurable Filters — why: **curious** · how: **informed**
@@ -579,11 +584,16 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - [12568](https://tbpro.zendesk.com/agent/tickets/12568) · [new] · 2026-12-12T01:22 · Delete
 - [12570](https://tbpro.zendesk.com/agent/tickets/12570) · [new] · 2026-12-12T10:47 · Necesito poder ingresar de mi equipo móvil 
 - [12571](https://tbpro.zendesk.com/agent/tickets/12571) · [open] · 2026-12-12T11:10 · Re: [Thundermail] Re: User-configurable Filters
+- [12575](https://tbpro.zendesk.com/agent/tickets/12575) · [new] · 2026-12-12T14:53 · Cannot Subscribe to Thundermail
 
 ## Solved — last 24h
 
 - · [11653](https://tbpro.zendesk.com/agent/tickets/11653) · 2026-12-11T21:47 · Invalid Aliases with * Outreach Tracker
 - · [11965](https://tbpro.zendesk.com/agent/tickets/11965) · 2026-12-11T22:02 · Paid Early Bird account still shows "payment is being processed"
+- · [12274](https://tbpro.zendesk.com/agent/tickets/12274) · 2026-12-12T15:01 · Server-side Filters & Fowarding?
+- · [12162](https://tbpro.zendesk.com/agent/tickets/12162) · 2026-12-12T15:01 · Small nitpick/bug report - make the default 2FA account name more accurate
+- · [12126](https://tbpro.zendesk.com/agent/tickets/12126) · 2026-12-12T15:01 · Custom domain DKIM authentication failure. Public keys unavailable ([domain])
+- · [12104](https://tbpro.zendesk.com/agent/tickets/12104) · 2026-12-12T15:01 · Connection error
 
 ---
 _**Legend:** 🔎 emerging pattern · 🔧 open GitHub issue · ✅ closed GitHub issue · 🔗 linked issue · 👍 positive CSAT · 👎 negative CSAT_
