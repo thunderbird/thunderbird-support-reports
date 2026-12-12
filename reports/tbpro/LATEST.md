@@ -1,6 +1,6 @@
 # Thundermail — Flight 8 Live Report · 2026-12-12
 
-_Updated: **2026-12-12 13:20 ET** · refreshes hourly_  
+_Updated: **2026-12-12 14:15 ET** · refreshes hourly_  
 _24h window: 2026-12-11T16:00 → 2026-12-12T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
@@ -9,12 +9,12 @@ Flight 8 is **day 125** of rollout — **35,000 invitees**, **1672 tickets** so 
 
 ## At a glance
 
-- **5** new tickets in last 24h · **14** solved in last 24h
+- **5** new tickets in last 24h · **18** solved in last 24h
 - **1672** tickets total since launch · contact rate **5%** of 35000 invitees
 - **CSAT (24h)**: 67%  (2 good / 1 bad)
 - **CSAT (since launch)**: 94%  (271 good / 17 bad)
 - **New FeatureOS ideas (24h)**: 0 · **since launch**: 100
-- **Median AHT**: 164.0h · mean 209.1h (proxy: updated_at − created_at, 88 solved tickets)
+- **Median AHT**: 165.0h · mean 210.0h (proxy: updated_at − created_at, 90 solved tickets)
 
 ## Known problems — 27 problem(s), 237 incident(s)
 
@@ -185,7 +185,7 @@ Flight 8 is **day 125** of rollout — **35,000 invitees**, **1672 tickets** so 
   - [#12083](https://tbpro.zendesk.com/agent/tickets/12083) · [pending] · 2026-12-02 · _Personal Domain_
   - [#12088](https://tbpro.zendesk.com/agent/tickets/12088) · [solved] · 2026-12-02 · _Cancel Account _
   - [#12146](https://tbpro.zendesk.com/agent/tickets/12146) · [solved] · 2026-12-03 · _Cancel Thundermail_
-  - [#12155](https://tbpro.zendesk.com/agent/tickets/12155) · [solved] · 2026-12-03 · _Early Bird Subscription Refund Request_
+  - [#12155](https://tbpro.zendesk.com/agent/tickets/12155) · [closed] · 2026-12-03 · _Early Bird Subscription Refund Request_
   - [#12248](https://tbpro.zendesk.com/agent/tickets/12248) · [pending] · 2026-12-06 · _Refund and Cancel_
   - [#12267](https://tbpro.zendesk.com/agent/tickets/12267) · [pending] · 2026-12-07 · _Refund / Close account_
   - [#12287](https://tbpro.zendesk.com/agent/tickets/12287) · [pending] · 2026-12-07 · _Paid Thundermail_
@@ -478,9 +478,9 @@ _(none in last 24h)_
 
 ## Status breakdown (cumulative)
 
-- **closed**: 1413
-- **pending**: 117
-- **solved**: 89
+- **closed**: 1415
+- **pending**: 113
+- **solved**: 91
 - **hold**: 34
 - **open**: 15
 - **new**: 4
@@ -605,6 +605,10 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - · [12199](https://tbpro.zendesk.com/agent/tickets/12199) · 2026-12-12T18:01 · What is my address
 - · [12187](https://tbpro.zendesk.com/agent/tickets/12187) · 2026-12-12T18:01 · I can't subscribe; the software keeping cycling me around.
 - · [11647](https://tbpro.zendesk.com/agent/tickets/11647) · 2026-12-12T18:01 · Adding family members
+- · [12243](https://tbpro.zendesk.com/agent/tickets/12243) · 2026-12-12T19:02 · Setting up custom domain
+- · [12220](https://tbpro.zendesk.com/agent/tickets/12220) · 2026-12-12T19:02 · Trouble signing in
+- · [12156](https://tbpro.zendesk.com/agent/tickets/12156) · 2026-12-12T19:02 · having great difficulty just to simply open my email in THUNDERBIRD.....my prefer email account. why
+- · [12068](https://tbpro.zendesk.com/agent/tickets/12068) · 2026-12-12T19:02 · With out check 
 
 ---
 _**Legend:** 🔎 emerging pattern · 🔧 open GitHub issue · ✅ closed GitHub issue · 🔗 linked issue · 👍 positive CSAT · 👎 negative CSAT_
