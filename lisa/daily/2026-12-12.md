@@ -1,6 +1,6 @@
 # Thundermail — Flight 8 Live Report · 2026-12-12
 
-_Updated: **2026-12-12 11:18 ET** · refreshes hourly_  
+_Updated: **2026-12-12 12:15 ET** · refreshes hourly_  
 _24h window: 2026-12-11T16:00 → 2026-12-12T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
@@ -9,12 +9,12 @@ Flight 8 is **day 125** of rollout — **35,000 invitees**, **1671 tickets** so 
 
 ## At a glance
 
-- **4** new tickets in last 24h · **7** solved in last 24h
+- **4** new tickets in last 24h · **11** solved in last 24h
 - **1671** tickets total since launch · contact rate **5%** of 35000 invitees
 - **CSAT (24h)**: 67%  (2 good / 1 bad)
 - **CSAT (since launch)**: 94%  (271 good / 17 bad)
 - **New FeatureOS ideas (24h)**: 0 · **since launch**: 100
-- **Median AHT**: 162.2h · mean 215.9h (proxy: updated_at − created_at, 84 solved tickets)
+- **Median AHT**: 162.4h · mean 206.8h (proxy: updated_at − created_at, 85 solved tickets)
 
 ## Known problems — 27 problem(s), 237 incident(s)
 
@@ -204,7 +204,7 @@ Flight 8 is **day 125** of rollout — **35,000 invitees**, **1671 tickets** so 
 ### [#8686](https://tbpro.zendesk.com/agent/tickets/8686) · [hold] · [stormbox/131] Aliases are not tied to JMAP identities
 - ✅ GitHub: [thunderbird/stormbox#131](https://github.com/thunderbird/stormbox/issues/131) · _Aliases are not tied to JMAP identities_
 - 1 incident(s):
-  - [#8399](https://tbpro.zendesk.com/agent/tickets/8399) · [pending] · 2026-09-05 · _Alias and Pro Email Address_
+  - [#8399](https://tbpro.zendesk.com/agent/tickets/8399) · [solved] · 2026-09-05 · _Alias and Pro Email Address_
 
 ### [#8715](https://tbpro.zendesk.com/agent/tickets/8715) · [closed] · [private-issue-tracking/54] Unsubscribed users can access Thundermail via Thunderbird
 - 2 incident(s):
@@ -478,9 +478,9 @@ _(none in last 24h)_
 
 ## Status breakdown (cumulative)
 
-- **closed**: 1412
-- **pending**: 124
-- **solved**: 84
+- **closed**: 1413
+- **pending**: 121
+- **solved**: 86
 - **hold**: 35
 - **open**: 13
 - **new**: 3
@@ -595,6 +595,10 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - · [12126](https://tbpro.zendesk.com/agent/tickets/12126) · 2026-12-12T15:01 · Custom domain DKIM authentication failure. Public keys unavailable ([domain])
 - · [12104](https://tbpro.zendesk.com/agent/tickets/12104) · 2026-12-12T15:01 · Connection error
 - · [12001](https://tbpro.zendesk.com/agent/tickets/12001) · 2026-12-12T16:01 · Tbird spawns a browser tab for account that has been wiped
+- · [12119](https://tbpro.zendesk.com/agent/tickets/12119) · 2026-12-12T17:02 · Re: [Thundermail] Re: Servers and support
+- · [12186](https://tbpro.zendesk.com/agent/tickets/12186) · 2026-12-12T17:02 · i can't sign into thundermail.
+- · [12036](https://tbpro.zendesk.com/agent/tickets/12036) · 2026-12-12T17:02 · Payment account email
+- · [8399](https://tbpro.zendesk.com/agent/tickets/8399) · 2026-12-12T17:02 · Alias and Pro Email Address
 
 ---
 _**Legend:** 🔎 emerging pattern · 🔧 open GitHub issue · ✅ closed GitHub issue · 🔗 linked issue · 👍 positive CSAT · 👎 negative CSAT_
