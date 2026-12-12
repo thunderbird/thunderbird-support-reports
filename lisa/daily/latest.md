@@ -1,6 +1,6 @@
 # Thundermail — Flight 8 Live Report · 2026-12-12
 
-_Updated: **2026-12-12 16:16 ET** · refreshes hourly_  
+_Updated: **2026-12-12 17:16 ET** · refreshes hourly_  
 _24h window: 2026-12-11T16:00 → 2026-12-12T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
@@ -14,7 +14,7 @@ Flight 8 is **day 125** of rollout — **35,000 invitees**, **1674 tickets** so 
 - **CSAT (24h)**: 75%  (6 good / 2 bad)
 - **CSAT (since launch)**: 94%  (273 good / 17 bad)
 - **New FeatureOS ideas (24h)**: 0 · **since launch**: 100
-- **Median AHT**: 169.8h · mean 219.2h (proxy: updated_at − created_at, 82 solved tickets)
+- **Median AHT**: 171.9h · mean 221.2h (proxy: updated_at − created_at, 83 solved tickets)
 
 ## Known problems — 27 problem(s), 237 incident(s)
 
@@ -28,7 +28,7 @@ Flight 8 is **day 125** of rollout — **35,000 invitees**, **1674 tickets** so 
   - [#10641](https://tbpro.zendesk.com/agent/tickets/10641) · [closed] · 2026-10-31 · _Thundermail acces_
   - [#10848](https://tbpro.zendesk.com/agent/tickets/10848) · [closed] · 2026-11-05 · _password_
   - [#12103](https://tbpro.zendesk.com/agent/tickets/12103) · [solved] · 2026-12-02 · _How do I verify my account_
-  - [#12144](https://tbpro.zendesk.com/agent/tickets/12144) · [pending] · 2026-12-03 · _Can't sign in after setting up my password_
+  - [#12144](https://tbpro.zendesk.com/agent/tickets/12144) · [solved] · 2026-12-03 · _Can't sign in after setting up my password_
 
 ### [#6905](https://tbpro.zendesk.com/agent/tickets/6905) · [closed] · [stormbox/60] Missing Custom Aliases from 'From' dropdown in Webmail
 - ✅ GitHub: [thunderbird/stormbox#60](https://github.com/thunderbird/stormbox/issues/60) · _Webmail - no mail from own domain_
@@ -479,9 +479,9 @@ Do I need this?  Cost too high.  In nursing home.  0 income._
 
 ## Status breakdown (cumulative)
 
-- **closed**: 1430
-- **pending**: 103
-- **solved**: 83
+- **closed**: 1433
+- **pending**: 99
+- **solved**: 84
 - **hold**: 34
 - **open**: 18
 - **new**: 6
