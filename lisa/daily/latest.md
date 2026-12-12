@@ -1,20 +1,20 @@
 # Thundermail — Flight 8 Live Report · 2026-12-12
 
-_Updated: **2026-12-12 12:15 ET** · refreshes hourly_  
+_Updated: **2026-12-12 13:20 ET** · refreshes hourly_  
 _24h window: 2026-12-11T16:00 → 2026-12-12T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
 
-Flight 8 is **day 125** of rollout — **35,000 invitees**, **1671 tickets** so far (4.8% contact rate). CSAT since launch: **94%**. Top theme: **Aliases**. **27 known problem(s)** being tracked.
+Flight 8 is **day 125** of rollout — **35,000 invitees**, **1672 tickets** so far (4.8% contact rate). CSAT since launch: **94%**. Top theme: **Aliases**. **27 known problem(s)** being tracked.
 
 ## At a glance
 
-- **4** new tickets in last 24h · **11** solved in last 24h
-- **1671** tickets total since launch · contact rate **5%** of 35000 invitees
+- **5** new tickets in last 24h · **14** solved in last 24h
+- **1672** tickets total since launch · contact rate **5%** of 35000 invitees
 - **CSAT (24h)**: 67%  (2 good / 1 bad)
 - **CSAT (since launch)**: 94%  (271 good / 17 bad)
 - **New FeatureOS ideas (24h)**: 0 · **since launch**: 100
-- **Median AHT**: 162.4h · mean 206.8h (proxy: updated_at − created_at, 85 solved tickets)
+- **Median AHT**: 164.0h · mean 209.1h (proxy: updated_at − created_at, 88 solved tickets)
 
 ## Known problems — 27 problem(s), 237 incident(s)
 
@@ -327,7 +327,7 @@ Flight 8 is **day 125** of rollout — **35,000 invitees**, **1671 tickets** so 
 - 3 incident(s):
   - [#12031](https://tbpro.zendesk.com/agent/tickets/12031) · [open] · 2026-12-01 · _Catch-all SMTP sending fails_
   - [#12521](https://tbpro.zendesk.com/agent/tickets/12521) · [hold] · 2026-12-10 · _can't send email_
-  - [#12543](https://tbpro.zendesk.com/agent/tickets/12543) · [hold] · 2026-12-11 · _Cannot send from my Catch-All alias anymore_
+  - [#12543](https://tbpro.zendesk.com/agent/tickets/12543) · [open] · 2026-12-11 · _Cannot send from my Catch-All alias anymore_
 
 ### [#12102](https://tbpro.zendesk.com/agent/tickets/12102) · [hold] · [stormbox/81] Webmail users can 'see' previously logged in Thundermail account
 - 🔧 GitHub: [thunderbird/stormbox#81](https://github.com/thunderbird/stormbox/issues/81) · _Use an independent browser database per signed-in user_
@@ -479,15 +479,15 @@ _(none in last 24h)_
 ## Status breakdown (cumulative)
 
 - **closed**: 1413
-- **pending**: 121
-- **solved**: 86
-- **hold**: 35
-- **open**: 13
-- **new**: 3
+- **pending**: 117
+- **solved**: 89
+- **hold**: 34
+- **open**: 15
+- **new**: 4
 
 ## Service (cumulative)
 
-- **Account Hub**: 926
+- **Account Hub**: 927
 - **Thundermail**: 616
 - **Send**: 35
 - **Appointment**: 20
@@ -559,6 +559,13 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 
 ## Tickets in last 24h — by theme
 
+### Other / uncategorized — 2 tickets
+
+- **[#12577](https://tbpro.zendesk.com/agent/tickets/12577)** · resources to store data
+  > Will there be any options similar to microsoft word or microsoft office. I am seeking something like a chart or spread sheet to keep recipes. Thanks.
+- **[#12570](https://tbpro.zendesk.com/agent/tickets/12570)** · Necesito poder ingresar de mi equipo móvil 
+  > Desde ingreso desde mi equipo móvil al aplicativo
+
 ### Subscription / billing / refund / cancel — 1 tickets
 
 - **[#12575](https://tbpro.zendesk.com/agent/tickets/12575)** · Cannot Subscribe to Thundermail
@@ -568,11 +575,6 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 
 - **[#12571](https://tbpro.zendesk.com/agent/tickets/12571)** · Re: [Thundermail] Re: User-configurable Filters — why: **curious** · how: **informed**
   > This is a follow-up to your previous request #11513 "User-configurable Filters" Hi [name] used Thunderbird filters before and they are some of the most powerful I've seen. When I…
-
-### Other / uncategorized — 1 tickets
-
-- **[#12570](https://tbpro.zendesk.com/agent/tickets/12570)** · Necesito poder ingresar de mi equipo móvil 
-  > Desde ingreso desde mi equipo móvil al aplicativo
 
 ### App setup / configuration — 1 tickets
 
@@ -585,6 +587,7 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - [12570](https://tbpro.zendesk.com/agent/tickets/12570) · [new] · 2026-12-12T10:47 · Necesito poder ingresar de mi equipo móvil 
 - [12571](https://tbpro.zendesk.com/agent/tickets/12571) · [open] · 2026-12-12T11:10 · Re: [Thundermail] Re: User-configurable Filters
 - [12575](https://tbpro.zendesk.com/agent/tickets/12575) · [new] · 2026-12-12T14:53 · Cannot Subscribe to Thundermail
+- [12577](https://tbpro.zendesk.com/agent/tickets/12577) · [new] · 2026-12-12T17:59 · resources to store data
 
 ## Solved — last 24h
 
@@ -599,6 +602,9 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - · [12186](https://tbpro.zendesk.com/agent/tickets/12186) · 2026-12-12T17:02 · i can't sign into thundermail.
 - · [12036](https://tbpro.zendesk.com/agent/tickets/12036) · 2026-12-12T17:02 · Payment account email
 - · [8399](https://tbpro.zendesk.com/agent/tickets/8399) · 2026-12-12T17:02 · Alias and Pro Email Address
+- · [12199](https://tbpro.zendesk.com/agent/tickets/12199) · 2026-12-12T18:01 · What is my address
+- · [12187](https://tbpro.zendesk.com/agent/tickets/12187) · 2026-12-12T18:01 · I can't subscribe; the software keeping cycling me around.
+- · [11647](https://tbpro.zendesk.com/agent/tickets/11647) · 2026-12-12T18:01 · Adding family members
 
 ---
 _**Legend:** 🔎 emerging pattern · 🔧 open GitHub issue · ✅ closed GitHub issue · 🔗 linked issue · 👍 positive CSAT · 👎 negative CSAT_
