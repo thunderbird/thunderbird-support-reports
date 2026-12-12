@@ -1,6 +1,6 @@
 # Thundermail — Flight 8 Live Report · 2026-12-11
 
-_Updated: **2026-12-11 21:23 ET** · refreshes hourly_  
+_Updated: **2026-12-11 22:20 ET** · refreshes hourly_  
 _24h window: 2026-12-10T16:00 → 2026-12-11T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
@@ -14,14 +14,14 @@ Flight 8 is **day 124** of rollout — **35,000 invitees**, **1668 tickets** so 
 - **CSAT (24h)**: 88%  (7 good / 1 bad)
 - **CSAT (since launch)**: 94%  (271 good / 17 bad)
 - **New FeatureOS ideas (24h)**: 0 · **since launch**: 100
-- **Median AHT**: 161.9h · mean 214.1h (proxy: updated_at − created_at, 86 solved tickets)
+- **Median AHT**: 161.7h · mean 212.0h (proxy: updated_at − created_at, 84 solved tickets)
 
 ## 🔎 Emerging patterns to investigate
 
 _Phrases appearing in 24h tickets at significantly above-baseline rates. If a row points at multiple new tickets and the phrase doesn't match an existing known problem, it's a candidate for a new one._
 
 - **"domain hosting"** — 2 tickets in 24h (123.0× baseline; baseline 2 cum) — [#12520](https://tbpro.zendesk.com/agent/tickets/12520), [#12541](https://tbpro.zendesk.com/agent/tickets/12541)
-- **"address correct"** — 2 tickets in 24h (49.2× baseline; baseline 5 cum) — [#12521](https://tbpro.zendesk.com/agent/tickets/12521), [#12543](https://tbpro.zendesk.com/agent/tickets/12543)
+- **"responded allowed send"** — 2 tickets in 24h (49.2× baseline; baseline 5 cum) — [#12521](https://tbpro.zendesk.com/agent/tickets/12521), [#12543](https://tbpro.zendesk.com/agent/tickets/12543)
 
 ## Known problems — 27 problem(s), 237 incident(s)
 
@@ -485,11 +485,11 @@ _(none in last 24h)_
 
 ## Status breakdown (cumulative)
 
-- **closed**: 1407
-- **pending**: 128
-- **solved**: 86
+- **closed**: 1409
+- **pending**: 127
+- **solved**: 84
 - **hold**: 35
-- **open**: 11
+- **open**: 12
 - **new**: 1
 
 ## Service (cumulative)
@@ -656,7 +656,7 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - [12543](https://tbpro.zendesk.com/agent/tickets/12543) · [hold] · 2026-12-11T11:28 · Cannot send from my Catch-All alias anymore
 - [12554](https://tbpro.zendesk.com/agent/tickets/12554) · [pending] · 2026-12-11T16:13 · Thundermail anticipated fee structure
 - [12555](https://tbpro.zendesk.com/agent/tickets/12555) · [pending] · 2026-12-11T16:17 · When, How much
-- [12557](https://tbpro.zendesk.com/agent/tickets/12557) · [pending] · 2026-12-11T17:27 · Custom domain DNS test failures
+- [12557](https://tbpro.zendesk.com/agent/tickets/12557) · [open] · 2026-12-11T17:27 · Custom domain DNS test failures
 - [12563](https://tbpro.zendesk.com/agent/tickets/12563) · [open] · 2026-12-11T20:14 · More than one Calendar
 
 ## Solved — last 24h
