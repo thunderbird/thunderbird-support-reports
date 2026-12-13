@@ -1,20 +1,20 @@
 # Thundermail — Flight 8 Live Report · 2026-12-13
 
-_Updated: **2026-12-13 16:15 ET** · refreshes hourly_  
+_Updated: **2026-12-13 17:16 ET** · refreshes hourly_  
 _24h window: 2026-12-12T16:00 → 2026-12-13T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
 
-Flight 8 is **day 126** of rollout — **35,000 invitees**, **1684 tickets** so far (4.8% contact rate). CSAT since launch: **94%**. Top theme: **Aliases**. **27 known problem(s)** being tracked.
+Flight 8 is **day 126** of rollout — **35,000 invitees**, **1685 tickets** so far (4.8% contact rate). CSAT since launch: **94%**. Top theme: **Aliases**. **27 known problem(s)** being tracked.
 
 ## At a glance
 
-- **11** new tickets in last 24h · **46** solved in last 24h
-- **1684** tickets total since launch · contact rate **5%** of 35000 invitees
+- **11** new tickets in last 24h · **43** solved in last 24h
+- **1685** tickets total since launch · contact rate **5%** of 35000 invitees
 - **CSAT (24h)**: 100%  (9 good / 0 bad)
 - **CSAT (since launch)**: 94%  (278 good / 17 bad)
 - **New FeatureOS ideas (24h)**: 2 · **since launch**: 100
-- **Median AHT**: 171.0h · mean 209.9h (proxy: updated_at − created_at, 94 solved tickets)
+- **Median AHT**: 171.0h · mean 212.9h (proxy: updated_at − created_at, 91 solved tickets)
 
 ## 🔎 Emerging patterns to investigate
 
@@ -234,7 +234,7 @@ _Phrases appearing in 24h tickets at significantly above-baseline rates. If a ro
   - [#11053](https://tbpro.zendesk.com/agent/tickets/11053) · [hold] · 2026-11-10 · _Send large files_
   - [#11137](https://tbpro.zendesk.com/agent/tickets/11137) · [hold] · 2026-11-11 · _Thundermail Send_
   - [#11280](https://tbpro.zendesk.com/agent/tickets/11280) · [closed] · 2026-11-13 · _Thunderbird Sent not uploading from Thunderbird Desktop App_
-  - [#12085](https://tbpro.zendesk.com/agent/tickets/12085) · [solved] · 2026-12-02 · _Unable to upload items with Send_
+  - [#12085](https://tbpro.zendesk.com/agent/tickets/12085) · [closed] · 2026-12-02 · _Unable to upload items with Send_
 
 ### [#9298](https://tbpro.zendesk.com/agent/tickets/9298) · [closed] · [stormbox/202] Stars misaligned in message list with blank message body
 - ✅ GitHub: [thunderbird/stormbox#202](https://github.com/thunderbird/stormbox/issues/202) · _[stormbox] Stars misaligned in message list with blank message body_
@@ -345,7 +345,7 @@ _Phrases appearing in 24h tickets at significantly above-baseline rates. If a ro
 - 3 incident(s):
   - [#12092](https://tbpro.zendesk.com/agent/tickets/12092) · [closed] · 2026-12-02 · _DKIM keys missing for saidani.tn_
   - [#12126](https://tbpro.zendesk.com/agent/tickets/12126) · [solved] · 2026-12-03 · _Custom domain DKIM authentication failure. Public keys unavailable ([domain])_
-  - [#12160](https://tbpro.zendesk.com/agent/tickets/12160) · [solved] · 2026-12-04 · _tm2 No DKIM key_
+  - [#12160](https://tbpro.zendesk.com/agent/tickets/12160) · [closed] · 2026-12-04 · _tm2 No DKIM key_
 
 ### [#12450](https://tbpro.zendesk.com/agent/tickets/12450) · [hold] · [thunderbird-accounts 1141] /tos-privacy shows "Failed to load legal documents" and won't record acceptance until reload
 - 🔧 GitHub: [thunderbird/thunderbird-accounts#1141](https://github.com/thunderbird/thunderbird-accounts/issues/1141) · _`/tos-privacy` returned “Failed to load legal documents. Please try again later”_
@@ -491,17 +491,17 @@ Do I need this?  Cost too high.  In nursing home.  0 income._
 
 ## Status breakdown (cumulative)
 
-- **closed**: 1451
-- **solved**: 94
+- **closed**: 1454
+- **solved**: 91
 - **pending**: 65
 - **hold**: 33
 - **open**: 25
-- **new**: 16
+- **new**: 17
 
 ## Service (cumulative)
 
 - **Account Hub**: 935
-- **Thundermail**: 619
+- **Thundermail**: 620
 - **Send**: 35
 - **Appointment**: 20
 
@@ -631,9 +631,6 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 
 ## Solved — last 24h
 
-- · [12215](https://tbpro.zendesk.com/agent/tickets/12215) · 2026-12-12T21:02 · Alias
-- · [12207](https://tbpro.zendesk.com/agent/tickets/12207) · 2026-12-12T21:02 · HIPAA
-- · [12205](https://tbpro.zendesk.com/agent/tickets/12205) · 2026-12-12T21:02 · Forwarding all emails from thunder mail to google or apple, how?
 - · [12269](https://tbpro.zendesk.com/agent/tickets/12269) · 2026-12-12T22:01 · Tentativo recupero mail.
 - · [12225](https://tbpro.zendesk.com/agent/tickets/12225) · 2026-12-12T22:01 · Registered [email] but can't log in now
 - · [12144](https://tbpro.zendesk.com/agent/tickets/12144) · 2026-12-12T22:01 · Can't sign in after setting up my password
