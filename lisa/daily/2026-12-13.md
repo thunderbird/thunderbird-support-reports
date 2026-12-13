@@ -1,6 +1,6 @@
 # Thundermail — Flight 8 Live Report · 2026-12-13
 
-_Updated: **2026-12-13 00:18 ET** · refreshes hourly_  
+_Updated: **2026-12-13 01:26 ET** · refreshes hourly_  
 _24h window: 2026-12-12T16:00 → 2026-12-13T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
@@ -13,7 +13,7 @@ Flight 8 is **day 126** of rollout — **35,000 invitees**, **1678 tickets** so 
 - **1678** tickets total since launch · contact rate **5%** of 35000 invitees
 - **CSAT (24h)**: 100%  (4 good / 0 bad)
 - **CSAT (since launch)**: 94%  (276 good / 17 bad)
-- **New FeatureOS ideas (24h)**: 0 · **since launch**: 100
+- **New FeatureOS ideas (24h)**: 1 · **since launch**: 100
 - **Median AHT**: 171.9h · mean 223.1h (proxy: updated_at − created_at, 81 solved tickets)
 
 ## Known problems — 27 problem(s), 237 incident(s)
@@ -473,17 +473,18 @@ Do I need this?  Cost too high.  In nursing home.  0 income._
 
 ## New ideas on FeatureOS
 
-**Last 24h** — 0 new:
+**Last 24h** — 1 new:
 
-- _(none)_
+- [Look What I Did - Configurable JMAP MCP for Claude](https://ideas.tb.pro/p/look-what-i-did-configurable-jmap-mcp-for-claude) · 1 votes · _untagged_
+  > What you’d like to see Official support for using Thundermail with AI assistants such as Claude, ideally a JMAP-based MCP connector (MCP is the standard way Claude talks to outside tools), or at…
 
 ## Status breakdown (cumulative)
 
 - **closed**: 1441
-- **pending**: 90
+- **pending**: 89
 - **solved**: 82
 - **hold**: 34
-- **open**: 21
+- **open**: 22
 - **new**: 10
 
 ## Service (cumulative)
