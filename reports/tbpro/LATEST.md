@@ -1,6 +1,6 @@
 # Thundermail — Flight 8 Live Report · 2026-12-12
 
-_Updated: **2026-12-12 20:22 ET** · refreshes hourly_  
+_Updated: **2026-12-12 21:25 ET** · refreshes hourly_  
 _24h window: 2026-12-11T16:00 → 2026-12-12T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
@@ -9,12 +9,12 @@ Flight 8 is **day 125** of rollout — **35,000 invitees**, **1678 tickets** so 
 
 ## At a glance
 
-- **6** new tickets in last 24h · **24** solved in last 24h
+- **6** new tickets in last 24h · **23** solved in last 24h
 - **1678** tickets total since launch · contact rate **5%** of 35000 invitees
 - **CSAT (24h)**: 75%  (6 good / 2 bad)
-- **CSAT (since launch)**: 94%  (274 good / 17 bad)
+- **CSAT (since launch)**: 94%  (276 good / 17 bad)
 - **New FeatureOS ideas (24h)**: 0 · **since launch**: 100
-- **Median AHT**: 171.0h · mean 217.5h (proxy: updated_at − created_at, 89 solved tickets)
+- **Median AHT**: 171.5h · mean 220.4h (proxy: updated_at − created_at, 86 solved tickets)
 
 ## Known problems — 27 problem(s), 237 incident(s)
 
@@ -343,7 +343,7 @@ Flight 8 is **day 125** of rollout — **35,000 invitees**, **1678 tickets** so 
 ### [#12450](https://tbpro.zendesk.com/agent/tickets/12450) · [hold] · [thunderbird-accounts 1141] /tos-privacy shows "Failed to load legal documents" and won't record acceptance until reload
 - 🔧 GitHub: [thunderbird/thunderbird-accounts#1141](https://github.com/thunderbird/thunderbird-accounts/issues/1141) · _`/tos-privacy` returned “Failed to load legal documents. Please try again later”_
 - 1 incident(s):
-  - [#12119](https://tbpro.zendesk.com/agent/tickets/12119) · [solved] · 2026-12-03 · _Re: [Thundermail] Re: Servers and support_
+  - [#12119](https://tbpro.zendesk.com/agent/tickets/12119) · [open] · 2026-12-03 · _Re: [Thundermail] Re: Servers and support_
 
 ### [#12460](https://tbpro.zendesk.com/agent/tickets/12460) · [hold] · [stormbox 268] Folder panel stays open after switching folders on mobile webmail
 - 🔧 GitHub: [thunderbird/stormbox#268](https://github.com/thunderbird/stormbox/issues/268) · _Mails display_
@@ -481,11 +481,11 @@ Do I need this?  Cost too high.  In nursing home.  0 income._
 
 ## Status breakdown (cumulative)
 
-- **closed**: 1435
-- **solved**: 90
+- **closed**: 1436
 - **pending**: 90
+- **solved**: 87
 - **hold**: 34
-- **open**: 19
+- **open**: 21
 - **new**: 10
 
 ## Service (cumulative)
@@ -607,7 +607,6 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - · [12126](https://tbpro.zendesk.com/agent/tickets/12126) · 2026-12-12T15:01 · Custom domain DKIM authentication failure. Public keys unavailable ([domain])
 - · [12104](https://tbpro.zendesk.com/agent/tickets/12104) · 2026-12-12T15:01 · Connection error
 - · [12001](https://tbpro.zendesk.com/agent/tickets/12001) · 2026-12-12T16:01 · Tbird spawns a browser tab for account that has been wiped
-- · [12119](https://tbpro.zendesk.com/agent/tickets/12119) · 2026-12-12T17:02 · Re: [Thundermail] Re: Servers and support
 - · [12186](https://tbpro.zendesk.com/agent/tickets/12186) · 2026-12-12T17:02 · i can't sign into thundermail.
 - · [12036](https://tbpro.zendesk.com/agent/tickets/12036) · 2026-12-12T17:02 · Payment account email
 - · [8399](https://tbpro.zendesk.com/agent/tickets/8399) · 2026-12-12T17:02 · Alias and Pro Email Address
