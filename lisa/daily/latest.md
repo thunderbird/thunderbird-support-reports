@@ -1,17 +1,17 @@
-# Thundermail — Flight 8 Live Report · 2026-12-12
+# Thundermail — Flight 8 Live Report · 2026-12-13
 
-_Updated: **2026-12-12 23:20 ET** · refreshes hourly_  
-_24h window: 2026-12-11T16:00 → 2026-12-12T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
+_Updated: **2026-12-13 00:18 ET** · refreshes hourly_  
+_24h window: 2026-12-12T16:00 → 2026-12-13T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
 
-Flight 8 is **day 125** of rollout — **35,000 invitees**, **1678 tickets** so far (4.8% contact rate). CSAT since launch: **94%**. Top theme: **Aliases**. **27 known problem(s)** being tracked.
+Flight 8 is **day 126** of rollout — **35,000 invitees**, **1678 tickets** so far (4.8% contact rate). CSAT since launch: **94%**. Top theme: **Aliases**. **27 known problem(s)** being tracked.
 
 ## At a glance
 
-- **6** new tickets in last 24h · **23** solved in last 24h
+- **5** new tickets in last 24h · **15** solved in last 24h
 - **1678** tickets total since launch · contact rate **5%** of 35000 invitees
-- **CSAT (24h)**: 75%  (6 good / 2 bad)
+- **CSAT (24h)**: 100%  (4 good / 0 bad)
 - **CSAT (since launch)**: 94%  (276 good / 17 bad)
 - **New FeatureOS ideas (24h)**: 0 · **since launch**: 100
 - **Median AHT**: 171.9h · mean 223.1h (proxy: updated_at − created_at, 81 solved tickets)
@@ -466,12 +466,10 @@ Herb Lippe
   - Reason: **I'm still waiting for a response** · Comment: _Hi,
 Do I need this?  Cost too high.  In nursing home.  0 income._
 
-## Refund & cancellation tickets (last 24h) — 2
+## Refund & cancellation tickets (last 24h) — 1
 
-- [12579](https://tbpro.zendesk.com/agent/tickets/12579) · [new] · _full refund within 14 days_
-  > I am on the last day of my eligibility to request a refund of Thundermail that is why i have logged this as urgent.
-- [12582](https://tbpro.zendesk.com/agent/tickets/12582) · [new] · _Account Cancellation and Refund_
-  > I signed up for the Thundermail Early Bird on December 3rd and have realized that, as good as the mission is, I'm not willing to wait for the user experience to mature enough to support it in the time being. I have…
+- [12585](https://tbpro.zendesk.com/agent/tickets/12585) · [new] · _Cancel refund _
+  > Missing calendar and other items
 
 ## New ideas on FeatureOS
 
@@ -562,67 +560,53 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 
 ## Tickets in last 24h — by theme
 
-### Other / uncategorized — 2 tickets
+### Subscription / billing / refund / cancel — 2 tickets
 
-- **[#12577](https://tbpro.zendesk.com/agent/tickets/12577)** · resources to store data
-  > Will there be any options similar to microsoft word or microsoft office. I am seeking something like a chart or spread sheet to keep recipes. Thanks.
-- **[#12570](https://tbpro.zendesk.com/agent/tickets/12570)** · Necesito poder ingresar de mi equipo móvil 
-  > Desde ingreso desde mi equipo móvil al aplicativo
+- **[#12585](https://tbpro.zendesk.com/agent/tickets/12585)** · Cancel refund 
+  > Missing calendar and other items
+- **[#12579](https://tbpro.zendesk.com/agent/tickets/12579)** · full refund within 14 days
+  > I am on the last day of my eligibility to request a refund of Thundermail that is why i have logged this as urgent.
 
-### Privacy / data / jurisdiction concerns — 1 tickets
+### Other / uncategorized — 1 tickets
 
-- **[#12578](https://tbpro.zendesk.com/agent/tickets/12578)** · Please delete my account
-  > I haven't been using this account at all. I'm happy to just leave the $72 as a donation to Mozilla/Thunderbird, since I have long used Thunderbird on the desktop. I've already…
+- **[#12586](https://tbpro.zendesk.com/agent/tickets/12586)** · Thunderbird no longer works
+  > What happened?
 
-### Subscription / billing / refund / cancel — 1 tickets
+### Appointment / calendar — 1 tickets
 
-- **[#12575](https://tbpro.zendesk.com/agent/tickets/12575)** · Cannot Subscribe to Thundermail
-  > When I try to subscribe to Thundermail, the payment screen is blank and does not load.
+- **[#12584](https://tbpro.zendesk.com/agent/tickets/12584)** · Archiving Calendar Events
+  > As we approach the end of the year, I would like to archive calendar events from last year without affect the current or future calendar events. This is not about…
 
-### Email Protocols (IMAP/SMTP/POP) — 1 tickets
+### Early bird / invite / waitlist — 1 tickets
 
-- **[#12571](https://tbpro.zendesk.com/agent/tickets/12571)** · Re: [Thundermail] Re: User-configurable Filters — why: **curious** · how: **informed**
-  > This is a follow-up to your previous request #11513 "User-configurable Filters" Hi [name] used Thunderbird filters before and they are some of the most powerful I've seen. When I…
-
-### App setup / configuration — 1 tickets
-
-- **[#12568](https://tbpro.zendesk.com/agent/tickets/12568)** · Delete
-  > Thundermail turned into a multi day headache for me. I finally uninstalled & tried to re install the app with zero success living in fear that it would somehow corrupt my original…
+- **[#12582](https://tbpro.zendesk.com/agent/tickets/12582)** · Account Cancellation and Refund
+  > I signed up for the Thundermail Early Bird on December 3rd and have realized that, as good as the mission is, I'm not willing to wait for the user experience to mature enough to…
 
 ## New tickets — last 24h
 
-- [12568](https://tbpro.zendesk.com/agent/tickets/12568) · [new] · 2026-12-12T01:22 · Delete
-- [12570](https://tbpro.zendesk.com/agent/tickets/12570) · [new] · 2026-12-12T10:47 · Necesito poder ingresar de mi equipo móvil 
-- [12571](https://tbpro.zendesk.com/agent/tickets/12571) · [open] · 2026-12-12T11:10 · Re: [Thundermail] Re: User-configurable Filters
-- [12575](https://tbpro.zendesk.com/agent/tickets/12575) · [new] · 2026-12-12T14:53 · Cannot Subscribe to Thundermail
-- [12577](https://tbpro.zendesk.com/agent/tickets/12577) · [new] · 2026-12-12T17:59 · resources to store data
-- [12578](https://tbpro.zendesk.com/agent/tickets/12578) · [new] · 2026-12-12T20:55 · Please delete my account
+- [12579](https://tbpro.zendesk.com/agent/tickets/12579) · [new] · 2026-12-12T21:06 · full refund within 14 days
+- [12582](https://tbpro.zendesk.com/agent/tickets/12582) · [new] · 2026-12-12T23:01 · Account Cancellation and Refund
+- [12584](https://tbpro.zendesk.com/agent/tickets/12584) · [new] · 2026-12-12T23:58 · Archiving Calendar Events
+- [12585](https://tbpro.zendesk.com/agent/tickets/12585) · [new] · 2026-12-13T00:21 · Cancel refund 
+- [12586](https://tbpro.zendesk.com/agent/tickets/12586) · [new] · 2026-12-13T00:49 · Thunderbird no longer works
 
 ## Solved — last 24h
 
-- · [11653](https://tbpro.zendesk.com/agent/tickets/11653) · 2026-12-11T21:47 · Invalid Aliases with * Outreach Tracker
-- · [11965](https://tbpro.zendesk.com/agent/tickets/11965) · 2026-12-11T22:02 · Paid Early Bird account still shows "payment is being processed"
-- · [12274](https://tbpro.zendesk.com/agent/tickets/12274) · 2026-12-12T15:01 · Server-side Filters & Fowarding?
-- · [12162](https://tbpro.zendesk.com/agent/tickets/12162) · 2026-12-12T15:01 · Small nitpick/bug report - make the default 2FA account name more accurate
-- · [12126](https://tbpro.zendesk.com/agent/tickets/12126) · 2026-12-12T15:01 · Custom domain DKIM authentication failure. Public keys unavailable ([domain])
-- · [12104](https://tbpro.zendesk.com/agent/tickets/12104) · 2026-12-12T15:01 · Connection error
-- · [12001](https://tbpro.zendesk.com/agent/tickets/12001) · 2026-12-12T16:01 · Tbird spawns a browser tab for account that has been wiped
-- · [12186](https://tbpro.zendesk.com/agent/tickets/12186) · 2026-12-12T17:02 · i can't sign into thundermail.
-- · [12036](https://tbpro.zendesk.com/agent/tickets/12036) · 2026-12-12T17:02 · Payment account email
-- · [8399](https://tbpro.zendesk.com/agent/tickets/8399) · 2026-12-12T17:02 · Alias and Pro Email Address
-- · [12199](https://tbpro.zendesk.com/agent/tickets/12199) · 2026-12-12T18:01 · What is my address
-- · [12187](https://tbpro.zendesk.com/agent/tickets/12187) · 2026-12-12T18:01 · I can't subscribe; the software keeping cycling me around.
-- · [11647](https://tbpro.zendesk.com/agent/tickets/11647) · 2026-12-12T18:01 · Adding family members
-- · [12243](https://tbpro.zendesk.com/agent/tickets/12243) · 2026-12-12T19:02 · Setting up custom domain
-- · [12220](https://tbpro.zendesk.com/agent/tickets/12220) · 2026-12-12T19:02 · Trouble signing in
-- · [12156](https://tbpro.zendesk.com/agent/tickets/12156) · 2026-12-12T19:02 · having great difficulty just to simply open my email in THUNDERBIRD.....my prefer email account. why
-- · [12068](https://tbpro.zendesk.com/agent/tickets/12068) · 2026-12-12T19:02 · With out check 
-- · [12231](https://tbpro.zendesk.com/agent/tickets/12231) · 2026-12-12T20:02 · Forgot Password
-- · [12212](https://tbpro.zendesk.com/agent/tickets/12212) · 2026-12-12T20:02 · Thundermail sign up
-- · [12175](https://tbpro.zendesk.com/agent/tickets/12175) · 2026-12-12T20:02 · Synchronisation of calenders
-- 👎 [11914](https://tbpro.zendesk.com/agent/tickets/11914) · 2026-12-12T20:02 · comment retouver mot de passe
-- 👍 [11910](https://tbpro.zendesk.com/agent/tickets/11910) · 2026-12-12T20:02 · Ich möchte kein Jahresabo 
-- 👍 [12319](https://tbpro.zendesk.com/agent/tickets/12319) · 2026-12-12T20:02 · Help updating primary subscription email?
+- · [12215](https://tbpro.zendesk.com/agent/tickets/12215) · 2026-12-12T21:02 · Alias
+- · [12207](https://tbpro.zendesk.com/agent/tickets/12207) · 2026-12-12T21:02 · HIPAA
+- · [12205](https://tbpro.zendesk.com/agent/tickets/12205) · 2026-12-12T21:02 · Forwarding all emails from thunder mail to google or apple, how?
+- · [12269](https://tbpro.zendesk.com/agent/tickets/12269) · 2026-12-12T22:01 · Tentativo recupero mail.
+- · [12225](https://tbpro.zendesk.com/agent/tickets/12225) · 2026-12-12T22:01 · Registered [email] but can't log in now
+- · [12144](https://tbpro.zendesk.com/agent/tickets/12144) · 2026-12-12T22:01 · Can't sign in after setting up my password
+- · [12067](https://tbpro.zendesk.com/agent/tickets/12067) · 2026-12-12T22:01 · What happens if I end up closing my subscription?
+- · [12267](https://tbpro.zendesk.com/agent/tickets/12267) · 2026-12-12T23:01 · Refund / Close account
+- · [12248](https://tbpro.zendesk.com/agent/tickets/12248) · 2026-12-12T23:01 · Refund and Cancel
+- · [12232](https://tbpro.zendesk.com/agent/tickets/12232) · 2026-12-12T23:01 · Refund on subscription
+- · [12223](https://tbpro.zendesk.com/agent/tickets/12223) · 2026-12-12T23:01 · Password 
+- · [12197](https://tbpro.zendesk.com/agent/tickets/12197) · 2026-12-12T23:01 · Own Domain number of eMail addresses
+- · [12295](https://tbpro.zendesk.com/agent/tickets/12295) · 2026-12-13T01:01 · my entree to my emails
+- · [12263](https://tbpro.zendesk.com/agent/tickets/12263) · 2026-12-13T01:01 · MX record conflicting, despite no apparent conflict?
+- · [12083](https://tbpro.zendesk.com/agent/tickets/12083) · 2026-12-13T01:01 · Personal Domain
 
 ---
 _**Legend:** 🔎 emerging pattern · 🔧 open GitHub issue · ✅ closed GitHub issue · 🔗 linked issue · 👍 positive CSAT · 👎 negative CSAT_
