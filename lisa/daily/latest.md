@@ -1,16 +1,16 @@
 # Thundermail — Flight 8 Live Report · 2026-12-13
 
-_Updated: **2026-12-13 03:22 ET** · refreshes hourly_  
+_Updated: **2026-12-13 04:18 ET** · refreshes hourly_  
 _24h window: 2026-12-12T16:00 → 2026-12-13T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
 
-Flight 8 is **day 126** of rollout — **35,000 invitees**, **1678 tickets** so far (4.8% contact rate). CSAT since launch: **94%**. Top theme: **Aliases**. **27 known problem(s)** being tracked.
+Flight 8 is **day 126** of rollout — **35,000 invitees**, **1679 tickets** so far (4.8% contact rate). CSAT since launch: **94%**. Top theme: **Aliases**. **27 known problem(s)** being tracked.
 
 ## At a glance
 
-- **5** new tickets in last 24h · **15** solved in last 24h
-- **1678** tickets total since launch · contact rate **5%** of 35000 invitees
+- **6** new tickets in last 24h · **15** solved in last 24h
+- **1679** tickets total since launch · contact rate **5%** of 35000 invitees
 - **CSAT (24h)**: 100%  (4 good / 0 bad)
 - **CSAT (since launch)**: 94%  (276 good / 17 bad)
 - **New FeatureOS ideas (24h)**: 1 · **since launch**: 100
@@ -485,11 +485,11 @@ Do I need this?  Cost too high.  In nursing home.  0 income._
 - **solved**: 82
 - **hold**: 34
 - **open**: 22
-- **new**: 10
+- **new**: 11
 
 ## Service (cumulative)
 
-- **Account Hub**: 932
+- **Account Hub**: 933
 - **Thundermail**: 617
 - **Send**: 35
 - **Appointment**: 20
@@ -561,17 +561,19 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 
 ## Tickets in last 24h — by theme
 
+### Other / uncategorized — 2 tickets
+
+- **[#12590](https://tbpro.zendesk.com/agent/tickets/12590)** · Free Account 
+  > Hi, is there a free account for Thunderbird? If so, can we update my account?
+- **[#12586](https://tbpro.zendesk.com/agent/tickets/12586)** · Thunderbird no longer works
+  > What happened?
+
 ### Subscription / billing / refund / cancel — 2 tickets
 
 - **[#12585](https://tbpro.zendesk.com/agent/tickets/12585)** · Cancel refund 
   > Missing calendar and other items
 - **[#12579](https://tbpro.zendesk.com/agent/tickets/12579)** · full refund within 14 days
   > I am on the last day of my eligibility to request a refund of Thundermail that is why i have logged this as urgent.
-
-### Other / uncategorized — 1 tickets
-
-- **[#12586](https://tbpro.zendesk.com/agent/tickets/12586)** · Thunderbird no longer works
-  > What happened?
 
 ### Appointment / calendar — 1 tickets
 
@@ -590,6 +592,7 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - [12584](https://tbpro.zendesk.com/agent/tickets/12584) · [new] · 2026-12-12T23:58 · Archiving Calendar Events
 - [12585](https://tbpro.zendesk.com/agent/tickets/12585) · [new] · 2026-12-13T00:21 · Cancel refund 
 - [12586](https://tbpro.zendesk.com/agent/tickets/12586) · [new] · 2026-12-13T00:49 · Thunderbird no longer works
+- [12590](https://tbpro.zendesk.com/agent/tickets/12590) · [new] · 2026-12-13T09:07 · Free Account 
 
 ## Solved — last 24h
 
