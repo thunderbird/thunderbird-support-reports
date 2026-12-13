@@ -1,6 +1,6 @@
 # Thundermail — Flight 8 Live Report · 2026-12-13
 
-_Updated: **2026-12-13 12:15 ET** · refreshes hourly_  
+_Updated: **2026-12-13 13:20 ET** · refreshes hourly_  
 _24h window: 2026-12-12T16:00 → 2026-12-13T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
@@ -9,12 +9,12 @@ Flight 8 is **day 126** of rollout — **35,000 invitees**, **1684 tickets** so 
 
 ## At a glance
 
-- **11** new tickets in last 24h · **32** solved in last 24h
+- **11** new tickets in last 24h · **36** solved in last 24h
 - **1684** tickets total since launch · contact rate **5%** of 35000 invitees
-- **CSAT (24h)**: 100%  (6 good / 0 bad)
+- **CSAT (24h)**: 100%  (7 good / 0 bad)
 - **CSAT (since launch)**: 94%  (276 good / 17 bad)
 - **New FeatureOS ideas (24h)**: 1 · **since launch**: 100
-- **Median AHT**: 166.5h · mean 212.1h (proxy: updated_at − created_at, 93 solved tickets)
+- **Median AHT**: 167.8h · mean 207.1h (proxy: updated_at − created_at, 90 solved tickets)
 
 ## 🔎 Emerging patterns to investigate
 
@@ -34,7 +34,7 @@ _Phrases appearing in 24h tickets at significantly above-baseline rates. If a ro
   - [#9350](https://tbpro.zendesk.com/agent/tickets/9350) · [closed] · 2026-10-01 · _Subscriptpion stuck a verifying email address_
   - [#10641](https://tbpro.zendesk.com/agent/tickets/10641) · [closed] · 2026-10-31 · _Thundermail acces_
   - [#10848](https://tbpro.zendesk.com/agent/tickets/10848) · [closed] · 2026-11-05 · _password_
-  - [#12103](https://tbpro.zendesk.com/agent/tickets/12103) · [solved] · 2026-12-02 · _How do I verify my account_
+  - [#12103](https://tbpro.zendesk.com/agent/tickets/12103) · [closed] · 2026-12-02 · _How do I verify my account_
   - [#12144](https://tbpro.zendesk.com/agent/tickets/12144) · [solved] · 2026-12-03 · _Can't sign in after setting up my password_
 
 ### [#6905](https://tbpro.zendesk.com/agent/tickets/6905) · [closed] · [stormbox/60] Missing Custom Aliases from 'From' dropdown in Webmail
@@ -343,7 +343,7 @@ _Phrases appearing in 24h tickets at significantly above-baseline rates. If a ro
 
 ### [#12142](https://tbpro.zendesk.com/agent/tickets/12142) · [hold] · [Tracker] Custom Domain DKIM Public Keys Not Provisioned on `[domain]`
 - 3 incident(s):
-  - [#12092](https://tbpro.zendesk.com/agent/tickets/12092) · [solved] · 2026-12-02 · _DKIM keys missing for saidani.tn_
+  - [#12092](https://tbpro.zendesk.com/agent/tickets/12092) · [closed] · 2026-12-02 · _DKIM keys missing for saidani.tn_
   - [#12126](https://tbpro.zendesk.com/agent/tickets/12126) · [solved] · 2026-12-03 · _Custom domain DKIM authentication failure. Public keys unavailable ([domain])_
   - [#12160](https://tbpro.zendesk.com/agent/tickets/12160) · [solved] · 2026-12-04 · _tm2 No DKIM key_
 
@@ -489,9 +489,9 @@ Do I need this?  Cost too high.  In nursing home.  0 income._
 
 ## Status breakdown (cumulative)
 
-- **closed**: 1443
-- **solved**: 94
-- **pending**: 74
+- **closed**: 1447
+- **solved**: 91
+- **pending**: 73
 - **hold**: 34
 - **open**: 23
 - **new**: 16
@@ -661,6 +661,10 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - · [12282](https://tbpro.zendesk.com/agent/tickets/12282) · 2026-12-13T17:01 · Keep getting emails that subscription not finished but I made the payment and have the invoice 
 - · [12280](https://tbpro.zendesk.com/agent/tickets/12280) · 2026-12-13T17:01 · Has my request to join been received ?
 - · [12189](https://tbpro.zendesk.com/agent/tickets/12189) · 2026-12-13T17:01 · E-Mail
+- · [12186](https://tbpro.zendesk.com/agent/tickets/12186) · 2026-12-13T18:01 · i can't sign into thundermail.
+- · [12036](https://tbpro.zendesk.com/agent/tickets/12036) · 2026-12-13T18:01 · Payment account email
+- · [8399](https://tbpro.zendesk.com/agent/tickets/8399) · 2026-12-13T18:01 · Alias and Pro Email Address
+- · [12191](https://tbpro.zendesk.com/agent/tickets/12191) · 2026-12-13T18:01 · Password 
 
 ---
 _**Legend:** 🔎 emerging pattern · 🔧 open GitHub issue · ✅ closed GitHub issue · 🔗 linked issue · 👍 positive CSAT · 👎 negative CSAT_
