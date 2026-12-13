@@ -1,6 +1,6 @@
 # Thundermail — Flight 8 Live Report · 2026-12-13
 
-_Updated: **2026-12-13 13:20 ET** · refreshes hourly_  
+_Updated: **2026-12-13 14:14 ET** · refreshes hourly_  
 _24h window: 2026-12-12T16:00 → 2026-12-13T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
@@ -9,12 +9,12 @@ Flight 8 is **day 126** of rollout — **35,000 invitees**, **1684 tickets** so 
 
 ## At a glance
 
-- **11** new tickets in last 24h · **36** solved in last 24h
+- **11** new tickets in last 24h · **41** solved in last 24h
 - **1684** tickets total since launch · contact rate **5%** of 35000 invitees
-- **CSAT (24h)**: 100%  (7 good / 0 bad)
-- **CSAT (since launch)**: 94%  (276 good / 17 bad)
-- **New FeatureOS ideas (24h)**: 1 · **since launch**: 100
-- **Median AHT**: 167.8h · mean 207.1h (proxy: updated_at − created_at, 90 solved tickets)
+- **CSAT (24h)**: 100%  (9 good / 0 bad)
+- **CSAT (since launch)**: 94%  (278 good / 17 bad)
+- **New FeatureOS ideas (24h)**: 2 · **since launch**: 100
+- **Median AHT**: 168.2h · mean 209.1h (proxy: updated_at − created_at, 90 solved tickets)
 
 ## 🔎 Emerging patterns to investigate
 
@@ -211,7 +211,7 @@ _Phrases appearing in 24h tickets at significantly above-baseline rates. If a ro
 ### [#8686](https://tbpro.zendesk.com/agent/tickets/8686) · [hold] · [stormbox/131] Aliases are not tied to JMAP identities
 - ✅ GitHub: [thunderbird/stormbox#131](https://github.com/thunderbird/stormbox/issues/131) · _Aliases are not tied to JMAP identities_
 - 1 incident(s):
-  - [#8399](https://tbpro.zendesk.com/agent/tickets/8399) · [solved] · 2026-09-05 · _Alias and Pro Email Address_
+  - [#8399](https://tbpro.zendesk.com/agent/tickets/8399) · [open] · 2026-09-05 · _Alias and Pro Email Address_
 
 ### [#8715](https://tbpro.zendesk.com/agent/tickets/8715) · [closed] · [private-issue-tracking/54] Unsubscribed users can access Thundermail via Thunderbird
 - 2 incident(s):
@@ -482,18 +482,20 @@ Do I need this?  Cost too high.  In nursing home.  0 income._
 
 ## New ideas on FeatureOS
 
-**Last 24h** — 1 new:
+**Last 24h** — 2 new:
 
+- [Email archiv GoBD + EU-DSGVO](https://ideas.tb.pro/p/email-archiv-gobd-eu-dsgvo) · 1 votes · _Thundermail, New Feature_
+  > What you’d like to see Legal E-Mail Archive GoBD und EU-DSGVO What problem does this solve, or what benefit does it bring? It's mandatory in EU for biz Your use case It has no use for me but the…
 - [Look What I Did - Configurable JMAP MCP for Claude](https://ideas.tb.pro/p/look-what-i-did-configurable-jmap-mcp-for-claude) · 1 votes · _untagged_
   > What you’d like to see Official support for using Thundermail with AI assistants such as Claude, ideally a JMAP-based MCP connector (MCP is the standard way Claude talks to outside tools), or at…
 
 ## Status breakdown (cumulative)
 
-- **closed**: 1447
-- **solved**: 91
-- **pending**: 73
+- **closed**: 1451
+- **solved**: 90
+- **pending**: 69
 - **hold**: 34
-- **open**: 23
+- **open**: 24
 - **new**: 16
 
 ## Service (cumulative)
@@ -662,9 +664,14 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - · [12280](https://tbpro.zendesk.com/agent/tickets/12280) · 2026-12-13T17:01 · Has my request to join been received ?
 - · [12189](https://tbpro.zendesk.com/agent/tickets/12189) · 2026-12-13T17:01 · E-Mail
 - · [12186](https://tbpro.zendesk.com/agent/tickets/12186) · 2026-12-13T18:01 · i can't sign into thundermail.
-- · [12036](https://tbpro.zendesk.com/agent/tickets/12036) · 2026-12-13T18:01 · Payment account email
-- · [8399](https://tbpro.zendesk.com/agent/tickets/8399) · 2026-12-13T18:01 · Alias and Pro Email Address
 - · [12191](https://tbpro.zendesk.com/agent/tickets/12191) · 2026-12-13T18:01 · Password 
+- 👍 [12036](https://tbpro.zendesk.com/agent/tickets/12036) · 2026-12-13T18:36 · Payment account email
+- · [12199](https://tbpro.zendesk.com/agent/tickets/12199) · 2026-12-13T19:01 · What is my address
+- · [12187](https://tbpro.zendesk.com/agent/tickets/12187) · 2026-12-13T19:01 · I can't subscribe; the software keeping cycling me around.
+- · [12331](https://tbpro.zendesk.com/agent/tickets/12331) · 2026-12-13T19:01 · subscription at sign up
+- · [12310](https://tbpro.zendesk.com/agent/tickets/12310) · 2026-12-13T19:01 · Thunder Bird Mail account
+- · [11922](https://tbpro.zendesk.com/agent/tickets/11922) · 2026-12-13T19:01 · Tablet app
+- · [12051](https://tbpro.zendesk.com/agent/tickets/12051) · 2026-12-13T19:01 · About the Thundermail account
 
 ---
 _**Legend:** 🔎 emerging pattern · 🔧 open GitHub issue · ✅ closed GitHub issue · 🔗 linked issue · 👍 positive CSAT · 👎 negative CSAT_
