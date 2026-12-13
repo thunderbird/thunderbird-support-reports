@@ -1,27 +1,27 @@
 # Thundermail — Flight 8 Live Report · 2026-12-13
 
-_Updated: **2026-12-13 17:16 ET** · refreshes hourly_  
+_Updated: **2026-12-13 18:16 ET** · refreshes hourly_  
 _24h window: 2026-12-12T16:00 → 2026-12-13T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
 
-Flight 8 is **day 126** of rollout — **35,000 invitees**, **1685 tickets** so far (4.8% contact rate). CSAT since launch: **94%**. Top theme: **Aliases**. **27 known problem(s)** being tracked.
+Flight 8 is **day 126** of rollout — **35,000 invitees**, **1686 tickets** so far (4.8% contact rate). CSAT since launch: **94%**. Top theme: **Aliases**. **27 known problem(s)** being tracked.
 
 ## At a glance
 
-- **11** new tickets in last 24h · **43** solved in last 24h
-- **1685** tickets total since launch · contact rate **5%** of 35000 invitees
+- **11** new tickets in last 24h · **39** solved in last 24h
+- **1686** tickets total since launch · contact rate **5%** of 35000 invitees
 - **CSAT (24h)**: 100%  (9 good / 0 bad)
 - **CSAT (since launch)**: 94%  (278 good / 17 bad)
 - **New FeatureOS ideas (24h)**: 2 · **since launch**: 100
-- **Median AHT**: 171.0h · mean 212.9h (proxy: updated_at − created_at, 91 solved tickets)
+- **Median AHT**: 171.5h · mean 212.9h (proxy: updated_at − created_at, 92 solved tickets)
 
 ## 🔎 Emerging patterns to investigate
 
 _Phrases appearing in 24h tickets at significantly above-baseline rates. If a row points at multiple new tickets and the phrase doesn't match an existing known problem, it's a candidate for a new one._
 
 - **"cancelled subscription"** — 2 tickets in 24h (31.2× baseline; baseline 8 cum) — [#12582](https://tbpro.zendesk.com/agent/tickets/12582), [#12600](https://tbpro.zendesk.com/agent/tickets/12600)
-- **"request refund"** — 2 tickets in 24h (10.4× baseline; baseline 24 cum) — [#12579](https://tbpro.zendesk.com/agent/tickets/12579), [#12597](https://tbpro.zendesk.com/agent/tickets/12597)
+- **"request refund"** — 2 tickets in 24h (10.0× baseline; baseline 25 cum) — [#12579](https://tbpro.zendesk.com/agent/tickets/12579), [#12597](https://tbpro.zendesk.com/agent/tickets/12597)
 
 ## Known problems — 27 problem(s), 237 incident(s)
 
@@ -473,12 +473,14 @@ Herb Lippe
   - Reason: **I'm still waiting for a response** · Comment: _Hi,
 Do I need this?  Cost too high.  In nursing home.  0 income._
 
-## Refund & cancellation tickets (last 24h) — 2
+## Refund & cancellation tickets (last 24h) — 3
 
 - [12585](https://tbpro.zendesk.com/agent/tickets/12585) · [new] · _Cancel refund _
   > Missing calendar and other items
 - [12597](https://tbpro.zendesk.com/agent/tickets/12597) · [new] · _Refund of Thundermail_
   > I truly like the effort of what is being started, but there are too many basic features that I use on a daily basis such as rule processing, etc. I have cancelled my recurring subscription and am reaching out to request…
+- [12610](https://tbpro.zendesk.com/agent/tickets/12610) · [new] · _Refund Request Question_
+  > Hi, If I cancel my subscription and request a refund will my Thundermail address be deleted or will it still be available once a free tier is released? Thanks.
 
 ## New ideas on FeatureOS
 
@@ -491,16 +493,16 @@ Do I need this?  Cost too high.  In nursing home.  0 income._
 
 ## Status breakdown (cumulative)
 
-- **closed**: 1454
-- **solved**: 91
-- **pending**: 65
-- **hold**: 33
-- **open**: 25
-- **new**: 17
+- **closed**: 1455
+- **solved**: 92
+- **pending**: 63
+- **hold**: 32
+- **open**: 26
+- **new**: 18
 
 ## Service (cumulative)
 
-- **Account Hub**: 935
+- **Account Hub**: 936
 - **Thundermail**: 620
 - **Send**: 35
 - **Appointment**: 20
@@ -631,10 +633,6 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 
 ## Solved — last 24h
 
-- · [12269](https://tbpro.zendesk.com/agent/tickets/12269) · 2026-12-12T22:01 · Tentativo recupero mail.
-- · [12225](https://tbpro.zendesk.com/agent/tickets/12225) · 2026-12-12T22:01 · Registered [email] but can't log in now
-- · [12144](https://tbpro.zendesk.com/agent/tickets/12144) · 2026-12-12T22:01 · Can't sign in after setting up my password
-- · [12067](https://tbpro.zendesk.com/agent/tickets/12067) · 2026-12-12T22:01 · What happens if I end up closing my subscription?
 - · [12267](https://tbpro.zendesk.com/agent/tickets/12267) · 2026-12-12T23:01 · Refund / Close account
 - · [12248](https://tbpro.zendesk.com/agent/tickets/12248) · 2026-12-12T23:01 · Refund and Cancel
 - · [12232](https://tbpro.zendesk.com/agent/tickets/12232) · 2026-12-12T23:01 · Refund on subscription
