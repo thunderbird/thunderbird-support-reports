@@ -1,6 +1,6 @@
 # Thundermail — Flight 8 Live Report · 2026-12-13
 
-_Updated: **2026-12-13 10:16 ET** · refreshes hourly_  
+_Updated: **2026-12-13 11:18 ET** · refreshes hourly_  
 _24h window: 2026-12-12T16:00 → 2026-12-13T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
@@ -9,12 +9,12 @@ Flight 8 is **day 126** of rollout — **35,000 invitees**, **1681 tickets** so 
 
 ## At a glance
 
-- **8** new tickets in last 24h · **17** solved in last 24h
+- **8** new tickets in last 24h · **20** solved in last 24h
 - **1681** tickets total since launch · contact rate **5%** of 35000 invitees
-- **CSAT (24h)**: 100%  (4 good / 0 bad)
+- **CSAT (24h)**: 100%  (6 good / 0 bad)
 - **CSAT (since launch)**: 94%  (276 good / 17 bad)
 - **New FeatureOS ideas (24h)**: 1 · **since launch**: 100
-- **Median AHT**: 171.0h · mean 221.0h (proxy: updated_at − created_at, 83 solved tickets)
+- **Median AHT**: 169.8h · mean 221.3h (proxy: updated_at − created_at, 82 solved tickets)
 
 ## 🔎 Emerging patterns to investigate
 
@@ -185,7 +185,7 @@ _Phrases appearing in 24h tickets at significantly above-baseline rates. If a ro
   - [#11847](https://tbpro.zendesk.com/agent/tickets/11847) · [closed] · 2026-11-27 · _Account deletion and refund request_
   - [#11956](https://tbpro.zendesk.com/agent/tickets/11956) · [closed] · 2026-11-30 · _Thundermail annual subscription refund request_
   - [#11962](https://tbpro.zendesk.com/agent/tickets/11962) · [closed] · 2026-11-30 · _refund request_
-  - [#11968](https://tbpro.zendesk.com/agent/tickets/11968) · [solved] · 2026-11-30 · _Please cancel my subscription to Thundermail and issue a refund_
+  - [#11968](https://tbpro.zendesk.com/agent/tickets/11968) · [closed] · 2026-11-30 · _Please cancel my subscription to Thundermail and issue a refund_
   - [#11972](https://tbpro.zendesk.com/agent/tickets/11972) · [closed] · 2026-11-30 · _Cancellation & Refund_
   - [#12034](https://tbpro.zendesk.com/agent/tickets/12034) · [closed] · 2026-12-01 · _Cancel account, refund_
   - [#12083](https://tbpro.zendesk.com/agent/tickets/12083) · [solved] · 2026-12-02 · _Personal Domain_
@@ -488,9 +488,9 @@ Do I need this?  Cost too high.  In nursing home.  0 income._
 
 ## Status breakdown (cumulative)
 
-- **closed**: 1441
-- **pending**: 86
-- **solved**: 84
+- **closed**: 1443
+- **pending**: 85
+- **solved**: 83
 - **hold**: 34
 - **open**: 23
 - **new**: 13
@@ -630,6 +630,9 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - · [12083](https://tbpro.zendesk.com/agent/tickets/12083) · 2026-12-13T01:01 · Personal Domain
 - · [12314](https://tbpro.zendesk.com/agent/tickets/12314) · 2026-12-13T15:01 · Forgot password
 - · [12307](https://tbpro.zendesk.com/agent/tickets/12307) · 2026-12-13T15:01 · Forgot my address
+- · [12126](https://tbpro.zendesk.com/agent/tickets/12126) · 2026-12-13T16:01 · Custom domain DKIM authentication failure. Public keys unavailable ([domain])
+- · [12104](https://tbpro.zendesk.com/agent/tickets/12104) · 2026-12-13T16:01 · Connection error
+- · [12303](https://tbpro.zendesk.com/agent/tickets/12303) · 2026-12-13T16:01 · trying to understand thundermail
 
 ---
 _**Legend:** 🔎 emerging pattern · 🔧 open GitHub issue · ✅ closed GitHub issue · 🔗 linked issue · 👍 positive CSAT · 👎 negative CSAT_
