@@ -1,6 +1,6 @@
 # Thundermail — Flight 8 Live Report · 2026-12-13
 
-_Updated: **2026-12-13 14:14 ET** · refreshes hourly_  
+_Updated: **2026-12-13 15:18 ET** · refreshes hourly_  
 _24h window: 2026-12-12T16:00 → 2026-12-13T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
@@ -9,12 +9,12 @@ Flight 8 is **day 126** of rollout — **35,000 invitees**, **1684 tickets** so 
 
 ## At a glance
 
-- **11** new tickets in last 24h · **41** solved in last 24h
+- **11** new tickets in last 24h · **46** solved in last 24h
 - **1684** tickets total since launch · contact rate **5%** of 35000 invitees
 - **CSAT (24h)**: 100%  (9 good / 0 bad)
 - **CSAT (since launch)**: 94%  (278 good / 17 bad)
 - **New FeatureOS ideas (24h)**: 2 · **since launch**: 100
-- **Median AHT**: 168.2h · mean 209.1h (proxy: updated_at − created_at, 90 solved tickets)
+- **Median AHT**: 171.0h · mean 210.2h (proxy: updated_at − created_at, 91 solved tickets)
 
 ## 🔎 Emerging patterns to investigate
 
@@ -492,8 +492,8 @@ Do I need this?  Cost too high.  In nursing home.  0 income._
 ## Status breakdown (cumulative)
 
 - **closed**: 1451
-- **solved**: 90
-- **pending**: 69
+- **solved**: 91
+- **pending**: 68
 - **hold**: 34
 - **open**: 24
 - **new**: 16
@@ -672,6 +672,11 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - · [12310](https://tbpro.zendesk.com/agent/tickets/12310) · 2026-12-13T19:01 · Thunder Bird Mail account
 - · [11922](https://tbpro.zendesk.com/agent/tickets/11922) · 2026-12-13T19:01 · Tablet app
 - · [12051](https://tbpro.zendesk.com/agent/tickets/12051) · 2026-12-13T19:01 · About the Thundermail account
+- · [12243](https://tbpro.zendesk.com/agent/tickets/12243) · 2026-12-13T20:01 · Setting up custom domain
+- · [12220](https://tbpro.zendesk.com/agent/tickets/12220) · 2026-12-13T20:01 · Trouble signing in
+- · [12156](https://tbpro.zendesk.com/agent/tickets/12156) · 2026-12-13T20:01 · having great difficulty just to simply open my email in THUNDERBIRD.....my prefer email account. why
+- · [12068](https://tbpro.zendesk.com/agent/tickets/12068) · 2026-12-13T20:01 · With out check 
+- · [12192](https://tbpro.zendesk.com/agent/tickets/12192) · 2026-12-13T20:01 · 行代
 
 ---
 _**Legend:** 🔎 emerging pattern · 🔧 open GitHub issue · ✅ closed GitHub issue · 🔗 linked issue · 👍 positive CSAT · 👎 negative CSAT_
