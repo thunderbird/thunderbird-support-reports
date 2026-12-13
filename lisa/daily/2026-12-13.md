@@ -1,20 +1,26 @@
 # Thundermail — Flight 8 Live Report · 2026-12-13
 
-_Updated: **2026-12-13 09:16 ET** · refreshes hourly_  
+_Updated: **2026-12-13 10:16 ET** · refreshes hourly_  
 _24h window: 2026-12-12T16:00 → 2026-12-13T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
 
-Flight 8 is **day 126** of rollout — **35,000 invitees**, **1679 tickets** so far (4.8% contact rate). CSAT since launch: **94%**. Top theme: **Aliases**. **27 known problem(s)** being tracked.
+Flight 8 is **day 126** of rollout — **35,000 invitees**, **1681 tickets** so far (4.8% contact rate). CSAT since launch: **94%**. Top theme: **Aliases**. **27 known problem(s)** being tracked.
 
 ## At a glance
 
-- **6** new tickets in last 24h · **15** solved in last 24h
-- **1679** tickets total since launch · contact rate **5%** of 35000 invitees
+- **8** new tickets in last 24h · **17** solved in last 24h
+- **1681** tickets total since launch · contact rate **5%** of 35000 invitees
 - **CSAT (24h)**: 100%  (4 good / 0 bad)
 - **CSAT (since launch)**: 94%  (276 good / 17 bad)
 - **New FeatureOS ideas (24h)**: 1 · **since launch**: 100
-- **Median AHT**: 171.9h · mean 223.1h (proxy: updated_at − created_at, 81 solved tickets)
+- **Median AHT**: 171.0h · mean 221.0h (proxy: updated_at − created_at, 83 solved tickets)
+
+## 🔎 Emerging patterns to investigate
+
+_Phrases appearing in 24h tickets at significantly above-baseline rates. If a row points at multiple new tickets and the phrase doesn't match an existing known problem, it's a candidate for a new one._
+
+- **"request refund"** — 2 tickets in 24h (10.4× baseline; baseline 24 cum) — [#12579](https://tbpro.zendesk.com/agent/tickets/12579), [#12597](https://tbpro.zendesk.com/agent/tickets/12597)
 
 ## Known problems — 27 problem(s), 237 incident(s)
 
@@ -466,10 +472,12 @@ Herb Lippe
   - Reason: **I'm still waiting for a response** · Comment: _Hi,
 Do I need this?  Cost too high.  In nursing home.  0 income._
 
-## Refund & cancellation tickets (last 24h) — 1
+## Refund & cancellation tickets (last 24h) — 2
 
 - [12585](https://tbpro.zendesk.com/agent/tickets/12585) · [new] · _Cancel refund _
   > Missing calendar and other items
+- [12597](https://tbpro.zendesk.com/agent/tickets/12597) · [new] · _Refund of Thundermail_
+  > I truly like the effort of what is being started, but there are too many basic features that I use on a daily basis such as rule processing, etc. I have cancelled my recurring subscription and am reaching out to request…
 
 ## New ideas on FeatureOS
 
@@ -481,15 +489,15 @@ Do I need this?  Cost too high.  In nursing home.  0 income._
 ## Status breakdown (cumulative)
 
 - **closed**: 1441
-- **pending**: 88
-- **solved**: 82
+- **pending**: 86
+- **solved**: 84
 - **hold**: 34
 - **open**: 23
-- **new**: 11
+- **new**: 13
 
 ## Service (cumulative)
 
-- **Account Hub**: 933
+- **Account Hub**: 934
 - **Thundermail**: 617
 - **Send**: 35
 - **Appointment**: 20
@@ -561,6 +569,15 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 
 ## Tickets in last 24h — by theme
 
+### Subscription / billing / refund / cancel — 3 tickets
+
+- **[#12597](https://tbpro.zendesk.com/agent/tickets/12597)** · Refund of Thundermail
+  > I truly like the effort of what is being started, but there are too many basic features that I use on a daily basis such as rule processing, etc. I have cancelled my recurring…
+- **[#12585](https://tbpro.zendesk.com/agent/tickets/12585)** · Cancel refund 
+  > Missing calendar and other items
+- **[#12579](https://tbpro.zendesk.com/agent/tickets/12579)** · full refund within 14 days
+  > I am on the last day of my eligibility to request a refund of Thundermail that is why i have logged this as urgent.
+
 ### Other / uncategorized — 2 tickets
 
 - **[#12590](https://tbpro.zendesk.com/agent/tickets/12590)** · Free Account 
@@ -568,12 +585,10 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - **[#12586](https://tbpro.zendesk.com/agent/tickets/12586)** · Thunderbird no longer works
   > What happened?
 
-### Subscription / billing / refund / cancel — 2 tickets
+### Privacy / data / jurisdiction concerns — 1 tickets
 
-- **[#12585](https://tbpro.zendesk.com/agent/tickets/12585)** · Cancel refund 
-  > Missing calendar and other items
-- **[#12579](https://tbpro.zendesk.com/agent/tickets/12579)** · full refund within 14 days
-  > I am on the last day of my eligibility to request a refund of Thundermail that is why i have logged this as urgent.
+- **[#12599](https://tbpro.zendesk.com/agent/tickets/12599)** · Delete account
+  > I've decided that I won't be using the [domain] account after all. Therefore, I would like to have it deleted.
 
 ### Appointment / calendar — 1 tickets
 
@@ -593,6 +608,8 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - [12585](https://tbpro.zendesk.com/agent/tickets/12585) · [new] · 2026-12-13T00:21 · Cancel refund 
 - [12586](https://tbpro.zendesk.com/agent/tickets/12586) · [new] · 2026-12-13T00:49 · Thunderbird no longer works
 - [12590](https://tbpro.zendesk.com/agent/tickets/12590) · [new] · 2026-12-13T09:07 · Free Account 
+- [12597](https://tbpro.zendesk.com/agent/tickets/12597) · [new] · 2026-12-13T14:38 · Refund of Thundermail
+- [12599](https://tbpro.zendesk.com/agent/tickets/12599) · [new] · 2026-12-13T14:48 · Delete account
 
 ## Solved — last 24h
 
@@ -611,6 +628,8 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - · [12295](https://tbpro.zendesk.com/agent/tickets/12295) · 2026-12-13T01:01 · my entree to my emails
 - · [12263](https://tbpro.zendesk.com/agent/tickets/12263) · 2026-12-13T01:01 · MX record conflicting, despite no apparent conflict?
 - · [12083](https://tbpro.zendesk.com/agent/tickets/12083) · 2026-12-13T01:01 · Personal Domain
+- · [12314](https://tbpro.zendesk.com/agent/tickets/12314) · 2026-12-13T15:01 · Forgot password
+- · [12307](https://tbpro.zendesk.com/agent/tickets/12307) · 2026-12-13T15:01 · Forgot my address
 
 ---
 _**Legend:** 🔎 emerging pattern · 🔧 open GitHub issue · ✅ closed GitHub issue · 🔗 linked issue · 👍 positive CSAT · 👎 negative CSAT_
