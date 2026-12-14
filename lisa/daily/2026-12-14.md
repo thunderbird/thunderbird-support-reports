@@ -1,20 +1,20 @@
 # Thundermail — Flight 8 Live Report · 2026-12-14
 
-_Updated: **2026-12-14 15:18 ET** · refreshes hourly_  
+_Updated: **2026-12-14 16:16 ET** · refreshes hourly_  
 _24h window: 2026-12-13T16:00 → 2026-12-14T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
 
-Flight 8 is **day 127** of rollout — **35,000 invitees**, **1701 tickets** so far (4.9% contact rate). CSAT since launch: **94%**. Top theme: **Aliases**. **27 known problem(s)** being tracked.
+Flight 8 is **day 127** of rollout — **35,000 invitees**, **1702 tickets** so far (4.9% contact rate). CSAT since launch: **94%**. Top theme: **Aliases**. **27 known problem(s)** being tracked.
 
 ## At a glance
 
 - **17** new tickets in last 24h · **67** solved in last 24h
-- **1701** tickets total since launch · contact rate **5%** of 35000 invitees
-- **CSAT (24h)**: 80%  (12 good / 3 bad)
+- **1702** tickets total since launch · contact rate **5%** of 35000 invitees
+- **CSAT (24h)**: 81%  (13 good / 3 bad)
 - **CSAT (since launch)**: 94%  (283 good / 19 bad)
 - **New FeatureOS ideas (24h)**: 1 · **since launch**: 100
-- **Median AHT**: 171.1h · mean 211.7h (proxy: updated_at − created_at, 102 solved tickets)
+- **Median AHT**: 166.9h · mean 197.7h (proxy: updated_at − created_at, 99 solved tickets)
 
 ## 🔎 Emerging patterns to investigate
 
@@ -255,7 +255,7 @@ _Phrases appearing in 24h tickets at significantly above-baseline rates. If a ro
 - 🔧 GitHub: [thunderbird/stormbox#208](https://github.com/thunderbird/stormbox/issues/208) · _Thundermail Spam Filter Does Not Recognize Emails Forwarded Through Firefox Rela_
 - 5 incident(s):
   - [#9638](https://tbpro.zendesk.com/agent/tickets/9638) · [closed] · 2026-10-11 · _Mails coming from Firefox Relax are always marked as Spam_
-  - [#10076](https://tbpro.zendesk.com/agent/tickets/10076) · [solved] · 2026-10-15 · _Thundermail Spam Filter Not Recognizing Firefox Relay Addresses _
+  - [#10076](https://tbpro.zendesk.com/agent/tickets/10076) · [closed] · 2026-10-15 · _Thundermail Spam Filter Not Recognizing Firefox Relay Addresses _
   - [#11584](https://tbpro.zendesk.com/agent/tickets/11584) · [hold] · 2026-11-22 · _Firefox Relay emails to spam_
   - [#11649](https://tbpro.zendesk.com/agent/tickets/11649) · [solved] · 2026-11-23 · _my relay forwarded emails keep going to junk._
   - [#11855](https://tbpro.zendesk.com/agent/tickets/11855) · [closed] · 2026-11-27 · _Firefox Relay_
@@ -337,7 +337,7 @@ _Phrases appearing in 24h tickets at significantly above-baseline rates. If a ro
 - ✅ GitHub: [thunderbird/thunderbird-accounts#1517](https://github.com/thunderbird/thunderbird-accounts/issues/1517) · _Stalwart 0.16 regression: Sending from an address covered only by a catch-all fa_
 - 3 incident(s):
   - [#12031](https://tbpro.zendesk.com/agent/tickets/12031) · [solved] · 2026-12-01 · _Catch-all SMTP sending fails_
-  - [#12521](https://tbpro.zendesk.com/agent/tickets/12521) · [open] · 2026-12-10 · _can't send email_
+  - [#12521](https://tbpro.zendesk.com/agent/tickets/12521) · [pending] · 2026-12-10 · _can't send email_
   - [#12543](https://tbpro.zendesk.com/agent/tickets/12543) · [pending] · 2026-12-11 · _Cannot send from my Catch-All alias anymore_
 
 ### [#12102](https://tbpro.zendesk.com/agent/tickets/12102) · [hold] · [stormbox/81] Webmail users can 'see' previously logged in Thundermail account
@@ -350,7 +350,7 @@ _Phrases appearing in 24h tickets at significantly above-baseline rates. If a ro
   - [#12092](https://tbpro.zendesk.com/agent/tickets/12092) · [closed] · 2026-12-02 · _DKIM keys missing for saidani.tn_
   - [#12126](https://tbpro.zendesk.com/agent/tickets/12126) · [solved] · 2026-12-03 · _Custom domain DKIM authentication failure. Public keys unavailable ([domain])_
   - [#12160](https://tbpro.zendesk.com/agent/tickets/12160) · [closed] · 2026-12-04 · _tm2 No DKIM key_
-  - [#12602](https://tbpro.zendesk.com/agent/tickets/12602) · [open] · 2026-12-13 · _Custom domain, DKIM Keys missing while CNAME is correct_
+  - [#12602](https://tbpro.zendesk.com/agent/tickets/12602) · [solved] · 2026-12-13 · _Custom domain, DKIM Keys missing while CNAME is correct_
 
 ### [#12450](https://tbpro.zendesk.com/agent/tickets/12450) · [hold] · [thunderbird-accounts 1141] /tos-privacy shows "Failed to load legal documents" and won't record acceptance until reload
 - 🔧 GitHub: [thunderbird/thunderbird-accounts#1141](https://github.com/thunderbird/thunderbird-accounts/issues/1141) · _`/tos-privacy` returned “Failed to load legal documents. Please try again later”_
@@ -496,17 +496,17 @@ Do I need this?  Cost too high.  In nursing home.  0 income._
 
 ## Status breakdown (cumulative)
 
-- **closed**: 1466
-- **solved**: 104
-- **pending**: 73
+- **closed**: 1471
+- **solved**: 101
+- **pending**: 75
 - **hold**: 31
-- **open**: 26
+- **open**: 23
 - **new**: 1
 
 ## Service (cumulative)
 
 - **Account Hub**: 943
-- **Thundermail**: 628
+- **Thundermail**: 629
 - **Send**: 35
 - **Appointment**: 20
 
@@ -518,8 +518,8 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - **change request** + **actioned**: 225
 - **blocked** + **explained**: 143
 - **confused** + **explained**: 142
+- **curious** + **informed**: 91
 - **confused** + **redirected**: 91
-- **curious** + **informed**: 90
 - **confused** + **informed**: 81
 - **blocked** + **investigated**: 72
 - **blocked** + **redirected**: 72
@@ -614,16 +614,6 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - **[#12695](https://tbpro.zendesk.com/agent/tickets/12695)** · Payment options
   > I signed up for early access and anticipated a monthly payment, but was only given the option for a full year. Is there no monthly option or did I miss it?
 
-### Other / uncategorized — 1 tickets
-
-- **[#12691](https://tbpro.zendesk.com/agent/tickets/12691)** · [domain] and [domain] email parity — why: **curious** · how: **explained**
-  > Hi, Before purchasing, i would like to know if i register [email] , am i guranteed to get [email] domain as well, because i am thinking of same modal as proton has. So, before i…
-
-### Email migration / import — 1 tickets
-
-- **[#12674](https://tbpro.zendesk.com/agent/tickets/12674)** · How do I migrate my mail from my current housing service to Thundermail?
-  > Hi, I current have a custom domain and hosting with a local service provider. I'm considering migrating the mail hosting to Thundermail. I understand I'll need to subscribe, then…
-
 ### Pricing / monthly plan / free tier — 1 tickets
 
 - **[#12610](https://tbpro.zendesk.com/agent/tickets/12610)** · Refund Request Question
@@ -639,6 +629,16 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - **[#12697](https://tbpro.zendesk.com/agent/tickets/12697)** · invitation email — why: **confused** · how: **explained**
   > how do I respond and start using thundermail? I was sent an invitation email and want to follow through
 
+### Other / uncategorized — 1 tickets
+
+- **[#12691](https://tbpro.zendesk.com/agent/tickets/12691)** · [domain] and [domain] email parity — why: **curious** · how: **explained**
+  > Hi, Before purchasing, i would like to know if i register [email] , am i guranteed to get [email] domain as well, because i am thinking of same modal as proton has. So, before i…
+
+### Email migration / import — 1 tickets
+
+- **[#12674](https://tbpro.zendesk.com/agent/tickets/12674)** · How do I migrate my mail from my current housing service to Thundermail? — why: **curious** · how: **informed**
+  > Hi, I current have a custom domain and hosting with a local service provider. I'm considering migrating the mail hosting to Thundermail. I understand I'll need to subscribe, then…
+
 ### Custom domain / DKIM / DNS — 1 tickets
 
 - **[#12609](https://tbpro.zendesk.com/agent/tickets/12609)** · Custom Domain Issue — why: **confused** · how: **explained**
@@ -653,16 +653,16 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - [12635](https://tbpro.zendesk.com/agent/tickets/12635) · [open] · 2026-12-14T07:27 · Payment options
 - [12671](https://tbpro.zendesk.com/agent/tickets/12671) · [pending] · 2026-12-14T11:31 · HELP DOCUMENTATION APPARENT ERROR
 - [12673](https://tbpro.zendesk.com/agent/tickets/12673) · [pending] · 2026-12-14T11:58 · why have i been signed out of my account 
-- [12674](https://tbpro.zendesk.com/agent/tickets/12674) · [open] · 2026-12-14T12:02 · How do I migrate my mail from my current housing service to Thundermail?
+- [12674](https://tbpro.zendesk.com/agent/tickets/12674) · [pending] · 2026-12-14T12:02 · How do I migrate my mail from my current housing service to Thundermail?
 - [12683](https://tbpro.zendesk.com/agent/tickets/12683) · [pending] · 2026-12-14T14:09 · POP3
-- [12691](https://tbpro.zendesk.com/agent/tickets/12691) · [open] · 2026-12-14T15:58 · [domain] and [domain] email parity
+- [12691](https://tbpro.zendesk.com/agent/tickets/12691) · [pending] · 2026-12-14T15:58 · [domain] and [domain] email parity
 - [12695](https://tbpro.zendesk.com/agent/tickets/12695) · [open] · 2026-12-14T16:21 · Payment options
 - [12696](https://tbpro.zendesk.com/agent/tickets/12696) · [open] · 2026-12-14T16:31 · email boxes
 - [12697](https://tbpro.zendesk.com/agent/tickets/12697) · [pending] · 2026-12-14T16:45 · invitation email
 - [12703](https://tbpro.zendesk.com/agent/tickets/12703) · [open] · 2026-12-14T17:31 · Re: Multiple accounts: still need help?
 - [12714](https://tbpro.zendesk.com/agent/tickets/12714) · [pending] · 2026-12-14T18:04 · Unable to add Thundermail account to Thunderbird
 - [12724](https://tbpro.zendesk.com/agent/tickets/12724) · [open] · 2026-12-14T19:42 · refund subscription
-- [12728](https://tbpro.zendesk.com/agent/tickets/12728) · [new] · 2026-12-14T20:07 · Thundermail Partner Program & Family
+- [12728](https://tbpro.zendesk.com/agent/tickets/12728) · [open] · 2026-12-14T20:07 · Thundermail Partner Program & Family
 
 ## Solved — last 24h
 
