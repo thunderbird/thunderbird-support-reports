@@ -1,6 +1,6 @@
 # Thundermail — Flight 8 Live Report · 2026-12-13
 
-_Updated: **2026-12-13 18:16 ET** · refreshes hourly_  
+_Updated: **2026-12-13 19:44 ET** · refreshes hourly_  
 _24h window: 2026-12-12T16:00 → 2026-12-13T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
@@ -9,12 +9,12 @@ Flight 8 is **day 126** of rollout — **35,000 invitees**, **1686 tickets** so 
 
 ## At a glance
 
-- **11** new tickets in last 24h · **39** solved in last 24h
+- **11** new tickets in last 24h · **34** solved in last 24h
 - **1686** tickets total since launch · contact rate **5%** of 35000 invitees
 - **CSAT (24h)**: 100%  (9 good / 0 bad)
-- **CSAT (since launch)**: 94%  (278 good / 17 bad)
+- **CSAT (since launch)**: 94%  (278 good / 18 bad)
 - **New FeatureOS ideas (24h)**: 2 · **since launch**: 100
-- **Median AHT**: 171.5h · mean 212.9h (proxy: updated_at − created_at, 92 solved tickets)
+- **Median AHT**: 178.4h · mean 214.5h (proxy: updated_at − created_at, 93 solved tickets)
 
 ## 🔎 Emerging patterns to investigate
 
@@ -191,13 +191,13 @@ _Phrases appearing in 24h tickets at significantly above-baseline rates. If a ro
   - [#12034](https://tbpro.zendesk.com/agent/tickets/12034) · [closed] · 2026-12-01 · _Cancel account, refund_
   - [#12083](https://tbpro.zendesk.com/agent/tickets/12083) · [solved] · 2026-12-02 · _Personal Domain_
   - [#12088](https://tbpro.zendesk.com/agent/tickets/12088) · [closed] · 2026-12-02 · _Cancel Account _
-  - [#12146](https://tbpro.zendesk.com/agent/tickets/12146) · [solved] · 2026-12-03 · _Cancel Thundermail_
+  - [#12146](https://tbpro.zendesk.com/agent/tickets/12146) · [closed] · 2026-12-03 · _Cancel Thundermail_
   - [#12155](https://tbpro.zendesk.com/agent/tickets/12155) · [closed] · 2026-12-03 · _Early Bird Subscription Refund Request_
   - [#12248](https://tbpro.zendesk.com/agent/tickets/12248) · [solved] · 2026-12-06 · _Refund and Cancel_
   - [#12267](https://tbpro.zendesk.com/agent/tickets/12267) · [solved] · 2026-12-07 · _Refund / Close account_
   - [#12287](https://tbpro.zendesk.com/agent/tickets/12287) · [pending] · 2026-12-07 · _Paid Thundermail_
   - [#12312](https://tbpro.zendesk.com/agent/tickets/12312) · [solved] · 2026-12-07 · _account_
-  - [#12365](https://tbpro.zendesk.com/agent/tickets/12365) · [pending] · 2026-12-08 · _Refund for Subscription for thunderbird beta_
+  - [#12365](https://tbpro.zendesk.com/agent/tickets/12365) · [solved] · 2026-12-08 · _Refund for Subscription for thunderbird beta_
   - [#12383](https://tbpro.zendesk.com/agent/tickets/12383) · [solved] · 2026-12-09 · _Please delete Account Subscription_
   - [#12393](https://tbpro.zendesk.com/agent/tickets/12393) · [pending] · 2026-12-09 · _manage identies ?_
   - [#12419](https://tbpro.zendesk.com/agent/tickets/12419) · [pending] · 2026-12-09 · _I have cancelled my account and require a full refund under your 14 day refund condition._
@@ -295,7 +295,7 @@ _Phrases appearing in 24h tickets at significantly above-baseline rates. If a ro
   - [#11607](https://tbpro.zendesk.com/agent/tickets/11607) · [closed] · 2026-11-23 · _Sending email to Outlook.com_
   - [#11615](https://tbpro.zendesk.com/agent/tickets/11615) · [closed] · 2026-11-23 · _Cannot email Microsoft accounta_
 
-### [#11631](https://tbpro.zendesk.com/agent/tickets/11631) · [solved] · [thunderbird-accounts/1513] Adding an alias can result in "You cannot use this email address"
+### [#11631](https://tbpro.zendesk.com/agent/tickets/11631) · [closed] · [thunderbird-accounts/1513] Adding an alias can result in "You cannot use this email address"
 - ✅ GitHub: [thunderbird/thunderbird-accounts#1513](https://github.com/thunderbird/thunderbird-accounts/issues/1513) · _Adding an alias can result in ""You cannot use this email address"_
 - 4 incident(s):
   - [#11511](https://tbpro.zendesk.com/agent/tickets/11511) · [closed] · 2026-11-20 · _cannot send emails with my domain_
@@ -469,15 +469,17 @@ Herb Lippe
  still need help? …_
 - 👎 [11549](https://tbpro.zendesk.com/agent/tickets/11549) · _CalDAV-Synchronisierung fehlerhaft – Thunderbird, DAVx⁵ und Appointment_  
   - Reason: **My issue wasn't resolved** · Comment: _musste mir alleine helfen und ein anderem weg nehmen aber das problem wurde nicht gelösst und es hat sich auch keiner gemeldet._
+- 👎 [12212](https://tbpro.zendesk.com/agent/tickets/12212) · _Thundermail sign up_  
+  - Reason: **Other (please share more)** · Comment: _I think I lacked the technical expertise to set this up under my current privacy settings. Your help was very useful and I have no complaints there at all. I will speak again with my friend who knows it things and get back on the wait list._
 - 👎 [12152](https://tbpro.zendesk.com/agent/tickets/12152) · _Can't afford $6/Mo_  
   - Reason: **I'm still waiting for a response** · Comment: _Hi,
 Do I need this?  Cost too high.  In nursing home.  0 income._
 
 ## Refund & cancellation tickets (last 24h) — 3
 
-- [12585](https://tbpro.zendesk.com/agent/tickets/12585) · [new] · _Cancel refund _
+- [12585](https://tbpro.zendesk.com/agent/tickets/12585) · [open] · _Cancel refund _
   > Missing calendar and other items
-- [12597](https://tbpro.zendesk.com/agent/tickets/12597) · [new] · _Refund of Thundermail_
+- [12597](https://tbpro.zendesk.com/agent/tickets/12597) · [open] · _Refund of Thundermail_
   > I truly like the effort of what is being started, but there are too many basic features that I use on a daily basis such as rule processing, etc. I have cancelled my recurring subscription and am reaching out to request…
 - [12610](https://tbpro.zendesk.com/agent/tickets/12610) · [new] · _Refund Request Question_
   > Hi, If I cancel my subscription and request a refund will my Thundermail address be deleted or will it still be available once a free tier is released? Thanks.
@@ -493,12 +495,12 @@ Do I need this?  Cost too high.  In nursing home.  0 income._
 
 ## Status breakdown (cumulative)
 
-- **closed**: 1455
-- **solved**: 92
-- **pending**: 63
+- **closed**: 1459
+- **solved**: 93
+- **pending**: 57
+- **open**: 33
 - **hold**: 32
-- **open**: 26
-- **new**: 18
+- **new**: 12
 
 ## Service (cumulative)
 
@@ -619,13 +621,13 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 
 ## New tickets — last 24h
 
-- [12579](https://tbpro.zendesk.com/agent/tickets/12579) · [new] · 2026-12-12T21:06 · full refund within 14 days
-- [12582](https://tbpro.zendesk.com/agent/tickets/12582) · [new] · 2026-12-12T23:01 · Account Cancellation and Refund
+- [12579](https://tbpro.zendesk.com/agent/tickets/12579) · [open] · 2026-12-12T21:06 · full refund within 14 days
+- [12582](https://tbpro.zendesk.com/agent/tickets/12582) · [open] · 2026-12-12T23:01 · Account Cancellation and Refund
 - [12584](https://tbpro.zendesk.com/agent/tickets/12584) · [new] · 2026-12-12T23:58 · Archiving Calendar Events
-- [12585](https://tbpro.zendesk.com/agent/tickets/12585) · [new] · 2026-12-13T00:21 · Cancel refund 
+- [12585](https://tbpro.zendesk.com/agent/tickets/12585) · [open] · 2026-12-13T00:21 · Cancel refund 
 - [12586](https://tbpro.zendesk.com/agent/tickets/12586) · [new] · 2026-12-13T00:49 · Thunderbird no longer works
-- [12590](https://tbpro.zendesk.com/agent/tickets/12590) · [new] · 2026-12-13T09:07 · Free Account 
-- [12597](https://tbpro.zendesk.com/agent/tickets/12597) · [new] · 2026-12-13T14:38 · Refund of Thundermail
+- [12590](https://tbpro.zendesk.com/agent/tickets/12590) · [open] · 2026-12-13T09:07 · Free Account 
+- [12597](https://tbpro.zendesk.com/agent/tickets/12597) · [open] · 2026-12-13T14:38 · Refund of Thundermail
 - [12599](https://tbpro.zendesk.com/agent/tickets/12599) · [new] · 2026-12-13T14:48 · Delete account
 - [12600](https://tbpro.zendesk.com/agent/tickets/12600) · [new] · 2026-12-13T16:26 · Deleting account permanently request
 - [12601](https://tbpro.zendesk.com/agent/tickets/12601) · [new] · 2026-12-13T16:36 · Mail originating at yahoo.com heading for my [domain] account is marked as undeliverable.
@@ -633,11 +635,6 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 
 ## Solved — last 24h
 
-- · [12267](https://tbpro.zendesk.com/agent/tickets/12267) · 2026-12-12T23:01 · Refund / Close account
-- · [12248](https://tbpro.zendesk.com/agent/tickets/12248) · 2026-12-12T23:01 · Refund and Cancel
-- · [12232](https://tbpro.zendesk.com/agent/tickets/12232) · 2026-12-12T23:01 · Refund on subscription
-- · [12223](https://tbpro.zendesk.com/agent/tickets/12223) · 2026-12-12T23:01 · Password 
-- · [12197](https://tbpro.zendesk.com/agent/tickets/12197) · 2026-12-12T23:01 · Own Domain number of eMail addresses
 - · [12295](https://tbpro.zendesk.com/agent/tickets/12295) · 2026-12-13T01:01 · my entree to my emails
 - · [12263](https://tbpro.zendesk.com/agent/tickets/12263) · 2026-12-13T01:01 · MX record conflicting, despite no apparent conflict?
 - · [12083](https://tbpro.zendesk.com/agent/tickets/12083) · 2026-12-13T01:01 · Personal Domain
