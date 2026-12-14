@@ -1,6 +1,6 @@
 # Thundermail — Flight 8 Live Report · 2026-12-14
 
-_Updated: **2026-12-14 16:16 ET** · refreshes hourly_  
+_Updated: **2026-12-14 17:17 ET** · refreshes hourly_  
 _24h window: 2026-12-13T16:00 → 2026-12-14T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
@@ -9,12 +9,12 @@ Flight 8 is **day 127** of rollout — **35,000 invitees**, **1702 tickets** so 
 
 ## At a glance
 
-- **17** new tickets in last 24h · **67** solved in last 24h
+- **17** new tickets in last 24h · **64** solved in last 24h
 - **1702** tickets total since launch · contact rate **5%** of 35000 invitees
 - **CSAT (24h)**: 81%  (13 good / 3 bad)
 - **CSAT (since launch)**: 94%  (283 good / 19 bad)
 - **New FeatureOS ideas (24h)**: 1 · **since launch**: 100
-- **Median AHT**: 166.9h · mean 197.7h (proxy: updated_at − created_at, 99 solved tickets)
+- **Median AHT**: 166.5h · mean 195.1h (proxy: updated_at − created_at, 103 solved tickets)
 
 ## 🔎 Emerging patterns to investigate
 
@@ -199,7 +199,7 @@ _Phrases appearing in 24h tickets at significantly above-baseline rates. If a ro
   - [#12365](https://tbpro.zendesk.com/agent/tickets/12365) · [solved] · 2026-12-08 · _Refund for Subscription for thunderbird beta_
   - [#12383](https://tbpro.zendesk.com/agent/tickets/12383) · [solved] · 2026-12-09 · _Please delete Account Subscription_
   - [#12393](https://tbpro.zendesk.com/agent/tickets/12393) · [solved] · 2026-12-09 · _manage identies ?_
-  - [#12419](https://tbpro.zendesk.com/agent/tickets/12419) · [pending] · 2026-12-09 · _I have cancelled my account and require a full refund under your 14 day refund condition._
+  - [#12419](https://tbpro.zendesk.com/agent/tickets/12419) · [solved] · 2026-12-09 · _I have cancelled my account and require a full refund under your 14 day refund condition._
   - [#12448](https://tbpro.zendesk.com/agent/tickets/12448) · [pending] · 2026-12-09 · _want to cancel_
   - [#12451](https://tbpro.zendesk.com/agent/tickets/12451) · [pending] · 2026-12-09 · _Cancellation and Refund_
   - [#12492](https://tbpro.zendesk.com/agent/tickets/12492) · [pending] · 2026-12-10 · _Cancellation and full refund request_
@@ -496,12 +496,11 @@ Do I need this?  Cost too high.  In nursing home.  0 income._
 
 ## Status breakdown (cumulative)
 
-- **closed**: 1471
-- **solved**: 101
-- **pending**: 75
+- **closed**: 1472
+- **solved**: 105
+- **pending**: 78
 - **hold**: 31
-- **open**: 23
-- **new**: 1
+- **open**: 16
 
 ## Service (cumulative)
 
@@ -518,7 +517,7 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - **change request** + **actioned**: 225
 - **blocked** + **explained**: 143
 - **confused** + **explained**: 142
-- **curious** + **informed**: 91
+- **curious** + **informed**: 92
 - **confused** + **redirected**: 91
 - **confused** + **informed**: 81
 - **blocked** + **investigated**: 72
@@ -541,8 +540,8 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - **curious** + **—**: 7
 - **request** + **actioned**: 7
 - **curious** + **actioned**: 6
+- **request** + **informed**: 6
 - **curious** + **investigated**: 6
-- **request** + **informed**: 5
 - **telling us** + **n/a**: 5
 - **telling us** + **—**: 5
 - **change request** + **informed**: 5
@@ -579,12 +578,12 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 
 ### Subscription / billing / refund / cancel — 3 tickets
 
-- **[#12728](https://tbpro.zendesk.com/agent/tickets/12728)** · Thundermail Partner Program & Family
-  > Hey, I'm an MSP i'd like to offer thundermail to my website clients Do you have a program for that yet? Also do you hae plans for a family plan / management?
 - **[#12724](https://tbpro.zendesk.com/agent/tickets/12724)** · refund subscription
   > Refund my subscription that I paid for 2 hours ago. The norm for email services is to have a master account and a number of sub accounts each with their own inbox. You…
 - **[#12635](https://tbpro.zendesk.com/agent/tickets/12635)** · Payment options
   > Hi. I'm keen to try Thundermail, but signing up to a beta service for a year in advance seems a bit presumptuous. Do you offer month by month, or at least first month free so I…
+- **[#12728](https://tbpro.zendesk.com/agent/tickets/12728)** · Thundermail Partner Program & Family — why: **request** · how: **informed**
+  > Hey, I'm an MSP i'd like to offer thundermail to my website clients Do you have a program for that yet? Also do you hae plans for a family plan / management?
 
 ### Aliases — 3 tickets
 
@@ -597,10 +596,10 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 
 ### Email Protocols (IMAP/SMTP/POP) — 2 tickets
 
-- **[#12618](https://tbpro.zendesk.com/agent/tickets/12618)** · OAUTH2 access howto details for using JMAP API to send emails. — why: **blocked** · how: **n/a**
-  > Hello I am wanting to setup automated email sending from the PI cluster inside my personal LAN. I have been advised to use JMAP API. Could you please send me details how to go…
 - **[#12683](https://tbpro.zendesk.com/agent/tickets/12683)** · POP3 — why: **curious** · how: **explained**
   > Can I use thunderbird for my thundermail with a pop3 account, if yes what are the pop3 details
+- **[#12618](https://tbpro.zendesk.com/agent/tickets/12618)** · OAUTH2 access howto details for using JMAP API to send emails. — why: **blocked** · how: **n/a**
+  > Hello I am wanting to setup automated email sending from the PI cluster inside my personal LAN. I have been advised to use JMAP API. Could you please send me details how to go…
 
 ### Account access issues — Account Hub trouble — 2 tickets
 
@@ -613,11 +612,6 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 
 - **[#12695](https://tbpro.zendesk.com/agent/tickets/12695)** · Payment options
   > I signed up for early access and anticipated a monthly payment, but was only given the option for a full year. Is there no monthly option or did I miss it?
-
-### Pricing / monthly plan / free tier — 1 tickets
-
-- **[#12610](https://tbpro.zendesk.com/agent/tickets/12610)** · Refund Request Question
-  > Hi, If I cancel my subscription and request a refund will my Thundermail address be deleted or will it still be available once a free tier is released? Thanks.
 
 ### Webmail — 1 tickets
 
@@ -639,6 +633,11 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - **[#12674](https://tbpro.zendesk.com/agent/tickets/12674)** · How do I migrate my mail from my current housing service to Thundermail? — why: **curious** · how: **informed**
   > Hi, I current have a custom domain and hosting with a local service provider. I'm considering migrating the mail hosting to Thundermail. I understand I'll need to subscribe, then…
 
+### Pricing / monthly plan / free tier — 1 tickets
+
+- **[#12610](https://tbpro.zendesk.com/agent/tickets/12610)** · Refund Request Question — why: **curious** · how: **informed**
+  > Hi, If I cancel my subscription and request a refund will my Thundermail address be deleted or will it still be available once a free tier is released? Thanks.
+
 ### Custom domain / DKIM / DNS — 1 tickets
 
 - **[#12609](https://tbpro.zendesk.com/agent/tickets/12609)** · Custom Domain Issue — why: **confused** · how: **explained**
@@ -647,8 +646,8 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 ## New tickets — last 24h
 
 - [12609](https://tbpro.zendesk.com/agent/tickets/12609) · [pending] · 2026-12-13T21:37 · Custom Domain Issue
-- [12610](https://tbpro.zendesk.com/agent/tickets/12610) · [open] · 2026-12-13T23:07 · Refund Request Question
-- [12618](https://tbpro.zendesk.com/agent/tickets/12618) · [open] · 2026-12-14T01:44 · OAUTH2 access howto details for using JMAP API to send emails.
+- [12610](https://tbpro.zendesk.com/agent/tickets/12610) · [pending] · 2026-12-13T23:07 · Refund Request Question
+- [12618](https://tbpro.zendesk.com/agent/tickets/12618) · [pending] · 2026-12-14T01:44 · OAUTH2 access howto details for using JMAP API to send emails.
 - [12634](https://tbpro.zendesk.com/agent/tickets/12634) · [pending] · 2026-12-14T07:19 · パスワード変更方法
 - [12635](https://tbpro.zendesk.com/agent/tickets/12635) · [open] · 2026-12-14T07:27 · Payment options
 - [12671](https://tbpro.zendesk.com/agent/tickets/12671) · [pending] · 2026-12-14T11:31 · HELP DOCUMENTATION APPARENT ERROR
@@ -662,15 +661,12 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - [12703](https://tbpro.zendesk.com/agent/tickets/12703) · [open] · 2026-12-14T17:31 · Re: Multiple accounts: still need help?
 - [12714](https://tbpro.zendesk.com/agent/tickets/12714) · [pending] · 2026-12-14T18:04 · Unable to add Thundermail account to Thunderbird
 - [12724](https://tbpro.zendesk.com/agent/tickets/12724) · [open] · 2026-12-14T19:42 · refund subscription
-- [12728](https://tbpro.zendesk.com/agent/tickets/12728) · [open] · 2026-12-14T20:07 · Thundermail Partner Program & Family
+- [12728](https://tbpro.zendesk.com/agent/tickets/12728) · [pending] · 2026-12-14T20:07 · Thundermail Partner Program & Family
 
 ## Solved — last 24h
 
 - · [12231](https://tbpro.zendesk.com/agent/tickets/12231) · 2026-12-13T21:01 · Forgot Password
 - · [12175](https://tbpro.zendesk.com/agent/tickets/12175) · 2026-12-13T21:01 · Synchronisation of calenders
-- · [12323](https://tbpro.zendesk.com/agent/tickets/12323) · 2026-12-13T21:01 · Account confirmation email never received – unable to log in
-- · [12298](https://tbpro.zendesk.com/agent/tickets/12298) · 2026-12-13T21:01 · toegang tot thunderbird
-- · [12138](https://tbpro.zendesk.com/agent/tickets/12138) · 2026-12-13T21:01 · Re: [Thundermail]
 - · [12215](https://tbpro.zendesk.com/agent/tickets/12215) · 2026-12-13T22:02 · Alias
 - · [12207](https://tbpro.zendesk.com/agent/tickets/12207) · 2026-12-13T22:02 · HIPAA
 - · [12205](https://tbpro.zendesk.com/agent/tickets/12205) · 2026-12-13T22:02 · Forwarding all emails from thunder mail to google or apple, how?
