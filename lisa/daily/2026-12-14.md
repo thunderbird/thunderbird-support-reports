@@ -1,20 +1,20 @@
 # Thundermail — Flight 8 Live Report · 2026-12-14
 
-_Updated: **2026-12-14 17:17 ET** · refreshes hourly_  
+_Updated: **2026-12-14 18:17 ET** · refreshes hourly_  
 _24h window: 2026-12-13T16:00 → 2026-12-14T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
 
-Flight 8 is **day 127** of rollout — **35,000 invitees**, **1702 tickets** so far (4.9% contact rate). CSAT since launch: **94%**. Top theme: **Aliases**. **27 known problem(s)** being tracked.
+Flight 8 is **day 127** of rollout — **35,000 invitees**, **1704 tickets** so far (4.9% contact rate). CSAT since launch: **94%**. Top theme: **Aliases**. **27 known problem(s)** being tracked.
 
 ## At a glance
 
 - **17** new tickets in last 24h · **64** solved in last 24h
-- **1702** tickets total since launch · contact rate **5%** of 35000 invitees
-- **CSAT (24h)**: 81%  (13 good / 3 bad)
-- **CSAT (since launch)**: 94%  (283 good / 19 bad)
+- **1704** tickets total since launch · contact rate **5%** of 35000 invitees
+- **CSAT (24h)**: 87%  (13 good / 2 bad)
+- **CSAT (since launch)**: 94%  (284 good / 19 bad)
 - **New FeatureOS ideas (24h)**: 1 · **since launch**: 100
-- **Median AHT**: 166.5h · mean 195.1h (proxy: updated_at − created_at, 103 solved tickets)
+- **Median AHT**: 166.7h · mean 195.5h (proxy: updated_at − created_at, 102 solved tickets)
 
 ## 🔎 Emerging patterns to investigate
 
@@ -22,7 +22,7 @@ _Phrases appearing in 24h tickets at significantly above-baseline rates. If a ro
 
 - **"payment options"** — 2 tickets in 24h (252.0× baseline; baseline 1 cum) — [#12635](https://tbpro.zendesk.com/agent/tickets/12635), [#12695](https://tbpro.zendesk.com/agent/tickets/12695)
 
-## Known problems — 27 problem(s), 243 incident(s)
+## Known problems — 27 problem(s), 244 incident(s)
 
 ### [#6712](https://tbpro.zendesk.com/agent/tickets/6712) · [hold] · [Tracker] Who did we have to manually verify email for?
 - 🔧 GitHub: [thunderbird/mailstrom#255](https://github.com/thunderbird/mailstrom/issues/255) · _Reach out to Mailfence to delist our sending IPs_
@@ -42,7 +42,7 @@ _Phrases appearing in 24h tickets at significantly above-baseline rates. If a ro
   - [#7714](https://tbpro.zendesk.com/agent/tickets/7714) · [closed] · 2026-08-17 · _Unable to Send From Custom Domain in Thundermail Webmail_
 
 ### [#7053](https://tbpro.zendesk.com/agent/tickets/7053) · [hold] · [Tracker] Account refunded and canceled, purge queue
-- 168 incident(s):
+- 169 incident(s):
   - [#7558](https://tbpro.zendesk.com/agent/tickets/7558) · [closed] · 2026-08-10 · _Delete Account and Refund Request_
   - [#7572](https://tbpro.zendesk.com/agent/tickets/7572) · [closed] · 2026-08-10 · _Refund request_
   - [#7580](https://tbpro.zendesk.com/agent/tickets/7580) · [closed] · 2026-08-10 · _Refund and account deletion_
@@ -211,6 +211,7 @@ _Phrases appearing in 24h tickets at significantly above-baseline rates. If a ro
   - [#12582](https://tbpro.zendesk.com/agent/tickets/12582) · [pending] · 2026-12-12 · _Account Cancellation and Refund_
   - [#12597](https://tbpro.zendesk.com/agent/tickets/12597) · [pending] · 2026-12-13 · _Refund of Thundermail_
   - [#12600](https://tbpro.zendesk.com/agent/tickets/12600) · [pending] · 2026-12-13 · _Deleting account permanently request_
+  - [#12724](https://tbpro.zendesk.com/agent/tickets/12724) · [pending] · 2026-12-14 · _refund subscription_
 
 ### [#8686](https://tbpro.zendesk.com/agent/tickets/8686) · [solved] · [stormbox/131] Aliases are not tied to JMAP identities
 - ✅ GitHub: [thunderbird/stormbox#131](https://github.com/thunderbird/stormbox/issues/131) · _Aliases are not tied to JMAP identities_
@@ -484,7 +485,7 @@ Do I need this?  Cost too high.  In nursing home.  0 income._
 
 ## Refund & cancellation tickets (last 24h) — 1
 
-- [12724](https://tbpro.zendesk.com/agent/tickets/12724) · [open] · _refund subscription_
+- [12724](https://tbpro.zendesk.com/agent/tickets/12724) · [pending] · _refund subscription_
   > Refund my subscription that I paid for 2 hours ago. The norm for email services is to have a master account and a number of sub accounts each with their own inbox. You deliberately left out the fact that I was paying…
 
 ## New ideas on FeatureOS
@@ -496,15 +497,15 @@ Do I need this?  Cost too high.  In nursing home.  0 income._
 
 ## Status breakdown (cumulative)
 
-- **closed**: 1472
-- **solved**: 105
-- **pending**: 78
+- **closed**: 1473
+- **solved**: 104
+- **pending**: 81
 - **hold**: 31
-- **open**: 16
+- **open**: 15
 
 ## Service (cumulative)
 
-- **Account Hub**: 943
+- **Account Hub**: 945
 - **Thundermail**: 629
 - **Send**: 35
 - **Appointment**: 20
@@ -514,8 +515,8 @@ Do I need this?  Cost too high.  In nursing home.  0 income._
 _How the user arrived (why) and how we resolved it (how) — agent-assigned per ticket._
 
 - **curious** + **explained**: 317
-- **change request** + **actioned**: 225
-- **blocked** + **explained**: 143
+- **change request** + **actioned**: 226
+- **blocked** + **explained**: 144
 - **confused** + **explained**: 142
 - **curious** + **informed**: 92
 - **confused** + **redirected**: 91
@@ -530,9 +531,9 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - **change request** + **explained**: 18
 - **blocked** + **—**: 14
 - **concerned** + **investigated**: 14
+- **request** + **explained**: 13
 - **telling us** + **explained**: 12
 - **concerned** + **—**: 12
-- **request** + **explained**: 12
 - **blocked** + **actioned**: 12
 - **confused** + **investigated**: 11
 - **concerned** + **informed**: 10
@@ -576,15 +577,6 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 
 ## Tickets in last 24h — by theme
 
-### Subscription / billing / refund / cancel — 3 tickets
-
-- **[#12724](https://tbpro.zendesk.com/agent/tickets/12724)** · refund subscription
-  > Refund my subscription that I paid for 2 hours ago. The norm for email services is to have a master account and a number of sub accounts each with their own inbox. You…
-- **[#12635](https://tbpro.zendesk.com/agent/tickets/12635)** · Payment options
-  > Hi. I'm keen to try Thundermail, but signing up to a beta service for a year in advance seems a bit presumptuous. Do you offer month by month, or at least first month free so I…
-- **[#12728](https://tbpro.zendesk.com/agent/tickets/12728)** · Thundermail Partner Program & Family — why: **request** · how: **informed**
-  > Hey, I'm an MSP i'd like to offer thundermail to my website clients Do you have a program for that yet? Also do you hae plans for a family plan / management?
-
 ### Aliases — 3 tickets
 
 - **[#12703](https://tbpro.zendesk.com/agent/tickets/12703)** · Re: Multiple accounts: still need help? — why: **curious** · how: **informed**
@@ -593,6 +585,15 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
   > Hi, I have successfully set up the branded email and I want to add another one. Is an alias the only way we can add new email domains? If so, is there a way to separate the emails…
 - **[#12671](https://tbpro.zendesk.com/agent/tickets/12671)** · HELP DOCUMENTATION APPARENT ERROR — why: **confused** · how: **explained**
   > I CONTRIBUTED AND PURCHASED TBIRD. GOOD. BUT THE INFO TO SET UP IN THE HELP DOCUMENTATION DOES NOT APPEAR TO BE CORRECT FOR SETTING UP EMAIL ALIASES. ATTACHED SHOTS DEFINING. 1.…
+
+### Subscription / billing / refund / cancel — 3 tickets
+
+- **[#12635](https://tbpro.zendesk.com/agent/tickets/12635)** · Payment options
+  > Hi. I'm keen to try Thundermail, but signing up to a beta service for a year in advance seems a bit presumptuous. Do you offer month by month, or at least first month free so I…
+- **[#12728](https://tbpro.zendesk.com/agent/tickets/12728)** · Thundermail Partner Program & Family — why: **request** · how: **informed**
+  > Hey, I'm an MSP i'd like to offer thundermail to my website clients Do you have a program for that yet? Also do you hae plans for a family plan / management?
+- **[#12724](https://tbpro.zendesk.com/agent/tickets/12724)** · refund subscription — why: **change request** · how: **actioned**
+  > Refund my subscription that I paid for 2 hours ago. The norm for email services is to have a master account and a number of sub accounts each with their own inbox. You…
 
 ### Email Protocols (IMAP/SMTP/POP) — 2 tickets
 
@@ -660,7 +661,7 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - [12697](https://tbpro.zendesk.com/agent/tickets/12697) · [pending] · 2026-12-14T16:45 · invitation email
 - [12703](https://tbpro.zendesk.com/agent/tickets/12703) · [open] · 2026-12-14T17:31 · Re: Multiple accounts: still need help?
 - [12714](https://tbpro.zendesk.com/agent/tickets/12714) · [pending] · 2026-12-14T18:04 · Unable to add Thundermail account to Thunderbird
-- [12724](https://tbpro.zendesk.com/agent/tickets/12724) · [open] · 2026-12-14T19:42 · refund subscription
+- [12724](https://tbpro.zendesk.com/agent/tickets/12724) · [pending] · 2026-12-14T19:42 · refund subscription
 - [12728](https://tbpro.zendesk.com/agent/tickets/12728) · [pending] · 2026-12-14T20:07 · Thundermail Partner Program & Family
 
 ## Solved — last 24h
