@@ -1,6 +1,6 @@
 # Thundermail — Flight 8 Live Report · 2026-12-13
 
-_Updated: **2026-12-13 21:25 ET** · refreshes hourly_  
+_Updated: **2026-12-13 22:24 ET** · refreshes hourly_  
 _24h window: 2026-12-12T16:00 → 2026-12-13T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
@@ -204,7 +204,7 @@ _Phrases appearing in 24h tickets at significantly above-baseline rates. If a ro
   - [#12448](https://tbpro.zendesk.com/agent/tickets/12448) · [pending] · 2026-12-09 · _want to cancel_
   - [#12451](https://tbpro.zendesk.com/agent/tickets/12451) · [pending] · 2026-12-09 · _Cancellation and Refund_
   - [#12492](https://tbpro.zendesk.com/agent/tickets/12492) · [pending] · 2026-12-10 · _Cancellation and full refund request_
-  - [#12493](https://tbpro.zendesk.com/agent/tickets/12493) · [pending] · 2026-12-10 · _Failing to received emails - never fixed_
+  - [#12493](https://tbpro.zendesk.com/agent/tickets/12493) · [open] · 2026-12-10 · _Failing to received emails - never fixed_
   - [#12528](https://tbpro.zendesk.com/agent/tickets/12528) · [open] · 2026-12-11 · _Account Deletion_
   - [#12541](https://tbpro.zendesk.com/agent/tickets/12541) · [pending] · 2026-12-11 · _Account Deletion_
 
@@ -497,8 +497,8 @@ Do I need this?  Cost too high.  In nursing home.  0 income._
 
 - **closed**: 1459
 - **solved**: 94
-- **pending**: 56
-- **open**: 33
+- **pending**: 55
+- **open**: 34
 - **hold**: 32
 - **new**: 13
 
