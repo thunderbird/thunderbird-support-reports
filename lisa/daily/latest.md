@@ -1,22 +1,22 @@
 # Thundermail — Flight 8 Live Report · 2026-12-14
 
-_Updated: **2026-12-14 10:19 ET** · refreshes hourly_  
+_Updated: **2026-12-14 11:20 ET** · refreshes hourly_  
 _24h window: 2026-12-13T16:00 → 2026-12-14T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
 
-Flight 8 is **day 127** of rollout — **35,000 invitees**, **1693 tickets** so far (4.8% contact rate). CSAT since launch: **94%**. Top theme: **Aliases**. **27 known problem(s)** being tracked.
+Flight 8 is **day 127** of rollout — **35,000 invitees**, **1694 tickets** so far (4.8% contact rate). CSAT since launch: **94%**. Top theme: **Aliases**. **27 known problem(s)** being tracked.
 
 ## At a glance
 
-- **9** new tickets in last 24h · **32** solved in last 24h
-- **1693** tickets total since launch · contact rate **5%** of 35000 invitees
-- **CSAT (24h)**: 57%  (4 good / 3 bad)
+- **10** new tickets in last 24h · **40** solved in last 24h
+- **1694** tickets total since launch · contact rate **5%** of 35000 invitees
+- **CSAT (24h)**: 67%  (6 good / 3 bad)
 - **CSAT (since launch)**: 94%  (280 good / 19 bad)
 - **New FeatureOS ideas (24h)**: 1 · **since launch**: 100
-- **Median AHT**: 173.6h · mean 215.3h (proxy: updated_at − created_at, 95 solved tickets)
+- **Median AHT**: 171.9h · mean 215.3h (proxy: updated_at − created_at, 97 solved tickets)
 
-## Known problems — 27 problem(s), 237 incident(s)
+## Known problems — 27 problem(s), 238 incident(s)
 
 ### [#6712](https://tbpro.zendesk.com/agent/tickets/6712) · [hold] · [Tracker] Who did we have to manually verify email for?
 - 🔧 GitHub: [thunderbird/mailstrom#255](https://github.com/thunderbird/mailstrom/issues/255) · _Reach out to Mailfence to delist our sending IPs_
@@ -201,10 +201,10 @@ Flight 8 is **day 127** of rollout — **35,000 invitees**, **1693 tickets** so 
   - [#12528](https://tbpro.zendesk.com/agent/tickets/12528) · [pending] · 2026-12-11 · _Account Deletion_
   - [#12541](https://tbpro.zendesk.com/agent/tickets/12541) · [pending] · 2026-12-11 · _Account Deletion_
 
-### [#8686](https://tbpro.zendesk.com/agent/tickets/8686) · [hold] · [stormbox/131] Aliases are not tied to JMAP identities
+### [#8686](https://tbpro.zendesk.com/agent/tickets/8686) · [solved] · [stormbox/131] Aliases are not tied to JMAP identities
 - ✅ GitHub: [thunderbird/stormbox#131](https://github.com/thunderbird/stormbox/issues/131) · _Aliases are not tied to JMAP identities_
 - 1 incident(s):
-  - [#8399](https://tbpro.zendesk.com/agent/tickets/8399) · [open] · 2026-09-05 · _Alias and Pro Email Address_
+  - [#8399](https://tbpro.zendesk.com/agent/tickets/8399) · [solved] · 2026-09-05 · _Alias and Pro Email Address_
 
 ### [#8715](https://tbpro.zendesk.com/agent/tickets/8715) · [closed] · [private-issue-tracking/54] Unsubscribed users can access Thundermail via Thunderbird
 - 2 incident(s):
@@ -335,10 +335,11 @@ Flight 8 is **day 127** of rollout — **35,000 invitees**, **1693 tickets** so 
   - [#12066](https://tbpro.zendesk.com/agent/tickets/12066) · [hold] · 2026-12-02 · _Privacy / security issue_
 
 ### [#12142](https://tbpro.zendesk.com/agent/tickets/12142) · [hold] · [Tracker] Custom Domain DKIM Public Keys Not Provisioned on `[domain]`
-- 3 incident(s):
+- 4 incident(s):
   - [#12092](https://tbpro.zendesk.com/agent/tickets/12092) · [closed] · 2026-12-02 · _DKIM keys missing for saidani.tn_
   - [#12126](https://tbpro.zendesk.com/agent/tickets/12126) · [solved] · 2026-12-03 · _Custom domain DKIM authentication failure. Public keys unavailable ([domain])_
   - [#12160](https://tbpro.zendesk.com/agent/tickets/12160) · [closed] · 2026-12-04 · _tm2 No DKIM key_
+  - [#12602](https://tbpro.zendesk.com/agent/tickets/12602) · [pending] · 2026-12-13 · _Custom domain, DKIM Keys missing while CNAME is correct_
 
 ### [#12450](https://tbpro.zendesk.com/agent/tickets/12450) · [hold] · [thunderbird-accounts 1141] /tos-privacy shows "Failed to load legal documents" and won't record acceptance until reload
 - 🔧 GitHub: [thunderbird/thunderbird-accounts#1141](https://github.com/thunderbird/thunderbird-accounts/issues/1141) · _`/tos-privacy` returned “Failed to load legal documents. Please try again later”_
@@ -353,7 +354,7 @@ Flight 8 is **day 127** of rollout — **35,000 invitees**, **1693 tickets** so 
 ### [#12465](https://tbpro.zendesk.com/agent/tickets/12465) · [hold] · [thunderbird-accounts/1570] Adding a custom domain fails with a raw JSON SyntaxError instead of an error message
 - 🔧 GitHub: [thunderbird/thunderbird-accounts#1570](https://github.com/thunderbird/thunderbird-accounts/issues/1570) · _Title: Adding a custom domain shows a raw JSON SyntaxError instead of an error m_
 - 1 incident(s):
-  - [#12297](https://tbpro.zendesk.com/agent/tickets/12297) · [open] · 2026-12-07 · _Connecting my 2 domains...._
+  - [#12297](https://tbpro.zendesk.com/agent/tickets/12297) · [solved] · 2026-12-07 · _Connecting my 2 domains...._
 
 ## Other tickets linked to GitHub — 12 ticket(s) → 13 issue(s)
 
@@ -483,17 +484,17 @@ _(none in last 24h)_
 
 ## Status breakdown (cumulative)
 
-- **closed**: 1459
-- **solved**: 95
-- **pending**: 54
-- **open**: 34
+- **closed**: 1461
+- **solved**: 99
+- **pending**: 55
+- **open**: 35
 - **hold**: 32
-- **new**: 19
+- **new**: 12
 
 ## Service (cumulative)
 
 - **Account Hub**: 937
-- **Thundermail**: 625
+- **Thundermail**: 626
 - **Send**: 35
 - **Appointment**: 20
 
@@ -512,7 +513,7 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - **blocked** + **investigated**: 70
 - **blocked** + **escalated**: 59
 - **request** + **redirected**: 56
-- **concerned** + **explained**: 41
+- **concerned** + **explained**: 42
 - **blocked** + **informed**: 36
 - **confused** + **—**: 21
 - **change request** + **explained**: 18
@@ -564,6 +565,13 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 
 ## Tickets in last 24h — by theme
 
+### Other / uncategorized — 2 tickets
+
+- **[#12691](https://tbpro.zendesk.com/agent/tickets/12691)** · [domain] and [domain] email parity
+  > Hi, Before purchasing, i would like to know if i register [email] , am i guranteed to get [email] domain as well, because i am thinking of same modal as proton has. So, before i…
+- **[#12634](https://tbpro.zendesk.com/agent/tickets/12634)** · パスワード変更方法
+  > パスワードエラーで開けません
+
 ### Aliases — 2 tickets
 
 - **[#12671](https://tbpro.zendesk.com/agent/tickets/12671)** · HELP DOCUMENTATION APPARENT ERROR
@@ -591,11 +599,6 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - **[#12635](https://tbpro.zendesk.com/agent/tickets/12635)** · Payment options
   > Hi. I'm keen to try Thundermail, but signing up to a beta service for a year in advance seems a bit presumptuous. Do you offer month by month, or at least first month free so I…
 
-### Other / uncategorized — 1 tickets
-
-- **[#12634](https://tbpro.zendesk.com/agent/tickets/12634)** · パスワード変更方法
-  > パスワードエラーで開けません
-
 ### Pricing / monthly plan / free tier — 1 tickets
 
 - **[#12610](https://tbpro.zendesk.com/agent/tickets/12610)** · Refund Request Question
@@ -608,15 +611,16 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 
 ## New tickets — last 24h
 
-- [12609](https://tbpro.zendesk.com/agent/tickets/12609) · [new] · 2026-12-13T21:37 · Custom Domain Issue
-- [12610](https://tbpro.zendesk.com/agent/tickets/12610) · [new] · 2026-12-13T23:07 · Refund Request Question
+- [12609](https://tbpro.zendesk.com/agent/tickets/12609) · [open] · 2026-12-13T21:37 · Custom Domain Issue
+- [12610](https://tbpro.zendesk.com/agent/tickets/12610) · [open] · 2026-12-13T23:07 · Refund Request Question
 - [12618](https://tbpro.zendesk.com/agent/tickets/12618) · [new] · 2026-12-14T01:44 · OAUTH2 access howto details for using JMAP API to send emails.
 - [12634](https://tbpro.zendesk.com/agent/tickets/12634) · [new] · 2026-12-14T07:19 · パスワード変更方法
-- [12635](https://tbpro.zendesk.com/agent/tickets/12635) · [new] · 2026-12-14T07:27 · Payment options
+- [12635](https://tbpro.zendesk.com/agent/tickets/12635) · [open] · 2026-12-14T07:27 · Payment options
 - [12671](https://tbpro.zendesk.com/agent/tickets/12671) · [new] · 2026-12-14T11:31 · HELP DOCUMENTATION APPARENT ERROR
 - [12673](https://tbpro.zendesk.com/agent/tickets/12673) · [new] · 2026-12-14T11:58 · why have i been signed out of my account 
 - [12674](https://tbpro.zendesk.com/agent/tickets/12674) · [new] · 2026-12-14T12:02 · How do I migrate my mail from my current housing service to Thundermail?
-- [12683](https://tbpro.zendesk.com/agent/tickets/12683) · [new] · 2026-12-14T14:09 · POP3
+- [12683](https://tbpro.zendesk.com/agent/tickets/12683) · [open] · 2026-12-14T14:09 · POP3
+- [12691](https://tbpro.zendesk.com/agent/tickets/12691) · [new] · 2026-12-14T15:58 · [domain] and [domain] email parity
 
 ## Solved — last 24h
 
@@ -652,6 +656,14 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - · [12164](https://tbpro.zendesk.com/agent/tickets/12164) · 2026-12-14T15:01 · Refund
 - 👍 [12495](https://tbpro.zendesk.com/agent/tickets/12495) · 2026-12-14T15:09 · Invited to thunderbirdmail, logged in but documents not loading to accept ToS and Privacy
 - 👍 [12104](https://tbpro.zendesk.com/agent/tickets/12104) · 2026-12-14T15:17 · Connection error
+- 👍 [8399](https://tbpro.zendesk.com/agent/tickets/8399) · 2026-12-14T15:23 · Alias and Pro Email Address
+- · [8686](https://tbpro.zendesk.com/agent/tickets/8686) · 2026-12-14T15:23 · [stormbox/131] Aliases are not tied to JMAP identities
+- · [12352](https://tbpro.zendesk.com/agent/tickets/12352) · 2026-12-14T15:52 · MTA-STS for custom domains: is the _mta-sts TXT record needed?
+- · [12314](https://tbpro.zendesk.com/agent/tickets/12314) · 2026-12-14T16:01 · Forgot password
+- · [12307](https://tbpro.zendesk.com/agent/tickets/12307) · 2026-12-14T16:02 · Forgot my address
+- · [12147](https://tbpro.zendesk.com/agent/tickets/12147) · 2026-12-14T16:02 · Questions I have before signing up for a new thundermail account
+- · [12297](https://tbpro.zendesk.com/agent/tickets/12297) · 2026-12-14T16:03 · Connecting my 2 domains....
+- 👍 [12224](https://tbpro.zendesk.com/agent/tickets/12224) · 2026-12-14T16:03 · E-Mail Name
 
 ---
 _**Legend:** 🔎 emerging pattern · 🔧 open GitHub issue · ✅ closed GitHub issue · 🔗 linked issue · 👍 positive CSAT · 👎 negative CSAT_
