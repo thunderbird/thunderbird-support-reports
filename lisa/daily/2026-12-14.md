@@ -1,16 +1,16 @@
 # Thundermail — Flight 8 Live Report · 2026-12-14
 
-_Updated: **2026-12-14 08:21 ET** · refreshes hourly_  
+_Updated: **2026-12-14 09:21 ET** · refreshes hourly_  
 _24h window: 2026-12-13T16:00 → 2026-12-14T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
 
-Flight 8 is **day 127** of rollout — **35,000 invitees**, **1692 tickets** so far (4.8% contact rate). CSAT since launch: **94%**. Top theme: **Aliases**. **27 known problem(s)** being tracked.
+Flight 8 is **day 127** of rollout — **35,000 invitees**, **1693 tickets** so far (4.8% contact rate). CSAT since launch: **94%**. Top theme: **Aliases**. **27 known problem(s)** being tracked.
 
 ## At a glance
 
-- **8** new tickets in last 24h · **29** solved in last 24h
-- **1692** tickets total since launch · contact rate **5%** of 35000 invitees
+- **9** new tickets in last 24h · **29** solved in last 24h
+- **1693** tickets total since launch · contact rate **5%** of 35000 invitees
 - **CSAT (24h)**: 50%  (3 good / 3 bad)
 - **CSAT (since launch)**: 94%  (280 good / 19 bad)
 - **New FeatureOS ideas (24h)**: 1 · **since launch**: 100
@@ -488,12 +488,12 @@ _(none in last 24h)_
 - **pending**: 54
 - **open**: 37
 - **hold**: 32
-- **new**: 18
+- **new**: 19
 
 ## Service (cumulative)
 
 - **Account Hub**: 937
-- **Thundermail**: 624
+- **Thundermail**: 625
 - **Send**: 35
 - **Appointment**: 20
 
@@ -571,6 +571,11 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - **[#12618](https://tbpro.zendesk.com/agent/tickets/12618)** · OAUTH2 access howto details for using JMAP API to send emails.
   > Hello I am wanting to setup automated email sending from the PI cluster inside my personal LAN. I have been advised to use JMAP API. Could you please send me details how to go…
 
+### Email Protocols (IMAP/SMTP/POP) — 1 tickets
+
+- **[#12683](https://tbpro.zendesk.com/agent/tickets/12683)** · POP3
+  > Can I use thunderbird for my thundermail with a pop3 account, if yes what are the pop3 details
+
 ### Email migration / import — 1 tickets
 
 - **[#12674](https://tbpro.zendesk.com/agent/tickets/12674)** · How do I migrate my mail from my current housing service to Thundermail?
@@ -611,6 +616,7 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - [12671](https://tbpro.zendesk.com/agent/tickets/12671) · [new] · 2026-12-14T11:31 · HELP DOCUMENTATION APPARENT ERROR
 - [12673](https://tbpro.zendesk.com/agent/tickets/12673) · [new] · 2026-12-14T11:58 · why have i been signed out of my account 
 - [12674](https://tbpro.zendesk.com/agent/tickets/12674) · [new] · 2026-12-14T12:02 · How do I migrate my mail from my current housing service to Thundermail?
+- [12683](https://tbpro.zendesk.com/agent/tickets/12683) · [new] · 2026-12-14T14:09 · POP3
 
 ## Solved — last 24h
 
