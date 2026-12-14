@@ -1,16 +1,16 @@
 # Thundermail — Flight 8 Live Report · 2026-12-14
 
-_Updated: **2026-12-14 01:39 ET** · refreshes hourly_  
+_Updated: **2026-12-14 02:29 ET** · refreshes hourly_  
 _24h window: 2026-12-13T16:00 → 2026-12-14T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
 
-Flight 8 is **day 127** of rollout — **35,000 invitees**, **1687 tickets** so far (4.8% contact rate). CSAT since launch: **94%**. Top theme: **Aliases**. **27 known problem(s)** being tracked.
+Flight 8 is **day 127** of rollout — **35,000 invitees**, **1689 tickets** so far (4.8% contact rate). CSAT since launch: **94%**. Top theme: **Aliases**. **27 known problem(s)** being tracked.
 
 ## At a glance
 
-- **3** new tickets in last 24h · **30** solved in last 24h
-- **1687** tickets total since launch · contact rate **5%** of 35000 invitees
+- **5** new tickets in last 24h · **30** solved in last 24h
+- **1689** tickets total since launch · contact rate **5%** of 35000 invitees
 - **CSAT (24h)**: 60%  (3 good / 2 bad)
 - **CSAT (since launch)**: 94%  (280 good / 18 bad)
 - **New FeatureOS ideas (24h)**: 0 · **since launch**: 100
@@ -485,12 +485,12 @@ _(none in last 24h)_
 - **pending**: 54
 - **open**: 35
 - **hold**: 32
-- **new**: 13
+- **new**: 15
 
 ## Service (cumulative)
 
 - **Account Hub**: 936
-- **Thundermail**: 621
+- **Thundermail**: 622
 - **Send**: 35
 - **Appointment**: 20
 
@@ -561,6 +561,16 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 
 ## Tickets in last 24h — by theme
 
+### Subscription / billing / refund / cancel — 1 tickets
+
+- **[#12635](https://tbpro.zendesk.com/agent/tickets/12635)** · Payment options
+  > Hi. I'm keen to try Thundermail, but signing up to a beta service for a year in advance seems a bit presumptuous. Do you offer month by month, or at least first month free so I…
+
+### Other / uncategorized — 1 tickets
+
+- **[#12634](https://tbpro.zendesk.com/agent/tickets/12634)** · パスワード変更方法
+  > パスワードエラーで開けません
+
 ### Aliases — 1 tickets
 
 - **[#12618](https://tbpro.zendesk.com/agent/tickets/12618)** · OAUTH2 access howto details for using JMAP API to send emails.
@@ -581,6 +591,8 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - [12609](https://tbpro.zendesk.com/agent/tickets/12609) · [new] · 2026-12-13T21:37 · Custom Domain Issue
 - [12610](https://tbpro.zendesk.com/agent/tickets/12610) · [new] · 2026-12-13T23:07 · Refund Request Question
 - [12618](https://tbpro.zendesk.com/agent/tickets/12618) · [new] · 2026-12-14T01:44 · OAUTH2 access howto details for using JMAP API to send emails.
+- [12634](https://tbpro.zendesk.com/agent/tickets/12634) · [new] · 2026-12-14T07:19 · パスワード変更方法
+- [12635](https://tbpro.zendesk.com/agent/tickets/12635) · [new] · 2026-12-14T07:27 · Payment options
 
 ## Solved — last 24h
 
