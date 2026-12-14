@@ -1,6 +1,6 @@
 # Thundermail — Flight 8 Live Report · 2026-12-13
 
-_Updated: **2026-12-13 22:24 ET** · refreshes hourly_  
+_Updated: **2026-12-13 23:23 ET** · refreshes hourly_  
 _24h window: 2026-12-12T16:00 → 2026-12-13T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
@@ -9,12 +9,12 @@ Flight 8 is **day 126** of rollout — **35,000 invitees**, **1687 tickets** so 
 
 ## At a glance
 
-- **11** new tickets in last 24h · **31** solved in last 24h
+- **11** new tickets in last 24h · **30** solved in last 24h
 - **1687** tickets total since launch · contact rate **5%** of 35000 invitees
 - **CSAT (24h)**: 100%  (9 good / 0 bad)
-- **CSAT (since launch)**: 94%  (279 good / 18 bad)
+- **CSAT (since launch)**: 94%  (280 good / 18 bad)
 - **New FeatureOS ideas (24h)**: 2 · **since launch**: 100
-- **Median AHT**: 176.0h · mean 214.3h (proxy: updated_at − created_at, 94 solved tickets)
+- **Median AHT**: 173.6h · mean 213.8h (proxy: updated_at − created_at, 93 solved tickets)
 
 ## 🔎 Emerging patterns to investigate
 
@@ -496,9 +496,9 @@ Do I need this?  Cost too high.  In nursing home.  0 income._
 ## Status breakdown (cumulative)
 
 - **closed**: 1459
-- **solved**: 94
+- **solved**: 93
 - **pending**: 55
-- **open**: 34
+- **open**: 35
 - **hold**: 32
 - **new**: 13
 
@@ -638,7 +638,6 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - · [12314](https://tbpro.zendesk.com/agent/tickets/12314) · 2026-12-13T15:01 · Forgot password
 - · [12307](https://tbpro.zendesk.com/agent/tickets/12307) · 2026-12-13T15:01 · Forgot my address
 - · [12126](https://tbpro.zendesk.com/agent/tickets/12126) · 2026-12-13T16:01 · Custom domain DKIM authentication failure. Public keys unavailable ([domain])
-- · [12104](https://tbpro.zendesk.com/agent/tickets/12104) · 2026-12-13T16:01 · Connection error
 - · [12303](https://tbpro.zendesk.com/agent/tickets/12303) · 2026-12-13T16:01 · trying to understand thundermail
 - · [12348](https://tbpro.zendesk.com/agent/tickets/12348) · 2026-12-13T17:01 · DNS
 - · [12001](https://tbpro.zendesk.com/agent/tickets/12001) · 2026-12-13T17:01 · Tbird spawns a browser tab for account that has been wiped
