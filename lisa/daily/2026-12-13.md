@@ -1,20 +1,20 @@
 # Thundermail — Flight 8 Live Report · 2026-12-13
 
-_Updated: **2026-12-13 20:25 ET** · refreshes hourly_  
+_Updated: **2026-12-13 21:25 ET** · refreshes hourly_  
 _24h window: 2026-12-12T16:00 → 2026-12-13T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
 
-Flight 8 is **day 126** of rollout — **35,000 invitees**, **1686 tickets** so far (4.8% contact rate). CSAT since launch: **94%**. Top theme: **Aliases**. **27 known problem(s)** being tracked.
+Flight 8 is **day 126** of rollout — **35,000 invitees**, **1687 tickets** so far (4.8% contact rate). CSAT since launch: **94%**. Top theme: **Aliases**. **27 known problem(s)** being tracked.
 
 ## At a glance
 
-- **11** new tickets in last 24h · **34** solved in last 24h
-- **1686** tickets total since launch · contact rate **5%** of 35000 invitees
+- **11** new tickets in last 24h · **31** solved in last 24h
+- **1687** tickets total since launch · contact rate **5%** of 35000 invitees
 - **CSAT (24h)**: 100%  (9 good / 0 bad)
-- **CSAT (since launch)**: 94%  (278 good / 18 bad)
+- **CSAT (since launch)**: 94%  (279 good / 18 bad)
 - **New FeatureOS ideas (24h)**: 2 · **since launch**: 100
-- **Median AHT**: 176.0h · mean 213.5h (proxy: updated_at − created_at, 94 solved tickets)
+- **Median AHT**: 176.0h · mean 214.3h (proxy: updated_at − created_at, 94 solved tickets)
 
 ## 🔎 Emerging patterns to investigate
 
@@ -500,12 +500,12 @@ Do I need this?  Cost too high.  In nursing home.  0 income._
 - **pending**: 56
 - **open**: 33
 - **hold**: 32
-- **new**: 12
+- **new**: 13
 
 ## Service (cumulative)
 
 - **Account Hub**: 936
-- **Thundermail**: 620
+- **Thundermail**: 621
 - **Send**: 35
 - **Appointment**: 20
 
@@ -635,9 +635,6 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 
 ## Solved — last 24h
 
-- · [12295](https://tbpro.zendesk.com/agent/tickets/12295) · 2026-12-13T01:01 · my entree to my emails
-- · [12263](https://tbpro.zendesk.com/agent/tickets/12263) · 2026-12-13T01:01 · MX record conflicting, despite no apparent conflict?
-- · [12083](https://tbpro.zendesk.com/agent/tickets/12083) · 2026-12-13T01:01 · Personal Domain
 - · [12314](https://tbpro.zendesk.com/agent/tickets/12314) · 2026-12-13T15:01 · Forgot password
 - · [12307](https://tbpro.zendesk.com/agent/tickets/12307) · 2026-12-13T15:01 · Forgot my address
 - · [12126](https://tbpro.zendesk.com/agent/tickets/12126) · 2026-12-13T16:01 · Custom domain DKIM authentication failure. Public keys unavailable ([domain])
