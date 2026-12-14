@@ -1,6 +1,6 @@
 # Thundermail — Flight 8 Live Report · 2026-12-14
 
-_Updated: **2026-12-14 09:21 ET** · refreshes hourly_  
+_Updated: **2026-12-14 10:19 ET** · refreshes hourly_  
 _24h window: 2026-12-13T16:00 → 2026-12-14T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
@@ -9,12 +9,12 @@ Flight 8 is **day 127** of rollout — **35,000 invitees**, **1693 tickets** so 
 
 ## At a glance
 
-- **9** new tickets in last 24h · **29** solved in last 24h
+- **9** new tickets in last 24h · **32** solved in last 24h
 - **1693** tickets total since launch · contact rate **5%** of 35000 invitees
-- **CSAT (24h)**: 50%  (3 good / 3 bad)
+- **CSAT (24h)**: 57%  (4 good / 3 bad)
 - **CSAT (since launch)**: 94%  (280 good / 19 bad)
 - **New FeatureOS ideas (24h)**: 1 · **since launch**: 100
-- **Median AHT**: 172.7h · mean 215.6h (proxy: updated_at − created_at, 92 solved tickets)
+- **Median AHT**: 173.6h · mean 215.3h (proxy: updated_at − created_at, 95 solved tickets)
 
 ## Known problems — 27 problem(s), 237 incident(s)
 
@@ -198,7 +198,7 @@ Flight 8 is **day 127** of rollout — **35,000 invitees**, **1693 tickets** so 
   - [#12451](https://tbpro.zendesk.com/agent/tickets/12451) · [pending] · 2026-12-09 · _Cancellation and Refund_
   - [#12492](https://tbpro.zendesk.com/agent/tickets/12492) · [pending] · 2026-12-10 · _Cancellation and full refund request_
   - [#12493](https://tbpro.zendesk.com/agent/tickets/12493) · [open] · 2026-12-10 · _Failing to received emails - never fixed_
-  - [#12528](https://tbpro.zendesk.com/agent/tickets/12528) · [open] · 2026-12-11 · _Account Deletion_
+  - [#12528](https://tbpro.zendesk.com/agent/tickets/12528) · [pending] · 2026-12-11 · _Account Deletion_
   - [#12541](https://tbpro.zendesk.com/agent/tickets/12541) · [pending] · 2026-12-11 · _Account Deletion_
 
 ### [#8686](https://tbpro.zendesk.com/agent/tickets/8686) · [hold] · [stormbox/131] Aliases are not tied to JMAP identities
@@ -484,9 +484,9 @@ _(none in last 24h)_
 ## Status breakdown (cumulative)
 
 - **closed**: 1459
-- **solved**: 92
+- **solved**: 95
 - **pending**: 54
-- **open**: 37
+- **open**: 34
 - **hold**: 32
 - **new**: 19
 
@@ -649,6 +649,9 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - · [12083](https://tbpro.zendesk.com/agent/tickets/12083) · 2026-12-14T02:01 · Personal Domain
 - 👍 [12263](https://tbpro.zendesk.com/agent/tickets/12263) · 2026-12-14T02:01 · MX record conflicting, despite no apparent conflict?
 - 👎 [11798](https://tbpro.zendesk.com/agent/tickets/11798) · 2026-12-14T05:01 · Inundaed by emails
+- · [12164](https://tbpro.zendesk.com/agent/tickets/12164) · 2026-12-14T15:01 · Refund
+- 👍 [12495](https://tbpro.zendesk.com/agent/tickets/12495) · 2026-12-14T15:09 · Invited to thunderbirdmail, logged in but documents not loading to accept ToS and Privacy
+- 👍 [12104](https://tbpro.zendesk.com/agent/tickets/12104) · 2026-12-14T15:17 · Connection error
 
 ---
 _**Legend:** 🔎 emerging pattern · 🔧 open GitHub issue · ✅ closed GitHub issue · 🔗 linked issue · 👍 positive CSAT · 👎 negative CSAT_
