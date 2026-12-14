@@ -1,20 +1,20 @@
 # Thundermail — Flight 8 Live Report · 2026-12-14
 
-_Updated: **2026-12-14 06:19 ET** · refreshes hourly_  
+_Updated: **2026-12-14 07:26 ET** · refreshes hourly_  
 _24h window: 2026-12-13T16:00 → 2026-12-14T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
 
-Flight 8 is **day 127** of rollout — **35,000 invitees**, **1689 tickets** so far (4.8% contact rate). CSAT since launch: **94%**. Top theme: **Aliases**. **27 known problem(s)** being tracked.
+Flight 8 is **day 127** of rollout — **35,000 invitees**, **1692 tickets** so far (4.8% contact rate). CSAT since launch: **94%**. Top theme: **Aliases**. **27 known problem(s)** being tracked.
 
 ## At a glance
 
-- **5** new tickets in last 24h · **30** solved in last 24h
-- **1689** tickets total since launch · contact rate **5%** of 35000 invitees
-- **CSAT (24h)**: 60%  (3 good / 2 bad)
-- **CSAT (since launch)**: 94%  (280 good / 18 bad)
-- **New FeatureOS ideas (24h)**: 0 · **since launch**: 100
-- **Median AHT**: 176.0h · mean 216.1h (proxy: updated_at − created_at, 94 solved tickets)
+- **8** new tickets in last 24h · **29** solved in last 24h
+- **1692** tickets total since launch · contact rate **5%** of 35000 invitees
+- **CSAT (24h)**: 50%  (3 good / 3 bad)
+- **CSAT (since launch)**: 94%  (280 good / 19 bad)
+- **New FeatureOS ideas (24h)**: 1 · **since launch**: 100
+- **Median AHT**: 173.6h · mean 216.2h (proxy: updated_at − created_at, 93 solved tickets)
 
 ## Known problems — 27 problem(s), 237 incident(s)
 
@@ -467,6 +467,8 @@ Herb Lippe
 - 👎 [12152](https://tbpro.zendesk.com/agent/tickets/12152) · _Can't afford $6/Mo_  
   - Reason: **I'm still waiting for a response** · Comment: _Hi,
 Do I need this?  Cost too high.  In nursing home.  0 income._
+- 👎 [12068](https://tbpro.zendesk.com/agent/tickets/12068) · _With out check _  
+  - Reason: **I'm still waiting for a response** · Comment: _We clearly ourself ,we have so many requirment,so what I got._
 
 ## Refund & cancellation tickets (last 24h) — 0
 
@@ -474,23 +476,24 @@ _(none in last 24h)_
 
 ## New ideas on FeatureOS
 
-**Last 24h** — 0 new:
+**Last 24h** — 1 new:
 
-- _(none)_
+- [Integrate Appointment into tb.pro with native booking pages and meeting polls](https://ideas.tb.pro/p/integrate-appointment-into-tb-pro-with-native-booking-pages-and-meeting-polls) · 1 votes · _untagged_
+  > It would be great to integrate appointment.tb.pro directly into tb.pro, with native calendar integration. Stalwart 1.3.0 recently introduced an interesting approach that could serve as inspiration:…
 
 ## Status breakdown (cumulative)
 
 - **closed**: 1459
-- **solved**: 94
+- **solved**: 93
 - **pending**: 54
-- **open**: 35
+- **open**: 36
 - **hold**: 32
-- **new**: 15
+- **new**: 18
 
 ## Service (cumulative)
 
-- **Account Hub**: 936
-- **Thundermail**: 622
+- **Account Hub**: 937
+- **Thundermail**: 624
 - **Send**: 35
 - **Appointment**: 20
 
@@ -561,6 +564,23 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 
 ## Tickets in last 24h — by theme
 
+### Aliases — 2 tickets
+
+- **[#12671](https://tbpro.zendesk.com/agent/tickets/12671)** · HELP DOCUMENTATION APPARENT ERROR
+  > I CONTRIBUTED AND PURCHASED TBIRD. GOOD. BUT THE INFO TO SET UP IN THE HELP DOCUMENTATION DOES NOT APPEAR TO BE CORRECT FOR SETTING UP EMAIL ALIASES. ATTACHED SHOTS DEFINING. 1.…
+- **[#12618](https://tbpro.zendesk.com/agent/tickets/12618)** · OAUTH2 access howto details for using JMAP API to send emails.
+  > Hello I am wanting to setup automated email sending from the PI cluster inside my personal LAN. I have been advised to use JMAP API. Could you please send me details how to go…
+
+### Email migration / import — 1 tickets
+
+- **[#12674](https://tbpro.zendesk.com/agent/tickets/12674)** · How do I migrate my mail from my current housing service to Thundermail?
+  > Hi, I current have a custom domain and hosting with a local service provider. I'm considering migrating the mail hosting to Thundermail. I understand I'll need to subscribe, then…
+
+### MFA / two-factor — 1 tickets
+
+- **[#12673](https://tbpro.zendesk.com/agent/tickets/12673)** · why have i been signed out of my account 
+  > So my phone is broken. So I have no access to my two factor authentication or backup codes. Which was fine, because I could still sign in to my Thundermail. Within my web browser.…
+
 ### Subscription / billing / refund / cancel — 1 tickets
 
 - **[#12635](https://tbpro.zendesk.com/agent/tickets/12635)** · Payment options
@@ -570,11 +590,6 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 
 - **[#12634](https://tbpro.zendesk.com/agent/tickets/12634)** · パスワード変更方法
   > パスワードエラーで開けません
-
-### Aliases — 1 tickets
-
-- **[#12618](https://tbpro.zendesk.com/agent/tickets/12618)** · OAUTH2 access howto details for using JMAP API to send emails.
-  > Hello I am wanting to setup automated email sending from the PI cluster inside my personal LAN. I have been advised to use JMAP API. Could you please send me details how to go…
 
 ### Pricing / monthly plan / free tier — 1 tickets
 
@@ -593,6 +608,9 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - [12618](https://tbpro.zendesk.com/agent/tickets/12618) · [new] · 2026-12-14T01:44 · OAUTH2 access howto details for using JMAP API to send emails.
 - [12634](https://tbpro.zendesk.com/agent/tickets/12634) · [new] · 2026-12-14T07:19 · パスワード変更方法
 - [12635](https://tbpro.zendesk.com/agent/tickets/12635) · [new] · 2026-12-14T07:27 · Payment options
+- [12671](https://tbpro.zendesk.com/agent/tickets/12671) · [new] · 2026-12-14T11:31 · HELP DOCUMENTATION APPARENT ERROR
+- [12673](https://tbpro.zendesk.com/agent/tickets/12673) · [new] · 2026-12-14T11:58 · why have i been signed out of my account 
+- [12674](https://tbpro.zendesk.com/agent/tickets/12674) · [new] · 2026-12-14T12:02 · How do I migrate my mail from my current housing service to Thundermail?
 
 ## Solved — last 24h
 
@@ -614,7 +632,6 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - · [12248](https://tbpro.zendesk.com/agent/tickets/12248) · 2026-12-14T00:01 · Refund and Cancel
 - · [12232](https://tbpro.zendesk.com/agent/tickets/12232) · 2026-12-14T00:01 · Refund on subscription
 - · [12223](https://tbpro.zendesk.com/agent/tickets/12223) · 2026-12-14T00:01 · Password 
-- · [12197](https://tbpro.zendesk.com/agent/tickets/12197) · 2026-12-14T00:01 · Own Domain number of eMail addresses
 - · [12365](https://tbpro.zendesk.com/agent/tickets/12365) · 2026-12-14T00:01 · Refund for Subscription for thunderbird beta
 - · [12346](https://tbpro.zendesk.com/agent/tickets/12346) · 2026-12-14T00:01 · early bird
 - · [12342](https://tbpro.zendesk.com/agent/tickets/12342) · 2026-12-14T00:01 · contacts
