@@ -1,6 +1,6 @@
 # Thundermail — Flight 8 Live Report · 2026-12-15
 
-_Updated: **2026-12-15 13:22 ET** · refreshes hourly_  
+_Updated: **2026-12-15 14:15 ET** · refreshes hourly_  
 _24h window: 2026-12-14T16:00 → 2026-12-15T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
@@ -9,12 +9,12 @@ Flight 8 is **day 128** of rollout — **35,000 invitees**, **1713 tickets** so 
 
 ## At a glance
 
-- **13** new tickets in last 24h · **42** solved in last 24h
+- **13** new tickets in last 24h · **46** solved in last 24h
 - **1713** tickets total since launch · contact rate **5%** of 35000 invitees
 - **CSAT (24h)**: 62%  (5 good / 3 bad)
 - **CSAT (since launch)**: 94%  (285 good / 19 bad)
 - **New FeatureOS ideas (24h)**: 1 · **since launch**: 100
-- **Median AHT**: 170.2h · mean 196.8h (proxy: updated_at − created_at, 105 solved tickets)
+- **Median AHT**: 170.3h · mean 197.1h (proxy: updated_at − created_at, 106 solved tickets)
 
 ## Known problems — 27 problem(s), 244 incident(s)
 
@@ -492,26 +492,26 @@ Do I need this?  Cost too high.  In nursing home.  0 income._
 ## Status breakdown (cumulative)
 
 - **closed**: 1482
-- **solved**: 107
-- **pending**: 71
+- **solved**: 108
+- **pending**: 72
 - **hold**: 32
-- **open**: 21
+- **open**: 19
 
 ## Service (cumulative)
 
 - **Account Hub**: 947
-- **Thundermail**: 634
-- **Send**: 35
+- **Thundermail**: 633
+- **Send**: 36
 - **Appointment**: 20
 
 ## Why × How (cumulative)
 
 _How the user arrived (why) and how we resolved it (how) — agent-assigned per ticket._
 
-- **curious** + **explained**: 317
+- **curious** + **explained**: 318
 - **change request** + **actioned**: 226
-- **blocked** + **explained**: 144
-- **confused** + **explained**: 142
+- **blocked** + **explained**: 145
+- **confused** + **explained**: 141
 - **curious** + **informed**: 92
 - **confused** + **redirected**: 92
 - **confused** + **informed**: 82
@@ -595,11 +595,6 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - **[#12762](https://tbpro.zendesk.com/agent/tickets/12762)** · Email password
   > Rebooted Mac and now need to log back in, password not working and not sure which recovery email was used
 
-### Email migration / import — 1 tickets
-
-- **[#12753](https://tbpro.zendesk.com/agent/tickets/12753)** · Disappointed in capabilities of Thundermail Pro
-  > I had hoped that Thundermail would make it possible for me to move from Google workspace e email. Alas, you do not support email forwarding based on alias or domain. Is there any…
-
 ### Subscription / billing / refund / cancel — 1 tickets
 
 - **[#12752](https://tbpro.zendesk.com/agent/tickets/12752)** · Lost my 2FA and Recovery Code
@@ -620,6 +615,11 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - **[#12764](https://tbpro.zendesk.com/agent/tickets/12764)** · Subscription Currency — why: **confused** · how: **informed**
   > Just a gentle reminder that there are other Dollar currencies around the world - it would be helpful if you indicated which Dollar you mean (I can guess) …. it is very misleading…
 
+### Aliases — 1 tickets
+
+- **[#12753](https://tbpro.zendesk.com/agent/tickets/12753)** · Disappointed in capabilities of Thundermail Pro — why: **curious** · how: **explained**
+  > I had hoped that Thundermail would make it possible for me to move from Google workspace e email. Alas, you do not support email forwarding based on alias or domain. Is there any…
+
 ### Account access issues — Account Hub trouble — 1 tickets
 
 - **[#12738](https://tbpro.zendesk.com/agent/tickets/12738)** · je ne voit pas mes émails — why: **confused** · how: **redirected**
@@ -638,7 +638,7 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - [12746](https://tbpro.zendesk.com/agent/tickets/12746) · [open] · 2026-12-15T00:39 · Question: sending limits, JMAP sending and Trash retention
 - [12750](https://tbpro.zendesk.com/agent/tickets/12750) · [hold] · 2026-12-15T01:54 · Need to migrate emails
 - [12752](https://tbpro.zendesk.com/agent/tickets/12752) · [open] · 2026-12-15T03:20 · Lost my 2FA and Recovery Code
-- [12753](https://tbpro.zendesk.com/agent/tickets/12753) · [open] · 2026-12-15T03:49 · Disappointed in capabilities of Thundermail Pro
+- [12753](https://tbpro.zendesk.com/agent/tickets/12753) · [pending] · 2026-12-15T03:49 · Disappointed in capabilities of Thundermail Pro
 - [12762](https://tbpro.zendesk.com/agent/tickets/12762) · [open] · 2026-12-15T07:28 · Email password
 - [12763](https://tbpro.zendesk.com/agent/tickets/12763) · [pending] · 2026-12-15T07:33 · new identity now not working
 - [12764](https://tbpro.zendesk.com/agent/tickets/12764) · [pending] · 2026-12-15T07:43 · Subscription Currency
@@ -690,6 +690,10 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - · [12451](https://tbpro.zendesk.com/agent/tickets/12451) · 2026-12-15T18:02 · Cancellation and Refund
 - · [12344](https://tbpro.zendesk.com/agent/tickets/12344) · 2026-12-15T18:02 · Cannot sign in
 - · [12281](https://tbpro.zendesk.com/agent/tickets/12281) · 2026-12-15T18:02 · Inbox vs email address
+- · [12291](https://tbpro.zendesk.com/agent/tickets/12291) · 2026-12-15T19:02 · Getting app on my tablet
+- · [12236](https://tbpro.zendesk.com/agent/tickets/12236) · 2026-12-15T19:02 · change recovery email address
+- · [12372](https://tbpro.zendesk.com/agent/tickets/12372) · 2026-12-15T19:02 · Thunderbirdmaill
+- · [12031](https://tbpro.zendesk.com/agent/tickets/12031) · 2026-12-15T19:02 · Catch-all SMTP sending fails
 
 ---
 _**Legend:** 🔎 emerging pattern · 🔧 open GitHub issue · ✅ closed GitHub issue · 🔗 linked issue · 👍 positive CSAT · 👎 negative CSAT_
