@@ -1,16 +1,16 @@
 # Thundermail — Flight 8 Live Report · 2026-12-14
 
-_Updated: **2026-12-14 22:22 ET** · refreshes hourly_  
+_Updated: **2026-12-14 23:21 ET** · refreshes hourly_  
 _24h window: 2026-12-13T16:00 → 2026-12-14T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
 
-Flight 8 is **day 127** of rollout — **35,000 invitees**, **1707 tickets** so far (4.9% contact rate). CSAT since launch: **94%**. Top theme: **Aliases**. **27 known problem(s)** being tracked.
+Flight 8 is **day 127** of rollout — **35,000 invitees**, **1708 tickets** so far (4.9% contact rate). CSAT since launch: **94%**. Top theme: **Aliases**. **27 known problem(s)** being tracked.
 
 ## At a glance
 
 - **17** new tickets in last 24h · **55** solved in last 24h
-- **1707** tickets total since launch · contact rate **5%** of 35000 invitees
+- **1708** tickets total since launch · contact rate **5%** of 35000 invitees
 - **CSAT (24h)**: 87%  (13 good / 2 bad)
 - **CSAT (since launch)**: 94%  (284 good / 19 bad)
 - **New FeatureOS ideas (24h)**: 1 · **since launch**: 100
@@ -339,7 +339,7 @@ _Phrases appearing in 24h tickets at significantly above-baseline rates. If a ro
 - ✅ GitHub: [thunderbird/thunderbird-accounts#1517](https://github.com/thunderbird/thunderbird-accounts/issues/1517) · _Stalwart 0.16 regression: Sending from an address covered only by a catch-all fa_
 - 3 incident(s):
   - [#12031](https://tbpro.zendesk.com/agent/tickets/12031) · [solved] · 2026-12-01 · _Catch-all SMTP sending fails_
-  - [#12521](https://tbpro.zendesk.com/agent/tickets/12521) · [pending] · 2026-12-10 · _can't send email_
+  - [#12521](https://tbpro.zendesk.com/agent/tickets/12521) · [open] · 2026-12-10 · _can't send email_
   - [#12543](https://tbpro.zendesk.com/agent/tickets/12543) · [pending] · 2026-12-11 · _Cannot send from my Catch-All alias anymore_
 
 ### [#12102](https://tbpro.zendesk.com/agent/tickets/12102) · [hold] · [stormbox/81] Webmail users can 'see' previously logged in Thundermail account
@@ -500,15 +500,15 @@ Do I need this?  Cost too high.  In nursing home.  0 income._
 
 - **closed**: 1477
 - **solved**: 103
-- **pending**: 74
+- **pending**: 73
 - **hold**: 31
-- **open**: 19
-- **new**: 3
+- **open**: 20
+- **new**: 4
 
 ## Service (cumulative)
 
 - **Account Hub**: 945
-- **Thundermail**: 631
+- **Thundermail**: 632
 - **Send**: 35
 - **Appointment**: 20
 
