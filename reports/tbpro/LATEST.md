@@ -1,6 +1,6 @@
 # Thundermail — Flight 8 Live Report · 2026-12-15
 
-_Updated: **2026-12-15 11:21 ET** · refreshes hourly_  
+_Updated: **2026-12-15 12:16 ET** · refreshes hourly_  
 _24h window: 2026-12-14T16:00 → 2026-12-15T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
@@ -9,12 +9,12 @@ Flight 8 is **day 128** of rollout — **35,000 invitees**, **1713 tickets** so 
 
 ## At a glance
 
-- **13** new tickets in last 24h · **32** solved in last 24h
+- **13** new tickets in last 24h · **36** solved in last 24h
 - **1713** tickets total since launch · contact rate **5%** of 35000 invitees
 - **CSAT (24h)**: 50%  (3 good / 3 bad)
 - **CSAT (since launch)**: 94%  (285 good / 19 bad)
 - **New FeatureOS ideas (24h)**: 1 · **since launch**: 100
-- **Median AHT**: 167.0h · mean 196.2h (proxy: updated_at − created_at, 106 solved tickets)
+- **Median AHT**: 167.0h · mean 193.9h (proxy: updated_at − created_at, 106 solved tickets)
 
 ## Known problems — 27 problem(s), 244 incident(s)
 
@@ -191,10 +191,10 @@ Flight 8 is **day 128** of rollout — **35,000 invitees**, **1713 tickets** so 
   - [#12287](https://tbpro.zendesk.com/agent/tickets/12287) · [pending] · 2026-12-07 · _Paid Thundermail_
   - [#12312](https://tbpro.zendesk.com/agent/tickets/12312) · [solved] · 2026-12-07 · _account_
   - [#12365](https://tbpro.zendesk.com/agent/tickets/12365) · [solved] · 2026-12-08 · _Refund for Subscription for thunderbird beta_
-  - [#12383](https://tbpro.zendesk.com/agent/tickets/12383) · [solved] · 2026-12-09 · _Please delete Account Subscription_
+  - [#12383](https://tbpro.zendesk.com/agent/tickets/12383) · [closed] · 2026-12-09 · _Please delete Account Subscription_
   - [#12393](https://tbpro.zendesk.com/agent/tickets/12393) · [solved] · 2026-12-09 · _manage identies ?_
   - [#12419](https://tbpro.zendesk.com/agent/tickets/12419) · [solved] · 2026-12-09 · _I have cancelled my account and require a full refund under your 14 day refund condition._
-  - [#12448](https://tbpro.zendesk.com/agent/tickets/12448) · [pending] · 2026-12-09 · _want to cancel_
+  - [#12448](https://tbpro.zendesk.com/agent/tickets/12448) · [solved] · 2026-12-09 · _want to cancel_
   - [#12451](https://tbpro.zendesk.com/agent/tickets/12451) · [pending] · 2026-12-09 · _Cancellation and Refund_
   - [#12492](https://tbpro.zendesk.com/agent/tickets/12492) · [solved] · 2026-12-10 · _Cancellation and full refund request_
   - [#12493](https://tbpro.zendesk.com/agent/tickets/12493) · [solved] · 2026-12-10 · _Failing to received emails - never fixed_
@@ -252,7 +252,7 @@ Flight 8 is **day 128** of rollout — **35,000 invitees**, **1713 tickets** so 
   - [#9638](https://tbpro.zendesk.com/agent/tickets/9638) · [closed] · 2026-10-11 · _Mails coming from Firefox Relax are always marked as Spam_
   - [#10076](https://tbpro.zendesk.com/agent/tickets/10076) · [closed] · 2026-10-15 · _Thundermail Spam Filter Not Recognizing Firefox Relay Addresses _
   - [#11584](https://tbpro.zendesk.com/agent/tickets/11584) · [hold] · 2026-11-22 · _Firefox Relay emails to spam_
-  - [#11649](https://tbpro.zendesk.com/agent/tickets/11649) · [solved] · 2026-11-23 · _my relay forwarded emails keep going to junk._
+  - [#11649](https://tbpro.zendesk.com/agent/tickets/11649) · [closed] · 2026-11-23 · _my relay forwarded emails keep going to junk._
   - [#11855](https://tbpro.zendesk.com/agent/tickets/11855) · [closed] · 2026-11-27 · _Firefox Relay_
 
 ### [#10009](https://tbpro.zendesk.com/agent/tickets/10009) · [hold] · [mailstrom/265] Apple Contacts ignores vCard 4 contacts over CardDAV
@@ -479,7 +479,7 @@ Do I need this?  Cost too high.  In nursing home.  0 income._
 
 ## Refund & cancellation tickets (last 24h) — 1
 
-- [12765](https://tbpro.zendesk.com/agent/tickets/12765) · [open] · _Refund_
+- [12765](https://tbpro.zendesk.com/agent/tickets/12765) · [pending] · _Refund_
   > I signed up with the assumption that since thundermail was built on Stalwart that it would incorporate Stalwart's privacy features into the email service, especially the encryption features. Not only are encryption at…
 
 ## New ideas on FeatureOS
@@ -491,16 +491,16 @@ Do I need this?  Cost too high.  In nursing home.  0 income._
 
 ## Status breakdown (cumulative)
 
-- **closed**: 1477
+- **closed**: 1479
 - **solved**: 108
-- **pending**: 71
+- **pending**: 73
 - **hold**: 32
-- **open**: 25
+- **open**: 21
 
 ## Service (cumulative)
 
 - **Account Hub**: 947
-- **Thundermail**: 633
+- **Thundermail**: 634
 - **Send**: 35
 - **Appointment**: 20
 
@@ -513,15 +513,15 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - **blocked** + **explained**: 144
 - **confused** + **explained**: 142
 - **curious** + **informed**: 92
-- **confused** + **redirected**: 91
+- **confused** + **redirected**: 92
 - **confused** + **informed**: 82
 - **blocked** + **investigated**: 72
 - **blocked** + **redirected**: 72
 - **blocked** + **escalated**: 60
 - **request** + **redirected**: 56
-- **concerned** + **explained**: 42
+- **concerned** + **explained**: 43
 - **blocked** + **informed**: 36
-- **confused** + **—**: 21
+- **confused** + **—**: 22
 - **change request** + **explained**: 18
 - **concerned** + **investigated**: 15
 - **blocked** + **—**: 14
@@ -571,31 +571,24 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 
 ## Tickets in last 24h — by theme
 
-### Other / uncategorized — 3 tickets
+### Other / uncategorized — 2 tickets
 
 - **[#12777](https://tbpro.zendesk.com/agent/tickets/12777)** · your own mails are rendered hardly readable
   > dear ladies and gentlemen, as you can see, the colors of your own mails raise a bit of a problem if set to dark mode……
-- **[#12738](https://tbpro.zendesk.com/agent/tickets/12738)** · je ne voit pas mes émails
-  > je ne vois pas mes èmails
 - **[#12750](https://tbpro.zendesk.com/agent/tickets/12750)** · Need to migrate emails — why: **blocked** · how: **escalated**
   > Hi I cancelled my subscription but have emails I need to migrate - please allow me back into my account temporarily to complete this.
 
 ### Webmail — 2 tickets
 
-- **[#12763](https://tbpro.zendesk.com/agent/tickets/12763)** · new identity now not working — why: **concerned** · how: **investigated**
-  > I have tried to create another identity and now it doesn't work. It goes to edit mode of an existing identity,
 - **[#12730](https://tbpro.zendesk.com/agent/tickets/12730)** · Filters — why: **request** · how: **explained**
   > I would love to have filtering of emails in both Thundermail and Thunderbird Android
+- **[#12763](https://tbpro.zendesk.com/agent/tickets/12763)** · new identity now not working — why: **concerned** · how: **investigated**
+  > I have tried to create another identity and now it doesn't work. It goes to edit mode of an existing identity,
 
 ### App setup / configuration — 1 tickets
 
 - **[#12775](https://tbpro.zendesk.com/agent/tickets/12775)** · [email]
   > Nemfogadják el az E:mail cimemet
-
-### Account creation / signup confusion — 1 tickets
-
-- **[#12765](https://tbpro.zendesk.com/agent/tickets/12765)** · Refund
-  > I signed up with the assumption that since thundermail was built on Stalwart that it would incorporate Stalwart's privacy features into the email service, especially the…
 
 ### Account access issues — 1 tickets
 
@@ -617,10 +610,20 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - **[#12746](https://tbpro.zendesk.com/agent/tickets/12746)** · Question: sending limits, JMAP sending and Trash retention
   > Hello [name], I'm building a small tool that lets me work with my Thundermail mailbox over JMAP, using an app password. A later version will send drafts I have approved through…
 
+### Account creation / signup confusion — 1 tickets
+
+- **[#12765](https://tbpro.zendesk.com/agent/tickets/12765)** · Refund — why: **concerned** · how: **explained**
+  > I signed up with the assumption that since thundermail was built on Stalwart that it would incorporate Stalwart's privacy features into the email service, especially the…
+
 ### Pricing — general pricing concern — 1 tickets
 
 - **[#12764](https://tbpro.zendesk.com/agent/tickets/12764)** · Subscription Currency — why: **confused** · how: **informed**
   > Just a gentle reminder that there are other Dollar currencies around the world - it would be helpful if you indicated which Dollar you mean (I can guess) …. it is very misleading…
+
+### Account access issues — Account Hub trouble — 1 tickets
+
+- **[#12738](https://tbpro.zendesk.com/agent/tickets/12738)** · je ne voit pas mes émails — why: **confused** · how: **redirected**
+  > je ne vois pas mes èmails
 
 ### Spam / Junk Filtering — 1 tickets
 
@@ -629,9 +632,9 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 
 ## New tickets — last 24h
 
-- [12730](https://tbpro.zendesk.com/agent/tickets/12730) · [pending] · 2026-12-14T21:14 · Filters
+- [12730](https://tbpro.zendesk.com/agent/tickets/12730) · [open] · 2026-12-14T21:14 · Filters
 - [12735](https://tbpro.zendesk.com/agent/tickets/12735) · [pending] · 2026-12-14T22:30 · can't get started with thundermai
-- [12738](https://tbpro.zendesk.com/agent/tickets/12738) · [open] · 2026-12-14T22:38 · je ne voit pas mes émails
+- [12738](https://tbpro.zendesk.com/agent/tickets/12738) · [pending] · 2026-12-14T22:38 · je ne voit pas mes émails
 - [12746](https://tbpro.zendesk.com/agent/tickets/12746) · [open] · 2026-12-15T00:39 · Question: sending limits, JMAP sending and Trash retention
 - [12750](https://tbpro.zendesk.com/agent/tickets/12750) · [hold] · 2026-12-15T01:54 · Need to migrate emails
 - [12752](https://tbpro.zendesk.com/agent/tickets/12752) · [open] · 2026-12-15T03:20 · Lost my 2FA and Recovery Code
@@ -639,7 +642,7 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - [12762](https://tbpro.zendesk.com/agent/tickets/12762) · [open] · 2026-12-15T07:28 · Email password
 - [12763](https://tbpro.zendesk.com/agent/tickets/12763) · [pending] · 2026-12-15T07:33 · new identity now not working
 - [12764](https://tbpro.zendesk.com/agent/tickets/12764) · [pending] · 2026-12-15T07:43 · Subscription Currency
-- [12765](https://tbpro.zendesk.com/agent/tickets/12765) · [open] · 2026-12-15T07:57 · Refund
+- [12765](https://tbpro.zendesk.com/agent/tickets/12765) · [pending] · 2026-12-15T07:57 · Refund
 - [12775](https://tbpro.zendesk.com/agent/tickets/12775) · [open] · 2026-12-15T15:12 · [email]
 - [12777](https://tbpro.zendesk.com/agent/tickets/12777) · [open] · 2026-12-15T15:38 · your own mails are rendered hardly readable
 
@@ -677,6 +680,10 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - · [12420](https://tbpro.zendesk.com/agent/tickets/12420) · 2026-12-15T16:01 · J'ai changé de fournisseur internet et je n'arrive plus à me connecter 
 - · [12164](https://tbpro.zendesk.com/agent/tickets/12164) · 2026-12-15T16:01 · Refund
 - · [12157](https://tbpro.zendesk.com/agent/tickets/12157) · 2026-12-15T16:01 · Can not create an account (email or password)
+- · [12601](https://tbpro.zendesk.com/agent/tickets/12601) · 2026-12-15T16:36 · Mail originating at yahoo.com heading for my [domain] account is marked as undeliverable.
+- · [12297](https://tbpro.zendesk.com/agent/tickets/12297) · 2026-12-15T17:02 · Connecting my 2 domains....
+- · [12147](https://tbpro.zendesk.com/agent/tickets/12147) · 2026-12-15T17:02 · Questions I have before signing up for a new thundermail account
+- · [12448](https://tbpro.zendesk.com/agent/tickets/12448) · 2026-12-15T17:02 · want to cancel
 
 ---
 _**Legend:** 🔎 emerging pattern · 🔧 open GitHub issue · ✅ closed GitHub issue · 🔗 linked issue · 👍 positive CSAT · 👎 negative CSAT_
