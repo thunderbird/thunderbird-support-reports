@@ -1,6 +1,6 @@
 # Thundermail — Flight 8 Live Report · 2026-12-15
 
-_Updated: **2026-12-15 04:21 ET** · refreshes hourly_  
+_Updated: **2026-12-15 05:18 ET** · refreshes hourly_  
 _24h window: 2026-12-14T16:00 → 2026-12-15T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
@@ -9,12 +9,12 @@ Flight 8 is **day 128** of rollout — **35,000 invitees**, **1712 tickets** so 
 
 ## At a glance
 
-- **11** new tickets in last 24h · **23** solved in last 24h
+- **11** new tickets in last 24h · **24** solved in last 24h
 - **1712** tickets total since launch · contact rate **5%** of 35000 invitees
-- **CSAT (24h)**: 40%  (2 good / 3 bad)
-- **CSAT (since launch)**: 94%  (284 good / 19 bad)
+- **CSAT (24h)**: 50%  (3 good / 3 bad)
+- **CSAT (since launch)**: 94%  (285 good / 19 bad)
 - **New FeatureOS ideas (24h)**: 0 · **since launch**: 100
-- **Median AHT**: 169.3h · mean 195.8h (proxy: updated_at − created_at, 101 solved tickets)
+- **Median AHT**: 169.3h · mean 196.3h (proxy: updated_at − created_at, 101 solved tickets)
 
 ## Known problems — 27 problem(s), 245 incident(s)
 
@@ -657,6 +657,7 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - · [12443](https://tbpro.zendesk.com/agent/tickets/12443) · 2026-12-15T01:01 · como rescatar el correo hecho por invitación
 - · [12318](https://tbpro.zendesk.com/agent/tickets/12318) · 2026-12-15T01:01 · custom domain SRV record
 - · [12367](https://tbpro.zendesk.com/agent/tickets/12367) · 2026-12-15T02:01 · Setup issues
+- 👍 [12126](https://tbpro.zendesk.com/agent/tickets/12126) · 2026-12-15T09:42 · Custom domain DKIM authentication failure. Public keys unavailable ([domain])
 
 ---
 _**Legend:** 🔎 emerging pattern · 🔧 open GitHub issue · ✅ closed GitHub issue · 🔗 linked issue · 👍 positive CSAT · 👎 negative CSAT_
