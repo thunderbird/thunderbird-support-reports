@@ -1,20 +1,20 @@
 # Thundermail — Flight 8 Live Report · 2026-12-14
 
-_Updated: **2026-12-14 20:22 ET** · refreshes hourly_  
+_Updated: **2026-12-14 21:25 ET** · refreshes hourly_  
 _24h window: 2026-12-13T16:00 → 2026-12-14T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
 
-Flight 8 is **day 127** of rollout — **35,000 invitees**, **1705 tickets** so far (4.9% contact rate). CSAT since launch: **94%**. Top theme: **Aliases**. **27 known problem(s)** being tracked.
+Flight 8 is **day 127** of rollout — **35,000 invitees**, **1706 tickets** so far (4.9% contact rate). CSAT since launch: **94%**. Top theme: **Aliases**. **27 known problem(s)** being tracked.
 
 ## At a glance
 
-- **17** new tickets in last 24h · **57** solved in last 24h
-- **1705** tickets total since launch · contact rate **5%** of 35000 invitees
+- **17** new tickets in last 24h · **55** solved in last 24h
+- **1706** tickets total since launch · contact rate **5%** of 35000 invitees
 - **CSAT (24h)**: 87%  (13 good / 2 bad)
 - **CSAT (since launch)**: 94%  (284 good / 19 bad)
 - **New FeatureOS ideas (24h)**: 1 · **since launch**: 100
-- **Median AHT**: 169.3h · mean 196.7h (proxy: updated_at − created_at, 103 solved tickets)
+- **Median AHT**: 169.3h · mean 195.8h (proxy: updated_at − created_at, 101 solved tickets)
 
 ## 🔎 Emerging patterns to investigate
 
@@ -498,17 +498,17 @@ Do I need this?  Cost too high.  In nursing home.  0 income._
 
 ## Status breakdown (cumulative)
 
-- **closed**: 1476
-- **solved**: 105
+- **closed**: 1477
+- **solved**: 103
 - **pending**: 74
 - **hold**: 31
-- **open**: 18
-- **new**: 1
+- **open**: 19
+- **new**: 2
 
 ## Service (cumulative)
 
 - **Account Hub**: 945
-- **Thundermail**: 629
+- **Thundermail**: 630
 - **Send**: 35
 - **Appointment**: 20
 
@@ -682,7 +682,6 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - · [12232](https://tbpro.zendesk.com/agent/tickets/12232) · 2026-12-14T00:01 · Refund on subscription
 - · [12223](https://tbpro.zendesk.com/agent/tickets/12223) · 2026-12-14T00:01 · Password 
 - · [11872](https://tbpro.zendesk.com/agent/tickets/11872) · 2026-12-14T00:01 · trouble with first log in attemps
-- · [12367](https://tbpro.zendesk.com/agent/tickets/12367) · 2026-12-14T01:01 · Setup issues
 - · [12295](https://tbpro.zendesk.com/agent/tickets/12295) · 2026-12-14T02:01 · my entree to my emails
 - · [12083](https://tbpro.zendesk.com/agent/tickets/12083) · 2026-12-14T02:01 · Personal Domain
 - 👍 [12263](https://tbpro.zendesk.com/agent/tickets/12263) · 2026-12-14T02:01 · MX record conflicting, despite no apparent conflict?
@@ -703,7 +702,6 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - · [12344](https://tbpro.zendesk.com/agent/tickets/12344) · 2026-12-14T17:30 · Cannot sign in
 - · [12493](https://tbpro.zendesk.com/agent/tickets/12493) · 2026-12-14T17:31 · Failing to received emails - never fixed
 - · [12510](https://tbpro.zendesk.com/agent/tickets/12510) · 2026-12-14T17:51 · Can't log in after registration
-- · [12348](https://tbpro.zendesk.com/agent/tickets/12348) · 2026-12-14T18:02 · DNS
 - · [12347](https://tbpro.zendesk.com/agent/tickets/12347) · 2026-12-14T18:02 · DNS Verification - custom domain
 - · [12341](https://tbpro.zendesk.com/agent/tickets/12341) · 2026-12-14T18:02 · Account deletion
 - · [12321](https://tbpro.zendesk.com/agent/tickets/12321) · 2026-12-14T18:02 · Migration to Thundermail
