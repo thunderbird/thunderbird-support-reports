@@ -1,6 +1,6 @@
 # Thundermail — Flight 8 Live Report · 2026-12-15
 
-_Updated: **2026-12-15 16:21 ET** · refreshes hourly_  
+_Updated: **2026-12-15 17:22 ET** · refreshes hourly_  
 _24h window: 2026-12-14T16:00 → 2026-12-15T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
@@ -9,12 +9,12 @@ Flight 8 is **day 128** of rollout — **35,000 invitees**, **1715 tickets** so 
 
 ## At a glance
 
-- **15** new tickets in last 24h · **52** solved in last 24h
+- **15** new tickets in last 24h · **49** solved in last 24h
 - **1715** tickets total since launch · contact rate **5%** of 35000 invitees
 - **CSAT (24h)**: 60%  (6 good / 4 bad)
-- **CSAT (since launch)**: 94%  (286 good / 19 bad)
+- **CSAT (since launch)**: 94%  (287 good / 19 bad)
 - **New FeatureOS ideas (24h)**: 1 · **since launch**: 100
-- **Median AHT**: 170.3h · mean 196.8h (proxy: updated_at − created_at, 111 solved tickets)
+- **Median AHT**: 170.2h · mean 195.3h (proxy: updated_at − created_at, 113 solved tickets)
 
 ## Known problems — 27 problem(s), 244 incident(s)
 
@@ -492,10 +492,10 @@ Do I need this?  Cost too high.  In nursing home.  0 income._
 ## Status breakdown (cumulative)
 
 - **closed**: 1482
-- **solved**: 113
-- **pending**: 77
+- **solved**: 115
+- **pending**: 76
 - **hold**: 32
-- **open**: 11
+- **open**: 10
 
 ## Service (cumulative)
 
@@ -537,6 +537,7 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - **request** + **actioned**: 7
 - **curious** + **actioned**: 6
 - **request** + **informed**: 6
+- **change request** + **escalated**: 5
 - **telling us** + **n/a**: 5
 - **telling us** + **—**: 5
 - **change request** + **informed**: 5
@@ -544,7 +545,6 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - **other** + **n/a**: 4
 - **curious** + **n/a**: 4
 - **change request** + **investigated**: 4
-- **change request** + **escalated**: 4
 - **curious** + **redirected**: 4
 - **blocked** + **n/a**: 4
 - **confused** + **n/a**: 4
@@ -573,17 +573,10 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 
 ### Other / uncategorized — 2 tickets
 
-- **[#12777](https://tbpro.zendesk.com/agent/tickets/12777)** · your own mails are rendered hardly readable
+- **[#12777](https://tbpro.zendesk.com/agent/tickets/12777)** · your own mails are rendered hardly readable — why: **change request** · how: **escalated**
   > dear ladies and gentlemen, as you can see, the colors of your own mails raise a bit of a problem if set to dark mode……
 - **[#12750](https://tbpro.zendesk.com/agent/tickets/12750)** · Need to migrate emails — why: **blocked** · how: **escalated**
   > Hi I cancelled my subscription but have emails I need to migrate - please allow me back into my account temporarily to complete this.
-
-### Webmail — 2 tickets
-
-- **[#12730](https://tbpro.zendesk.com/agent/tickets/12730)** · Filters — why: **request** · how: **explained**
-  > I would love to have filtering of emails in both Thundermail and Thunderbird Android
-- **[#12763](https://tbpro.zendesk.com/agent/tickets/12763)** · new identity now not working — why: **concerned** · how: **investigated**
-  > I have tried to create another identity and now it doesn't work. It goes to edit mode of an existing identity,
 
 ### Account access issues — Account Hub trouble — 2 tickets
 
@@ -591,6 +584,13 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
   > Nemfogadják el az E:mail cimemet
 - **[#12738](https://tbpro.zendesk.com/agent/tickets/12738)** · je ne voit pas mes émails — why: **confused** · how: **redirected**
   > je ne vois pas mes èmails
+
+### Webmail — 2 tickets
+
+- **[#12763](https://tbpro.zendesk.com/agent/tickets/12763)** · new identity now not working — why: **concerned** · how: **investigated**
+  > I have tried to create another identity and now it doesn't work. It goes to edit mode of an existing identity,
+- **[#12730](https://tbpro.zendesk.com/agent/tickets/12730)** · Filters — why: **request** · how: **explained**
+  > I would love to have filtering of emails in both Thundermail and Thunderbird Android
 
 ### Account access issues — 1 tickets
 
@@ -639,7 +639,7 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 
 ## New tickets — last 24h
 
-- [12730](https://tbpro.zendesk.com/agent/tickets/12730) · [open] · 2026-12-14T21:14 · Filters
+- [12730](https://tbpro.zendesk.com/agent/tickets/12730) · [solved] · 2026-12-14T21:14 · Filters
 - [12735](https://tbpro.zendesk.com/agent/tickets/12735) · [pending] · 2026-12-14T22:30 · can't get started with thundermai
 - [12738](https://tbpro.zendesk.com/agent/tickets/12738) · [pending] · 2026-12-14T22:38 · je ne voit pas mes émails
 - [12746](https://tbpro.zendesk.com/agent/tickets/12746) · [hold] · 2026-12-15T00:39 · Question: sending limits, JMAP sending and Trash retention
@@ -651,16 +651,13 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - [12764](https://tbpro.zendesk.com/agent/tickets/12764) · [pending] · 2026-12-15T07:43 · Subscription Currency
 - [12765](https://tbpro.zendesk.com/agent/tickets/12765) · [pending] · 2026-12-15T07:57 · Refund
 - [12775](https://tbpro.zendesk.com/agent/tickets/12775) · [pending] · 2026-12-15T15:12 · [email]
-- [12777](https://tbpro.zendesk.com/agent/tickets/12777) · [open] · 2026-12-15T15:38 · your own mails are rendered hardly readable
+- [12777](https://tbpro.zendesk.com/agent/tickets/12777) · [pending] · 2026-12-15T15:38 · your own mails are rendered hardly readable
 - [12791](https://tbpro.zendesk.com/agent/tickets/12791) · [open] · 2026-12-15T19:47 · Invite friends and family?
 - [12793](https://tbpro.zendesk.com/agent/tickets/12793) · [open] · 2026-12-15T20:42 · Thundermail account
 
 ## Solved — last 24h
 
 - · [12192](https://tbpro.zendesk.com/agent/tickets/12192) · 2026-12-14T21:01 · 行代
-- · [12411](https://tbpro.zendesk.com/agent/tickets/12411) · 2026-12-14T21:01 · Gmail deliverability issues despite successful SPF, DKIM, and DMARC authentication
-- · [12602](https://tbpro.zendesk.com/agent/tickets/12602) · 2026-12-14T21:07 · Custom domain, DKIM Keys missing while CNAME is correct
-- · [12496](https://tbpro.zendesk.com/agent/tickets/12496) · 2026-12-14T21:22 · Forgot login
 - · [12323](https://tbpro.zendesk.com/agent/tickets/12323) · 2026-12-14T22:02 · Account confirmation email never received – unable to log in
 - · [12298](https://tbpro.zendesk.com/agent/tickets/12298) · 2026-12-14T22:02 · toegang tot thunderbird
 - · [12438](https://tbpro.zendesk.com/agent/tickets/12438) · 2026-12-14T22:02 · Profile pictures + address question
