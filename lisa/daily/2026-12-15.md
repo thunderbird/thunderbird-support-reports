@@ -1,16 +1,16 @@
 # Thundermail — Flight 8 Live Report · 2026-12-15
 
-_Updated: **2026-12-15 02:22 ET** · refreshes hourly_  
+_Updated: **2026-12-15 03:23 ET** · refreshes hourly_  
 _24h window: 2026-12-14T16:00 → 2026-12-15T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
 
-Flight 8 is **day 128** of rollout — **35,000 invitees**, **1708 tickets** so far (4.9% contact rate). CSAT since launch: **94%**. Top theme: **Aliases**. **27 known problem(s)** being tracked.
+Flight 8 is **day 128** of rollout — **35,000 invitees**, **1712 tickets** so far (4.9% contact rate). CSAT since launch: **94%**. Top theme: **Aliases**. **27 known problem(s)** being tracked.
 
 ## At a glance
 
-- **7** new tickets in last 24h · **23** solved in last 24h
-- **1708** tickets total since launch · contact rate **5%** of 35000 invitees
+- **11** new tickets in last 24h · **23** solved in last 24h
+- **1712** tickets total since launch · contact rate **5%** of 35000 invitees
 - **CSAT (24h)**: 40%  (2 good / 3 bad)
 - **CSAT (since launch)**: 94%  (284 good / 19 bad)
 - **New FeatureOS ideas (24h)**: 0 · **since launch**: 100
@@ -478,9 +478,10 @@ Do I need this?  Cost too high.  In nursing home.  0 income._
 - 👎 [12068](https://tbpro.zendesk.com/agent/tickets/12068) · _With out check _  
   - Reason: **I'm still waiting for a response** · Comment: _We clearly ourself ,we have so many requirment,so what I got._
 
-## Refund & cancellation tickets (last 24h) — 0
+## Refund & cancellation tickets (last 24h) — 1
 
-_(none in last 24h)_
+- [12765](https://tbpro.zendesk.com/agent/tickets/12765) · [new] · _Refund_
+  > I signed up with the assumption that since thundermail was built on Stalwart that it would incorporate Stalwart's privacy features into the email service, especially the encryption features. Not only are encryption at…
 
 ## New ideas on FeatureOS
 
@@ -492,15 +493,15 @@ _(none in last 24h)_
 
 - **closed**: 1477
 - **solved**: 103
-- **pending**: 73
+- **pending**: 72
 - **hold**: 31
-- **open**: 21
-- **new**: 3
+- **open**: 22
+- **new**: 7
 
 ## Service (cumulative)
 
-- **Account Hub**: 945
-- **Thundermail**: 632
+- **Account Hub**: 946
+- **Thundermail**: 635
 - **Send**: 35
 - **Appointment**: 20
 
@@ -571,14 +572,31 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 
 ## Tickets in last 24h — by theme
 
-### Other / uncategorized — 3 tickets
+### Other / uncategorized — 4 tickets
 
+- **[#12764](https://tbpro.zendesk.com/agent/tickets/12764)** · Subscription Currency
+  > Just a gentle reminder that there are other Dollar currencies around the world - it would be helpful if you indicated which Dollar you mean (I can guess) …. it is very misleading…
 - **[#12750](https://tbpro.zendesk.com/agent/tickets/12750)** · Need to migrate emails
   > Hi I cancelled my subscription but have emails I need to migrate - please allow me back into my account temporarily to complete this.
 - **[#12738](https://tbpro.zendesk.com/agent/tickets/12738)** · je ne voit pas mes émails
   > je ne vois pas mes èmails
 - **[#12735](https://tbpro.zendesk.com/agent/tickets/12735)** · can't get started with thundermai — why: **blocked** · how: **explained**
   > I created an email address: [email] I set a password (and checked repeat) I went to the activate email you sent to [email] and tried to activate the account using [email] and my…
+
+### Account creation / signup confusion — 1 tickets
+
+- **[#12765](https://tbpro.zendesk.com/agent/tickets/12765)** · Refund
+  > I signed up with the assumption that since thundermail was built on Stalwart that it would incorporate Stalwart's privacy features into the email service, especially the…
+
+### Aliases — 1 tickets
+
+- **[#12763](https://tbpro.zendesk.com/agent/tickets/12763)** · new identity now not working
+  > I have tried to create another identity and now it doesn't work. It goes to edit mode of an existing identity,
+
+### Account access issues — 1 tickets
+
+- **[#12762](https://tbpro.zendesk.com/agent/tickets/12762)** · Email password
+  > Rebooted Mac and now need to log back in, password not working and not sure which recovery email was used
 
 ### Email migration / import — 1 tickets
 
@@ -609,6 +627,10 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - [12750](https://tbpro.zendesk.com/agent/tickets/12750) · [new] · 2026-12-15T01:54 · Need to migrate emails
 - [12752](https://tbpro.zendesk.com/agent/tickets/12752) · [new] · 2026-12-15T03:20 · Lost my 2FA and Recovery Code
 - [12753](https://tbpro.zendesk.com/agent/tickets/12753) · [open] · 2026-12-15T03:49 · Disappointed in capabilities of Thundermail Pro
+- [12762](https://tbpro.zendesk.com/agent/tickets/12762) · [new] · 2026-12-15T07:28 · Email password
+- [12763](https://tbpro.zendesk.com/agent/tickets/12763) · [new] · 2026-12-15T07:33 · new identity now not working
+- [12764](https://tbpro.zendesk.com/agent/tickets/12764) · [new] · 2026-12-15T07:43 · Subscription Currency
+- [12765](https://tbpro.zendesk.com/agent/tickets/12765) · [new] · 2026-12-15T07:57 · Refund
 
 ## Solved — last 24h
 
