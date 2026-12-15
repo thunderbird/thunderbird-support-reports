@@ -1,6 +1,6 @@
 # Thundermail — Flight 8 Live Report · 2026-12-14
 
-_Updated: **2026-12-14 19:42 ET** · refreshes hourly_  
+_Updated: **2026-12-14 20:22 ET** · refreshes hourly_  
 _24h window: 2026-12-13T16:00 → 2026-12-14T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
@@ -9,12 +9,12 @@ Flight 8 is **day 127** of rollout — **35,000 invitees**, **1705 tickets** so 
 
 ## At a glance
 
-- **17** new tickets in last 24h · **62** solved in last 24h
+- **17** new tickets in last 24h · **57** solved in last 24h
 - **1705** tickets total since launch · contact rate **5%** of 35000 invitees
 - **CSAT (24h)**: 87%  (13 good / 2 bad)
 - **CSAT (since launch)**: 94%  (284 good / 19 bad)
 - **New FeatureOS ideas (24h)**: 1 · **since launch**: 100
-- **Median AHT**: 169.7h · mean 200.2h (proxy: updated_at − created_at, 102 solved tickets)
+- **Median AHT**: 169.3h · mean 196.7h (proxy: updated_at − created_at, 103 solved tickets)
 
 ## 🔎 Emerging patterns to investigate
 
@@ -458,6 +458,8 @@ I'm now prepared to give you a more explicit description of my main Thunderbird 
 Question is: now the ticket is closed, where do I send this?
 
 Thanks, [name]_
+- 👎 [11549](https://tbpro.zendesk.com/agent/tickets/11549) · _CalDAV-Synchronisierung fehlerhaft – Thunderbird, DAVx⁵ und Appointment_  
+  - Reason: **My issue wasn't resolved** · Comment: _musste mir alleine helfen und ein anderem weg nehmen aber das problem wurde nicht gelösst und es hat sich auch keiner gemeldet._
 - 👎 [11346](https://tbpro.zendesk.com/agent/tickets/11346) · _How Can I create a Contact List like for a mailing list for a club?_  
   - Reason: **The answer I got was unclear or unhelpful** · Comment: _Here is a copy of the message I was trying to send you. =Originally, I had 2 .jpg clips but I cannot get them to you from here.
  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -474,8 +476,6 @@ Finally, I have been using FireFox for years because I love the browser.
 
 Herb Lippe
  still need help? …_
-- 👎 [11549](https://tbpro.zendesk.com/agent/tickets/11549) · _CalDAV-Synchronisierung fehlerhaft – Thunderbird, DAVx⁵ und Appointment_  
-  - Reason: **My issue wasn't resolved** · Comment: _musste mir alleine helfen und ein anderem weg nehmen aber das problem wurde nicht gelösst und es hat sich auch keiner gemeldet._
 - 👎 [12212](https://tbpro.zendesk.com/agent/tickets/12212) · _Thundermail sign up_  
   - Reason: **Other (please share more)** · Comment: _I think I lacked the technical expertise to set this up under my current privacy settings. Your help was very useful and I have no complaints there at all. I will speak again with my friend who knows it things and get back on the wait list._
 - 👎 [12152](https://tbpro.zendesk.com/agent/tickets/12152) · _Can't afford $6/Mo_  
@@ -498,11 +498,11 @@ Do I need this?  Cost too high.  In nursing home.  0 income._
 
 ## Status breakdown (cumulative)
 
-- **closed**: 1475
-- **solved**: 104
-- **pending**: 79
+- **closed**: 1476
+- **solved**: 105
+- **pending**: 74
 - **hold**: 31
-- **open**: 15
+- **open**: 18
 - **new**: 1
 
 ## Service (cumulative)
@@ -681,12 +681,7 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - · [12248](https://tbpro.zendesk.com/agent/tickets/12248) · 2026-12-14T00:01 · Refund and Cancel
 - · [12232](https://tbpro.zendesk.com/agent/tickets/12232) · 2026-12-14T00:01 · Refund on subscription
 - · [12223](https://tbpro.zendesk.com/agent/tickets/12223) · 2026-12-14T00:01 · Password 
-- · [12365](https://tbpro.zendesk.com/agent/tickets/12365) · 2026-12-14T00:01 · Refund for Subscription for thunderbird beta
-- · [12346](https://tbpro.zendesk.com/agent/tickets/12346) · 2026-12-14T00:01 · early bird
-- · [12342](https://tbpro.zendesk.com/agent/tickets/12342) · 2026-12-14T00:01 · contacts
-- · [12254](https://tbpro.zendesk.com/agent/tickets/12254) · 2026-12-14T00:01 · Can't login in
 - · [11872](https://tbpro.zendesk.com/agent/tickets/11872) · 2026-12-14T00:01 · trouble with first log in attemps
-- · [12216](https://tbpro.zendesk.com/agent/tickets/12216) · 2026-12-14T00:01 · connexion 
 - · [12367](https://tbpro.zendesk.com/agent/tickets/12367) · 2026-12-14T01:01 · Setup issues
 - · [12295](https://tbpro.zendesk.com/agent/tickets/12295) · 2026-12-14T02:01 · my entree to my emails
 - · [12083](https://tbpro.zendesk.com/agent/tickets/12083) · 2026-12-14T02:01 · Personal Domain
