@@ -1,20 +1,20 @@
 # Thundermail — Flight 8 Live Report · 2026-12-14
 
-_Updated: **2026-12-14 18:17 ET** · refreshes hourly_  
+_Updated: **2026-12-14 19:42 ET** · refreshes hourly_  
 _24h window: 2026-12-13T16:00 → 2026-12-14T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
 
-Flight 8 is **day 127** of rollout — **35,000 invitees**, **1704 tickets** so far (4.9% contact rate). CSAT since launch: **94%**. Top theme: **Aliases**. **27 known problem(s)** being tracked.
+Flight 8 is **day 127** of rollout — **35,000 invitees**, **1705 tickets** so far (4.9% contact rate). CSAT since launch: **94%**. Top theme: **Aliases**. **27 known problem(s)** being tracked.
 
 ## At a glance
 
-- **17** new tickets in last 24h · **64** solved in last 24h
-- **1704** tickets total since launch · contact rate **5%** of 35000 invitees
+- **17** new tickets in last 24h · **62** solved in last 24h
+- **1705** tickets total since launch · contact rate **5%** of 35000 invitees
 - **CSAT (24h)**: 87%  (13 good / 2 bad)
 - **CSAT (since launch)**: 94%  (284 good / 19 bad)
 - **New FeatureOS ideas (24h)**: 1 · **since launch**: 100
-- **Median AHT**: 166.7h · mean 195.5h (proxy: updated_at − created_at, 102 solved tickets)
+- **Median AHT**: 169.7h · mean 200.2h (proxy: updated_at − created_at, 102 solved tickets)
 
 ## 🔎 Emerging patterns to investigate
 
@@ -22,7 +22,7 @@ _Phrases appearing in 24h tickets at significantly above-baseline rates. If a ro
 
 - **"payment options"** — 2 tickets in 24h (252.0× baseline; baseline 1 cum) — [#12635](https://tbpro.zendesk.com/agent/tickets/12635), [#12695](https://tbpro.zendesk.com/agent/tickets/12695)
 
-## Known problems — 27 problem(s), 244 incident(s)
+## Known problems — 27 problem(s), 245 incident(s)
 
 ### [#6712](https://tbpro.zendesk.com/agent/tickets/6712) · [hold] · [Tracker] Who did we have to manually verify email for?
 - 🔧 GitHub: [thunderbird/mailstrom#255](https://github.com/thunderbird/mailstrom/issues/255) · _Reach out to Mailfence to delist our sending IPs_
@@ -42,7 +42,7 @@ _Phrases appearing in 24h tickets at significantly above-baseline rates. If a ro
   - [#7714](https://tbpro.zendesk.com/agent/tickets/7714) · [closed] · 2026-08-17 · _Unable to Send From Custom Domain in Thundermail Webmail_
 
 ### [#7053](https://tbpro.zendesk.com/agent/tickets/7053) · [hold] · [Tracker] Account refunded and canceled, purge queue
-- 169 incident(s):
+- 170 incident(s):
   - [#7558](https://tbpro.zendesk.com/agent/tickets/7558) · [closed] · 2026-08-10 · _Delete Account and Refund Request_
   - [#7572](https://tbpro.zendesk.com/agent/tickets/7572) · [closed] · 2026-08-10 · _Refund request_
   - [#7580](https://tbpro.zendesk.com/agent/tickets/7580) · [closed] · 2026-08-10 · _Refund and account deletion_
@@ -209,6 +209,7 @@ _Phrases appearing in 24h tickets at significantly above-baseline rates. If a ro
   - [#12578](https://tbpro.zendesk.com/agent/tickets/12578) · [pending] · 2026-12-12 · _Please delete my account_
   - [#12579](https://tbpro.zendesk.com/agent/tickets/12579) · [pending] · 2026-12-12 · _full refund within 14 days_
   - [#12582](https://tbpro.zendesk.com/agent/tickets/12582) · [pending] · 2026-12-12 · _Account Cancellation and Refund_
+  - [#12585](https://tbpro.zendesk.com/agent/tickets/12585) · [pending] · 2026-12-13 · _Cancel refund _
   - [#12597](https://tbpro.zendesk.com/agent/tickets/12597) · [pending] · 2026-12-13 · _Refund of Thundermail_
   - [#12600](https://tbpro.zendesk.com/agent/tickets/12600) · [pending] · 2026-12-13 · _Deleting account permanently request_
   - [#12724](https://tbpro.zendesk.com/agent/tickets/12724) · [pending] · 2026-12-14 · _refund subscription_
@@ -497,11 +498,12 @@ Do I need this?  Cost too high.  In nursing home.  0 income._
 
 ## Status breakdown (cumulative)
 
-- **closed**: 1473
+- **closed**: 1475
 - **solved**: 104
-- **pending**: 81
+- **pending**: 79
 - **hold**: 31
 - **open**: 15
+- **new**: 1
 
 ## Service (cumulative)
 
@@ -515,7 +517,7 @@ Do I need this?  Cost too high.  In nursing home.  0 income._
 _How the user arrived (why) and how we resolved it (how) — agent-assigned per ticket._
 
 - **curious** + **explained**: 317
-- **change request** + **actioned**: 226
+- **change request** + **actioned**: 227
 - **blocked** + **explained**: 144
 - **confused** + **explained**: 142
 - **curious** + **informed**: 92
@@ -532,9 +534,9 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - **blocked** + **—**: 14
 - **concerned** + **investigated**: 14
 - **request** + **explained**: 13
-- **telling us** + **explained**: 12
 - **concerned** + **—**: 12
 - **blocked** + **actioned**: 12
+- **telling us** + **explained**: 11
 - **confused** + **investigated**: 11
 - **concerned** + **informed**: 10
 - **concerned** + **escalated**: 10
@@ -609,6 +611,11 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - **[#12634](https://tbpro.zendesk.com/agent/tickets/12634)** · パスワード変更方法 — why: **confused** · how: **redirected**
   > パスワードエラーで開けません
 
+### Early bird signup — 1 tickets
+
+- **[#12697](https://tbpro.zendesk.com/agent/tickets/12697)** · invitation email — why: **confused** · how: **explained**
+  > how do I respond and start using thundermail? I was sent an invitation email and want to follow through
+
 ### Early bird / invite / waitlist — 1 tickets
 
 - **[#12695](https://tbpro.zendesk.com/agent/tickets/12695)** · Payment options
@@ -618,11 +625,6 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 
 - **[#12714](https://tbpro.zendesk.com/agent/tickets/12714)** · Unable to add Thundermail account to Thunderbird — why: **blocked** · how: **explained**
   > I can log in to Thundermail webmail in a Firefox browser window - confirms email address and password are valid. When I try to add the Thundermail account to Thunderbird I get an…
-
-### Early bird signup — 1 tickets
-
-- **[#12697](https://tbpro.zendesk.com/agent/tickets/12697)** · invitation email — why: **confused** · how: **explained**
-  > how do I respond and start using thundermail? I was sent an invitation email and want to follow through
 
 ### Other / uncategorized — 1 tickets
 
@@ -658,7 +660,7 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - [12691](https://tbpro.zendesk.com/agent/tickets/12691) · [pending] · 2026-12-14T15:58 · [domain] and [domain] email parity
 - [12695](https://tbpro.zendesk.com/agent/tickets/12695) · [open] · 2026-12-14T16:21 · Payment options
 - [12696](https://tbpro.zendesk.com/agent/tickets/12696) · [open] · 2026-12-14T16:31 · email boxes
-- [12697](https://tbpro.zendesk.com/agent/tickets/12697) · [pending] · 2026-12-14T16:45 · invitation email
+- [12697](https://tbpro.zendesk.com/agent/tickets/12697) · [open] · 2026-12-14T16:45 · invitation email
 - [12703](https://tbpro.zendesk.com/agent/tickets/12703) · [open] · 2026-12-14T17:31 · Re: Multiple accounts: still need help?
 - [12714](https://tbpro.zendesk.com/agent/tickets/12714) · [pending] · 2026-12-14T18:04 · Unable to add Thundermail account to Thunderbird
 - [12724](https://tbpro.zendesk.com/agent/tickets/12724) · [pending] · 2026-12-14T19:42 · refund subscription
@@ -675,8 +677,6 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - · [12225](https://tbpro.zendesk.com/agent/tickets/12225) · 2026-12-13T23:01 · Registered [email] but can't log in now
 - · [12144](https://tbpro.zendesk.com/agent/tickets/12144) · 2026-12-13T23:01 · Can't sign in after setting up my password
 - · [12067](https://tbpro.zendesk.com/agent/tickets/12067) · 2026-12-13T23:01 · What happens if I end up closing my subscription?
-- · [12363](https://tbpro.zendesk.com/agent/tickets/12363) · 2026-12-13T23:01 · Can't make email alias default
-- · [12308](https://tbpro.zendesk.com/agent/tickets/12308) · 2026-12-13T23:01 · Emails Not Showing
 - · [12267](https://tbpro.zendesk.com/agent/tickets/12267) · 2026-12-14T00:01 · Refund / Close account
 - · [12248](https://tbpro.zendesk.com/agent/tickets/12248) · 2026-12-14T00:01 · Refund and Cancel
 - · [12232](https://tbpro.zendesk.com/agent/tickets/12232) · 2026-12-14T00:01 · Refund on subscription
