@@ -1,16 +1,16 @@
 # Thundermail — Flight 8 Live Report · 2026-12-15
 
-_Updated: **2026-12-15 08:19 ET** · refreshes hourly_  
+_Updated: **2026-12-15 09:19 ET** · refreshes hourly_  
 _24h window: 2026-12-14T16:00 → 2026-12-15T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
 
-Flight 8 is **day 128** of rollout — **35,000 invitees**, **1712 tickets** so far (4.9% contact rate). CSAT since launch: **94%**. Top theme: **Aliases**. **27 known problem(s)** being tracked.
+Flight 8 is **day 128** of rollout — **35,000 invitees**, **1713 tickets** so far (4.9% contact rate). CSAT since launch: **94%**. Top theme: **Aliases**. **27 known problem(s)** being tracked.
 
 ## At a glance
 
-- **11** new tickets in last 24h · **24** solved in last 24h
-- **1712** tickets total since launch · contact rate **5%** of 35000 invitees
+- **12** new tickets in last 24h · **24** solved in last 24h
+- **1713** tickets total since launch · contact rate **5%** of 35000 invitees
 - **CSAT (24h)**: 50%  (3 good / 3 bad)
 - **CSAT (since launch)**: 94%  (285 good / 19 bad)
 - **New FeatureOS ideas (24h)**: 1 · **since launch**: 100
@@ -497,11 +497,11 @@ Do I need this?  Cost too high.  In nursing home.  0 income._
 - **pending**: 71
 - **hold**: 31
 - **open**: 23
-- **new**: 7
+- **new**: 8
 
 ## Service (cumulative)
 
-- **Account Hub**: 946
+- **Account Hub**: 947
 - **Thundermail**: 635
 - **Send**: 35
 - **Appointment**: 20
@@ -584,6 +584,13 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - **[#12735](https://tbpro.zendesk.com/agent/tickets/12735)** · can't get started with thundermai — why: **blocked** · how: **explained**
   > I created an email address: [email] I set a password (and checked repeat) I went to the activate email you sent to [email] and tried to activate the account using [email] and my…
 
+### Subscription / billing / refund / cancel — 2 tickets
+
+- **[#12774](https://tbpro.zendesk.com/agent/tickets/12774)** · Confirmation of account and its data(like payment) deletion
+  > Hi! I've requested the deletion of my thunder mail account - [email] before but it seems it's still live. Would you confirm once it's deleted to my other email since thunder mail…
+- **[#12752](https://tbpro.zendesk.com/agent/tickets/12752)** · Lost my 2FA and Recovery Code
+  > Hi, I had initially subscribed to thundermail but decided to refund and also deleted my 2FA and Recovery codes. today, I had a change of mind as I aw that my account was still…
+
 ### Account creation / signup confusion — 1 tickets
 
 - **[#12765](https://tbpro.zendesk.com/agent/tickets/12765)** · Refund
@@ -603,11 +610,6 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 
 - **[#12753](https://tbpro.zendesk.com/agent/tickets/12753)** · Disappointed in capabilities of Thundermail Pro
   > I had hoped that Thundermail would make it possible for me to move from Google workspace e email. Alas, you do not support email forwarding based on alias or domain. Is there any…
-
-### Subscription / billing / refund / cancel — 1 tickets
-
-- **[#12752](https://tbpro.zendesk.com/agent/tickets/12752)** · Lost my 2FA and Recovery Code
-  > Hi, I had initially subscribed to thundermail but decided to refund and also deleted my 2FA and Recovery codes. today, I had a change of mind as I aw that my account was still…
 
 ### Email Protocols (IMAP/SMTP/POP) — 1 tickets
 
@@ -632,6 +634,7 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - [12763](https://tbpro.zendesk.com/agent/tickets/12763) · [new] · 2026-12-15T07:33 · new identity now not working
 - [12764](https://tbpro.zendesk.com/agent/tickets/12764) · [new] · 2026-12-15T07:43 · Subscription Currency
 - [12765](https://tbpro.zendesk.com/agent/tickets/12765) · [new] · 2026-12-15T07:57 · Refund
+- [12774](https://tbpro.zendesk.com/agent/tickets/12774) · [new] · 2026-12-15T14:06 · Confirmation of account and its data(like payment) deletion
 
 ## Solved — last 24h
 
