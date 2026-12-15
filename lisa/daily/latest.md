@@ -1,6 +1,6 @@
 # Thundermail — Flight 8 Live Report · 2026-12-15
 
-_Updated: **2026-12-15 00:20 ET** · refreshes hourly_  
+_Updated: **2026-12-15 01:30 ET** · refreshes hourly_  
 _24h window: 2026-12-14T16:00 → 2026-12-15T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
@@ -494,8 +494,8 @@ _(none in last 24h)_
 - **solved**: 103
 - **pending**: 73
 - **hold**: 31
-- **open**: 20
-- **new**: 4
+- **open**: 21
+- **new**: 3
 
 ## Service (cumulative)
 
@@ -608,7 +608,7 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - [12746](https://tbpro.zendesk.com/agent/tickets/12746) · [new] · 2026-12-15T00:39 · Question: sending limits, JMAP sending and Trash retention
 - [12750](https://tbpro.zendesk.com/agent/tickets/12750) · [new] · 2026-12-15T01:54 · Need to migrate emails
 - [12752](https://tbpro.zendesk.com/agent/tickets/12752) · [new] · 2026-12-15T03:20 · Lost my 2FA and Recovery Code
-- [12753](https://tbpro.zendesk.com/agent/tickets/12753) · [new] · 2026-12-15T03:49 · Disappointed in capabilities of Thundermail Pro
+- [12753](https://tbpro.zendesk.com/agent/tickets/12753) · [open] · 2026-12-15T03:49 · Disappointed in capabilities of Thundermail Pro
 
 ## Solved — last 24h
 
