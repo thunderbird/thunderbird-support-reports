@@ -1,6 +1,6 @@
 # Thundermail — Flight 8 Live Report · 2026-12-15
 
-_Updated: **2026-12-15 07:26 ET** · refreshes hourly_  
+_Updated: **2026-12-15 08:19 ET** · refreshes hourly_  
 _24h window: 2026-12-14T16:00 → 2026-12-15T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
@@ -13,7 +13,7 @@ Flight 8 is **day 128** of rollout — **35,000 invitees**, **1712 tickets** so 
 - **1712** tickets total since launch · contact rate **5%** of 35000 invitees
 - **CSAT (24h)**: 50%  (3 good / 3 bad)
 - **CSAT (since launch)**: 94%  (285 good / 19 bad)
-- **New FeatureOS ideas (24h)**: 0 · **since launch**: 100
+- **New FeatureOS ideas (24h)**: 1 · **since launch**: 100
 - **Median AHT**: 169.3h · mean 196.3h (proxy: updated_at − created_at, 101 solved tickets)
 
 ## Known problems — 27 problem(s), 245 incident(s)
@@ -485,9 +485,10 @@ Do I need this?  Cost too high.  In nursing home.  0 income._
 
 ## New ideas on FeatureOS
 
-**Last 24h** — 0 new:
+**Last 24h** — 1 new:
 
-- _(none)_
+- [Collapse recipient list by default to save vertical space](https://ideas.tb.pro/p/collapse-recipient-list-by-default-to-save-vertical-space) · 1 votes · _untagged_
+  > When opening an email with many recipients, the entire "To" and "Cc" list is fully expanded by default. This takes up a huge amount of vertical space and pushes the email body down. Collapse this…
 
 ## Status breakdown (cumulative)
 
