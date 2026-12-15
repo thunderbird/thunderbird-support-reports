@@ -1,20 +1,20 @@
 # Thundermail — Flight 8 Live Report · 2026-12-15
 
-_Updated: **2026-12-15 15:18 ET** · refreshes hourly_  
+_Updated: **2026-12-15 16:21 ET** · refreshes hourly_  
 _24h window: 2026-12-14T16:00 → 2026-12-15T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
 
-Flight 8 is **day 128** of rollout — **35,000 invitees**, **1714 tickets** so far (4.9% contact rate). CSAT since launch: **94%**. Top theme: **Aliases**. **27 known problem(s)** being tracked.
+Flight 8 is **day 128** of rollout — **35,000 invitees**, **1715 tickets** so far (4.9% contact rate). CSAT since launch: **94%**. Top theme: **Aliases**. **27 known problem(s)** being tracked.
 
 ## At a glance
 
-- **14** new tickets in last 24h · **51** solved in last 24h
-- **1714** tickets total since launch · contact rate **5%** of 35000 invitees
-- **CSAT (24h)**: 67%  (6 good / 3 bad)
+- **15** new tickets in last 24h · **52** solved in last 24h
+- **1715** tickets total since launch · contact rate **5%** of 35000 invitees
+- **CSAT (24h)**: 60%  (6 good / 4 bad)
 - **CSAT (since launch)**: 94%  (286 good / 19 bad)
 - **New FeatureOS ideas (24h)**: 1 · **since launch**: 100
-- **Median AHT**: 170.3h · mean 196.3h (proxy: updated_at − created_at, 110 solved tickets)
+- **Median AHT**: 170.3h · mean 196.8h (proxy: updated_at − created_at, 111 solved tickets)
 
 ## Known problems — 27 problem(s), 244 incident(s)
 
@@ -492,15 +492,15 @@ Do I need this?  Cost too high.  In nursing home.  0 income._
 ## Status breakdown (cumulative)
 
 - **closed**: 1482
-- **solved**: 112
-- **pending**: 70
+- **solved**: 113
+- **pending**: 77
 - **hold**: 32
-- **open**: 18
+- **open**: 11
 
 ## Service (cumulative)
 
-- **Account Hub**: 949
-- **Thundermail**: 633
+- **Account Hub**: 952
+- **Thundermail**: 632
 - **Send**: 36
 - **Appointment**: 20
 
@@ -508,15 +508,15 @@ Do I need this?  Cost too high.  In nursing home.  0 income._
 
 _How the user arrived (why) and how we resolved it (how) — agent-assigned per ticket._
 
-- **curious** + **explained**: 319
+- **curious** + **explained**: 321
 - **change request** + **actioned**: 226
 - **blocked** + **explained**: 145
 - **confused** + **explained**: 141
+- **confused** + **redirected**: 94
 - **curious** + **informed**: 92
-- **confused** + **redirected**: 92
 - **confused** + **informed**: 82
+- **blocked** + **redirected**: 73
 - **blocked** + **investigated**: 72
-- **blocked** + **redirected**: 72
 - **blocked** + **escalated**: 60
 - **request** + **redirected**: 56
 - **concerned** + **explained**: 43
@@ -585,20 +585,22 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - **[#12763](https://tbpro.zendesk.com/agent/tickets/12763)** · new identity now not working — why: **concerned** · how: **investigated**
   > I have tried to create another identity and now it doesn't work. It goes to edit mode of an existing identity,
 
+### Account access issues — Account Hub trouble — 2 tickets
+
+- **[#12775](https://tbpro.zendesk.com/agent/tickets/12775)** · [email] — why: **confused** · how: **redirected**
+  > Nemfogadják el az E:mail cimemet
+- **[#12738](https://tbpro.zendesk.com/agent/tickets/12738)** · je ne voit pas mes émails — why: **confused** · how: **redirected**
+  > je ne vois pas mes èmails
+
+### Account access issues — 1 tickets
+
+- **[#12793](https://tbpro.zendesk.com/agent/tickets/12793)** · Thundermail account
+  > I got an email that my Thundermail account was ready but I am not sure since I cannot create an account or login
+
 ### Early bird / invite / waitlist — 1 tickets
 
 - **[#12791](https://tbpro.zendesk.com/agent/tickets/12791)** · Invite friends and family?
   > Do you have a referral system? Id like to pass the invite to people who would appreciate the good work youre foing!
-
-### App setup / configuration — 1 tickets
-
-- **[#12775](https://tbpro.zendesk.com/agent/tickets/12775)** · [email]
-  > Nemfogadják el az E:mail cimemet
-
-### Account access issues — 1 tickets
-
-- **[#12762](https://tbpro.zendesk.com/agent/tickets/12762)** · Email password
-  > Rebooted Mac and now need to log back in, password not working and not sure which recovery email was used
 
 ### Subscription / billing / refund / cancel — 1 tickets
 
@@ -615,6 +617,11 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - **[#12764](https://tbpro.zendesk.com/agent/tickets/12764)** · Subscription Currency — why: **confused** · how: **informed**
   > Just a gentle reminder that there are other Dollar currencies around the world - it would be helpful if you indicated which Dollar you mean (I can guess) …. it is very misleading…
 
+### Account access issues — email lookup required — 1 tickets
+
+- **[#12762](https://tbpro.zendesk.com/agent/tickets/12762)** · Email password — why: **confused** · how: **redirected**
+  > Rebooted Mac and now need to log back in, password not working and not sure which recovery email was used
+
 ### Aliases — 1 tickets
 
 - **[#12753](https://tbpro.zendesk.com/agent/tickets/12753)** · Disappointed in capabilities of Thundermail Pro — why: **curious** · how: **explained**
@@ -624,11 +631,6 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 
 - **[#12746](https://tbpro.zendesk.com/agent/tickets/12746)** · Question: sending limits, JMAP sending and Trash retention — why: **curious** · how: **investigated**
   > Hello [name], I'm building a small tool that lets me work with my Thundermail mailbox over JMAP, using an app password. A later version will send drafts I have approved through…
-
-### Account access issues — Account Hub trouble — 1 tickets
-
-- **[#12738](https://tbpro.zendesk.com/agent/tickets/12738)** · je ne voit pas mes émails — why: **confused** · how: **redirected**
-  > je ne vois pas mes èmails
 
 ### Spam / Junk Filtering — 1 tickets
 
@@ -644,13 +646,14 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - [12750](https://tbpro.zendesk.com/agent/tickets/12750) · [pending] · 2026-12-15T01:54 · Need to migrate emails
 - [12752](https://tbpro.zendesk.com/agent/tickets/12752) · [open] · 2026-12-15T03:20 · Lost my 2FA and Recovery Code
 - [12753](https://tbpro.zendesk.com/agent/tickets/12753) · [pending] · 2026-12-15T03:49 · Disappointed in capabilities of Thundermail Pro
-- [12762](https://tbpro.zendesk.com/agent/tickets/12762) · [open] · 2026-12-15T07:28 · Email password
+- [12762](https://tbpro.zendesk.com/agent/tickets/12762) · [pending] · 2026-12-15T07:28 · Email password
 - [12763](https://tbpro.zendesk.com/agent/tickets/12763) · [pending] · 2026-12-15T07:33 · new identity now not working
 - [12764](https://tbpro.zendesk.com/agent/tickets/12764) · [pending] · 2026-12-15T07:43 · Subscription Currency
 - [12765](https://tbpro.zendesk.com/agent/tickets/12765) · [pending] · 2026-12-15T07:57 · Refund
-- [12775](https://tbpro.zendesk.com/agent/tickets/12775) · [open] · 2026-12-15T15:12 · [email]
+- [12775](https://tbpro.zendesk.com/agent/tickets/12775) · [pending] · 2026-12-15T15:12 · [email]
 - [12777](https://tbpro.zendesk.com/agent/tickets/12777) · [open] · 2026-12-15T15:38 · your own mails are rendered hardly readable
 - [12791](https://tbpro.zendesk.com/agent/tickets/12791) · [open] · 2026-12-15T19:47 · Invite friends and family?
+- [12793](https://tbpro.zendesk.com/agent/tickets/12793) · [open] · 2026-12-15T20:42 · Thundermail account
 
 ## Solved — last 24h
 
@@ -705,6 +708,7 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - · [12337](https://tbpro.zendesk.com/agent/tickets/12337) · 2026-12-15T20:02 · NON riesco ad inviare mail a tutti, perche'???
 - · [12251](https://tbpro.zendesk.com/agent/tickets/12251) · 2026-12-15T20:02 · Blank Payment Screen
 - 👍 [12352](https://tbpro.zendesk.com/agent/tickets/12352) · 2026-12-15T20:06 · MTA-STS for custom domains: is the _mta-sts TXT record needed?
+- · [12232](https://tbpro.zendesk.com/agent/tickets/12232) · 2026-12-15T20:56 · Refund on subscription
 
 ---
 _**Legend:** 🔎 emerging pattern · 🔧 open GitHub issue · ✅ closed GitHub issue · 🔗 linked issue · 👍 positive CSAT · 👎 negative CSAT_
