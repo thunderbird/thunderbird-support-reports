@@ -1,6 +1,6 @@
 # Thundermail — Flight 8 Live Report · 2026-12-16
 
-_Updated: **2026-12-16 01:21 ET** · refreshes hourly_  
+_Updated: **2026-12-16 02:15 ET** · refreshes hourly_  
 _24h window: 2026-12-15T16:00 → 2026-12-16T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
@@ -493,8 +493,8 @@ _(none in last 24h)_
 - **solved**: 122
 - **pending**: 66
 - **hold**: 32
-- **open**: 12
-- **new**: 5
+- **open**: 14
+- **new**: 3
 
 ## Service (cumulative)
 
@@ -590,8 +590,8 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 
 - [12800](https://tbpro.zendesk.com/agent/tickets/12800) · [new] · 2026-12-16T00:26 · refuz beta
 - [12811](https://tbpro.zendesk.com/agent/tickets/12811) · [new] · 2026-12-16T03:37 · Carpetas locales duplicadas en la vista "Mover"
-- [12813](https://tbpro.zendesk.com/agent/tickets/12813) · [new] · 2026-12-16T04:50 · handy
-- [12816](https://tbpro.zendesk.com/agent/tickets/12816) · [new] · 2026-12-16T05:29 · Thunderbird should only open to emails
+- [12813](https://tbpro.zendesk.com/agent/tickets/12813) · [open] · 2026-12-16T04:50 · handy
+- [12816](https://tbpro.zendesk.com/agent/tickets/12816) · [open] · 2026-12-16T05:29 · Thunderbird should only open to emails
 - [12818](https://tbpro.zendesk.com/agent/tickets/12818) · [new] · 2026-12-16T06:07 · Thunderbird Account Questions
 
 ## Solved — last 24h
