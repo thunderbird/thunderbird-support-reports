@@ -1,6 +1,6 @@
 # Thundermail — Flight 8 Live Report · 2026-12-16
 
-_Updated: **2026-12-16 03:20 ET** · refreshes hourly_  
+_Updated: **2026-12-16 04:16 ET** · refreshes hourly_  
 _24h window: 2026-12-15T16:00 → 2026-12-16T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
@@ -13,7 +13,7 @@ Flight 8 is **day 129** of rollout — **35,000 invitees**, **1720 tickets** so 
 - **1720** tickets total since launch · contact rate **5%** of 35000 invitees
 - **CSAT (24h)**: 100%  (1 good / 0 bad)
 - **CSAT (since launch)**: 94%  (287 good / 19 bad)
-- **New FeatureOS ideas (24h)**: 0 · **since launch**: 100
+- **New FeatureOS ideas (24h)**: 1 · **since launch**: 100
 - **Median AHT**: 169.7h · mean 198.3h (proxy: updated_at − created_at, 120 solved tickets)
 
 ## Known problems — 27 problem(s), 244 incident(s)
@@ -483,17 +483,18 @@ _(none in last 24h)_
 
 ## New ideas on FeatureOS
 
-**Last 24h** — 0 new:
+**Last 24h** — 1 new:
 
-- _(none)_
+- [Full ActiveSync support so I can add my Thunderbird Pro account to Android](https://ideas.tb.pro/p/full-activesync-support-so-i-can-add-my-thunderbird-pro-account-to-android) · 1 votes · _untagged_
+  > What you’d like to see Full ActiveSync support in Thunderbird Pro, so I can create an Android account with my Thunderbird Pro credentials. Mail, calendar, and contacts should sync through the Android…
 
 ## Status breakdown (cumulative)
 
 - **closed**: 1483
 - **solved**: 122
-- **pending**: 65
+- **pending**: 64
 - **hold**: 32
-- **open**: 15
+- **open**: 16
 - **new**: 3
 
 ## Service (cumulative)
