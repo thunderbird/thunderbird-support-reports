@@ -1,20 +1,20 @@
 # Thundermail — Flight 8 Live Report · 2026-12-16
 
-_Updated: **2026-12-16 10:13 ET** · refreshes hourly_  
+_Updated: **2026-12-16 11:14 ET** · refreshes hourly_  
 _24h window: 2026-12-15T16:00 → 2026-12-16T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
 
-Flight 8 is **day 129** of rollout — **35,000 invitees**, **1727 tickets** so far (4.9% contact rate). CSAT since launch: **94%**. Top theme: **Aliases**. **27 known problem(s)** being tracked.
+Flight 8 is **day 129** of rollout — **35,000 invitees**, **1730 tickets** so far (4.9% contact rate). CSAT since launch: **94%**. Top theme: **Aliases**. **27 known problem(s)** being tracked.
 
 ## At a glance
 
-- **12** new tickets in last 24h · **24** solved in last 24h
-- **1727** tickets total since launch · contact rate **5%** of 35000 invitees
+- **15** new tickets in last 24h · **26** solved in last 24h
+- **1730** tickets total since launch · contact rate **5%** of 35000 invitees
 - **CSAT (24h)**: 100%  (3 good / 0 bad)
 - **CSAT (since launch)**: 94%  (288 good / 19 bad)
 - **New FeatureOS ideas (24h)**: 1 · **since launch**: 100
-- **Median AHT**: 169.3h · mean 199.4h (proxy: updated_at − created_at, 117 solved tickets)
+- **Median AHT**: 169.7h · mean 199.0h (proxy: updated_at − created_at, 118 solved tickets)
 
 ## Known problems — 27 problem(s), 244 incident(s)
 
@@ -199,7 +199,7 @@ Flight 8 is **day 129** of rollout — **35,000 invitees**, **1727 tickets** so 
   - [#12492](https://tbpro.zendesk.com/agent/tickets/12492) · [solved] · 2026-12-10 · _Cancellation and full refund request_
   - [#12493](https://tbpro.zendesk.com/agent/tickets/12493) · [solved] · 2026-12-10 · _Failing to received emails - never fixed_
   - [#12528](https://tbpro.zendesk.com/agent/tickets/12528) · [pending] · 2026-12-11 · _Account Deletion_
-  - [#12541](https://tbpro.zendesk.com/agent/tickets/12541) · [pending] · 2026-12-11 · _Account Deletion_
+  - [#12541](https://tbpro.zendesk.com/agent/tickets/12541) · [solved] · 2026-12-11 · _Account Deletion_
   - [#12578](https://tbpro.zendesk.com/agent/tickets/12578) · [pending] · 2026-12-12 · _Please delete my account_
   - [#12579](https://tbpro.zendesk.com/agent/tickets/12579) · [pending] · 2026-12-12 · _full refund within 14 days_
   - [#12582](https://tbpro.zendesk.com/agent/tickets/12582) · [pending] · 2026-12-12 · _Account Cancellation and Refund_
@@ -492,24 +492,24 @@ Do I need this?  Cost too high.  In nursing home.  0 income._
 ## Status breakdown (cumulative)
 
 - **closed**: 1486
-- **solved**: 119
+- **solved**: 120
 - **pending**: 64
 - **hold**: 32
-- **open**: 20
-- **new**: 6
+- **open**: 27
+- **new**: 1
 
 ## Service (cumulative)
 
-- **Account Hub**: 956
-- **Thundermail**: 635
-- **Send**: 36
+- **Account Hub**: 957
+- **Thundermail**: 636
+- **Send**: 37
 - **Appointment**: 20
 
 ## Why × How (cumulative)
 
 _How the user arrived (why) and how we resolved it (how) — agent-assigned per ticket._
 
-- **curious** + **explained**: 323
+- **curious** + **explained**: 324
 - **change request** + **actioned**: 226
 - **blocked** + **explained**: 145
 - **confused** + **explained**: 142
@@ -524,8 +524,8 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - **blocked** + **informed**: 36
 - **confused** + **—**: 21
 - **change request** + **explained**: 18
+- **blocked** + **—**: 15
 - **concerned** + **investigated**: 15
-- **blocked** + **—**: 14
 - **request** + **explained**: 13
 - **concerned** + **—**: 12
 - **blocked** + **actioned**: 12
@@ -538,6 +538,7 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - **request** + **actioned**: 7
 - **curious** + **actioned**: 6
 - **request** + **informed**: 6
+- **change request** + **investigated**: 5
 - **change request** + **escalated**: 5
 - **telling us** + **n/a**: 5
 - **telling us** + **—**: 5
@@ -545,7 +546,6 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - **curious** + **escalated**: 4
 - **other** + **n/a**: 4
 - **curious** + **n/a**: 4
-- **change request** + **investigated**: 4
 - **curious** + **redirected**: 4
 - **blocked** + **n/a**: 4
 - **confused** + **n/a**: 4
@@ -574,22 +574,22 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 
 ### Other / uncategorized — 5 tickets
 
-- **[#12876](https://tbpro.zendesk.com/agent/tickets/12876)** · Subscribe 
-  > I have registered my email address but cannot pay my subscription.
+- **[#12889](https://tbpro.zendesk.com/agent/tickets/12889)** · Can i pay month not year ?
+  > Hi [name]. Can i pay month not year ? now i need to pay for full year. My mail adress is [email] Thanks, [name]
+- **[#12888](https://tbpro.zendesk.com/agent/tickets/12888)** · kan Thunderbird niet meer openen op mijn PC maar wel nog op tablet en laptop 
+  > account terug zetten in oorspronkelijke versie
 - **[#12816](https://tbpro.zendesk.com/agent/tickets/12816)** · Thunderbird should only open to emails
   > Often when I open Thunderbird, it's asking me for money. It's inappropriate for software to use my computer for that purpose; this email client should open to my email, never to…
 - **[#12813](https://tbpro.zendesk.com/agent/tickets/12813)** · handy
   > Passwort vergessen
 - **[#12811](https://tbpro.zendesk.com/agent/tickets/12811)** · Carpetas locales duplicadas en la vista "Mover"
   > Carpetas locales duplicadas en la vista "Mover", solo tengo una cuenta configursda" y solo duplica en esa vista. En el directorio de carpetas NO se ven duplicadas, pero si al…
-- **[#12800](https://tbpro.zendesk.com/agent/tickets/12800)** · refuz beta
-  > Regret dar momentan nu sunt dispusa sa accept beta. Nu am stiut ca este cu plata.
 
 ### Aliases — 2 tickets
 
 - **[#12874](https://tbpro.zendesk.com/agent/tickets/12874)** · What happens to my email address when I cancel?
   > it is my understanding that thundermail accounts an aliases use the domain @[domain] (to be clear we are only talking about non-custom domain email accounts): What happens to my…
-- **[#12863](https://tbpro.zendesk.com/agent/tickets/12863)** · Request for Permanent Account and Data Deletion
+- **[#12863](https://tbpro.zendesk.com/agent/tickets/12863)** · Request for Permanent Account and Data Deletion — why: **change request** · how: **investigated**
   > Hello [name] Team, I would like to permanently delete my Thundermail (Thunderbird Pro) account and all associated data from your servers. Account Details: - Account Email Address:…
 
 ### Thunderbird for Android + Thundermail — 2 tickets
@@ -599,10 +599,20 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - **[#12866](https://tbpro.zendesk.com/agent/tickets/12866)** · Address book
   > Hi, Is there any way to have an adress book in Thunderbird android? Thanks
 
+### Privacy / data / jurisdiction concerns — 1 tickets
+
+- **[#12893](https://tbpro.zendesk.com/agent/tickets/12893)** · Delete account
+  > Hello, I'd like to delete my account, thank you!
+
 ### Pricing / monthly plan / free tier — 1 tickets
 
 - **[#12884](https://tbpro.zendesk.com/agent/tickets/12884)** · is there a free trial?
   > i want to test things out before committing to a year
+
+### Early bird signup — 1 tickets
+
+- **[#12876](https://tbpro.zendesk.com/agent/tickets/12876)** · Subscribe  — why: **blocked**
+  > I have registered my email address but cannot pay my subscription.
 
 ### Account access issues — 1 tickets
 
@@ -614,20 +624,28 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - **[#12818](https://tbpro.zendesk.com/agent/tickets/12818)** · Thunderbird Account Questions
   > 1. Your invitation to join Thunderbird suggests I can use my own domain name ("[domain].au"), but on signing up I only see the details for a Thunderbird account. When / where can…
 
+### Pricing — general pricing concern — 1 tickets
+
+- **[#12800](https://tbpro.zendesk.com/agent/tickets/12800)** · refuz beta — why: **curious** · how: **explained**
+  > Regret dar momentan nu sunt dispusa sa accept beta. Nu am stiut ca este cu plata.
+
 ## New tickets — last 24h
 
-- [12800](https://tbpro.zendesk.com/agent/tickets/12800) · [new] · 2026-12-16T00:26 · refuz beta
-- [12811](https://tbpro.zendesk.com/agent/tickets/12811) · [new] · 2026-12-16T03:37 · Carpetas locales duplicadas en la vista "Mover"
+- [12800](https://tbpro.zendesk.com/agent/tickets/12800) · [pending] · 2026-12-16T00:26 · refuz beta
+- [12811](https://tbpro.zendesk.com/agent/tickets/12811) · [open] · 2026-12-16T03:37 · Carpetas locales duplicadas en la vista "Mover"
 - [12813](https://tbpro.zendesk.com/agent/tickets/12813) · [open] · 2026-12-16T04:50 · handy
 - [12816](https://tbpro.zendesk.com/agent/tickets/12816) · [open] · 2026-12-16T05:29 · Thunderbird should only open to emails
-- [12818](https://tbpro.zendesk.com/agent/tickets/12818) · [new] · 2026-12-16T06:07 · Thunderbird Account Questions
+- [12818](https://tbpro.zendesk.com/agent/tickets/12818) · [open] · 2026-12-16T06:07 · Thunderbird Account Questions
 - [12850](https://tbpro.zendesk.com/agent/tickets/12850) · [open] · 2026-12-16T10:53 · Thundermail invite 
-- [12863](https://tbpro.zendesk.com/agent/tickets/12863) · [open] · 2026-12-16T12:34 · Request for Permanent Account and Data Deletion
+- [12863](https://tbpro.zendesk.com/agent/tickets/12863) · [pending] · 2026-12-16T12:34 · Request for Permanent Account and Data Deletion
 - [12866](https://tbpro.zendesk.com/agent/tickets/12866) · [new] · 2026-12-16T12:47 · Address book
-- [12870](https://tbpro.zendesk.com/agent/tickets/12870) · [new] · 2026-12-16T13:34 · Can not add email to phone or log in
+- [12870](https://tbpro.zendesk.com/agent/tickets/12870) · [open] · 2026-12-16T13:34 · Can not add email to phone or log in
 - [12874](https://tbpro.zendesk.com/agent/tickets/12874) · [open] · 2026-12-16T13:42 · What happens to my email address when I cancel?
 - [12876](https://tbpro.zendesk.com/agent/tickets/12876) · [open] · 2026-12-16T14:20 · Subscribe 
-- [12884](https://tbpro.zendesk.com/agent/tickets/12884) · [new] · 2026-12-16T15:02 · is there a free trial?
+- [12884](https://tbpro.zendesk.com/agent/tickets/12884) · [open] · 2026-12-16T15:02 · is there a free trial?
+- [12888](https://tbpro.zendesk.com/agent/tickets/12888) · [open] · 2026-12-16T15:35 · kan Thunderbird niet meer openen op mijn PC maar wel nog op tablet en laptop 
+- [12889](https://tbpro.zendesk.com/agent/tickets/12889) · [open] · 2026-12-16T15:36 · Can i pay month not year ?
+- [12893](https://tbpro.zendesk.com/agent/tickets/12893) · [open] · 2026-12-16T16:00 · Delete account
 
 ## Solved — last 24h
 
@@ -655,6 +673,8 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - · [12318](https://tbpro.zendesk.com/agent/tickets/12318) · 2026-12-16T02:01 · custom domain SRV record
 - · [12539](https://tbpro.zendesk.com/agent/tickets/12539) · 2026-12-16T15:02 · 技術士
 - · [12521](https://tbpro.zendesk.com/agent/tickets/12521) · 2026-12-16T15:02 · can't send email
+- · [12359](https://tbpro.zendesk.com/agent/tickets/12359) · 2026-12-16T16:01 · Request for IP Delisting — [ip] and [ip]
+- · [12541](https://tbpro.zendesk.com/agent/tickets/12541) · 2026-12-16T16:01 · Account Deletion
 
 ---
 _**Legend:** 🔎 emerging pattern · 🔧 open GitHub issue · ✅ closed GitHub issue · 🔗 linked issue · 👍 positive CSAT · 👎 negative CSAT_
