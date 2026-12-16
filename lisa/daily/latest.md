@@ -1,20 +1,20 @@
 # Thundermail — Flight 8 Live Report · 2026-12-16
 
-_Updated: **2026-12-16 09:15 ET** · refreshes hourly_  
+_Updated: **2026-12-16 10:13 ET** · refreshes hourly_  
 _24h window: 2026-12-15T16:00 → 2026-12-16T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
 
-Flight 8 is **day 129** of rollout — **35,000 invitees**, **1725 tickets** so far (4.9% contact rate). CSAT since launch: **94%**. Top theme: **Aliases**. **27 known problem(s)** being tracked.
+Flight 8 is **day 129** of rollout — **35,000 invitees**, **1727 tickets** so far (4.9% contact rate). CSAT since launch: **94%**. Top theme: **Aliases**. **27 known problem(s)** being tracked.
 
 ## At a glance
 
-- **10** new tickets in last 24h · **22** solved in last 24h
-- **1725** tickets total since launch · contact rate **5%** of 35000 invitees
-- **CSAT (24h)**: 100%  (2 good / 0 bad)
+- **12** new tickets in last 24h · **24** solved in last 24h
+- **1727** tickets total since launch · contact rate **5%** of 35000 invitees
+- **CSAT (24h)**: 100%  (3 good / 0 bad)
 - **CSAT (since launch)**: 94%  (288 good / 19 bad)
-- **New FeatureOS ideas (24h)**: 0 · **since launch**: 100
-- **Median AHT**: 170.2h · mean 199.0h (proxy: updated_at − created_at, 119 solved tickets)
+- **New FeatureOS ideas (24h)**: 1 · **since launch**: 100
+- **Median AHT**: 169.3h · mean 199.4h (proxy: updated_at − created_at, 117 solved tickets)
 
 ## Known problems — 27 problem(s), 244 incident(s)
 
@@ -479,27 +479,28 @@ Do I need this?  Cost too high.  In nursing home.  0 income._
 
 ## Refund & cancellation tickets (last 24h) — 1
 
-- [12874](https://tbpro.zendesk.com/agent/tickets/12874) · [new] · _What happens to my email address when I cancel?_
+- [12874](https://tbpro.zendesk.com/agent/tickets/12874) · [open] · _What happens to my email address when I cancel?_
   > it is my understanding that thundermail accounts an aliases use the domain @[domain] (to be clear we are only talking about non-custom domain email accounts): What happens to my email account/alias when I cancel your…
 
 ## New ideas on FeatureOS
 
-**Last 24h** — 0 new:
+**Last 24h** — 1 new:
 
-- _(none)_
+- [Referral System](https://ideas.tb.pro/p/referral-system) · 1 votes · _Accounts & Subscriptions_
+  > I'd like to see a referral system so I can invite others who would appreciate using Thundermail.
 
 ## Status breakdown (cumulative)
 
-- **closed**: 1483
-- **solved**: 121
-- **pending**: 63
+- **closed**: 1486
+- **solved**: 119
+- **pending**: 64
 - **hold**: 32
-- **open**: 18
-- **new**: 8
+- **open**: 20
+- **new**: 6
 
 ## Service (cumulative)
 
-- **Account Hub**: 955
+- **Account Hub**: 956
 - **Thundermail**: 635
 - **Send**: 36
 - **Appointment**: 20
@@ -518,7 +519,7 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - **blocked** + **redirected**: 73
 - **blocked** + **investigated**: 72
 - **blocked** + **escalated**: 60
-- **request** + **redirected**: 56
+- **request** + **redirected**: 57
 - **concerned** + **explained**: 43
 - **blocked** + **informed**: 36
 - **confused** + **—**: 21
@@ -571,8 +572,10 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 
 ## Tickets in last 24h — by theme
 
-### Other / uncategorized — 4 tickets
+### Other / uncategorized — 5 tickets
 
+- **[#12876](https://tbpro.zendesk.com/agent/tickets/12876)** · Subscribe 
+  > I have registered my email address but cannot pay my subscription.
 - **[#12816](https://tbpro.zendesk.com/agent/tickets/12816)** · Thunderbird should only open to emails
   > Often when I open Thunderbird, it's asking me for money. It's inappropriate for software to use my computer for that purpose; this email client should open to my email, never to…
 - **[#12813](https://tbpro.zendesk.com/agent/tickets/12813)** · handy
@@ -596,6 +599,11 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - **[#12866](https://tbpro.zendesk.com/agent/tickets/12866)** · Address book
   > Hi, Is there any way to have an adress book in Thunderbird android? Thanks
 
+### Pricing / monthly plan / free tier — 1 tickets
+
+- **[#12884](https://tbpro.zendesk.com/agent/tickets/12884)** · is there a free trial?
+  > i want to test things out before committing to a year
+
 ### Account access issues — 1 tickets
 
 - **[#12850](https://tbpro.zendesk.com/agent/tickets/12850)** · Thundermail invite 
@@ -613,11 +621,13 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - [12813](https://tbpro.zendesk.com/agent/tickets/12813) · [open] · 2026-12-16T04:50 · handy
 - [12816](https://tbpro.zendesk.com/agent/tickets/12816) · [open] · 2026-12-16T05:29 · Thunderbird should only open to emails
 - [12818](https://tbpro.zendesk.com/agent/tickets/12818) · [new] · 2026-12-16T06:07 · Thunderbird Account Questions
-- [12850](https://tbpro.zendesk.com/agent/tickets/12850) · [new] · 2026-12-16T10:53 · Thundermail invite 
-- [12863](https://tbpro.zendesk.com/agent/tickets/12863) · [new] · 2026-12-16T12:34 · Request for Permanent Account and Data Deletion
+- [12850](https://tbpro.zendesk.com/agent/tickets/12850) · [open] · 2026-12-16T10:53 · Thundermail invite 
+- [12863](https://tbpro.zendesk.com/agent/tickets/12863) · [open] · 2026-12-16T12:34 · Request for Permanent Account and Data Deletion
 - [12866](https://tbpro.zendesk.com/agent/tickets/12866) · [new] · 2026-12-16T12:47 · Address book
 - [12870](https://tbpro.zendesk.com/agent/tickets/12870) · [new] · 2026-12-16T13:34 · Can not add email to phone or log in
-- [12874](https://tbpro.zendesk.com/agent/tickets/12874) · [new] · 2026-12-16T13:42 · What happens to my email address when I cancel?
+- [12874](https://tbpro.zendesk.com/agent/tickets/12874) · [open] · 2026-12-16T13:42 · What happens to my email address when I cancel?
+- [12876](https://tbpro.zendesk.com/agent/tickets/12876) · [open] · 2026-12-16T14:20 · Subscribe 
+- [12884](https://tbpro.zendesk.com/agent/tickets/12884) · [new] · 2026-12-16T15:02 · is there a free trial?
 
 ## Solved — last 24h
 
@@ -643,6 +653,8 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - · [12463](https://tbpro.zendesk.com/agent/tickets/12463) · 2026-12-16T01:01 · My iphone 13 pro will not work using your instructions , when I get to the outgoing server It wont a
 - · [12443](https://tbpro.zendesk.com/agent/tickets/12443) · 2026-12-16T02:01 · como rescatar el correo hecho por invitación
 - · [12318](https://tbpro.zendesk.com/agent/tickets/12318) · 2026-12-16T02:01 · custom domain SRV record
+- · [12539](https://tbpro.zendesk.com/agent/tickets/12539) · 2026-12-16T15:02 · 技術士
+- · [12521](https://tbpro.zendesk.com/agent/tickets/12521) · 2026-12-16T15:02 · can't send email
 
 ---
 _**Legend:** 🔎 emerging pattern · 🔧 open GitHub issue · ✅ closed GitHub issue · 🔗 linked issue · 👍 positive CSAT · 👎 negative CSAT_
