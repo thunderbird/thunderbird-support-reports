@@ -1,16 +1,16 @@
 # Thundermail — Flight 8 Live Report · 2026-12-16
 
-_Updated: **2026-12-16 00:14 ET** · refreshes hourly_  
+_Updated: **2026-12-16 01:21 ET** · refreshes hourly_  
 _24h window: 2026-12-15T16:00 → 2026-12-16T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
 
-Flight 8 is **day 129** of rollout — **35,000 invitees**, **1718 tickets** so far (4.9% contact rate). CSAT since launch: **94%**. Top theme: **Aliases**. **27 known problem(s)** being tracked.
+Flight 8 is **day 129** of rollout — **35,000 invitees**, **1720 tickets** so far (4.9% contact rate). CSAT since launch: **94%**. Top theme: **Aliases**. **27 known problem(s)** being tracked.
 
 ## At a glance
 
-- **3** new tickets in last 24h · **22** solved in last 24h
-- **1718** tickets total since launch · contact rate **5%** of 35000 invitees
+- **5** new tickets in last 24h · **22** solved in last 24h
+- **1720** tickets total since launch · contact rate **5%** of 35000 invitees
 - **CSAT (24h)**: 100%  (1 good / 0 bad)
 - **CSAT (since launch)**: 94%  (287 good / 19 bad)
 - **New FeatureOS ideas (24h)**: 0 · **since launch**: 100
@@ -494,12 +494,12 @@ _(none in last 24h)_
 - **pending**: 66
 - **hold**: 32
 - **open**: 12
-- **new**: 3
+- **new**: 5
 
 ## Service (cumulative)
 
 - **Account Hub**: 953
-- **Thundermail**: 631
+- **Thundermail**: 632
 - **Send**: 36
 - **Appointment**: 20
 
@@ -570,8 +570,10 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 
 ## Tickets in last 24h — by theme
 
-### Other / uncategorized — 3 tickets
+### Other / uncategorized — 4 tickets
 
+- **[#12816](https://tbpro.zendesk.com/agent/tickets/12816)** · Thunderbird should only open to emails
+  > Often when I open Thunderbird, it's asking me for money. It's inappropriate for software to use my computer for that purpose; this email client should open to my email, never to…
 - **[#12813](https://tbpro.zendesk.com/agent/tickets/12813)** · handy
   > Passwort vergessen
 - **[#12811](https://tbpro.zendesk.com/agent/tickets/12811)** · Carpetas locales duplicadas en la vista "Mover"
@@ -579,11 +581,18 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - **[#12800](https://tbpro.zendesk.com/agent/tickets/12800)** · refuz beta
   > Regret dar momentan nu sunt dispusa sa accept beta. Nu am stiut ca este cu plata.
 
+### Early bird / invite / waitlist — 1 tickets
+
+- **[#12818](https://tbpro.zendesk.com/agent/tickets/12818)** · Thunderbird Account Questions
+  > 1. Your invitation to join Thunderbird suggests I can use my own domain name ("[domain].au"), but on signing up I only see the details for a Thunderbird account. When / where can…
+
 ## New tickets — last 24h
 
 - [12800](https://tbpro.zendesk.com/agent/tickets/12800) · [new] · 2026-12-16T00:26 · refuz beta
 - [12811](https://tbpro.zendesk.com/agent/tickets/12811) · [new] · 2026-12-16T03:37 · Carpetas locales duplicadas en la vista "Mover"
 - [12813](https://tbpro.zendesk.com/agent/tickets/12813) · [new] · 2026-12-16T04:50 · handy
+- [12816](https://tbpro.zendesk.com/agent/tickets/12816) · [new] · 2026-12-16T05:29 · Thunderbird should only open to emails
+- [12818](https://tbpro.zendesk.com/agent/tickets/12818) · [new] · 2026-12-16T06:07 · Thunderbird Account Questions
 
 ## Solved — last 24h
 
