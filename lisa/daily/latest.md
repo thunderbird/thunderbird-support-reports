@@ -1,6 +1,6 @@
 # Thundermail — Flight 8 Live Report · 2026-12-15
 
-_Updated: **2026-12-15 19:39 ET** · refreshes hourly_  
+_Updated: **2026-12-15 20:15 ET** · refreshes hourly_  
 _24h window: 2026-12-14T16:00 → 2026-12-15T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
@@ -9,12 +9,12 @@ Flight 8 is **day 128** of rollout — **35,000 invitees**, **1716 tickets** so 
 
 ## At a glance
 
-- **15** new tickets in last 24h · **45** solved in last 24h
+- **15** new tickets in last 24h · **43** solved in last 24h
 - **1716** tickets total since launch · contact rate **5%** of 35000 invitees
 - **CSAT (24h)**: 60%  (6 good / 4 bad)
 - **CSAT (since launch)**: 94%  (287 good / 19 bad)
 - **New FeatureOS ideas (24h)**: 1 · **since launch**: 100
-- **Median AHT**: 169.3h · mean 194.5h (proxy: updated_at − created_at, 115 solved tickets)
+- **Median AHT**: 169.0h · mean 197.9h (proxy: updated_at − created_at, 120 solved tickets)
 
 ## Known problems — 27 problem(s), 244 incident(s)
 
@@ -492,8 +492,8 @@ Do I need this?  Cost too high.  In nursing home.  0 income._
 ## Status breakdown (cumulative)
 
 - **closed**: 1483
-- **solved**: 117
-- **pending**: 71
+- **solved**: 122
+- **pending**: 66
 - **hold**: 32
 - **open**: 12
 - **new**: 1
@@ -664,8 +664,6 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - 👎 [12152](https://tbpro.zendesk.com/agent/tickets/12152) · 2026-12-14T22:35 · Can't afford $6/Mo
 - · [12363](https://tbpro.zendesk.com/agent/tickets/12363) · 2026-12-15T00:01 · Can't make email alias default
 - · [12308](https://tbpro.zendesk.com/agent/tickets/12308) · 2026-12-15T00:01 · Emails Not Showing
-- · [12441](https://tbpro.zendesk.com/agent/tickets/12441) · 2026-12-15T00:01 · Cannot sign in on new laptop, my password is gone
-- · [11651](https://tbpro.zendesk.com/agent/tickets/11651) · 2026-12-15T00:01 · Problem with mail, calendar and contacts
 - · [12365](https://tbpro.zendesk.com/agent/tickets/12365) · 2026-12-15T01:01 · Refund for Subscription for thunderbird beta
 - · [12346](https://tbpro.zendesk.com/agent/tickets/12346) · 2026-12-15T01:01 · early bird
 - · [12342](https://tbpro.zendesk.com/agent/tickets/12342) · 2026-12-15T01:01 · contacts
