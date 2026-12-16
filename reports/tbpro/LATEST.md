@@ -1,16 +1,16 @@
 # Thundermail — Flight 8 Live Report · 2026-12-16
 
-_Updated: **2026-12-16 07:19 ET** · refreshes hourly_  
+_Updated: **2026-12-16 08:15 ET** · refreshes hourly_  
 _24h window: 2026-12-15T16:00 → 2026-12-16T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
 
-Flight 8 is **day 129** of rollout — **35,000 invitees**, **1721 tickets** so far (4.9% contact rate). CSAT since launch: **94%**. Top theme: **Aliases**. **27 known problem(s)** being tracked.
+Flight 8 is **day 129** of rollout — **35,000 invitees**, **1723 tickets** so far (4.9% contact rate). CSAT since launch: **94%**. Top theme: **Aliases**. **27 known problem(s)** being tracked.
 
 ## At a glance
 
-- **6** new tickets in last 24h · **22** solved in last 24h
-- **1721** tickets total since launch · contact rate **5%** of 35000 invitees
+- **8** new tickets in last 24h · **22** solved in last 24h
+- **1723** tickets total since launch · contact rate **5%** of 35000 invitees
 - **CSAT (24h)**: 100%  (2 good / 0 bad)
 - **CSAT (since launch)**: 94%  (288 good / 19 bad)
 - **New FeatureOS ideas (24h)**: 0 · **since launch**: 100
@@ -494,12 +494,12 @@ _(none in last 24h)_
 - **pending**: 63
 - **hold**: 32
 - **open**: 18
-- **new**: 4
+- **new**: 6
 
 ## Service (cumulative)
 
-- **Account Hub**: 953
-- **Thundermail**: 633
+- **Account Hub**: 954
+- **Thundermail**: 634
 - **Send**: 36
 - **Appointment**: 20
 
@@ -581,6 +581,16 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - **[#12800](https://tbpro.zendesk.com/agent/tickets/12800)** · refuz beta
   > Regret dar momentan nu sunt dispusa sa accept beta. Nu am stiut ca este cu plata.
 
+### Thunderbird for Android + Thundermail — 1 tickets
+
+- **[#12866](https://tbpro.zendesk.com/agent/tickets/12866)** · Address book
+  > Hi, Is there any way to have an adress book in Thunderbird android? Thanks
+
+### Aliases — 1 tickets
+
+- **[#12863](https://tbpro.zendesk.com/agent/tickets/12863)** · Request for Permanent Account and Data Deletion
+  > Hello [name] Team, I would like to permanently delete my Thundermail (Thunderbird Pro) account and all associated data from your servers. Account Details: - Account Email Address:…
+
 ### Account access issues — 1 tickets
 
 - **[#12850](https://tbpro.zendesk.com/agent/tickets/12850)** · Thundermail invite 
@@ -599,6 +609,8 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - [12816](https://tbpro.zendesk.com/agent/tickets/12816) · [open] · 2026-12-16T05:29 · Thunderbird should only open to emails
 - [12818](https://tbpro.zendesk.com/agent/tickets/12818) · [new] · 2026-12-16T06:07 · Thunderbird Account Questions
 - [12850](https://tbpro.zendesk.com/agent/tickets/12850) · [new] · 2026-12-16T10:53 · Thundermail invite 
+- [12863](https://tbpro.zendesk.com/agent/tickets/12863) · [new] · 2026-12-16T12:34 · Request for Permanent Account and Data Deletion
+- [12866](https://tbpro.zendesk.com/agent/tickets/12866) · [new] · 2026-12-16T12:47 · Address book
 
 ## Solved — last 24h
 
