@@ -1,6 +1,6 @@
 # Thundermail — Flight 8 Live Report · 2026-12-16
 
-_Updated: **2026-12-16 12:12 ET** · refreshes hourly_  
+_Updated: **2026-12-16 13:17 ET** · refreshes hourly_  
 _24h window: 2026-12-15T16:00 → 2026-12-16T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
@@ -9,12 +9,12 @@ Flight 8 is **day 129** of rollout — **35,000 invitees**, **1729 tickets** so 
 
 ## At a glance
 
-- **14** new tickets in last 24h · **32** solved in last 24h
+- **14** new tickets in last 24h · **34** solved in last 24h
 - **1729** tickets total since launch · contact rate **5%** of 35000 invitees
-- **CSAT (24h)**: 100%  (4 good / 0 bad)
-- **CSAT (since launch)**: 94%  (289 good / 19 bad)
+- **CSAT (24h)**: 100%  (6 good / 0 bad)
+- **CSAT (since launch)**: 94%  (290 good / 19 bad)
 - **New FeatureOS ideas (24h)**: 1 · **since launch**: 100
-- **Median AHT**: 169.7h · mean 197.9h (proxy: updated_at − created_at, 120 solved tickets)
+- **Median AHT**: 169.7h · mean 198.5h (proxy: updated_at − created_at, 120 solved tickets)
 
 ## Known problems — 27 problem(s), 244 incident(s)
 
@@ -491,15 +491,15 @@ Do I need this?  Cost too high.  In nursing home.  0 income._
 
 ## Status breakdown (cumulative)
 
-- **closed**: 1486
+- **closed**: 1487
 - **solved**: 122
-- **pending**: 64
+- **pending**: 65
 - **hold**: 31
-- **open**: 26
+- **open**: 24
 
 ## Service (cumulative)
 
-- **Account Hub**: 958
+- **Account Hub**: 959
 - **Thundermail**: 636
 - **Send**: 36
 - **Appointment**: 20
@@ -508,14 +508,14 @@ Do I need this?  Cost too high.  In nursing home.  0 income._
 
 _How the user arrived (why) and how we resolved it (how) — agent-assigned per ticket._
 
-- **curious** + **explained**: 324
+- **curious** + **explained**: 325
 - **change request** + **actioned**: 226
 - **blocked** + **explained**: 145
 - **confused** + **explained**: 142
 - **confused** + **redirected**: 95
 - **curious** + **informed**: 92
 - **confused** + **informed**: 82
-- **blocked** + **redirected**: 73
+- **blocked** + **redirected**: 74
 - **blocked** + **investigated**: 72
 - **blocked** + **escalated**: 60
 - **request** + **redirected**: 57
@@ -571,7 +571,7 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 
 ## Tickets in last 24h — by theme
 
-### Other / uncategorized — 4 tickets
+### Other / uncategorized — 3 tickets
 
 - **[#12889](https://tbpro.zendesk.com/agent/tickets/12889)** · Can i pay month not year ?
   > Hi [name]. Can i pay month not year ? now i need to pay for full year. My mail adress is [email] Thanks, [name]
@@ -579,8 +579,6 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
   > Often when I open Thunderbird, it's asking me for money. It's inappropriate for software to use my computer for that purpose; this email client should open to my email, never to…
 - **[#12813](https://tbpro.zendesk.com/agent/tickets/12813)** · handy
   > Passwort vergessen
-- **[#12811](https://tbpro.zendesk.com/agent/tickets/12811)** · Carpetas locales duplicadas en la vista "Mover"
-  > Carpetas locales duplicadas en la vista "Mover", solo tengo una cuenta configursda" y solo duplica en esa vista. En el directorio de carpetas NO se ven duplicadas, pero si al…
 
 ### Aliases — 2 tickets
 
@@ -621,6 +619,11 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - **[#12888](https://tbpro.zendesk.com/agent/tickets/12888)** · kan Thunderbird niet meer openen op mijn PC maar wel nog op tablet en laptop  — why: **confused** · how: **redirected**
   > account terug zetten in oorspronkelijke versie
 
+### Account access issues — wrong product, redirected to SUMO — 1 tickets
+
+- **[#12811](https://tbpro.zendesk.com/agent/tickets/12811)** · Carpetas locales duplicadas en la vista "Mover" — why: **blocked** · how: **redirected**
+  > Carpetas locales duplicadas en la vista "Mover", solo tengo una cuenta configursda" y solo duplica en esa vista. En el directorio de carpetas NO se ven duplicadas, pero si al…
+
 ### Pricing — general pricing concern — 1 tickets
 
 - **[#12800](https://tbpro.zendesk.com/agent/tickets/12800)** · refuz beta — why: **curious** · how: **explained**
@@ -629,7 +632,7 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 ## New tickets — last 24h
 
 - [12800](https://tbpro.zendesk.com/agent/tickets/12800) · [pending] · 2026-12-16T00:26 · refuz beta
-- [12811](https://tbpro.zendesk.com/agent/tickets/12811) · [open] · 2026-12-16T03:37 · Carpetas locales duplicadas en la vista "Mover"
+- [12811](https://tbpro.zendesk.com/agent/tickets/12811) · [pending] · 2026-12-16T03:37 · Carpetas locales duplicadas en la vista "Mover"
 - [12813](https://tbpro.zendesk.com/agent/tickets/12813) · [open] · 2026-12-16T04:50 · handy
 - [12816](https://tbpro.zendesk.com/agent/tickets/12816) · [open] · 2026-12-16T05:29 · Thunderbird should only open to emails
 - [12818](https://tbpro.zendesk.com/agent/tickets/12818) · [open] · 2026-12-16T06:07 · Thunderbird Account Questions
@@ -666,7 +669,6 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - · [11662](https://tbpro.zendesk.com/agent/tickets/11662) · 2026-12-16T01:01 · Delivered-To headers are inconsistent for custom domain
 - · [12463](https://tbpro.zendesk.com/agent/tickets/12463) · 2026-12-16T01:01 · My iphone 13 pro will not work using your instructions , when I get to the outgoing server It wont a
 - · [12443](https://tbpro.zendesk.com/agent/tickets/12443) · 2026-12-16T02:01 · como rescatar el correo hecho por invitación
-- · [12318](https://tbpro.zendesk.com/agent/tickets/12318) · 2026-12-16T02:01 · custom domain SRV record
 - · [12539](https://tbpro.zendesk.com/agent/tickets/12539) · 2026-12-16T15:02 · 技術士
 - · [12521](https://tbpro.zendesk.com/agent/tickets/12521) · 2026-12-16T15:02 · can't send email
 - · [12359](https://tbpro.zendesk.com/agent/tickets/12359) · 2026-12-16T16:01 · Request for IP Delisting — [ip] and [ip]
@@ -677,6 +679,9 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - · [12420](https://tbpro.zendesk.com/agent/tickets/12420) · 2026-12-16T17:01 · J'ai changé de fournisseur internet et je n'arrive plus à me connecter 
 - · [12157](https://tbpro.zendesk.com/agent/tickets/12157) · 2026-12-16T17:01 · Can not create an account (email or password)
 - · [12527](https://tbpro.zendesk.com/agent/tickets/12527) · 2026-12-16T17:01 · Miffed at the Early Sign UP.
+- · [12514](https://tbpro.zendesk.com/agent/tickets/12514) · 2026-12-16T18:01 · No puedo verificar mi correo de thundermail
+- · [12448](https://tbpro.zendesk.com/agent/tickets/12448) · 2026-12-16T18:01 · want to cancel
+- 👍 [12318](https://tbpro.zendesk.com/agent/tickets/12318) · 2026-12-16T18:11 · custom domain SRV record
 
 ---
 _**Legend:** 🔎 emerging pattern · 🔧 open GitHub issue · ✅ closed GitHub issue · 🔗 linked issue · 👍 positive CSAT · 👎 negative CSAT_
