@@ -1,22 +1,22 @@
 # Thundermail — Flight 8 Live Report · 2026-12-16
 
-_Updated: **2026-12-16 15:15 ET** · refreshes hourly_  
+_Updated: **2026-12-16 16:14 ET** · refreshes hourly_  
 _24h window: 2026-12-15T16:00 → 2026-12-16T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
 
-Flight 8 is **day 129** of rollout — **35,000 invitees**, **1730 tickets** so far (4.9% contact rate). CSAT since launch: **94%**. Top theme: **Aliases**. **27 known problem(s)** being tracked.
+Flight 8 is **day 129** of rollout — **35,000 invitees**, **1731 tickets** so far (4.9% contact rate). CSAT since launch: **94%**. Top theme: **Aliases**. **27 known problem(s)** being tracked.
 
 ## At a glance
 
-- **15** new tickets in last 24h · **42** solved in last 24h
-- **1730** tickets total since launch · contact rate **5%** of 35000 invitees
-- **CSAT (24h)**: 100%  (9 good / 0 bad)
+- **16** new tickets in last 24h · **42** solved in last 24h
+- **1731** tickets total since launch · contact rate **5%** of 35000 invitees
+- **CSAT (24h)**: 100%  (10 good / 0 bad)
 - **CSAT (since launch)**: 94%  (293 good / 19 bad)
 - **New FeatureOS ideas (24h)**: 1 · **since launch**: 100
-- **Median AHT**: 170.3h · mean 199.6h (proxy: updated_at − created_at, 124 solved tickets)
+- **Median AHT**: 170.3h · mean 200.2h (proxy: updated_at − created_at, 126 solved tickets)
 
-## Known problems — 27 problem(s), 244 incident(s)
+## Known problems — 27 problem(s), 243 incident(s)
 
 ### [#6712](https://tbpro.zendesk.com/agent/tickets/6712) · [hold] · [Tracker] Who did we have to manually verify email for?
 - 🔧 GitHub: [thunderbird/mailstrom#255](https://github.com/thunderbird/mailstrom/issues/255) · _Reach out to Mailfence to delist our sending IPs_
@@ -36,7 +36,7 @@ Flight 8 is **day 129** of rollout — **35,000 invitees**, **1730 tickets** so 
   - [#7714](https://tbpro.zendesk.com/agent/tickets/7714) · [closed] · 2026-08-17 · _Unable to Send From Custom Domain in Thundermail Webmail_
 
 ### [#7053](https://tbpro.zendesk.com/agent/tickets/7053) · [hold] · [Tracker] Account refunded and canceled, purge queue
-- 169 incident(s):
+- 168 incident(s):
   - [#7558](https://tbpro.zendesk.com/agent/tickets/7558) · [closed] · 2026-08-10 · _Delete Account and Refund Request_
   - [#7572](https://tbpro.zendesk.com/agent/tickets/7572) · [closed] · 2026-08-10 · _Refund request_
   - [#7580](https://tbpro.zendesk.com/agent/tickets/7580) · [closed] · 2026-08-10 · _Refund and account deletion_
@@ -201,7 +201,6 @@ Flight 8 is **day 129** of rollout — **35,000 invitees**, **1730 tickets** so 
   - [#12528](https://tbpro.zendesk.com/agent/tickets/12528) · [pending] · 2026-12-11 · _Account Deletion_
   - [#12541](https://tbpro.zendesk.com/agent/tickets/12541) · [solved] · 2026-12-11 · _Account Deletion_
   - [#12578](https://tbpro.zendesk.com/agent/tickets/12578) · [pending] · 2026-12-12 · _Please delete my account_
-  - [#12579](https://tbpro.zendesk.com/agent/tickets/12579) · [pending] · 2026-12-12 · _full refund within 14 days_
   - [#12582](https://tbpro.zendesk.com/agent/tickets/12582) · [pending] · 2026-12-12 · _Account Cancellation and Refund_
   - [#12585](https://tbpro.zendesk.com/agent/tickets/12585) · [pending] · 2026-12-13 · _Cancel refund _
   - [#12597](https://tbpro.zendesk.com/agent/tickets/12597) · [pending] · 2026-12-13 · _Refund of Thundermail_
@@ -491,17 +490,17 @@ Do I need this?  Cost too high.  In nursing home.  0 income._
 
 ## Status breakdown (cumulative)
 
-- **closed**: 1487
-- **solved**: 126
+- **closed**: 1489
+- **solved**: 128
 - **pending**: 67
-- **hold**: 31
-- **open**: 19
+- **hold**: 32
+- **open**: 15
 
 ## Service (cumulative)
 
 - **Account Hub**: 963
 - **Thundermail**: 635
-- **Send**: 36
+- **Send**: 37
 - **Appointment**: 20
 
 ## Why × How (cumulative)
@@ -509,7 +508,7 @@ Do I need this?  Cost too high.  In nursing home.  0 income._
 _How the user arrived (why) and how we resolved it (how) — agent-assigned per ticket._
 
 - **curious** + **explained**: 328
-- **change request** + **actioned**: 226
+- **change request** + **actioned**: 227
 - **blocked** + **explained**: 145
 - **confused** + **explained**: 142
 - **confused** + **redirected**: 95
@@ -519,7 +518,7 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - **blocked** + **investigated**: 72
 - **blocked** + **escalated**: 60
 - **request** + **redirected**: 57
-- **concerned** + **explained**: 43
+- **concerned** + **explained**: 42
 - **blocked** + **informed**: 36
 - **confused** + **—**: 21
 - **change request** + **explained**: 18
@@ -580,6 +579,13 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - **[#12863](https://tbpro.zendesk.com/agent/tickets/12863)** · Request for Permanent Account and Data Deletion — why: **change request** · how: **investigated**
   > Hello [name] Team, I would like to permanently delete my Thundermail (Thunderbird Pro) account and all associated data from your servers. Account Details: - Account Email Address:…
 
+### Other / uncategorized — 2 tickets
+
+- **[#12909](https://tbpro.zendesk.com/agent/tickets/12909)** · File sharing, drop box
+  > We need a file sharing/drop box capability for our consulting company for 7-8 users. Can Thundermail perform those functions? Thx, Robert
+- **[#12813](https://tbpro.zendesk.com/agent/tickets/12813)** · handy
+  > Passwort vergessen
+
 ### Thunderbird for Android + Thundermail — 2 tickets
 
 - **[#12870](https://tbpro.zendesk.com/agent/tickets/12870)** · Can not add email to phone or log in
@@ -606,11 +612,6 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 
 - **[#12818](https://tbpro.zendesk.com/agent/tickets/12818)** · Thunderbird Account Questions
   > 1. Your invitation to join Thunderbird suggests I can use my own domain name ("[domain].au"), but on signing up I only see the details for a Thunderbird account. When / where can…
-
-### Other / uncategorized — 1 tickets
-
-- **[#12813](https://tbpro.zendesk.com/agent/tickets/12813)** · handy
-  > Passwort vergessen
 
 ### Privacy / data / jurisdiction concerns — 1 tickets
 
@@ -654,6 +655,7 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - [12893](https://tbpro.zendesk.com/agent/tickets/12893) · [pending] · 2026-12-16T16:00 · Delete account
 - [12902](https://tbpro.zendesk.com/agent/tickets/12902) · [open] · 2026-12-16T18:26 · Transfering existing email addresses from a 3rd party (@[domain])
 - [12904](https://tbpro.zendesk.com/agent/tickets/12904) · [open] · 2026-12-16T18:48 · Documentation and POP3
+- [12909](https://tbpro.zendesk.com/agent/tickets/12909) · [open] · 2026-12-16T20:25 · File sharing, drop box
 
 ## Solved — last 24h
 
