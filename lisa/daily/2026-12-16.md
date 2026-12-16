@@ -1,19 +1,19 @@
 # Thundermail — Flight 8 Live Report · 2026-12-16
 
-_Updated: **2026-12-16 05:16 ET** · refreshes hourly_  
+_Updated: **2026-12-16 06:14 ET** · refreshes hourly_  
 _24h window: 2026-12-15T16:00 → 2026-12-16T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
 
-Flight 8 is **day 129** of rollout — **35,000 invitees**, **1720 tickets** so far (4.9% contact rate). CSAT since launch: **94%**. Top theme: **Aliases**. **27 known problem(s)** being tracked.
+Flight 8 is **day 129** of rollout — **35,000 invitees**, **1721 tickets** so far (4.9% contact rate). CSAT since launch: **94%**. Top theme: **Aliases**. **27 known problem(s)** being tracked.
 
 ## At a glance
 
-- **5** new tickets in last 24h · **22** solved in last 24h
-- **1720** tickets total since launch · contact rate **5%** of 35000 invitees
+- **6** new tickets in last 24h · **22** solved in last 24h
+- **1721** tickets total since launch · contact rate **5%** of 35000 invitees
 - **CSAT (24h)**: 100%  (2 good / 0 bad)
 - **CSAT (since launch)**: 94%  (288 good / 19 bad)
-- **New FeatureOS ideas (24h)**: 1 · **since launch**: 100
+- **New FeatureOS ideas (24h)**: 0 · **since launch**: 100
 - **Median AHT**: 170.2h · mean 199.0h (proxy: updated_at − created_at, 119 solved tickets)
 
 ## Known problems — 27 problem(s), 244 incident(s)
@@ -483,10 +483,9 @@ _(none in last 24h)_
 
 ## New ideas on FeatureOS
 
-**Last 24h** — 1 new:
+**Last 24h** — 0 new:
 
-- [Full ActiveSync support so I can add my Thunderbird Pro account to Android](https://ideas.tb.pro/p/full-activesync-support-so-i-can-add-my-thunderbird-pro-account-to-android) · 1 votes · _untagged_
-  > What you’d like to see Full ActiveSync support in Thunderbird Pro, so I can create an Android account with my Thunderbird Pro credentials. Mail, calendar, and contacts should sync through the Android…
+- _(none)_
 
 ## Status breakdown (cumulative)
 
@@ -495,12 +494,12 @@ _(none in last 24h)_
 - **pending**: 63
 - **hold**: 32
 - **open**: 18
-- **new**: 3
+- **new**: 4
 
 ## Service (cumulative)
 
 - **Account Hub**: 953
-- **Thundermail**: 632
+- **Thundermail**: 633
 - **Send**: 36
 - **Appointment**: 20
 
@@ -582,6 +581,11 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - **[#12800](https://tbpro.zendesk.com/agent/tickets/12800)** · refuz beta
   > Regret dar momentan nu sunt dispusa sa accept beta. Nu am stiut ca este cu plata.
 
+### Account access issues — 1 tickets
+
+- **[#12850](https://tbpro.zendesk.com/agent/tickets/12850)** · Thundermail invite 
+  > Attempting to complete payment for my invite and it's saying the account doesn't exist, password reset also does not work.
+
 ### Early bird / invite / waitlist — 1 tickets
 
 - **[#12818](https://tbpro.zendesk.com/agent/tickets/12818)** · Thunderbird Account Questions
@@ -594,6 +598,7 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - [12813](https://tbpro.zendesk.com/agent/tickets/12813) · [open] · 2026-12-16T04:50 · handy
 - [12816](https://tbpro.zendesk.com/agent/tickets/12816) · [open] · 2026-12-16T05:29 · Thunderbird should only open to emails
 - [12818](https://tbpro.zendesk.com/agent/tickets/12818) · [new] · 2026-12-16T06:07 · Thunderbird Account Questions
+- [12850](https://tbpro.zendesk.com/agent/tickets/12850) · [new] · 2026-12-16T10:53 · Thundermail invite 
 
 ## Solved — last 24h
 
