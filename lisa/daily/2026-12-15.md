@@ -1,6 +1,6 @@
 # Thundermail — Flight 8 Live Report · 2026-12-15
 
-_Updated: **2026-12-15 20:15 ET** · refreshes hourly_  
+_Updated: **2026-12-15 21:17 ET** · refreshes hourly_  
 _24h window: 2026-12-14T16:00 → 2026-12-15T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
@@ -9,12 +9,12 @@ Flight 8 is **day 128** of rollout — **35,000 invitees**, **1716 tickets** so 
 
 ## At a glance
 
-- **15** new tickets in last 24h · **43** solved in last 24h
+- **15** new tickets in last 24h · **41** solved in last 24h
 - **1716** tickets total since launch · contact rate **5%** of 35000 invitees
 - **CSAT (24h)**: 60%  (6 good / 4 bad)
 - **CSAT (since launch)**: 94%  (287 good / 19 bad)
 - **New FeatureOS ideas (24h)**: 1 · **since launch**: 100
-- **Median AHT**: 169.0h · mean 197.9h (proxy: updated_at − created_at, 120 solved tickets)
+- **Median AHT**: 169.7h · mean 198.3h (proxy: updated_at − created_at, 120 solved tickets)
 
 ## Known problems — 27 problem(s), 244 incident(s)
 
@@ -479,7 +479,7 @@ Do I need this?  Cost too high.  In nursing home.  0 income._
 
 ## Refund & cancellation tickets (last 24h) — 1
 
-- [12765](https://tbpro.zendesk.com/agent/tickets/12765) · [pending] · _Refund_
+- [12765](https://tbpro.zendesk.com/agent/tickets/12765) · [open] · _Refund_
   > I signed up with the assumption that since thundermail was built on Stalwart that it would incorporate Stalwart's privacy features into the email service, especially the encryption features. Not only are encryption at…
 
 ## New ideas on FeatureOS
@@ -493,9 +493,9 @@ Do I need this?  Cost too high.  In nursing home.  0 income._
 
 - **closed**: 1483
 - **solved**: 122
-- **pending**: 66
+- **pending**: 65
 - **hold**: 32
-- **open**: 12
+- **open**: 13
 - **new**: 1
 
 ## Service (cumulative)
@@ -603,6 +603,11 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - **[#12791](https://tbpro.zendesk.com/agent/tickets/12791)** · Invite friends and family?
   > Do you have a referral system? Id like to pass the invite to people who would appreciate the good work youre foing!
 
+### Account creation / signup confusion — 1 tickets
+
+- **[#12765](https://tbpro.zendesk.com/agent/tickets/12765)** · Refund — why: **concerned** · how: **explained**
+  > I signed up with the assumption that since thundermail was built on Stalwart that it would incorporate Stalwart's privacy features into the email service, especially the…
+
 ### Account access issues — email lookup required — 1 tickets
 
 - **[#12762](https://tbpro.zendesk.com/agent/tickets/12762)** · Email password — why: **confused** · how: **redirected**
@@ -612,11 +617,6 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 
 - **[#12752](https://tbpro.zendesk.com/agent/tickets/12752)** · Lost my 2FA and Recovery Code — why: **curious** · how: **explained**
   > Hi, I had initially subscribed to thundermail but decided to refund and also deleted my 2FA and Recovery codes. today, I had a change of mind as I aw that my account was still…
-
-### Account creation / signup confusion — 1 tickets
-
-- **[#12765](https://tbpro.zendesk.com/agent/tickets/12765)** · Refund — why: **concerned** · how: **explained**
-  > I signed up with the assumption that since thundermail was built on Stalwart that it would incorporate Stalwart's privacy features into the email service, especially the…
 
 ### Pricing — general pricing concern — 1 tickets
 
@@ -650,7 +650,7 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - [12762](https://tbpro.zendesk.com/agent/tickets/12762) · [open] · 2026-12-15T07:28 · Email password
 - [12763](https://tbpro.zendesk.com/agent/tickets/12763) · [pending] · 2026-12-15T07:33 · new identity now not working
 - [12764](https://tbpro.zendesk.com/agent/tickets/12764) · [pending] · 2026-12-15T07:43 · Subscription Currency
-- [12765](https://tbpro.zendesk.com/agent/tickets/12765) · [pending] · 2026-12-15T07:57 · Refund
+- [12765](https://tbpro.zendesk.com/agent/tickets/12765) · [open] · 2026-12-15T07:57 · Refund
 - [12775](https://tbpro.zendesk.com/agent/tickets/12775) · [pending] · 2026-12-15T15:12 · [email]
 - [12777](https://tbpro.zendesk.com/agent/tickets/12777) · [pending] · 2026-12-15T15:38 · your own mails are rendered hardly readable
 - [12791](https://tbpro.zendesk.com/agent/tickets/12791) · [open] · 2026-12-15T19:47 · Invite friends and family?
@@ -669,8 +669,6 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - · [12342](https://tbpro.zendesk.com/agent/tickets/12342) · 2026-12-15T01:01 · contacts
 - · [12254](https://tbpro.zendesk.com/agent/tickets/12254) · 2026-12-15T01:01 · Can't login in
 - · [12216](https://tbpro.zendesk.com/agent/tickets/12216) · 2026-12-15T01:01 · connexion 
-- · [12443](https://tbpro.zendesk.com/agent/tickets/12443) · 2026-12-15T01:01 · como rescatar el correo hecho por invitación
-- · [12318](https://tbpro.zendesk.com/agent/tickets/12318) · 2026-12-15T01:01 · custom domain SRV record
 - · [12367](https://tbpro.zendesk.com/agent/tickets/12367) · 2026-12-15T02:01 · Setup issues
 - 👍 [12126](https://tbpro.zendesk.com/agent/tickets/12126) · 2026-12-15T09:42 · Custom domain DKIM authentication failure. Public keys unavailable ([domain])
 - · [12521](https://tbpro.zendesk.com/agent/tickets/12521) · 2026-12-15T14:33 · can't send email
