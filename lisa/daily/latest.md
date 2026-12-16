@@ -1,19 +1,19 @@
-# Thundermail — Flight 8 Live Report · 2026-12-15
+# Thundermail — Flight 8 Live Report · 2026-12-16
 
-_Updated: **2026-12-15 23:15 ET** · refreshes hourly_  
-_24h window: 2026-12-14T16:00 → 2026-12-15T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
+_Updated: **2026-12-16 00:14 ET** · refreshes hourly_  
+_24h window: 2026-12-15T16:00 → 2026-12-16T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
 
-Flight 8 is **day 128** of rollout — **35,000 invitees**, **1717 tickets** so far (4.9% contact rate). CSAT since launch: **94%**. Top theme: **Aliases**. **27 known problem(s)** being tracked.
+Flight 8 is **day 129** of rollout — **35,000 invitees**, **1718 tickets** so far (4.9% contact rate). CSAT since launch: **94%**. Top theme: **Aliases**. **27 known problem(s)** being tracked.
 
 ## At a glance
 
-- **15** new tickets in last 24h · **41** solved in last 24h
-- **1717** tickets total since launch · contact rate **5%** of 35000 invitees
-- **CSAT (24h)**: 60%  (6 good / 4 bad)
+- **3** new tickets in last 24h · **22** solved in last 24h
+- **1718** tickets total since launch · contact rate **5%** of 35000 invitees
+- **CSAT (24h)**: 100%  (1 good / 0 bad)
 - **CSAT (since launch)**: 94%  (287 good / 19 bad)
-- **New FeatureOS ideas (24h)**: 1 · **since launch**: 100
+- **New FeatureOS ideas (24h)**: 0 · **since launch**: 100
 - **Median AHT**: 169.7h · mean 198.3h (proxy: updated_at − created_at, 120 solved tickets)
 
 ## Known problems — 27 problem(s), 244 incident(s)
@@ -477,26 +477,24 @@ Do I need this?  Cost too high.  In nursing home.  0 income._
 - 👎 [12068](https://tbpro.zendesk.com/agent/tickets/12068) · _With out check _  
   - Reason: **I'm still waiting for a response** · Comment: _We clearly ourself ,we have so many requirment,so what I got._
 
-## Refund & cancellation tickets (last 24h) — 1
+## Refund & cancellation tickets (last 24h) — 0
 
-- [12765](https://tbpro.zendesk.com/agent/tickets/12765) · [open] · _Refund_
-  > I signed up with the assumption that since thundermail was built on Stalwart that it would incorporate Stalwart's privacy features into the email service, especially the encryption features. Not only are encryption at…
+_(none in last 24h)_
 
 ## New ideas on FeatureOS
 
-**Last 24h** — 1 new:
+**Last 24h** — 0 new:
 
-- [Collapse recipient list by default to save vertical space](https://ideas.tb.pro/p/collapse-recipient-list-by-default-to-save-vertical-space) · 1 votes · _untagged_
-  > When opening an email with many recipients, the entire "To" and "Cc" list is fully expanded by default. This takes up a huge amount of vertical space and pushes the email body down. Collapse this…
+- _(none)_
 
 ## Status breakdown (cumulative)
 
 - **closed**: 1483
 - **solved**: 122
-- **pending**: 65
+- **pending**: 66
 - **hold**: 32
-- **open**: 13
-- **new**: 2
+- **open**: 12
+- **new**: 3
 
 ## Service (cumulative)
 
@@ -512,7 +510,7 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - **curious** + **explained**: 323
 - **change request** + **actioned**: 226
 - **blocked** + **explained**: 145
-- **confused** + **explained**: 141
+- **confused** + **explained**: 142
 - **confused** + **redirected**: 94
 - **curious** + **informed**: 92
 - **confused** + **informed**: 82
@@ -522,7 +520,7 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - **request** + **redirected**: 56
 - **concerned** + **explained**: 43
 - **blocked** + **informed**: 36
-- **confused** + **—**: 22
+- **confused** + **—**: 21
 - **change request** + **explained**: 18
 - **concerned** + **investigated**: 15
 - **blocked** + **—**: 14
@@ -572,133 +570,45 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 
 ## Tickets in last 24h — by theme
 
-### Other / uncategorized — 2 tickets
+### Other / uncategorized — 3 tickets
 
-- **[#12750](https://tbpro.zendesk.com/agent/tickets/12750)** · Need to migrate emails — why: **blocked** · how: **escalated**
-  > Hi I cancelled my subscription but have emails I need to migrate - please allow me back into my account temporarily to complete this.
-- **[#12777](https://tbpro.zendesk.com/agent/tickets/12777)** · your own mails are rendered hardly readable — why: **change request** · how: **escalated**
-  > dear ladies and gentlemen, as you can see, the colors of your own mails raise a bit of a problem if set to dark mode……
-
-### Account access issues — Account Hub trouble — 2 tickets
-
-- **[#12775](https://tbpro.zendesk.com/agent/tickets/12775)** · [email] — why: **confused** · how: **redirected**
-  > Nemfogadják el az E:mail cimemet
-- **[#12738](https://tbpro.zendesk.com/agent/tickets/12738)** · je ne voit pas mes émails — why: **confused** · how: **redirected**
-  > je ne vois pas mes èmails
-
-### Webmail — 2 tickets
-
-- **[#12763](https://tbpro.zendesk.com/agent/tickets/12763)** · new identity now not working — why: **concerned** · how: **investigated**
-  > I have tried to create another identity and now it doesn't work. It goes to edit mode of an existing identity,
-- **[#12730](https://tbpro.zendesk.com/agent/tickets/12730)** · Filters — why: **request** · how: **explained**
-  > I would love to have filtering of emails in both Thundermail and Thunderbird Android
-
-### Account access issues — 1 tickets
-
-- **[#12793](https://tbpro.zendesk.com/agent/tickets/12793)** · Thundermail account
-  > I got an email that my Thundermail account was ready but I am not sure since I cannot create an account or login
-
-### Early bird / invite / waitlist — 1 tickets
-
-- **[#12791](https://tbpro.zendesk.com/agent/tickets/12791)** · Invite friends and family?
-  > Do you have a referral system? Id like to pass the invite to people who would appreciate the good work youre foing!
-
-### Account creation / signup confusion — 1 tickets
-
-- **[#12765](https://tbpro.zendesk.com/agent/tickets/12765)** · Refund — why: **concerned** · how: **explained**
-  > I signed up with the assumption that since thundermail was built on Stalwart that it would incorporate Stalwart's privacy features into the email service, especially the…
-
-### Account access issues — email lookup required — 1 tickets
-
-- **[#12762](https://tbpro.zendesk.com/agent/tickets/12762)** · Email password — why: **confused** · how: **redirected**
-  > Rebooted Mac and now need to log back in, password not working and not sure which recovery email was used
-
-### Account access issues — account recovery — 1 tickets
-
-- **[#12752](https://tbpro.zendesk.com/agent/tickets/12752)** · Lost my 2FA and Recovery Code — why: **curious** · how: **explained**
-  > Hi, I had initially subscribed to thundermail but decided to refund and also deleted my 2FA and Recovery codes. today, I had a change of mind as I aw that my account was still…
-
-### Pricing — general pricing concern — 1 tickets
-
-- **[#12764](https://tbpro.zendesk.com/agent/tickets/12764)** · Subscription Currency — why: **confused** · how: **informed**
-  > Just a gentle reminder that there are other Dollar currencies around the world - it would be helpful if you indicated which Dollar you mean (I can guess) …. it is very misleading…
-
-### Aliases — 1 tickets
-
-- **[#12753](https://tbpro.zendesk.com/agent/tickets/12753)** · Disappointed in capabilities of Thundermail Pro — why: **curious** · how: **explained**
-  > I had hoped that Thundermail would make it possible for me to move from Google workspace e email. Alas, you do not support email forwarding based on alias or domain. Is there any…
-
-### Email Protocols (IMAP/SMTP/POP) — 1 tickets
-
-- **[#12746](https://tbpro.zendesk.com/agent/tickets/12746)** · Question: sending limits, JMAP sending and Trash retention — why: **curious** · how: **investigated**
-  > Hello [name], I'm building a small tool that lets me work with my Thundermail mailbox over JMAP, using an app password. A later version will send drafts I have approved through…
-
-### Spam / Junk Filtering — 1 tickets
-
-- **[#12735](https://tbpro.zendesk.com/agent/tickets/12735)** · can't get started with thundermai — why: **blocked** · how: **explained**
-  > I created an email address: [email] I set a password (and checked repeat) I went to the activate email you sent to [email] and tried to activate the account using [email] and my…
+- **[#12813](https://tbpro.zendesk.com/agent/tickets/12813)** · handy
+  > Passwort vergessen
+- **[#12811](https://tbpro.zendesk.com/agent/tickets/12811)** · Carpetas locales duplicadas en la vista "Mover"
+  > Carpetas locales duplicadas en la vista "Mover", solo tengo una cuenta configursda" y solo duplica en esa vista. En el directorio de carpetas NO se ven duplicadas, pero si al…
+- **[#12800](https://tbpro.zendesk.com/agent/tickets/12800)** · refuz beta
+  > Regret dar momentan nu sunt dispusa sa accept beta. Nu am stiut ca este cu plata.
 
 ## New tickets — last 24h
 
-- [12730](https://tbpro.zendesk.com/agent/tickets/12730) · [solved] · 2026-12-14T21:14 · Filters
-- [12735](https://tbpro.zendesk.com/agent/tickets/12735) · [pending] · 2026-12-14T22:30 · can't get started with thundermai
-- [12738](https://tbpro.zendesk.com/agent/tickets/12738) · [pending] · 2026-12-14T22:38 · je ne voit pas mes émails
-- [12746](https://tbpro.zendesk.com/agent/tickets/12746) · [hold] · 2026-12-15T00:39 · Question: sending limits, JMAP sending and Trash retention
-- [12750](https://tbpro.zendesk.com/agent/tickets/12750) · [open] · 2026-12-15T01:54 · Need to migrate emails
-- [12752](https://tbpro.zendesk.com/agent/tickets/12752) · [open] · 2026-12-15T03:20 · Lost my 2FA and Recovery Code
-- [12753](https://tbpro.zendesk.com/agent/tickets/12753) · [pending] · 2026-12-15T03:49 · Disappointed in capabilities of Thundermail Pro
-- [12762](https://tbpro.zendesk.com/agent/tickets/12762) · [open] · 2026-12-15T07:28 · Email password
-- [12763](https://tbpro.zendesk.com/agent/tickets/12763) · [pending] · 2026-12-15T07:33 · new identity now not working
-- [12764](https://tbpro.zendesk.com/agent/tickets/12764) · [pending] · 2026-12-15T07:43 · Subscription Currency
-- [12765](https://tbpro.zendesk.com/agent/tickets/12765) · [open] · 2026-12-15T07:57 · Refund
-- [12775](https://tbpro.zendesk.com/agent/tickets/12775) · [pending] · 2026-12-15T15:12 · [email]
-- [12777](https://tbpro.zendesk.com/agent/tickets/12777) · [pending] · 2026-12-15T15:38 · your own mails are rendered hardly readable
-- [12791](https://tbpro.zendesk.com/agent/tickets/12791) · [open] · 2026-12-15T19:47 · Invite friends and family?
-- [12793](https://tbpro.zendesk.com/agent/tickets/12793) · [open] · 2026-12-15T20:42 · Thundermail account
+- [12800](https://tbpro.zendesk.com/agent/tickets/12800) · [new] · 2026-12-16T00:26 · refuz beta
+- [12811](https://tbpro.zendesk.com/agent/tickets/12811) · [new] · 2026-12-16T03:37 · Carpetas locales duplicadas en la vista "Mover"
+- [12813](https://tbpro.zendesk.com/agent/tickets/12813) · [new] · 2026-12-16T04:50 · handy
 
 ## Solved — last 24h
 
-- · [12192](https://tbpro.zendesk.com/agent/tickets/12192) · 2026-12-14T21:01 · 行代
-- · [12323](https://tbpro.zendesk.com/agent/tickets/12323) · 2026-12-14T22:02 · Account confirmation email never received – unable to log in
-- · [12298](https://tbpro.zendesk.com/agent/tickets/12298) · 2026-12-14T22:02 · toegang tot thunderbird
-- 👎 [12152](https://tbpro.zendesk.com/agent/tickets/12152) · 2026-12-14T22:35 · Can't afford $6/Mo
-- · [12363](https://tbpro.zendesk.com/agent/tickets/12363) · 2026-12-15T00:01 · Can't make email alias default
-- · [12308](https://tbpro.zendesk.com/agent/tickets/12308) · 2026-12-15T00:01 · Emails Not Showing
-- · [12365](https://tbpro.zendesk.com/agent/tickets/12365) · 2026-12-15T01:01 · Refund for Subscription for thunderbird beta
-- · [12346](https://tbpro.zendesk.com/agent/tickets/12346) · 2026-12-15T01:01 · early bird
-- · [12342](https://tbpro.zendesk.com/agent/tickets/12342) · 2026-12-15T01:01 · contacts
-- · [12254](https://tbpro.zendesk.com/agent/tickets/12254) · 2026-12-15T01:01 · Can't login in
-- · [12216](https://tbpro.zendesk.com/agent/tickets/12216) · 2026-12-15T01:01 · connexion 
-- · [12367](https://tbpro.zendesk.com/agent/tickets/12367) · 2026-12-15T02:01 · Setup issues
-- 👍 [12126](https://tbpro.zendesk.com/agent/tickets/12126) · 2026-12-15T09:42 · Custom domain DKIM authentication failure. Public keys unavailable ([domain])
-- · [12521](https://tbpro.zendesk.com/agent/tickets/12521) · 2026-12-15T14:33 · can't send email
-- 👍 [12138](https://tbpro.zendesk.com/agent/tickets/12138) · 2026-12-15T14:34 · Re: [Thundermail]
-- · [12359](https://tbpro.zendesk.com/agent/tickets/12359) · 2026-12-15T15:01 · Request for IP Delisting — [ip] and [ip]
-- · [12492](https://tbpro.zendesk.com/agent/tickets/12492) · 2026-12-15T16:01 · Cancellation and full refund request
-- · [12420](https://tbpro.zendesk.com/agent/tickets/12420) · 2026-12-15T16:01 · J'ai changé de fournisseur internet et je n'arrive plus à me connecter 
-- · [12164](https://tbpro.zendesk.com/agent/tickets/12164) · 2026-12-15T16:01 · Refund
-- · [12157](https://tbpro.zendesk.com/agent/tickets/12157) · 2026-12-15T16:01 · Can not create an account (email or password)
-- · [12601](https://tbpro.zendesk.com/agent/tickets/12601) · 2026-12-15T16:36 · Mail originating at yahoo.com heading for my [domain] account is marked as undeliverable.
-- · [12297](https://tbpro.zendesk.com/agent/tickets/12297) · 2026-12-15T17:02 · Connecting my 2 domains....
-- · [12147](https://tbpro.zendesk.com/agent/tickets/12147) · 2026-12-15T17:02 · Questions I have before signing up for a new thundermail account
-- · [12448](https://tbpro.zendesk.com/agent/tickets/12448) · 2026-12-15T17:02 · want to cancel
-- · [12510](https://tbpro.zendesk.com/agent/tickets/12510) · 2026-12-15T18:02 · Can't log in after registration
-- · [12493](https://tbpro.zendesk.com/agent/tickets/12493) · 2026-12-15T18:02 · Failing to received emails - never fixed
-- · [12360](https://tbpro.zendesk.com/agent/tickets/12360) · 2026-12-15T18:02 · Thunderbird not letting me sign in
-- · [12451](https://tbpro.zendesk.com/agent/tickets/12451) · 2026-12-15T18:02 · Cancellation and Refund
-- · [12344](https://tbpro.zendesk.com/agent/tickets/12344) · 2026-12-15T18:02 · Cannot sign in
-- · [12281](https://tbpro.zendesk.com/agent/tickets/12281) · 2026-12-15T18:02 · Inbox vs email address
-- · [12291](https://tbpro.zendesk.com/agent/tickets/12291) · 2026-12-15T19:02 · Getting app on my tablet
-- · [12236](https://tbpro.zendesk.com/agent/tickets/12236) · 2026-12-15T19:02 · change recovery email address
-- · [12372](https://tbpro.zendesk.com/agent/tickets/12372) · 2026-12-15T19:02 · Thunderbirdmaill
-- · [12031](https://tbpro.zendesk.com/agent/tickets/12031) · 2026-12-15T19:02 · Catch-all SMTP sending fails
-- · [12393](https://tbpro.zendesk.com/agent/tickets/12393) · 2026-12-15T20:02 · manage identies ?
-- · [12476](https://tbpro.zendesk.com/agent/tickets/12476) · 2026-12-15T20:02 · Forgot username
-- · [12473](https://tbpro.zendesk.com/agent/tickets/12473) · 2026-12-15T20:02 · I accidently said I would sign up for thundermail
-- · [12337](https://tbpro.zendesk.com/agent/tickets/12337) · 2026-12-15T20:02 · NON riesco ad inviare mail a tutti, perche'???
-- · [12251](https://tbpro.zendesk.com/agent/tickets/12251) · 2026-12-15T20:02 · Blank Payment Screen
-- 👍 [12352](https://tbpro.zendesk.com/agent/tickets/12352) · 2026-12-15T20:06 · MTA-STS for custom domains: is the _mta-sts TXT record needed?
-- · [12232](https://tbpro.zendesk.com/agent/tickets/12232) · 2026-12-15T20:56 · Refund on subscription
+- · [12409](https://tbpro.zendesk.com/agent/tickets/12409) · 2026-12-15T21:02 · Security and Privacy
+- · [12730](https://tbpro.zendesk.com/agent/tickets/12730) · 2026-12-15T21:20 · Filters
+- · [12496](https://tbpro.zendesk.com/agent/tickets/12496) · 2026-12-15T22:02 · Forgot login
+- · [12411](https://tbpro.zendesk.com/agent/tickets/12411) · 2026-12-15T22:02 · Gmail deliverability issues despite successful SPF, DKIM, and DMARC authentication
+- · [12516](https://tbpro.zendesk.com/agent/tickets/12516) · 2026-12-15T22:02 · Passwort Änderung
+- 👍 [12602](https://tbpro.zendesk.com/agent/tickets/12602) · 2026-12-15T22:11 · Custom domain, DKIM Keys missing while CNAME is correct
+- · [12438](https://tbpro.zendesk.com/agent/tickets/12438) · 2026-12-15T23:01 · Profile pictures + address question
+- · [12433](https://tbpro.zendesk.com/agent/tickets/12433) · 2026-12-15T23:01 · Synchronization between Thunderbird and Thunderbird Webmail
+- · [12419](https://tbpro.zendesk.com/agent/tickets/12419) · 2026-12-15T23:01 · I have cancelled my account and require a full refund under your 14 day refund condition.
+- · [12418](https://tbpro.zendesk.com/agent/tickets/12418) · 2026-12-15T23:01 · Lost email
+- · [12520](https://tbpro.zendesk.com/agent/tickets/12520) · 2026-12-16T00:01 · Domain Hosting
+- · [12462](https://tbpro.zendesk.com/agent/tickets/12462) · 2026-12-16T00:01 · Questions before paying: refund window, trial, and name reservation
+- · [12287](https://tbpro.zendesk.com/agent/tickets/12287) · 2026-12-16T00:01 · Paid Thundermail
+- · [12441](https://tbpro.zendesk.com/agent/tickets/12441) · 2026-12-16T01:01 · Cannot sign in on new laptop, my password is gone
+- · [11651](https://tbpro.zendesk.com/agent/tickets/11651) · 2026-12-16T01:01 · Problem with mail, calendar and contacts
+- · [12503](https://tbpro.zendesk.com/agent/tickets/12503) · 2026-12-16T01:01 · cancel my membership
+- · [12472](https://tbpro.zendesk.com/agent/tickets/12472) · 2026-12-16T01:01 · Question about Hosting
+- · [11919](https://tbpro.zendesk.com/agent/tickets/11919) · 2026-12-16T01:01 · Having copies of sent messages
+- · [11662](https://tbpro.zendesk.com/agent/tickets/11662) · 2026-12-16T01:01 · Delivered-To headers are inconsistent for custom domain
+- · [12463](https://tbpro.zendesk.com/agent/tickets/12463) · 2026-12-16T01:01 · My iphone 13 pro will not work using your instructions , when I get to the outgoing server It wont a
+- · [12443](https://tbpro.zendesk.com/agent/tickets/12443) · 2026-12-16T02:01 · como rescatar el correo hecho por invitación
+- · [12318](https://tbpro.zendesk.com/agent/tickets/12318) · 2026-12-16T02:01 · custom domain SRV record
 
 ---
 _**Legend:** 🔎 emerging pattern · 🔧 open GitHub issue · ✅ closed GitHub issue · 🔗 linked issue · 👍 positive CSAT · 👎 negative CSAT_
