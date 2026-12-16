@@ -1,16 +1,16 @@
 # Thundermail — Flight 8 Live Report · 2026-12-16
 
-_Updated: **2026-12-16 08:15 ET** · refreshes hourly_  
+_Updated: **2026-12-16 09:15 ET** · refreshes hourly_  
 _24h window: 2026-12-15T16:00 → 2026-12-16T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
 
-Flight 8 is **day 129** of rollout — **35,000 invitees**, **1723 tickets** so far (4.9% contact rate). CSAT since launch: **94%**. Top theme: **Aliases**. **27 known problem(s)** being tracked.
+Flight 8 is **day 129** of rollout — **35,000 invitees**, **1725 tickets** so far (4.9% contact rate). CSAT since launch: **94%**. Top theme: **Aliases**. **27 known problem(s)** being tracked.
 
 ## At a glance
 
-- **8** new tickets in last 24h · **22** solved in last 24h
-- **1723** tickets total since launch · contact rate **5%** of 35000 invitees
+- **10** new tickets in last 24h · **22** solved in last 24h
+- **1725** tickets total since launch · contact rate **5%** of 35000 invitees
 - **CSAT (24h)**: 100%  (2 good / 0 bad)
 - **CSAT (since launch)**: 94%  (288 good / 19 bad)
 - **New FeatureOS ideas (24h)**: 0 · **since launch**: 100
@@ -477,9 +477,10 @@ Do I need this?  Cost too high.  In nursing home.  0 income._
 - 👎 [12068](https://tbpro.zendesk.com/agent/tickets/12068) · _With out check _  
   - Reason: **I'm still waiting for a response** · Comment: _We clearly ourself ,we have so many requirment,so what I got._
 
-## Refund & cancellation tickets (last 24h) — 0
+## Refund & cancellation tickets (last 24h) — 1
 
-_(none in last 24h)_
+- [12874](https://tbpro.zendesk.com/agent/tickets/12874) · [new] · _What happens to my email address when I cancel?_
+  > it is my understanding that thundermail accounts an aliases use the domain @[domain] (to be clear we are only talking about non-custom domain email accounts): What happens to my email account/alias when I cancel your…
 
 ## New ideas on FeatureOS
 
@@ -494,12 +495,12 @@ _(none in last 24h)_
 - **pending**: 63
 - **hold**: 32
 - **open**: 18
-- **new**: 6
+- **new**: 8
 
 ## Service (cumulative)
 
-- **Account Hub**: 954
-- **Thundermail**: 634
+- **Account Hub**: 955
+- **Thundermail**: 635
 - **Send**: 36
 - **Appointment**: 20
 
@@ -581,15 +582,19 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - **[#12800](https://tbpro.zendesk.com/agent/tickets/12800)** · refuz beta
   > Regret dar momentan nu sunt dispusa sa accept beta. Nu am stiut ca este cu plata.
 
-### Thunderbird for Android + Thundermail — 1 tickets
+### Aliases — 2 tickets
 
-- **[#12866](https://tbpro.zendesk.com/agent/tickets/12866)** · Address book
-  > Hi, Is there any way to have an adress book in Thunderbird android? Thanks
-
-### Aliases — 1 tickets
-
+- **[#12874](https://tbpro.zendesk.com/agent/tickets/12874)** · What happens to my email address when I cancel?
+  > it is my understanding that thundermail accounts an aliases use the domain @[domain] (to be clear we are only talking about non-custom domain email accounts): What happens to my…
 - **[#12863](https://tbpro.zendesk.com/agent/tickets/12863)** · Request for Permanent Account and Data Deletion
   > Hello [name] Team, I would like to permanently delete my Thundermail (Thunderbird Pro) account and all associated data from your servers. Account Details: - Account Email Address:…
+
+### Thunderbird for Android + Thundermail — 2 tickets
+
+- **[#12870](https://tbpro.zendesk.com/agent/tickets/12870)** · Can not add email to phone or log in
+  > Please can you help me gain access to my email account on my phone
+- **[#12866](https://tbpro.zendesk.com/agent/tickets/12866)** · Address book
+  > Hi, Is there any way to have an adress book in Thunderbird android? Thanks
 
 ### Account access issues — 1 tickets
 
@@ -611,6 +616,8 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - [12850](https://tbpro.zendesk.com/agent/tickets/12850) · [new] · 2026-12-16T10:53 · Thundermail invite 
 - [12863](https://tbpro.zendesk.com/agent/tickets/12863) · [new] · 2026-12-16T12:34 · Request for Permanent Account and Data Deletion
 - [12866](https://tbpro.zendesk.com/agent/tickets/12866) · [new] · 2026-12-16T12:47 · Address book
+- [12870](https://tbpro.zendesk.com/agent/tickets/12870) · [new] · 2026-12-16T13:34 · Can not add email to phone or log in
+- [12874](https://tbpro.zendesk.com/agent/tickets/12874) · [new] · 2026-12-16T13:42 · What happens to my email address when I cancel?
 
 ## Solved — last 24h
 
