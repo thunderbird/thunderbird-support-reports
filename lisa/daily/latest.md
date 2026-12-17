@@ -1,6 +1,6 @@
 # Thundermail — Flight 8 Live Report · 2026-12-17
 
-_Updated: **2026-12-17 05:13 ET** · refreshes hourly_  
+_Updated: **2026-12-17 06:14 ET** · refreshes hourly_  
 _24h window: 2026-12-16T16:00 → 2026-12-17T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
@@ -9,12 +9,12 @@ Flight 8 is **day 130** of rollout — **35,000 invitees**, **1739 tickets** so 
 
 ## At a glance
 
-- **7** new tickets in last 24h · **22** solved in last 24h
+- **7** new tickets in last 24h · **21** solved in last 24h
 - **1739** tickets total since launch · contact rate **5%** of 35000 invitees
-- **CSAT (24h)**: 80%  (4 good / 1 bad)
-- **CSAT (since launch)**: 94%  (296 good / 19 bad)
+- **CSAT (24h)**: 67%  (4 good / 2 bad)
+- **CSAT (since launch)**: 94%  (296 good / 20 bad)
 - **New FeatureOS ideas (24h)**: 1 · **since launch**: 100
-- **Median AHT**: 171.9h · mean 202.2h (proxy: updated_at − created_at, 129 solved tickets)
+- **Median AHT**: 171.3h · mean 202.2h (proxy: updated_at − created_at, 128 solved tickets)
 
 ## Known problems — 27 problem(s), 243 incident(s)
 
@@ -468,6 +468,8 @@ Finally, I have been using FireFox for years because I love the browser.
 
 Herb Lippe
  still need help? …_
+- 👎 [12337](https://tbpro.zendesk.com/agent/tickets/12337) · _NON riesco ad inviare mail a tutti, perche'???_  
+  - Reason: **My issue wasn't resolved** · Comment: _non trovo una persona a cui rivolgermi per collegarsi sul mio PC e perfezionare mail in uscita , non so il motivo di questo blonna vostro mail..._
 - 👎 [12212](https://tbpro.zendesk.com/agent/tickets/12212) · _Thundermail sign up_  
   - Reason: **Other (please share more)** · Comment: _I think I lacked the technical expertise to set this up under my current privacy settings. Your help was very useful and I have no complaints there at all. I will speak again with my friend who knows it things and get back on the wait list._
 - 👎 [12152](https://tbpro.zendesk.com/agent/tickets/12152) · _Can't afford $6/Mo_  
@@ -490,10 +492,10 @@ _(none in last 24h)_
 ## Status breakdown (cumulative)
 
 - **closed**: 1490
-- **solved**: 131
+- **solved**: 130
 - **pending**: 67
 - **hold**: 31
-- **open**: 14
+- **open**: 15
 - **new**: 6
 
 ## Service (cumulative)
@@ -611,7 +613,6 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - · [12476](https://tbpro.zendesk.com/agent/tickets/12476) · 2026-12-16T21:01 · Forgot username
 - · [12473](https://tbpro.zendesk.com/agent/tickets/12473) · 2026-12-16T21:01 · I accidently said I would sign up for thundermail
 - 👍 [12601](https://tbpro.zendesk.com/agent/tickets/12601) · 2026-12-16T21:01 · Mail originating at yahoo.com heading for my [domain] account is marked as undeliverable.
-- · [12337](https://tbpro.zendesk.com/agent/tickets/12337) · 2026-12-16T21:01 · NON riesco ad inviare mail a tutti, perche'???
 - · [12533](https://tbpro.zendesk.com/agent/tickets/12533) · 2026-12-16T21:02 · Missing DKIM TXT record for [domain] causing dkim=permerror
 - · [12526](https://tbpro.zendesk.com/agent/tickets/12526) · 2026-12-16T21:02 · Registration gone awry
 - · [12252](https://tbpro.zendesk.com/agent/tickets/12252) · 2026-12-16T21:02 · Update requested for Thundermail FAQ - re: Security issues
