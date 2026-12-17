@@ -1,6 +1,6 @@
 # Thundermail — Flight 8 Live Report · 2026-12-17
 
-_Updated: **2026-12-17 09:14 ET** · refreshes hourly_  
+_Updated: **2026-12-17 10:14 ET** · refreshes hourly_  
 _24h window: 2026-12-16T16:00 → 2026-12-17T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
@@ -9,12 +9,12 @@ Flight 8 is **day 130** of rollout — **35,000 invitees**, **1739 tickets** so 
 
 ## At a glance
 
-- **7** new tickets in last 24h · **21** solved in last 24h
+- **7** new tickets in last 24h · **22** solved in last 24h
 - **1739** tickets total since launch · contact rate **5%** of 35000 invitees
 - **CSAT (24h)**: 67%  (4 good / 2 bad)
 - **CSAT (since launch)**: 94%  (296 good / 20 bad)
-- **New FeatureOS ideas (24h)**: 1 · **since launch**: 100
-- **Median AHT**: 171.3h · mean 202.2h (proxy: updated_at − created_at, 128 solved tickets)
+- **New FeatureOS ideas (24h)**: 2 · **since launch**: 100
+- **Median AHT**: 170.8h · mean 201.8h (proxy: updated_at − created_at, 129 solved tickets)
 
 ## Known problems — 27 problem(s), 243 incident(s)
 
@@ -484,24 +484,26 @@ _(none in last 24h)_
 
 ## New ideas on FeatureOS
 
-**Last 24h** — 1 new:
+**Last 24h** — 2 new:
 
+- [Feature Request: True Sender Blocking With Pre-Delivery Rejection](https://ideas.tb.pro/p/feature-request-true-sender-blocking-with-pre-delivery-rejection) · 1 votes · _untagged_
+  > What you’d like to see Introduce server side sender blocking with two options: 1. Automatically delete messages from blocked senders. 2. Reject messages from blocked senders before delivery. Make…
 - [Bring a Pro Experience to Thunderbird Desktop for Thundermail Subscribers](https://ideas.tb.pro/p/bring-a-pro-experience-to-thunderbird-desktop-for-thundermail-subscribers) · 1 votes · _untagged_
   > I would love to see Thunderbird introduce an optional Pro experience in Thunderbird Desktop for users with an active Thundermail subscription. I subscribed to Thundermail partly because I genuinely…
 
 ## Status breakdown (cumulative)
 
 - **closed**: 1490
-- **solved**: 130
-- **pending**: 64
+- **solved**: 131
+- **pending**: 65
 - **hold**: 31
-- **open**: 18
-- **new**: 6
+- **open**: 20
+- **new**: 2
 
 ## Service (cumulative)
 
 - **Account Hub**: 966
-- **Thundermail**: 636
+- **Thundermail**: 637
 - **Send**: 37
 - **Appointment**: 21
 
@@ -572,10 +574,8 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 
 ## Tickets in last 24h — by theme
 
-### Other / uncategorized — 3 tickets
+### Other / uncategorized — 2 tickets
 
-- **[#12936](https://tbpro.zendesk.com/agent/tickets/12936)** · funzionamento email ; ad esempio la mia mail [email] -  in essere da tanti anni - riceve regolarmente i messaggi in arrivo , ma non invia  i messagi da spedire da spedire
-  > consulenza telefonica o diretta a casa (indicare condizioni e costi)
 - **[#12935](https://tbpro.zendesk.com/agent/tickets/12935)** · problemi su emais l tim ; in particolareì   [email]  non esegue linvio di messggi mentre riceve correttamenti i messagi in arrivo
   > consulenza diretta
 - **[#12929](https://tbpro.zendesk.com/agent/tickets/12929)** · How bout a 1 button, copy contacts from thunderbird?
@@ -587,6 +587,11 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
   > Delete my account and return my payment.
 - **[#12921](https://tbpro.zendesk.com/agent/tickets/12921)** · Custom Domain Set up Issues — why: **blocked** · how: **explained**
   > Hello there, I am having trouble setting up my first Custom Domain and spent a good portion of yesterday trying to figure it out with the Domains at Cost support ticket. When…
+
+### Privacy / data / jurisdiction concerns — 1 tickets
+
+- **[#12951](https://tbpro.zendesk.com/agent/tickets/12951)** · Account Deletion 
+  > I would like to delete my account and unsubscribe from the service. Thank you.
 
 ### Appointment / calendar — 1 tickets
 
@@ -600,13 +605,13 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 
 ## New tickets — last 24h
 
-- [12914](https://tbpro.zendesk.com/agent/tickets/12914) · [new] · 2026-12-16T21:29 · Change Billing Email to My Thundermail Address
+- [12914](https://tbpro.zendesk.com/agent/tickets/12914) · [open] · 2026-12-16T21:29 · Change Billing Email to My Thundermail Address
 - [12921](https://tbpro.zendesk.com/agent/tickets/12921) · [open] · 2026-12-16T22:33 · Custom Domain Set up Issues
-- [12922](https://tbpro.zendesk.com/agent/tickets/12922) · [new] · 2026-12-16T22:45 · Caldav Connection 
-- [12929](https://tbpro.zendesk.com/agent/tickets/12929) · [new] · 2026-12-17T07:39 · How bout a 1 button, copy contacts from thunderbird?
-- [12934](https://tbpro.zendesk.com/agent/tickets/12934) · [new] · 2026-12-17T09:16 · Money Back 
+- [12922](https://tbpro.zendesk.com/agent/tickets/12922) · [open] · 2026-12-16T22:45 · Caldav Connection 
+- [12929](https://tbpro.zendesk.com/agent/tickets/12929) · [open] · 2026-12-17T07:39 · How bout a 1 button, copy contacts from thunderbird?
+- [12934](https://tbpro.zendesk.com/agent/tickets/12934) · [open] · 2026-12-17T09:16 · Money Back 
 - [12935](https://tbpro.zendesk.com/agent/tickets/12935) · [new] · 2026-12-17T09:20 · problemi su emais l tim ; in particolareì   [email]  non esegue linvio di messggi mentre riceve corr
-- [12936](https://tbpro.zendesk.com/agent/tickets/12936) · [new] · 2026-12-17T09:34 · funzionamento email ; ad esempio la mia mail [email] -  in essere da tanti anni - riceve regolarment
+- [12951](https://tbpro.zendesk.com/agent/tickets/12951) · [new] · 2026-12-17T14:17 · Account Deletion 
 
 ## Solved — last 24h
 
@@ -631,6 +636,7 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - · [11919](https://tbpro.zendesk.com/agent/tickets/11919) · 2026-12-17T02:01 · Having copies of sent messages
 - · [11662](https://tbpro.zendesk.com/agent/tickets/11662) · 2026-12-17T02:01 · Delivered-To headers are inconsistent for custom domain
 - 👍 [12472](https://tbpro.zendesk.com/agent/tickets/12472) · 2026-12-17T02:27 · Question about Hosting
+- · [12540](https://tbpro.zendesk.com/agent/tickets/12540) · 2026-12-17T14:49 · Send setup fails in TB Desktop
 
 ---
 _**Legend:** 🔎 emerging pattern · 🔧 open GitHub issue · ✅ closed GitHub issue · 🔗 linked issue · 👍 positive CSAT · 👎 negative CSAT_
