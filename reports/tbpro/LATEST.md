@@ -1,6 +1,6 @@
 # Thundermail — Flight 8 Live Report · 2026-12-17
 
-_Updated: **2026-12-17 00:15 ET** · refreshes hourly_  
+_Updated: **2026-12-17 01:22 ET** · refreshes hourly_  
 _24h window: 2026-12-16T16:00 → 2026-12-17T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
@@ -13,7 +13,7 @@ Flight 8 is **day 130** of rollout — **35,000 invitees**, **1735 tickets** so 
 - **1735** tickets total since launch · contact rate **5%** of 35000 invitees
 - **CSAT (24h)**: 80%  (4 good / 1 bad)
 - **CSAT (since launch)**: 94%  (296 good / 19 bad)
-- **New FeatureOS ideas (24h)**: 0 · **since launch**: 100
+- **New FeatureOS ideas (24h)**: 1 · **since launch**: 100
 - **Median AHT**: 171.3h · mean 201.6h (proxy: updated_at − created_at, 130 solved tickets)
 
 ## Known problems — 27 problem(s), 243 incident(s)
@@ -482,17 +482,18 @@ _(none in last 24h)_
 
 ## New ideas on FeatureOS
 
-**Last 24h** — 0 new:
+**Last 24h** — 1 new:
 
-- _(none)_
+- [Bring a Pro Experience to Thunderbird Desktop for Thundermail Subscribers](https://ideas.tb.pro/p/bring-a-pro-experience-to-thunderbird-desktop-for-thundermail-subscribers) · 1 votes · _untagged_
+  > I would love to see Thunderbird introduce an optional Pro experience in Thunderbird Desktop for users with an active Thundermail subscription. I subscribed to Thundermail partly because I genuinely…
 
 ## Status breakdown (cumulative)
 
 - **closed**: 1490
 - **solved**: 132
-- **pending**: 67
+- **pending**: 68
 - **hold**: 32
-- **open**: 12
+- **open**: 11
 - **new**: 2
 
 ## Service (cumulative)
