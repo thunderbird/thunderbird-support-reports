@@ -1,20 +1,20 @@
 # Thundermail — Flight 8 Live Report · 2026-12-17
 
-_Updated: **2026-12-17 16:14 ET** · refreshes hourly_  
+_Updated: **2026-12-17 17:12 ET** · refreshes hourly_  
 _24h window: 2026-12-16T16:00 → 2026-12-17T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
 
-Flight 8 is **day 130** of rollout — **35,000 invitees**, **1745 tickets** so far (5.0% contact rate). CSAT since launch: **93%**. Top theme: **Aliases**. **27 known problem(s)** being tracked.
+Flight 8 is **day 130** of rollout — **35,000 invitees**, **1748 tickets** so far (5.0% contact rate). CSAT since launch: **93%**. Top theme: **Aliases**. **27 known problem(s)** being tracked.
 
 ## At a glance
 
-- **12** new tickets in last 24h · **32** solved in last 24h
-- **1745** tickets total since launch · contact rate **5%** of 35000 invitees
+- **12** new tickets in last 24h · **29** solved in last 24h
+- **1748** tickets total since launch · contact rate **5%** of 35000 invitees
 - **CSAT (24h)**: 64%  (7 good / 4 bad)
 - **CSAT (since launch)**: 93%  (296 good / 21 bad)
 - **New FeatureOS ideas (24h)**: 2 · **since launch**: 100
-- **Median AHT**: 166.5h · mean 194.9h (proxy: updated_at − created_at, 115 solved tickets)
+- **Median AHT**: 166.5h · mean 209.6h (proxy: updated_at − created_at, 118 solved tickets)
 
 ## 🔎 Emerging patterns to investigate
 
@@ -254,12 +254,12 @@ _Phrases appearing in 24h tickets at significantly above-baseline rates. If a ro
   - [#9186](https://tbpro.zendesk.com/agent/tickets/9186) · [closed] · 2026-09-27 · _Unable to reset password_
   - [#9199](https://tbpro.zendesk.com/agent/tickets/9199) · [closed] · 2026-09-28 · _Thundermail_
 
-### [#9810](https://tbpro.zendesk.com/agent/tickets/9810) · [hold] · [stormbox/208] Thundermail Spam Filter Does Not Recognize Emails Forwarded Through Firefox Relay.
+### [#9810](https://tbpro.zendesk.com/agent/tickets/9810) · [solved] · [stormbox/208] Thundermail Spam Filter Does Not Recognize Emails Forwarded Through Firefox Relay.
 - 🔧 GitHub: [thunderbird/stormbox#208](https://github.com/thunderbird/stormbox/issues/208) · _Thundermail Spam Filter Does Not Recognize Emails Forwarded Through Firefox Rela_
 - 5 incident(s):
   - [#9638](https://tbpro.zendesk.com/agent/tickets/9638) · [closed] · 2026-10-11 · _Mails coming from Firefox Relax are always marked as Spam_
   - [#10076](https://tbpro.zendesk.com/agent/tickets/10076) · [closed] · 2026-10-15 · _Thundermail Spam Filter Not Recognizing Firefox Relay Addresses _
-  - [#11584](https://tbpro.zendesk.com/agent/tickets/11584) · [hold] · 2026-11-22 · _Firefox Relay emails to spam_
+  - [#11584](https://tbpro.zendesk.com/agent/tickets/11584) · [solved] · 2026-11-22 · _Firefox Relay emails to spam_
   - [#11649](https://tbpro.zendesk.com/agent/tickets/11649) · [closed] · 2026-11-23 · _my relay forwarded emails keep going to junk._
   - [#11855](https://tbpro.zendesk.com/agent/tickets/11855) · [closed] · 2026-11-27 · _Firefox Relay_
 
@@ -505,17 +505,16 @@ _(none in last 24h)_
 ## Status breakdown (cumulative)
 
 - **closed**: 1507
-- **solved**: 117
-- **pending**: 77
-- **hold**: 30
+- **solved**: 120
+- **pending**: 80
+- **hold**: 28
 - **open**: 13
-- **new**: 1
 
 ## Service (cumulative)
 
-- **Account Hub**: 973
-- **Thundermail**: 637
-- **Send**: 38
+- **Account Hub**: 976
+- **Thundermail**: 638
+- **Send**: 37
 - **Appointment**: 21
 
 ## Why × How (cumulative)
@@ -524,17 +523,17 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 
 - **curious** + **explained**: 331
 - **change request** + **actioned**: 230
-- **blocked** + **explained**: 146
+- **blocked** + **explained**: 147
 - **confused** + **explained**: 143
-- **confused** + **redirected**: 97
+- **confused** + **redirected**: 98
 - **curious** + **informed**: 94
 - **confused** + **informed**: 82
 - **blocked** + **redirected**: 74
 - **blocked** + **investigated**: 73
-- **blocked** + **escalated**: 60
+- **blocked** + **escalated**: 61
 - **request** + **redirected**: 58
 - **concerned** + **explained**: 42
-- **blocked** + **informed**: 36
+- **blocked** + **informed**: 37
 - **confused** + **—**: 21
 - **change request** + **explained**: 19
 - **concerned** + **investigated**: 16
@@ -585,6 +584,13 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 
 ## Tickets in last 24h — by theme
 
+### Account access issues — Account Hub trouble — 2 tickets
+
+- **[#12965](https://tbpro.zendesk.com/agent/tickets/12965)** · forgot thunderbird email, may need to create new account  — why: **blocked** · how: **informed**
+  > Forgot thunderbird email, may need to do new email bc of hacking issues. Have my backup email to contact, and that's where I messed up
+- **[#12935](https://tbpro.zendesk.com/agent/tickets/12935)** · problemi su emais l tim ; in particolareì   [email]  non esegue linvio di messggi mentre riceve correttamenti i messagi in arrivo — why: **confused** · how: **redirected**
+  > consulenza diretta
+
 ### Subscription / billing / refund / cancel — 2 tickets
 
 - **[#12934](https://tbpro.zendesk.com/agent/tickets/12934)** · Money Back  — why: **change request** · how: **actioned**
@@ -602,11 +608,6 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - **[#12968](https://tbpro.zendesk.com/agent/tickets/12968)** · i change recovery mail adress
   > Hello, I would like to change my recovery email address to [email]. I understand that if I forget my password, I will no longer be able to recover access to my account. I accept…
 
-### Security / hacked — 1 tickets
-
-- **[#12965](https://tbpro.zendesk.com/agent/tickets/12965)** · forgot thunderbird email, may need to create new account 
-  > Forgot thunderbird email, may need to do new email bc of hacking issues. Have my backup email to contact, and that's where I messed up
-
 ### Other / uncategorized — 1 tickets
 
 - **[#12961](https://tbpro.zendesk.com/agent/tickets/12961)** · Account closure
@@ -621,11 +622,6 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 
 - **[#12951](https://tbpro.zendesk.com/agent/tickets/12951)** · Account Deletion  — why: **change request** · how: **actioned**
   > I would like to delete my account and unsubscribe from the service. Thank you.
-
-### Account access issues — Account Hub trouble — 1 tickets
-
-- **[#12935](https://tbpro.zendesk.com/agent/tickets/12935)** · problemi su emais l tim ; in particolareì   [email]  non esegue linvio di messggi mentre riceve correttamenti i messagi in arrivo — why: **confused** · how: **redirected**
-  > consulenza diretta
 
 ### Request or complaint — 1 tickets
 
@@ -652,7 +648,7 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - [12935](https://tbpro.zendesk.com/agent/tickets/12935) · [pending] · 2026-12-17T09:20 · problemi su emais l tim ; in particolareì   [email]  non esegue linvio di messggi mentre riceve corr
 - [12951](https://tbpro.zendesk.com/agent/tickets/12951) · [pending] · 2026-12-17T14:17 · Account Deletion 
 - [12961](https://tbpro.zendesk.com/agent/tickets/12961) · [open] · 2026-12-17T17:09 · Account closure
-- [12965](https://tbpro.zendesk.com/agent/tickets/12965) · [open] · 2026-12-17T17:59 · forgot thunderbird email, may need to create new account 
+- [12965](https://tbpro.zendesk.com/agent/tickets/12965) · [pending] · 2026-12-17T17:59 · forgot thunderbird email, may need to create new account 
 - [12966](https://tbpro.zendesk.com/agent/tickets/12966) · [pending] · 2026-12-17T18:07 · DNS not verifying
 - [12968](https://tbpro.zendesk.com/agent/tickets/12968) · [open] · 2026-12-17T19:00 · i change recovery mail adress
 - [12972](https://tbpro.zendesk.com/agent/tickets/12972) · [open] · 2026-12-17T20:39 · setting up my personal domain
@@ -662,9 +658,6 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - · [12476](https://tbpro.zendesk.com/agent/tickets/12476) · 2026-12-16T21:01 · Forgot username
 - · [12473](https://tbpro.zendesk.com/agent/tickets/12473) · 2026-12-16T21:01 · I accidently said I would sign up for thundermail
 - 👍 [12601](https://tbpro.zendesk.com/agent/tickets/12601) · 2026-12-16T21:01 · Mail originating at yahoo.com heading for my [domain] account is marked as undeliverable.
-- · [12533](https://tbpro.zendesk.com/agent/tickets/12533) · 2026-12-16T21:02 · Missing DKIM TXT record for [domain] causing dkim=permerror
-- · [12526](https://tbpro.zendesk.com/agent/tickets/12526) · 2026-12-16T21:02 · Registration gone awry
-- · [12252](https://tbpro.zendesk.com/agent/tickets/12252) · 2026-12-16T21:02 · Update requested for Thundermail FAQ - re: Security issues
 - 👍 [12251](https://tbpro.zendesk.com/agent/tickets/12251) · 2026-12-16T21:54 · Blank Payment Screen
 - · [12293](https://tbpro.zendesk.com/agent/tickets/12293) · 2026-12-16T22:01 · Setup custom email hosting
 - 👍 [12730](https://tbpro.zendesk.com/agent/tickets/12730) · 2026-12-16T22:47 · Filters
