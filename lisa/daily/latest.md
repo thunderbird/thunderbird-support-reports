@@ -1,6 +1,6 @@
 # Thundermail — Flight 8 Live Report · 2026-12-17
 
-_Updated: **2026-12-17 17:12 ET** · refreshes hourly_  
+_Updated: **2026-12-17 18:13 ET** · refreshes hourly_  
 _24h window: 2026-12-16T16:00 → 2026-12-17T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
@@ -9,12 +9,12 @@ Flight 8 is **day 130** of rollout — **35,000 invitees**, **1748 tickets** so 
 
 ## At a glance
 
-- **12** new tickets in last 24h · **29** solved in last 24h
+- **12** new tickets in last 24h · **28** solved in last 24h
 - **1748** tickets total since launch · contact rate **5%** of 35000 invitees
 - **CSAT (24h)**: 64%  (7 good / 4 bad)
 - **CSAT (since launch)**: 93%  (296 good / 21 bad)
 - **New FeatureOS ideas (24h)**: 2 · **since launch**: 100
-- **Median AHT**: 166.5h · mean 209.6h (proxy: updated_at − created_at, 118 solved tickets)
+- **Median AHT**: 166.4h · mean 209.5h (proxy: updated_at − created_at, 114 solved tickets)
 
 ## 🔎 Emerging patterns to investigate
 
@@ -34,7 +34,7 @@ _Phrases appearing in 24h tickets at significantly above-baseline rates. If a ro
   - [#10641](https://tbpro.zendesk.com/agent/tickets/10641) · [closed] · 2026-10-31 · _Thundermail acces_
   - [#10848](https://tbpro.zendesk.com/agent/tickets/10848) · [closed] · 2026-11-05 · _password_
   - [#12103](https://tbpro.zendesk.com/agent/tickets/12103) · [closed] · 2026-12-02 · _How do I verify my account_
-  - [#12144](https://tbpro.zendesk.com/agent/tickets/12144) · [solved] · 2026-12-03 · _Can't sign in after setting up my password_
+  - [#12144](https://tbpro.zendesk.com/agent/tickets/12144) · [closed] · 2026-12-03 · _Can't sign in after setting up my password_
 
 ### [#6905](https://tbpro.zendesk.com/agent/tickets/6905) · [closed] · [stormbox/60] Missing Custom Aliases from 'From' dropdown in Webmail
 - ✅ GitHub: [thunderbird/stormbox#60](https://github.com/thunderbird/stormbox/issues/60) · _Webmail - no mail from own domain_
@@ -504,11 +504,11 @@ _(none in last 24h)_
 
 ## Status breakdown (cumulative)
 
-- **closed**: 1507
-- **solved**: 120
-- **pending**: 80
+- **closed**: 1511
+- **solved**: 116
+- **pending**: 81
 - **hold**: 28
-- **open**: 13
+- **open**: 12
 
 ## Service (cumulative)
 
@@ -659,7 +659,6 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - · [12473](https://tbpro.zendesk.com/agent/tickets/12473) · 2026-12-16T21:01 · I accidently said I would sign up for thundermail
 - 👍 [12601](https://tbpro.zendesk.com/agent/tickets/12601) · 2026-12-16T21:01 · Mail originating at yahoo.com heading for my [domain] account is marked as undeliverable.
 - 👍 [12251](https://tbpro.zendesk.com/agent/tickets/12251) · 2026-12-16T21:54 · Blank Payment Screen
-- · [12293](https://tbpro.zendesk.com/agent/tickets/12293) · 2026-12-16T22:01 · Setup custom email hosting
 - 👍 [12730](https://tbpro.zendesk.com/agent/tickets/12730) · 2026-12-16T22:47 · Filters
 - · [12516](https://tbpro.zendesk.com/agent/tickets/12516) · 2026-12-16T23:01 · Passwort Änderung
 - · [11751](https://tbpro.zendesk.com/agent/tickets/11751) · 2026-12-16T23:01 · Feedback - Saving Contacts
