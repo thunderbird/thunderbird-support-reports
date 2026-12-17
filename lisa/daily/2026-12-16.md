@@ -1,6 +1,6 @@
 # Thundermail — Flight 8 Live Report · 2026-12-16
 
-_Updated: **2026-12-16 18:12 ET** · refreshes hourly_  
+_Updated: **2026-12-16 19:31 ET** · refreshes hourly_  
 _24h window: 2026-12-15T16:00 → 2026-12-16T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
@@ -494,8 +494,8 @@ Do I need this?  Cost too high.  In nursing home.  0 income._
 - **solved**: 132
 - **pending**: 68
 - **hold**: 32
-- **open**: 10
-- **new**: 3
+- **open**: 11
+- **new**: 2
 
 ## Service (cumulative)
 
@@ -511,7 +511,7 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - **curious** + **explained**: 330
 - **change request** + **actioned**: 227
 - **blocked** + **explained**: 145
-- **confused** + **explained**: 142
+- **confused** + **explained**: 143
 - **confused** + **redirected**: 95
 - **curious** + **informed**: 94
 - **confused** + **informed**: 82
@@ -589,19 +589,19 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - **[#12850](https://tbpro.zendesk.com/agent/tickets/12850)** · Thundermail invite  — why: **curious** · how: **explained**
   > Attempting to complete payment for my invite and it's saying the account doesn't exist, password reset also does not work.
 
-### Email Protocols (IMAP/SMTP/POP) — 2 tickets
-
-- **[#12904](https://tbpro.zendesk.com/agent/tickets/12904)** · Documentation and POP3
-  > I wondered if there was any documentation for Thundermail. Maybe no one reads anymore so documentation is no longer created. Also, I wondered if it's possible to use Thundermail…
-- **[#12818](https://tbpro.zendesk.com/agent/tickets/12818)** · Thunderbird Account Questions — why: **curious** · how: **informed**
-  > 1. Your invitation to join Thunderbird suggests I can use my own domain name ("[domain].au"), but on signing up I only see the details for a Thunderbird account. When / where can…
-
 ### Thunderbird for Android + Thundermail — 2 tickets
 
 - **[#12870](https://tbpro.zendesk.com/agent/tickets/12870)** · Can not add email to phone or log in
   > Please can you help me gain access to my email account on my phone
 - **[#12866](https://tbpro.zendesk.com/agent/tickets/12866)** · Address book — why: **curious** · how: **n/a**
   > Hi, Is there any way to have an adress book in Thunderbird android? Thanks
+
+### Email Protocols (IMAP/SMTP/POP) — 2 tickets
+
+- **[#12904](https://tbpro.zendesk.com/agent/tickets/12904)** · Documentation and POP3 — why: **confused** · how: **explained**
+  > I wondered if there was any documentation for Thundermail. Maybe no one reads anymore so documentation is no longer created. Also, I wondered if it's possible to use Thundermail…
+- **[#12818](https://tbpro.zendesk.com/agent/tickets/12818)** · Thunderbird Account Questions — why: **curious** · how: **informed**
+  > 1. Your invitation to join Thunderbird suggests I can use my own domain name ("[domain].au"), but on signing up I only see the details for a Thunderbird account. When / where can…
 
 ### Privacy / data / jurisdiction concerns — 1 tickets
 
@@ -655,7 +655,7 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - [12889](https://tbpro.zendesk.com/agent/tickets/12889) · [pending] · 2026-12-16T15:36 · Can i pay month not year ?
 - [12893](https://tbpro.zendesk.com/agent/tickets/12893) · [pending] · 2026-12-16T16:00 · Delete account
 - [12902](https://tbpro.zendesk.com/agent/tickets/12902) · [pending] · 2026-12-16T18:26 · Transfering existing email addresses from a 3rd party (@[domain])
-- [12904](https://tbpro.zendesk.com/agent/tickets/12904) · [open] · 2026-12-16T18:48 · Documentation and POP3
+- [12904](https://tbpro.zendesk.com/agent/tickets/12904) · [pending] · 2026-12-16T18:48 · Documentation and POP3
 - [12909](https://tbpro.zendesk.com/agent/tickets/12909) · [open] · 2026-12-16T20:25 · File sharing, drop box
 
 ## Solved — last 24h
