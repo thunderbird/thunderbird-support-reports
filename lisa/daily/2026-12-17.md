@@ -1,22 +1,22 @@
 # Thundermail — Flight 8 Live Report · 2026-12-17
 
-_Updated: **2026-12-17 11:16 ET** · refreshes hourly_  
+_Updated: **2026-12-17 12:14 ET** · refreshes hourly_  
 _24h window: 2026-12-16T16:00 → 2026-12-17T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
 
-Flight 8 is **day 130** of rollout — **35,000 invitees**, **1739 tickets** so far (5.0% contact rate). CSAT since launch: **94%**. Top theme: **Aliases**. **27 known problem(s)** being tracked.
+Flight 8 is **day 130** of rollout — **35,000 invitees**, **1740 tickets** so far (5.0% contact rate). CSAT since launch: **94%**. Top theme: **Aliases**. **27 known problem(s)** being tracked.
 
 ## At a glance
 
-- **7** new tickets in last 24h · **25** solved in last 24h
-- **1739** tickets total since launch · contact rate **5%** of 35000 invitees
+- **8** new tickets in last 24h · **28** solved in last 24h
+- **1740** tickets total since launch · contact rate **5%** of 35000 invitees
 - **CSAT (24h)**: 71%  (5 good / 2 bad)
 - **CSAT (since launch)**: 94%  (296 good / 20 bad)
 - **New FeatureOS ideas (24h)**: 2 · **since launch**: 100
-- **Median AHT**: 170.3h · mean 200.4h (proxy: updated_at − created_at, 130 solved tickets)
+- **Median AHT**: 169.8h · mean 198.7h (proxy: updated_at − created_at, 130 solved tickets)
 
-## Known problems — 27 problem(s), 243 incident(s)
+## Known problems — 27 problem(s), 244 incident(s)
 
 ### [#6712](https://tbpro.zendesk.com/agent/tickets/6712) · [hold] · [Tracker] Who did we have to manually verify email for?
 - 🔧 GitHub: [thunderbird/mailstrom#255](https://github.com/thunderbird/mailstrom/issues/255) · _Reach out to Mailfence to delist our sending IPs_
@@ -36,7 +36,7 @@ Flight 8 is **day 130** of rollout — **35,000 invitees**, **1739 tickets** so 
   - [#7714](https://tbpro.zendesk.com/agent/tickets/7714) · [closed] · 2026-08-17 · _Unable to Send From Custom Domain in Thundermail Webmail_
 
 ### [#7053](https://tbpro.zendesk.com/agent/tickets/7053) · [hold] · [Tracker] Account refunded and canceled, purge queue
-- 168 incident(s):
+- 169 incident(s):
   - [#7558](https://tbpro.zendesk.com/agent/tickets/7558) · [closed] · 2026-08-10 · _Delete Account and Refund Request_
   - [#7572](https://tbpro.zendesk.com/agent/tickets/7572) · [closed] · 2026-08-10 · _Refund request_
   - [#7580](https://tbpro.zendesk.com/agent/tickets/7580) · [closed] · 2026-08-10 · _Refund and account deletion_
@@ -205,6 +205,7 @@ Flight 8 is **day 130** of rollout — **35,000 invitees**, **1739 tickets** so 
   - [#12585](https://tbpro.zendesk.com/agent/tickets/12585) · [pending] · 2026-12-13 · _Cancel refund _
   - [#12597](https://tbpro.zendesk.com/agent/tickets/12597) · [pending] · 2026-12-13 · _Refund of Thundermail_
   - [#12724](https://tbpro.zendesk.com/agent/tickets/12724) · [pending] · 2026-12-14 · _refund subscription_
+  - [#12934](https://tbpro.zendesk.com/agent/tickets/12934) · [pending] · 2026-12-17 · _Money Back _
 
 ### [#8686](https://tbpro.zendesk.com/agent/tickets/8686) · [solved] · [stormbox/131] Aliases are not tied to JMAP identities
 - ✅ GitHub: [thunderbird/stormbox#131](https://github.com/thunderbird/stormbox/issues/131) · _Aliases are not tied to JMAP identities_
@@ -493,15 +494,15 @@ _(none in last 24h)_
 
 ## Status breakdown (cumulative)
 
-- **closed**: 1491
+- **closed**: 1492
 - **solved**: 132
-- **pending**: 66
+- **pending**: 68
 - **hold**: 31
-- **open**: 19
+- **open**: 17
 
 ## Service (cumulative)
 
-- **Account Hub**: 966
+- **Account Hub**: 968
 - **Thundermail**: 637
 - **Send**: 37
 - **Appointment**: 21
@@ -511,7 +512,7 @@ _(none in last 24h)_
 _How the user arrived (why) and how we resolved it (how) — agent-assigned per ticket._
 
 - **curious** + **explained**: 330
-- **change request** + **actioned**: 228
+- **change request** + **actioned**: 229
 - **blocked** + **explained**: 146
 - **confused** + **explained**: 143
 - **confused** + **redirected**: 95
@@ -525,8 +526,8 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - **blocked** + **informed**: 36
 - **confused** + **—**: 21
 - **change request** + **explained**: 19
+- **concerned** + **investigated**: 16
 - **blocked** + **—**: 15
-- **concerned** + **investigated**: 15
 - **request** + **explained**: 13
 - **concerned** + **—**: 12
 - **blocked** + **actioned**: 12
@@ -573,8 +574,10 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 
 ## Tickets in last 24h — by theme
 
-### Other / uncategorized — 2 tickets
+### Other / uncategorized — 3 tickets
 
+- **[#12961](https://tbpro.zendesk.com/agent/tickets/12961)** · Account closure
+  > Hello. I’d like to close this account at your earliest convenience. Thank you.
 - **[#12935](https://tbpro.zendesk.com/agent/tickets/12935)** · problemi su emais l tim ; in particolareì   [email]  non esegue linvio di messggi mentre riceve correttamenti i messagi in arrivo
   > consulenza diretta
 - **[#12929](https://tbpro.zendesk.com/agent/tickets/12929)** · How bout a 1 button, copy contacts from thunderbird?
@@ -582,7 +585,7 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 
 ### Subscription / billing / refund / cancel — 2 tickets
 
-- **[#12934](https://tbpro.zendesk.com/agent/tickets/12934)** · Money Back 
+- **[#12934](https://tbpro.zendesk.com/agent/tickets/12934)** · Money Back  — why: **change request** · how: **actioned**
   > Delete my account and return my payment.
 - **[#12921](https://tbpro.zendesk.com/agent/tickets/12921)** · Custom Domain Set up Issues — why: **blocked** · how: **explained**
   > Hello there, I am having trouble setting up my first Custom Domain and spent a good portion of yesterday trying to figure it out with the Domains at Cost support ticket. When…
@@ -594,7 +597,7 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 
 ### Appointment / calendar — 1 tickets
 
-- **[#12922](https://tbpro.zendesk.com/agent/tickets/12922)** · Caldav Connection 
+- **[#12922](https://tbpro.zendesk.com/agent/tickets/12922)** · Caldav Connection  — why: **concerned** · how: **investigated**
   > I have tried removing a connection but it won't go away. "The connection to the CalDAV server could not be established. Please reconnect or remove the account."
 
 ### Pricing / monthly plan / free tier — 1 tickets
@@ -605,12 +608,13 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 ## New tickets — last 24h
 
 - [12914](https://tbpro.zendesk.com/agent/tickets/12914) · [pending] · 2026-12-16T21:29 · Change Billing Email to My Thundermail Address
-- [12921](https://tbpro.zendesk.com/agent/tickets/12921) · [open] · 2026-12-16T22:33 · Custom Domain Set up Issues
-- [12922](https://tbpro.zendesk.com/agent/tickets/12922) · [open] · 2026-12-16T22:45 · Caldav Connection 
+- [12921](https://tbpro.zendesk.com/agent/tickets/12921) · [solved] · 2026-12-16T22:33 · Custom Domain Set up Issues
+- [12922](https://tbpro.zendesk.com/agent/tickets/12922) · [pending] · 2026-12-16T22:45 · Caldav Connection 
 - [12929](https://tbpro.zendesk.com/agent/tickets/12929) · [open] · 2026-12-17T07:39 · How bout a 1 button, copy contacts from thunderbird?
-- [12934](https://tbpro.zendesk.com/agent/tickets/12934) · [open] · 2026-12-17T09:16 · Money Back 
+- [12934](https://tbpro.zendesk.com/agent/tickets/12934) · [pending] · 2026-12-17T09:16 · Money Back 
 - [12935](https://tbpro.zendesk.com/agent/tickets/12935) · [open] · 2026-12-17T09:20 · problemi su emais l tim ; in particolareì   [email]  non esegue linvio di messggi mentre riceve corr
 - [12951](https://tbpro.zendesk.com/agent/tickets/12951) · [open] · 2026-12-17T14:17 · Account Deletion 
+- [12961](https://tbpro.zendesk.com/agent/tickets/12961) · [open] · 2026-12-17T17:09 · Account closure
 
 ## Solved — last 24h
 
@@ -639,6 +643,9 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - · [12557](https://tbpro.zendesk.com/agent/tickets/12557) · 2026-12-17T15:22 · Custom domain DNS test failures
 - · [12539](https://tbpro.zendesk.com/agent/tickets/12539) · 2026-12-17T16:01 · 技術士
 - · [12543](https://tbpro.zendesk.com/agent/tickets/12543) · 2026-12-17T16:06 · Cannot send from my Catch-All alias anymore
+- · [12921](https://tbpro.zendesk.com/agent/tickets/12921) · 2026-12-17T16:31 · Custom Domain Set up Issues
+- · [12763](https://tbpro.zendesk.com/agent/tickets/12763) · 2026-12-17T17:01 · new identity now not working
+- · [12541](https://tbpro.zendesk.com/agent/tickets/12541) · 2026-12-17T17:01 · Account Deletion
 
 ---
 _**Legend:** 🔎 emerging pattern · 🔧 open GitHub issue · ✅ closed GitHub issue · 🔗 linked issue · 👍 positive CSAT · 👎 negative CSAT_
