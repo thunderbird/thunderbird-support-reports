@@ -1,16 +1,16 @@
 # Thundermail — Flight 8 Live Report · 2026-12-17
 
-_Updated: **2026-12-17 02:15 ET** · refreshes hourly_  
+_Updated: **2026-12-17 03:18 ET** · refreshes hourly_  
 _24h window: 2026-12-16T16:00 → 2026-12-17T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
 
-Flight 8 is **day 130** of rollout — **35,000 invitees**, **1735 tickets** so far (5.0% contact rate). CSAT since launch: **94%**. Top theme: **Aliases**. **27 known problem(s)** being tracked.
+Flight 8 is **day 130** of rollout — **35,000 invitees**, **1736 tickets** so far (5.0% contact rate). CSAT since launch: **94%**. Top theme: **Aliases**. **27 known problem(s)** being tracked.
 
 ## At a glance
 
-- **3** new tickets in last 24h · **23** solved in last 24h
-- **1735** tickets total since launch · contact rate **5%** of 35000 invitees
+- **4** new tickets in last 24h · **23** solved in last 24h
+- **1736** tickets total since launch · contact rate **5%** of 35000 invitees
 - **CSAT (24h)**: 80%  (4 good / 1 bad)
 - **CSAT (since launch)**: 94%  (296 good / 19 bad)
 - **New FeatureOS ideas (24h)**: 1 · **since launch**: 100
@@ -491,15 +491,15 @@ _(none in last 24h)_
 
 - **closed**: 1490
 - **solved**: 132
-- **pending**: 68
+- **pending**: 67
 - **hold**: 32
-- **open**: 11
-- **new**: 2
+- **open**: 12
+- **new**: 3
 
 ## Service (cumulative)
 
 - **Account Hub**: 966
-- **Thundermail**: 635
+- **Thundermail**: 636
 - **Send**: 37
 - **Appointment**: 21
 
@@ -570,26 +570,32 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 
 ## Tickets in last 24h — by theme
 
+### Other / uncategorized — 1 tickets
+
+- **[#12929](https://tbpro.zendesk.com/agent/tickets/12929)** · How bout a 1 button, copy contacts from thunderbird?
+  > A 1 button "copy all" contacts from thunderbird, or even better yet copy all contacts, folders, filters, etc. From thunderbird to thundermail, sure would make life easier for…
+
 ### Appointment / calendar — 1 tickets
 
 - **[#12922](https://tbpro.zendesk.com/agent/tickets/12922)** · Caldav Connection 
   > I have tried removing a connection but it won't go away. "The connection to the CalDAV server could not be established. Please reconnect or remove the account."
-
-### Pricing / monthly plan / free tier — 1 tickets
-
-- **[#12914](https://tbpro.zendesk.com/agent/tickets/12914)** · Change Billing Email to My Thundermail Address
-  > Hello, I would like to replace my current Paddle billing email address ([email]) with my newly created Thundermail email address. New email address: [email] Please ensure that my…
 
 ### Subscription / billing / refund / cancel — 1 tickets
 
 - **[#12921](https://tbpro.zendesk.com/agent/tickets/12921)** · Custom Domain Set up Issues — why: **blocked** · how: **explained**
   > Hello there, I am having trouble setting up my first Custom Domain and spent a good portion of yesterday trying to figure it out with the Domains at Cost support ticket. When…
 
+### Pricing / monthly plan / free tier — 1 tickets
+
+- **[#12914](https://tbpro.zendesk.com/agent/tickets/12914)** · Change Billing Email to My Thundermail Address
+  > Hello, I would like to replace my current Paddle billing email address ([email]) with my newly created Thundermail email address. New email address: [email] Please ensure that my…
+
 ## New tickets — last 24h
 
 - [12914](https://tbpro.zendesk.com/agent/tickets/12914) · [new] · 2026-12-16T21:29 · Change Billing Email to My Thundermail Address
-- [12921](https://tbpro.zendesk.com/agent/tickets/12921) · [pending] · 2026-12-16T22:33 · Custom Domain Set up Issues
+- [12921](https://tbpro.zendesk.com/agent/tickets/12921) · [open] · 2026-12-16T22:33 · Custom Domain Set up Issues
 - [12922](https://tbpro.zendesk.com/agent/tickets/12922) · [new] · 2026-12-16T22:45 · Caldav Connection 
+- [12929](https://tbpro.zendesk.com/agent/tickets/12929) · [new] · 2026-12-17T07:39 · How bout a 1 button, copy contacts from thunderbird?
 
 ## Solved — last 24h
 
