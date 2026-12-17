@@ -1,6 +1,6 @@
 # Thundermail — Flight 8 Live Report · 2026-12-17
 
-_Updated: **2026-12-17 14:12 ET** · refreshes hourly_  
+_Updated: **2026-12-17 15:15 ET** · refreshes hourly_  
 _24h window: 2026-12-16T16:00 → 2026-12-17T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
@@ -9,12 +9,12 @@ Flight 8 is **day 130** of rollout — **35,000 invitees**, **1743 tickets** so 
 
 ## At a glance
 
-- **11** new tickets in last 24h · **32** solved in last 24h
+- **11** new tickets in last 24h · **33** solved in last 24h
 - **1743** tickets total since launch · contact rate **5%** of 35000 invitees
-- **CSAT (24h)**: 67%  (6 good / 3 bad)
+- **CSAT (24h)**: 64%  (7 good / 4 bad)
 - **CSAT (since launch)**: 93%  (296 good / 21 bad)
 - **New FeatureOS ideas (24h)**: 2 · **since launch**: 100
-- **Median AHT**: 168.7h · mean 196.1h (proxy: updated_at − created_at, 123 solved tickets)
+- **Median AHT**: 166.6h · mean 194.2h (proxy: updated_at − created_at, 119 solved tickets)
 
 ## 🔎 Emerging patterns to investigate
 
@@ -444,8 +444,6 @@ Wenn ich da das gleiche Passwort verwenden, wie bei Thunderbird auf dem Mac-PC, 
 Danke für Ihr Hilfe. 
 Mfg
 Henning Gerken_
-- 👎 [11914](https://tbpro.zendesk.com/agent/tickets/11914) · _comment retouver mot de passe_  
-  - Reason: **My issue wasn't resolved** · Comment: _Bonjour. Je sais pas installé j'ai perdu mon mot de passe Merci de m'aider_
 - 👎 [11798](https://tbpro.zendesk.com/agent/tickets/11798) · _Inundaed by emails_  
   - Reason: **Other (please share more)** · Comment: _Hi there,
 
@@ -459,6 +457,8 @@ I'm now prepared to give you a more explicit description of my main Thunderbird 
 Question is: now the ticket is closed, where do I send this?
 
 Thanks, [name]_
+- 👎 [11914](https://tbpro.zendesk.com/agent/tickets/11914) · _comment retouver mot de passe_  
+  - Reason: **My issue wasn't resolved** · Comment: _Bonjour. Je sais pas installé j'ai perdu mon mot de passe Merci de m'aider_
 - 👎 [11549](https://tbpro.zendesk.com/agent/tickets/11549) · _CalDAV-Synchronisierung fehlerhaft – Thunderbird, DAVx⁵ und Appointment_  
   - Reason: **My issue wasn't resolved** · Comment: _musste mir alleine helfen und ein anderem weg nehmen aber das problem wurde nicht gelösst und es hat sich auch keiner gemeldet._
 - 👎 [11346](https://tbpro.zendesk.com/agent/tickets/11346) · _How Can I create a Contact List like for a mailing list for a club?_  
@@ -504,15 +504,15 @@ _(none in last 24h)_
 
 ## Status breakdown (cumulative)
 
-- **closed**: 1500
-- **solved**: 125
-- **pending**: 74
+- **closed**: 1504
+- **solved**: 121
+- **pending**: 78
 - **hold**: 31
-- **open**: 13
+- **open**: 9
 
 ## Service (cumulative)
 
-- **Account Hub**: 971
+- **Account Hub**: 972
 - **Thundermail**: 637
 - **Send**: 38
 - **Appointment**: 21
@@ -525,11 +525,11 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - **change request** + **actioned**: 230
 - **blocked** + **explained**: 146
 - **confused** + **explained**: 143
-- **confused** + **redirected**: 96
+- **confused** + **redirected**: 97
 - **curious** + **informed**: 94
 - **confused** + **informed**: 82
 - **blocked** + **redirected**: 74
-- **blocked** + **investigated**: 72
+- **blocked** + **investigated**: 73
 - **blocked** + **escalated**: 60
 - **request** + **redirected**: 58
 - **concerned** + **explained**: 42
@@ -596,11 +596,6 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - **[#12968](https://tbpro.zendesk.com/agent/tickets/12968)** · i change recovery mail adress
   > Hello, I would like to change my recovery email address to [email]. I understand that if I forget my password, I will no longer be able to recover access to my account. I accept…
 
-### Custom domain / DKIM / DNS — 1 tickets
-
-- **[#12966](https://tbpro.zendesk.com/agent/tickets/12966)** · DNS not verifying
-  > I’ve updated my custom dns, it ls been about 12 hours with no verification, says it’s missing. I’ve also noticed that the values include periods at the end of .com on a lot of the…
-
 ### Security / hacked — 1 tickets
 
 - **[#12965](https://tbpro.zendesk.com/agent/tickets/12965)** · forgot thunderbird email, may need to create new account 
@@ -610,6 +605,11 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 
 - **[#12961](https://tbpro.zendesk.com/agent/tickets/12961)** · Account closure
   > Hello. I’d like to close this account at your earliest convenience. Thank you.
+
+### Custom domain / DKIM / DNS — 1 tickets
+
+- **[#12966](https://tbpro.zendesk.com/agent/tickets/12966)** · DNS not verifying — why: **blocked** · how: **investigated**
+  > I’ve updated my custom dns, it ls been about 12 hours with no verification, says it’s missing. I’ve also noticed that the values include periods at the end of .com on a lot of the…
 
 ### Privacy / data / jurisdiction concerns — 1 tickets
 
@@ -647,7 +647,7 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - [12951](https://tbpro.zendesk.com/agent/tickets/12951) · [pending] · 2026-12-17T14:17 · Account Deletion 
 - [12961](https://tbpro.zendesk.com/agent/tickets/12961) · [open] · 2026-12-17T17:09 · Account closure
 - [12965](https://tbpro.zendesk.com/agent/tickets/12965) · [open] · 2026-12-17T17:59 · forgot thunderbird email, may need to create new account 
-- [12966](https://tbpro.zendesk.com/agent/tickets/12966) · [open] · 2026-12-17T18:07 · DNS not verifying
+- [12966](https://tbpro.zendesk.com/agent/tickets/12966) · [pending] · 2026-12-17T18:07 · DNS not verifying
 - [12968](https://tbpro.zendesk.com/agent/tickets/12968) · [open] · 2026-12-17T19:00 · i change recovery mail adress
 
 ## Solved — last 24h
@@ -684,6 +684,7 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - · [12542](https://tbpro.zendesk.com/agent/tickets/12542) · 2026-12-17T18:19 · Depuis hier, l'appli réclame le mot de passe de mon adresse de courrier principale (ci-dessus). Refu
 - · [12514](https://tbpro.zendesk.com/agent/tickets/12514) · 2026-12-17T19:01 · No puedo verificar mi correo de thundermail
 - · [12087](https://tbpro.zendesk.com/agent/tickets/12087) · 2026-12-17T19:05 · [thunderbird-accounts/1542] Fix sending from addresses covered by a catchall/wildcard
+- · [12469](https://tbpro.zendesk.com/agent/tickets/12469) · 2026-12-17T20:02 · Custom domain for family setup
 
 ---
 _**Legend:** 🔎 emerging pattern · 🔧 open GitHub issue · ✅ closed GitHub issue · 🔗 linked issue · 👍 positive CSAT · 👎 negative CSAT_
