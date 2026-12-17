@@ -1,20 +1,20 @@
 # Thundermail — Flight 8 Live Report · 2026-12-17
 
-_Updated: **2026-12-17 04:15 ET** · refreshes hourly_  
+_Updated: **2026-12-17 05:13 ET** · refreshes hourly_  
 _24h window: 2026-12-16T16:00 → 2026-12-17T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
 
-Flight 8 is **day 130** of rollout — **35,000 invitees**, **1736 tickets** so far (5.0% contact rate). CSAT since launch: **94%**. Top theme: **Aliases**. **27 known problem(s)** being tracked.
+Flight 8 is **day 130** of rollout — **35,000 invitees**, **1739 tickets** so far (5.0% contact rate). CSAT since launch: **94%**. Top theme: **Aliases**. **27 known problem(s)** being tracked.
 
 ## At a glance
 
-- **4** new tickets in last 24h · **23** solved in last 24h
-- **1736** tickets total since launch · contact rate **5%** of 35000 invitees
+- **7** new tickets in last 24h · **22** solved in last 24h
+- **1739** tickets total since launch · contact rate **5%** of 35000 invitees
 - **CSAT (24h)**: 80%  (4 good / 1 bad)
 - **CSAT (since launch)**: 94%  (296 good / 19 bad)
 - **New FeatureOS ideas (24h)**: 1 · **since launch**: 100
-- **Median AHT**: 171.3h · mean 201.6h (proxy: updated_at − created_at, 130 solved tickets)
+- **Median AHT**: 171.9h · mean 202.2h (proxy: updated_at − created_at, 129 solved tickets)
 
 ## Known problems — 27 problem(s), 243 incident(s)
 
@@ -490,11 +490,11 @@ _(none in last 24h)_
 ## Status breakdown (cumulative)
 
 - **closed**: 1490
-- **solved**: 132
+- **solved**: 131
 - **pending**: 67
 - **hold**: 31
-- **open**: 13
-- **new**: 3
+- **open**: 14
+- **new**: 6
 
 ## Service (cumulative)
 
@@ -570,20 +570,26 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 
 ## Tickets in last 24h — by theme
 
-### Other / uncategorized — 1 tickets
+### Other / uncategorized — 3 tickets
 
+- **[#12936](https://tbpro.zendesk.com/agent/tickets/12936)** · funzionamento email ; ad esempio la mia mail [email] -  in essere da tanti anni - riceve regolarmente i messaggi in arrivo , ma non invia  i messagi da spedire da spedire
+  > consulenza telefonica o diretta a casa (indicare condizioni e costi)
+- **[#12935](https://tbpro.zendesk.com/agent/tickets/12935)** · problemi su emais l tim ; in particolareì   [email]  non esegue linvio di messggi mentre riceve correttamenti i messagi in arrivo
+  > consulenza diretta
 - **[#12929](https://tbpro.zendesk.com/agent/tickets/12929)** · How bout a 1 button, copy contacts from thunderbird?
   > A 1 button "copy all" contacts from thunderbird, or even better yet copy all contacts, folders, filters, etc. From thunderbird to thundermail, sure would make life easier for…
+
+### Subscription / billing / refund / cancel — 2 tickets
+
+- **[#12934](https://tbpro.zendesk.com/agent/tickets/12934)** · Money Back 
+  > Delete my account and return my payment.
+- **[#12921](https://tbpro.zendesk.com/agent/tickets/12921)** · Custom Domain Set up Issues — why: **blocked** · how: **explained**
+  > Hello there, I am having trouble setting up my first Custom Domain and spent a good portion of yesterday trying to figure it out with the Domains at Cost support ticket. When…
 
 ### Appointment / calendar — 1 tickets
 
 - **[#12922](https://tbpro.zendesk.com/agent/tickets/12922)** · Caldav Connection 
   > I have tried removing a connection but it won't go away. "The connection to the CalDAV server could not be established. Please reconnect or remove the account."
-
-### Subscription / billing / refund / cancel — 1 tickets
-
-- **[#12921](https://tbpro.zendesk.com/agent/tickets/12921)** · Custom Domain Set up Issues — why: **blocked** · how: **explained**
-  > Hello there, I am having trouble setting up my first Custom Domain and spent a good portion of yesterday trying to figure it out with the Domains at Cost support ticket. When…
 
 ### Pricing / monthly plan / free tier — 1 tickets
 
@@ -596,6 +602,9 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - [12921](https://tbpro.zendesk.com/agent/tickets/12921) · [open] · 2026-12-16T22:33 · Custom Domain Set up Issues
 - [12922](https://tbpro.zendesk.com/agent/tickets/12922) · [new] · 2026-12-16T22:45 · Caldav Connection 
 - [12929](https://tbpro.zendesk.com/agent/tickets/12929) · [new] · 2026-12-17T07:39 · How bout a 1 button, copy contacts from thunderbird?
+- [12934](https://tbpro.zendesk.com/agent/tickets/12934) · [new] · 2026-12-17T09:16 · Money Back 
+- [12935](https://tbpro.zendesk.com/agent/tickets/12935) · [new] · 2026-12-17T09:20 · problemi su emais l tim ; in particolareì   [email]  non esegue linvio di messggi mentre riceve corr
+- [12936](https://tbpro.zendesk.com/agent/tickets/12936) · [new] · 2026-12-17T09:34 · funzionamento email ; ad esempio la mia mail [email] -  in essere da tanti anni - riceve regolarment
 
 ## Solved — last 24h
 
@@ -606,7 +615,6 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - · [12533](https://tbpro.zendesk.com/agent/tickets/12533) · 2026-12-16T21:02 · Missing DKIM TXT record for [domain] causing dkim=permerror
 - · [12526](https://tbpro.zendesk.com/agent/tickets/12526) · 2026-12-16T21:02 · Registration gone awry
 - · [12252](https://tbpro.zendesk.com/agent/tickets/12252) · 2026-12-16T21:02 · Update requested for Thundermail FAQ - re: Security issues
-- · [12542](https://tbpro.zendesk.com/agent/tickets/12542) · 2026-12-16T21:48 · Depuis hier, l'appli réclame le mot de passe de mon adresse de courrier principale (ci-dessus). Refu
 - 👍 [12251](https://tbpro.zendesk.com/agent/tickets/12251) · 2026-12-16T21:54 · Blank Payment Screen
 - · [12293](https://tbpro.zendesk.com/agent/tickets/12293) · 2026-12-16T22:01 · Setup custom email hosting
 - 👍 [12730](https://tbpro.zendesk.com/agent/tickets/12730) · 2026-12-16T22:47 · Filters
