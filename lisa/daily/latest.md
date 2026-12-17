@@ -1,20 +1,20 @@
 # Thundermail — Flight 8 Live Report · 2026-12-17
 
-_Updated: **2026-12-17 15:15 ET** · refreshes hourly_  
+_Updated: **2026-12-17 16:14 ET** · refreshes hourly_  
 _24h window: 2026-12-16T16:00 → 2026-12-17T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
 
-Flight 8 is **day 130** of rollout — **35,000 invitees**, **1743 tickets** so far (5.0% contact rate). CSAT since launch: **93%**. Top theme: **Aliases**. **27 known problem(s)** being tracked.
+Flight 8 is **day 130** of rollout — **35,000 invitees**, **1745 tickets** so far (5.0% contact rate). CSAT since launch: **93%**. Top theme: **Aliases**. **27 known problem(s)** being tracked.
 
 ## At a glance
 
-- **11** new tickets in last 24h · **33** solved in last 24h
-- **1743** tickets total since launch · contact rate **5%** of 35000 invitees
+- **12** new tickets in last 24h · **32** solved in last 24h
+- **1745** tickets total since launch · contact rate **5%** of 35000 invitees
 - **CSAT (24h)**: 64%  (7 good / 4 bad)
 - **CSAT (since launch)**: 93%  (296 good / 21 bad)
 - **New FeatureOS ideas (24h)**: 2 · **since launch**: 100
-- **Median AHT**: 166.6h · mean 194.2h (proxy: updated_at − created_at, 119 solved tickets)
+- **Median AHT**: 166.5h · mean 194.9h (proxy: updated_at − created_at, 115 solved tickets)
 
 ## 🔎 Emerging patterns to investigate
 
@@ -310,7 +310,7 @@ _Phrases appearing in 24h tickets at significantly above-baseline rates. If a ro
   - [#11573](https://tbpro.zendesk.com/agent/tickets/11573) · [closed] · 2026-11-22 · _Cannot create [email] or a catch-all - "You cannot use this email address", while other aliases on the same domain work_
   - [#11678](https://tbpro.zendesk.com/agent/tickets/11678) · [closed] · 2026-11-24 · _After recent maintenance can't send emails from Thunderbird (desktop, Android)_
 
-### [#11632](https://tbpro.zendesk.com/agent/tickets/11632) · [hold] · [thunderbird-accounts/#1507] Cannot create a new catch-all account or see existing catch-all
+### [#11632](https://tbpro.zendesk.com/agent/tickets/11632) · [open] · [thunderbird-accounts/#1507] Cannot create a new catch-all account or see existing catch-all
 - ✅ GitHub: [thunderbird/thunderbird-accounts#1507](https://github.com/thunderbird/thunderbird-accounts/issues/1507) · _Stalwart Upgrade: Adding catch-all fails_
 - 9 incident(s):
   - [#11521](https://tbpro.zendesk.com/agent/tickets/11521) · [closed] · 2026-11-20 · _can't add my main email address_
@@ -504,15 +504,16 @@ _(none in last 24h)_
 
 ## Status breakdown (cumulative)
 
-- **closed**: 1504
-- **solved**: 121
-- **pending**: 78
-- **hold**: 31
-- **open**: 9
+- **closed**: 1507
+- **solved**: 117
+- **pending**: 77
+- **hold**: 30
+- **open**: 13
+- **new**: 1
 
 ## Service (cumulative)
 
-- **Account Hub**: 972
+- **Account Hub**: 973
 - **Thundermail**: 637
 - **Send**: 38
 - **Appointment**: 21
@@ -591,6 +592,11 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - **[#12921](https://tbpro.zendesk.com/agent/tickets/12921)** · Custom Domain Set up Issues — why: **blocked** · how: **explained**
   > Hello there, I am having trouble setting up my first Custom Domain and spent a good portion of yesterday trying to figure it out with the Domains at Cost support ticket. When…
 
+### Email migration / import — 1 tickets
+
+- **[#12972](https://tbpro.zendesk.com/agent/tickets/12972)** · setting up my personal domain
+  > I am trying to move my personal domain to Thundermail, and say goodbye to my shared hosting. There are a *lot* of dns entries to make, and the first time I tried, I failed. I'd…
+
 ### Account access issues — 1 tickets
 
 - **[#12968](https://tbpro.zendesk.com/agent/tickets/12968)** · i change recovery mail adress
@@ -606,7 +612,7 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - **[#12961](https://tbpro.zendesk.com/agent/tickets/12961)** · Account closure
   > Hello. I’d like to close this account at your earliest convenience. Thank you.
 
-### Custom domain / DKIM / DNS — 1 tickets
+### Aliases — 1 tickets
 
 - **[#12966](https://tbpro.zendesk.com/agent/tickets/12966)** · DNS not verifying — why: **blocked** · how: **investigated**
   > I’ve updated my custom dns, it ls been about 12 hours with no verification, says it’s missing. I’ve also noticed that the values include periods at the end of .com on a lot of the…
@@ -649,6 +655,7 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - [12965](https://tbpro.zendesk.com/agent/tickets/12965) · [open] · 2026-12-17T17:59 · forgot thunderbird email, may need to create new account 
 - [12966](https://tbpro.zendesk.com/agent/tickets/12966) · [pending] · 2026-12-17T18:07 · DNS not verifying
 - [12968](https://tbpro.zendesk.com/agent/tickets/12968) · [open] · 2026-12-17T19:00 · i change recovery mail adress
+- [12972](https://tbpro.zendesk.com/agent/tickets/12972) · [open] · 2026-12-17T20:39 · setting up my personal domain
 
 ## Solved — last 24h
 
@@ -664,7 +671,6 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - · [12516](https://tbpro.zendesk.com/agent/tickets/12516) · 2026-12-16T23:01 · Passwort Änderung
 - · [11751](https://tbpro.zendesk.com/agent/tickets/11751) · 2026-12-16T23:01 · Feedback - Saving Contacts
 - · [12554](https://tbpro.zendesk.com/agent/tickets/12554) · 2026-12-16T23:01 · Thundermail anticipated fee structure
-- · [12425](https://tbpro.zendesk.com/agent/tickets/12425) · 2026-12-16T23:01 · Changing my email
 - · [12520](https://tbpro.zendesk.com/agent/tickets/12520) · 2026-12-17T01:01 · Domain Hosting
 - · [12462](https://tbpro.zendesk.com/agent/tickets/12462) · 2026-12-17T01:01 · Questions before paying: refund window, trial, and name reservation
 - · [12287](https://tbpro.zendesk.com/agent/tickets/12287) · 2026-12-17T01:01 · Paid Thundermail
