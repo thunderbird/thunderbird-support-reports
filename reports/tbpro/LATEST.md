@@ -1,6 +1,6 @@
 # Thundermail — Flight 8 Live Report · 2026-12-16
 
-_Updated: **2026-12-16 20:15 ET** · refreshes hourly_  
+_Updated: **2026-12-16 21:19 ET** · refreshes hourly_  
 _24h window: 2026-12-15T16:00 → 2026-12-16T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
@@ -9,12 +9,12 @@ Flight 8 is **day 129** of rollout — **35,000 invitees**, **1735 tickets** so 
 
 ## At a glance
 
-- **17** new tickets in last 24h · **37** solved in last 24h
+- **17** new tickets in last 24h · **32** solved in last 24h
 - **1735** tickets total since launch · contact rate **5%** of 35000 invitees
 - **CSAT (24h)**: 100%  (10 good / 0 bad)
 - **CSAT (since launch)**: 94%  (295 good / 19 bad)
 - **New FeatureOS ideas (24h)**: 1 · **since launch**: 100
-- **Median AHT**: 170.5h · mean 200.7h (proxy: updated_at − created_at, 130 solved tickets)
+- **Median AHT**: 171.3h · mean 201.6h (proxy: updated_at − created_at, 130 solved tickets)
 
 ## Known problems — 27 problem(s), 243 incident(s)
 
@@ -492,9 +492,9 @@ Do I need this?  Cost too high.  In nursing home.  0 income._
 
 - **closed**: 1490
 - **solved**: 132
-- **pending**: 68
+- **pending**: 67
 - **hold**: 32
-- **open**: 11
+- **open**: 12
 - **new**: 2
 
 ## Service (cumulative)
@@ -670,11 +670,6 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - · [12418](https://tbpro.zendesk.com/agent/tickets/12418) · 2026-12-15T23:01 · Lost email
 - · [12441](https://tbpro.zendesk.com/agent/tickets/12441) · 2026-12-16T01:01 · Cannot sign in on new laptop, my password is gone
 - · [11651](https://tbpro.zendesk.com/agent/tickets/11651) · 2026-12-16T01:01 · Problem with mail, calendar and contacts
-- · [12503](https://tbpro.zendesk.com/agent/tickets/12503) · 2026-12-16T01:01 · cancel my membership
-- · [12472](https://tbpro.zendesk.com/agent/tickets/12472) · 2026-12-16T01:01 · Question about Hosting
-- · [11919](https://tbpro.zendesk.com/agent/tickets/11919) · 2026-12-16T01:01 · Having copies of sent messages
-- · [11662](https://tbpro.zendesk.com/agent/tickets/11662) · 2026-12-16T01:01 · Delivered-To headers are inconsistent for custom domain
-- · [12463](https://tbpro.zendesk.com/agent/tickets/12463) · 2026-12-16T01:01 · My iphone 13 pro will not work using your instructions , when I get to the outgoing server It wont a
 - · [12443](https://tbpro.zendesk.com/agent/tickets/12443) · 2026-12-16T02:01 · como rescatar el correo hecho por invitación
 - · [12539](https://tbpro.zendesk.com/agent/tickets/12539) · 2026-12-16T15:02 · 技術士
 - · [12359](https://tbpro.zendesk.com/agent/tickets/12359) · 2026-12-16T16:01 · Request for IP Delisting — [ip] and [ip]
