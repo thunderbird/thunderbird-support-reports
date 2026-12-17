@@ -1,6 +1,6 @@
 # Thundermail — Flight 8 Live Report · 2026-12-17
 
-_Updated: **2026-12-17 10:14 ET** · refreshes hourly_  
+_Updated: **2026-12-17 11:16 ET** · refreshes hourly_  
 _24h window: 2026-12-16T16:00 → 2026-12-17T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
@@ -9,12 +9,12 @@ Flight 8 is **day 130** of rollout — **35,000 invitees**, **1739 tickets** so 
 
 ## At a glance
 
-- **7** new tickets in last 24h · **22** solved in last 24h
+- **7** new tickets in last 24h · **25** solved in last 24h
 - **1739** tickets total since launch · contact rate **5%** of 35000 invitees
-- **CSAT (24h)**: 67%  (4 good / 2 bad)
+- **CSAT (24h)**: 71%  (5 good / 2 bad)
 - **CSAT (since launch)**: 94%  (296 good / 20 bad)
 - **New FeatureOS ideas (24h)**: 2 · **since launch**: 100
-- **Median AHT**: 170.8h · mean 201.8h (proxy: updated_at − created_at, 129 solved tickets)
+- **Median AHT**: 170.3h · mean 200.4h (proxy: updated_at − created_at, 130 solved tickets)
 
 ## Known problems — 27 problem(s), 243 incident(s)
 
@@ -332,7 +332,7 @@ Flight 8 is **day 130** of rollout — **35,000 invitees**, **1739 tickets** so 
 - 3 incident(s):
   - [#12031](https://tbpro.zendesk.com/agent/tickets/12031) · [solved] · 2026-12-01 · _Catch-all SMTP sending fails_
   - [#12521](https://tbpro.zendesk.com/agent/tickets/12521) · [solved] · 2026-12-10 · _can't send email_
-  - [#12543](https://tbpro.zendesk.com/agent/tickets/12543) · [open] · 2026-12-11 · _Cannot send from my Catch-All alias anymore_
+  - [#12543](https://tbpro.zendesk.com/agent/tickets/12543) · [solved] · 2026-12-11 · _Cannot send from my Catch-All alias anymore_
 
 ### [#12102](https://tbpro.zendesk.com/agent/tickets/12102) · [hold] · [stormbox/81] Webmail users can 'see' previously logged in Thundermail account
 - 🔧 GitHub: [thunderbird/stormbox#81](https://github.com/thunderbird/stormbox/issues/81) · _Use an independent browser database per signed-in user_
@@ -342,7 +342,7 @@ Flight 8 is **day 130** of rollout — **35,000 invitees**, **1739 tickets** so 
 ### [#12142](https://tbpro.zendesk.com/agent/tickets/12142) · [hold] · [Tracker] Custom Domain DKIM Public Keys Not Provisioned on `[domain]`
 - 4 incident(s):
   - [#12092](https://tbpro.zendesk.com/agent/tickets/12092) · [closed] · 2026-12-02 · _DKIM keys missing for saidani.tn_
-  - [#12126](https://tbpro.zendesk.com/agent/tickets/12126) · [solved] · 2026-12-03 · _Custom domain DKIM authentication failure. Public keys unavailable ([domain])_
+  - [#12126](https://tbpro.zendesk.com/agent/tickets/12126) · [closed] · 2026-12-03 · _Custom domain DKIM authentication failure. Public keys unavailable ([domain])_
   - [#12160](https://tbpro.zendesk.com/agent/tickets/12160) · [closed] · 2026-12-04 · _tm2 No DKIM key_
   - [#12602](https://tbpro.zendesk.com/agent/tickets/12602) · [solved] · 2026-12-13 · _Custom domain, DKIM Keys missing while CNAME is correct_
 
@@ -493,12 +493,11 @@ _(none in last 24h)_
 
 ## Status breakdown (cumulative)
 
-- **closed**: 1490
-- **solved**: 131
-- **pending**: 65
+- **closed**: 1491
+- **solved**: 132
+- **pending**: 66
 - **hold**: 31
-- **open**: 20
-- **new**: 2
+- **open**: 19
 
 ## Service (cumulative)
 
@@ -512,7 +511,7 @@ _(none in last 24h)_
 _How the user arrived (why) and how we resolved it (how) — agent-assigned per ticket._
 
 - **curious** + **explained**: 330
-- **change request** + **actioned**: 227
+- **change request** + **actioned**: 228
 - **blocked** + **explained**: 146
 - **confused** + **explained**: 143
 - **confused** + **redirected**: 95
@@ -600,18 +599,18 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 
 ### Pricing / monthly plan / free tier — 1 tickets
 
-- **[#12914](https://tbpro.zendesk.com/agent/tickets/12914)** · Change Billing Email to My Thundermail Address
+- **[#12914](https://tbpro.zendesk.com/agent/tickets/12914)** · Change Billing Email to My Thundermail Address — why: **change request** · how: **actioned**
   > Hello, I would like to replace my current Paddle billing email address ([email]) with my newly created Thundermail email address. New email address: [email] Please ensure that my…
 
 ## New tickets — last 24h
 
-- [12914](https://tbpro.zendesk.com/agent/tickets/12914) · [open] · 2026-12-16T21:29 · Change Billing Email to My Thundermail Address
+- [12914](https://tbpro.zendesk.com/agent/tickets/12914) · [pending] · 2026-12-16T21:29 · Change Billing Email to My Thundermail Address
 - [12921](https://tbpro.zendesk.com/agent/tickets/12921) · [open] · 2026-12-16T22:33 · Custom Domain Set up Issues
 - [12922](https://tbpro.zendesk.com/agent/tickets/12922) · [open] · 2026-12-16T22:45 · Caldav Connection 
 - [12929](https://tbpro.zendesk.com/agent/tickets/12929) · [open] · 2026-12-17T07:39 · How bout a 1 button, copy contacts from thunderbird?
 - [12934](https://tbpro.zendesk.com/agent/tickets/12934) · [open] · 2026-12-17T09:16 · Money Back 
-- [12935](https://tbpro.zendesk.com/agent/tickets/12935) · [new] · 2026-12-17T09:20 · problemi su emais l tim ; in particolareì   [email]  non esegue linvio di messggi mentre riceve corr
-- [12951](https://tbpro.zendesk.com/agent/tickets/12951) · [new] · 2026-12-17T14:17 · Account Deletion 
+- [12935](https://tbpro.zendesk.com/agent/tickets/12935) · [open] · 2026-12-17T09:20 · problemi su emais l tim ; in particolareì   [email]  non esegue linvio di messggi mentre riceve corr
+- [12951](https://tbpro.zendesk.com/agent/tickets/12951) · [open] · 2026-12-17T14:17 · Account Deletion 
 
 ## Solved — last 24h
 
@@ -637,6 +636,9 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - · [11662](https://tbpro.zendesk.com/agent/tickets/11662) · 2026-12-17T02:01 · Delivered-To headers are inconsistent for custom domain
 - 👍 [12472](https://tbpro.zendesk.com/agent/tickets/12472) · 2026-12-17T02:27 · Question about Hosting
 - · [12540](https://tbpro.zendesk.com/agent/tickets/12540) · 2026-12-17T14:49 · Send setup fails in TB Desktop
+- · [12557](https://tbpro.zendesk.com/agent/tickets/12557) · 2026-12-17T15:22 · Custom domain DNS test failures
+- · [12539](https://tbpro.zendesk.com/agent/tickets/12539) · 2026-12-17T16:01 · 技術士
+- · [12543](https://tbpro.zendesk.com/agent/tickets/12543) · 2026-12-17T16:06 · Cannot send from my Catch-All alias anymore
 
 ---
 _**Legend:** 🔎 emerging pattern · 🔧 open GitHub issue · ✅ closed GitHub issue · 🔗 linked issue · 👍 positive CSAT · 👎 negative CSAT_
