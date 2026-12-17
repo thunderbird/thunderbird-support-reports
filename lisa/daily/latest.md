@@ -1,22 +1,28 @@
 # Thundermail — Flight 8 Live Report · 2026-12-17
 
-_Updated: **2026-12-17 13:15 ET** · refreshes hourly_  
+_Updated: **2026-12-17 14:12 ET** · refreshes hourly_  
 _24h window: 2026-12-16T16:00 → 2026-12-17T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
 
-Flight 8 is **day 130** of rollout — **35,000 invitees**, **1742 tickets** so far (5.0% contact rate). CSAT since launch: **94%**. Top theme: **Aliases**. **27 known problem(s)** being tracked.
+Flight 8 is **day 130** of rollout — **35,000 invitees**, **1743 tickets** so far (5.0% contact rate). CSAT since launch: **93%**. Top theme: **Aliases**. **27 known problem(s)** being tracked.
 
 ## At a glance
 
-- **10** new tickets in last 24h · **29** solved in last 24h
-- **1742** tickets total since launch · contact rate **5%** of 35000 invitees
-- **CSAT (24h)**: 75%  (6 good / 2 bad)
-- **CSAT (since launch)**: 94%  (296 good / 20 bad)
+- **11** new tickets in last 24h · **32** solved in last 24h
+- **1743** tickets total since launch · contact rate **5%** of 35000 invitees
+- **CSAT (24h)**: 67%  (6 good / 3 bad)
+- **CSAT (since launch)**: 93%  (296 good / 21 bad)
 - **New FeatureOS ideas (24h)**: 2 · **since launch**: 100
-- **Median AHT**: 169.5h · mean 198.1h (proxy: updated_at − created_at, 128 solved tickets)
+- **Median AHT**: 168.7h · mean 196.1h (proxy: updated_at − created_at, 123 solved tickets)
 
-## Known problems — 27 problem(s), 244 incident(s)
+## 🔎 Emerging patterns to investigate
+
+_Phrases appearing in 24h tickets at significantly above-baseline rates. If a row points at multiple new tickets and the phrase doesn't match an existing known problem, it's a candidate for a new one._
+
+- **"address hasaninci"** — 2 tickets in 24h (new; baseline 0 cum) — [#12914](https://tbpro.zendesk.com/agent/tickets/12914), [#12968](https://tbpro.zendesk.com/agent/tickets/12968)
+
+## Known problems — 27 problem(s), 246 incident(s)
 
 ### [#6712](https://tbpro.zendesk.com/agent/tickets/6712) · [hold] · [Tracker] Who did we have to manually verify email for?
 - 🔧 GitHub: [thunderbird/mailstrom#255](https://github.com/thunderbird/mailstrom/issues/255) · _Reach out to Mailfence to delist our sending IPs_
@@ -36,7 +42,7 @@ Flight 8 is **day 130** of rollout — **35,000 invitees**, **1742 tickets** so 
   - [#7714](https://tbpro.zendesk.com/agent/tickets/7714) · [closed] · 2026-08-17 · _Unable to Send From Custom Domain in Thundermail Webmail_
 
 ### [#7053](https://tbpro.zendesk.com/agent/tickets/7053) · [hold] · [Tracker] Account refunded and canceled, purge queue
-- 169 incident(s):
+- 171 incident(s):
   - [#7558](https://tbpro.zendesk.com/agent/tickets/7558) · [closed] · 2026-08-10 · _Delete Account and Refund Request_
   - [#7572](https://tbpro.zendesk.com/agent/tickets/7572) · [closed] · 2026-08-10 · _Refund request_
   - [#7580](https://tbpro.zendesk.com/agent/tickets/7580) · [closed] · 2026-08-10 · _Refund and account deletion_
@@ -205,7 +211,9 @@ Flight 8 is **day 130** of rollout — **35,000 invitees**, **1742 tickets** so 
   - [#12585](https://tbpro.zendesk.com/agent/tickets/12585) · [pending] · 2026-12-13 · _Cancel refund _
   - [#12597](https://tbpro.zendesk.com/agent/tickets/12597) · [pending] · 2026-12-13 · _Refund of Thundermail_
   - [#12724](https://tbpro.zendesk.com/agent/tickets/12724) · [pending] · 2026-12-14 · _refund subscription_
+  - [#12765](https://tbpro.zendesk.com/agent/tickets/12765) · [pending] · 2026-12-15 · _Refund_
   - [#12934](https://tbpro.zendesk.com/agent/tickets/12934) · [pending] · 2026-12-17 · _Money Back _
+  - [#12951](https://tbpro.zendesk.com/agent/tickets/12951) · [pending] · 2026-12-17 · _Account Deletion _
 
 ### [#8686](https://tbpro.zendesk.com/agent/tickets/8686) · [solved] · [stormbox/131] Aliases are not tied to JMAP identities
 - ✅ GitHub: [thunderbird/stormbox#131](https://github.com/thunderbird/stormbox/issues/131) · _Aliases are not tied to JMAP identities_
@@ -219,7 +227,7 @@ Flight 8 is **day 130** of rollout — **35,000 invitees**, **1742 tickets** so 
 
 ### [#8807](https://tbpro.zendesk.com/agent/tickets/8807) · [hold] · [routing/8] [domain] needs to be A record not CNAME
 - 1 incident(s):
-  - [#8704](https://tbpro.zendesk.com/agent/tickets/8704) · [open] · 2026-09-15 · _Configuration custom domains_
+  - [#8704](https://tbpro.zendesk.com/agent/tickets/8704) · [hold] · 2026-09-15 · _Configuration custom domains_
 
 ### [#8949](https://tbpro.zendesk.com/agent/tickets/8949) · [hold] · [thunderbird-accounts/1335] CORS error on contact form submission
 - 🔧 GitHub: [thunderbird/thunderbird-accounts#1335](https://github.com/thunderbird/thunderbird-accounts/issues/1335) · _[thunderbird-accounts/CORS error on contact form submission]_
@@ -328,7 +336,7 @@ Flight 8 is **day 130** of rollout — **35,000 invitees**, **1742 tickets** so 
   - [#11975](https://tbpro.zendesk.com/agent/tickets/11975) · [closed] · 2026-11-30 · _"Your payment is being processed."_
   - [#11978](https://tbpro.zendesk.com/agent/tickets/11978) · [closed] · 2026-11-30 · _Email Reminder_
 
-### [#12087](https://tbpro.zendesk.com/agent/tickets/12087) · [hold] · [thunderbird-accounts/1542] Fix sending from addresses covered by a catchall/wildcard
+### [#12087](https://tbpro.zendesk.com/agent/tickets/12087) · [solved] · [thunderbird-accounts/1542] Fix sending from addresses covered by a catchall/wildcard
 - ✅ GitHub: [thunderbird/thunderbird-accounts#1517](https://github.com/thunderbird/thunderbird-accounts/issues/1517) · _Stalwart 0.16 regression: Sending from an address covered only by a catch-all fa_
 - 3 incident(s):
   - [#12031](https://tbpro.zendesk.com/agent/tickets/12031) · [solved] · 2026-12-01 · _Catch-all SMTP sending fails_
@@ -469,6 +477,8 @@ Finally, I have been using FireFox for years because I love the browser.
 
 Herb Lippe
  still need help? …_
+- 👎 [12157](https://tbpro.zendesk.com/agent/tickets/12157) · _Can not create an account (email or password)_  
+  - Reason: **Other (please share more)** · Comment: _I just haven't done this yet. I do plan of getting to it._
 - 👎 [12337](https://tbpro.zendesk.com/agent/tickets/12337) · _NON riesco ad inviare mail a tutti, perche'???_  
   - Reason: **My issue wasn't resolved** · Comment: _non trovo una persona a cui rivolgermi per collegarsi sul mio PC e perfezionare mail in uscita , non so il motivo di questo blonna vostro mail..._
 - 👎 [12212](https://tbpro.zendesk.com/agent/tickets/12212) · _Thundermail sign up_  
@@ -494,16 +504,16 @@ _(none in last 24h)_
 
 ## Status breakdown (cumulative)
 
-- **closed**: 1494
-- **solved**: 130
-- **pending**: 70
+- **closed**: 1500
+- **solved**: 125
+- **pending**: 74
 - **hold**: 31
-- **open**: 17
+- **open**: 13
 
 ## Service (cumulative)
 
-- **Account Hub**: 969
-- **Thundermail**: 638
+- **Account Hub**: 971
+- **Thundermail**: 637
 - **Send**: 38
 - **Appointment**: 21
 
@@ -512,7 +522,7 @@ _(none in last 24h)_
 _How the user arrived (why) and how we resolved it (how) — agent-assigned per ticket._
 
 - **curious** + **explained**: 331
-- **change request** + **actioned**: 229
+- **change request** + **actioned**: 230
 - **blocked** + **explained**: 146
 - **confused** + **explained**: 143
 - **confused** + **redirected**: 96
@@ -521,7 +531,7 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - **blocked** + **redirected**: 74
 - **blocked** + **investigated**: 72
 - **blocked** + **escalated**: 60
-- **request** + **redirected**: 57
+- **request** + **redirected**: 58
 - **concerned** + **explained**: 42
 - **blocked** + **informed**: 36
 - **confused** + **—**: 21
@@ -574,19 +584,17 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 
 ## Tickets in last 24h — by theme
 
-### Other / uncategorized — 2 tickets
-
-- **[#12961](https://tbpro.zendesk.com/agent/tickets/12961)** · Account closure
-  > Hello. I’d like to close this account at your earliest convenience. Thank you.
-- **[#12929](https://tbpro.zendesk.com/agent/tickets/12929)** · How bout a 1 button, copy contacts from thunderbird?
-  > A 1 button "copy all" contacts from thunderbird, or even better yet copy all contacts, folders, filters, etc. From thunderbird to thundermail, sure would make life easier for…
-
 ### Subscription / billing / refund / cancel — 2 tickets
 
 - **[#12934](https://tbpro.zendesk.com/agent/tickets/12934)** · Money Back  — why: **change request** · how: **actioned**
   > Delete my account and return my payment.
 - **[#12921](https://tbpro.zendesk.com/agent/tickets/12921)** · Custom Domain Set up Issues — why: **blocked** · how: **explained**
   > Hello there, I am having trouble setting up my first Custom Domain and spent a good portion of yesterday trying to figure it out with the Domains at Cost support ticket. When…
+
+### Account access issues — 1 tickets
+
+- **[#12968](https://tbpro.zendesk.com/agent/tickets/12968)** · i change recovery mail adress
+  > Hello, I would like to change my recovery email address to [email]. I understand that if I forget my password, I will no longer be able to recover access to my account. I accept…
 
 ### Custom domain / DKIM / DNS — 1 tickets
 
@@ -598,15 +606,25 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - **[#12965](https://tbpro.zendesk.com/agent/tickets/12965)** · forgot thunderbird email, may need to create new account 
   > Forgot thunderbird email, may need to do new email bc of hacking issues. Have my backup email to contact, and that's where I messed up
 
+### Other / uncategorized — 1 tickets
+
+- **[#12961](https://tbpro.zendesk.com/agent/tickets/12961)** · Account closure
+  > Hello. I’d like to close this account at your earliest convenience. Thank you.
+
 ### Privacy / data / jurisdiction concerns — 1 tickets
 
-- **[#12951](https://tbpro.zendesk.com/agent/tickets/12951)** · Account Deletion 
+- **[#12951](https://tbpro.zendesk.com/agent/tickets/12951)** · Account Deletion  — why: **change request** · how: **actioned**
   > I would like to delete my account and unsubscribe from the service. Thank you.
 
 ### Account access issues — Account Hub trouble — 1 tickets
 
 - **[#12935](https://tbpro.zendesk.com/agent/tickets/12935)** · problemi su emais l tim ; in particolareì   [email]  non esegue linvio di messggi mentre riceve correttamenti i messagi in arrivo — why: **confused** · how: **redirected**
   > consulenza diretta
+
+### Request or complaint — 1 tickets
+
+- **[#12929](https://tbpro.zendesk.com/agent/tickets/12929)** · How bout a 1 button, copy contacts from thunderbird? — why: **request** · how: **redirected**
+  > A 1 button "copy all" contacts from thunderbird, or even better yet copy all contacts, folders, filters, etc. From thunderbird to thundermail, sure would make life easier for…
 
 ### Appointment / calendar — 1 tickets
 
@@ -623,13 +641,14 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - [12914](https://tbpro.zendesk.com/agent/tickets/12914) · [pending] · 2026-12-16T21:29 · Change Billing Email to My Thundermail Address
 - [12921](https://tbpro.zendesk.com/agent/tickets/12921) · [solved] · 2026-12-16T22:33 · Custom Domain Set up Issues
 - [12922](https://tbpro.zendesk.com/agent/tickets/12922) · [pending] · 2026-12-16T22:45 · Caldav Connection 
-- [12929](https://tbpro.zendesk.com/agent/tickets/12929) · [open] · 2026-12-17T07:39 · How bout a 1 button, copy contacts from thunderbird?
+- [12929](https://tbpro.zendesk.com/agent/tickets/12929) · [pending] · 2026-12-17T07:39 · How bout a 1 button, copy contacts from thunderbird?
 - [12934](https://tbpro.zendesk.com/agent/tickets/12934) · [pending] · 2026-12-17T09:16 · Money Back 
 - [12935](https://tbpro.zendesk.com/agent/tickets/12935) · [pending] · 2026-12-17T09:20 · problemi su emais l tim ; in particolareì   [email]  non esegue linvio di messggi mentre riceve corr
-- [12951](https://tbpro.zendesk.com/agent/tickets/12951) · [open] · 2026-12-17T14:17 · Account Deletion 
+- [12951](https://tbpro.zendesk.com/agent/tickets/12951) · [pending] · 2026-12-17T14:17 · Account Deletion 
 - [12961](https://tbpro.zendesk.com/agent/tickets/12961) · [open] · 2026-12-17T17:09 · Account closure
 - [12965](https://tbpro.zendesk.com/agent/tickets/12965) · [open] · 2026-12-17T17:59 · forgot thunderbird email, may need to create new account 
 - [12966](https://tbpro.zendesk.com/agent/tickets/12966) · [open] · 2026-12-17T18:07 · DNS not verifying
+- [12968](https://tbpro.zendesk.com/agent/tickets/12968) · [open] · 2026-12-17T19:00 · i change recovery mail adress
 
 ## Solved — last 24h
 
@@ -662,6 +681,9 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - · [12763](https://tbpro.zendesk.com/agent/tickets/12763) · 2026-12-17T17:01 · new identity now not working
 - · [12541](https://tbpro.zendesk.com/agent/tickets/12541) · 2026-12-17T17:01 · Account Deletion
 - · [12527](https://tbpro.zendesk.com/agent/tickets/12527) · 2026-12-17T18:02 · Miffed at the Early Sign UP.
+- · [12542](https://tbpro.zendesk.com/agent/tickets/12542) · 2026-12-17T18:19 · Depuis hier, l'appli réclame le mot de passe de mon adresse de courrier principale (ci-dessus). Refu
+- · [12514](https://tbpro.zendesk.com/agent/tickets/12514) · 2026-12-17T19:01 · No puedo verificar mi correo de thundermail
+- · [12087](https://tbpro.zendesk.com/agent/tickets/12087) · 2026-12-17T19:05 · [thunderbird-accounts/1542] Fix sending from addresses covered by a catchall/wildcard
 
 ---
 _**Legend:** 🔎 emerging pattern · 🔧 open GitHub issue · ✅ closed GitHub issue · 🔗 linked issue · 👍 positive CSAT · 👎 negative CSAT_
