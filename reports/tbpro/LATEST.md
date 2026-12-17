@@ -1,20 +1,20 @@
 # Thundermail — Flight 8 Live Report · 2026-12-17
 
-_Updated: **2026-12-17 12:14 ET** · refreshes hourly_  
+_Updated: **2026-12-17 13:15 ET** · refreshes hourly_  
 _24h window: 2026-12-16T16:00 → 2026-12-17T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
 
-Flight 8 is **day 130** of rollout — **35,000 invitees**, **1740 tickets** so far (5.0% contact rate). CSAT since launch: **94%**. Top theme: **Aliases**. **27 known problem(s)** being tracked.
+Flight 8 is **day 130** of rollout — **35,000 invitees**, **1742 tickets** so far (5.0% contact rate). CSAT since launch: **94%**. Top theme: **Aliases**. **27 known problem(s)** being tracked.
 
 ## At a glance
 
-- **8** new tickets in last 24h · **28** solved in last 24h
-- **1740** tickets total since launch · contact rate **5%** of 35000 invitees
-- **CSAT (24h)**: 71%  (5 good / 2 bad)
+- **10** new tickets in last 24h · **29** solved in last 24h
+- **1742** tickets total since launch · contact rate **5%** of 35000 invitees
+- **CSAT (24h)**: 75%  (6 good / 2 bad)
 - **CSAT (since launch)**: 94%  (296 good / 20 bad)
 - **New FeatureOS ideas (24h)**: 2 · **since launch**: 100
-- **Median AHT**: 169.8h · mean 198.7h (proxy: updated_at − created_at, 130 solved tickets)
+- **Median AHT**: 169.5h · mean 198.1h (proxy: updated_at − created_at, 128 solved tickets)
 
 ## Known problems — 27 problem(s), 244 incident(s)
 
@@ -494,28 +494,28 @@ _(none in last 24h)_
 
 ## Status breakdown (cumulative)
 
-- **closed**: 1492
-- **solved**: 132
-- **pending**: 68
+- **closed**: 1494
+- **solved**: 130
+- **pending**: 70
 - **hold**: 31
 - **open**: 17
 
 ## Service (cumulative)
 
-- **Account Hub**: 968
-- **Thundermail**: 637
-- **Send**: 37
+- **Account Hub**: 969
+- **Thundermail**: 638
+- **Send**: 38
 - **Appointment**: 21
 
 ## Why × How (cumulative)
 
 _How the user arrived (why) and how we resolved it (how) — agent-assigned per ticket._
 
-- **curious** + **explained**: 330
+- **curious** + **explained**: 331
 - **change request** + **actioned**: 229
 - **blocked** + **explained**: 146
 - **confused** + **explained**: 143
-- **confused** + **redirected**: 95
+- **confused** + **redirected**: 96
 - **curious** + **informed**: 94
 - **confused** + **informed**: 82
 - **blocked** + **redirected**: 74
@@ -574,12 +574,10 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 
 ## Tickets in last 24h — by theme
 
-### Other / uncategorized — 3 tickets
+### Other / uncategorized — 2 tickets
 
 - **[#12961](https://tbpro.zendesk.com/agent/tickets/12961)** · Account closure
   > Hello. I’d like to close this account at your earliest convenience. Thank you.
-- **[#12935](https://tbpro.zendesk.com/agent/tickets/12935)** · problemi su emais l tim ; in particolareì   [email]  non esegue linvio di messggi mentre riceve correttamenti i messagi in arrivo
-  > consulenza diretta
 - **[#12929](https://tbpro.zendesk.com/agent/tickets/12929)** · How bout a 1 button, copy contacts from thunderbird?
   > A 1 button "copy all" contacts from thunderbird, or even better yet copy all contacts, folders, filters, etc. From thunderbird to thundermail, sure would make life easier for…
 
@@ -590,10 +588,25 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - **[#12921](https://tbpro.zendesk.com/agent/tickets/12921)** · Custom Domain Set up Issues — why: **blocked** · how: **explained**
   > Hello there, I am having trouble setting up my first Custom Domain and spent a good portion of yesterday trying to figure it out with the Domains at Cost support ticket. When…
 
+### Custom domain / DKIM / DNS — 1 tickets
+
+- **[#12966](https://tbpro.zendesk.com/agent/tickets/12966)** · DNS not verifying
+  > I’ve updated my custom dns, it ls been about 12 hours with no verification, says it’s missing. I’ve also noticed that the values include periods at the end of .com on a lot of the…
+
+### Security / hacked — 1 tickets
+
+- **[#12965](https://tbpro.zendesk.com/agent/tickets/12965)** · forgot thunderbird email, may need to create new account 
+  > Forgot thunderbird email, may need to do new email bc of hacking issues. Have my backup email to contact, and that's where I messed up
+
 ### Privacy / data / jurisdiction concerns — 1 tickets
 
 - **[#12951](https://tbpro.zendesk.com/agent/tickets/12951)** · Account Deletion 
   > I would like to delete my account and unsubscribe from the service. Thank you.
+
+### Account access issues — Account Hub trouble — 1 tickets
+
+- **[#12935](https://tbpro.zendesk.com/agent/tickets/12935)** · problemi su emais l tim ; in particolareì   [email]  non esegue linvio di messggi mentre riceve correttamenti i messagi in arrivo — why: **confused** · how: **redirected**
+  > consulenza diretta
 
 ### Appointment / calendar — 1 tickets
 
@@ -612,9 +625,11 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - [12922](https://tbpro.zendesk.com/agent/tickets/12922) · [pending] · 2026-12-16T22:45 · Caldav Connection 
 - [12929](https://tbpro.zendesk.com/agent/tickets/12929) · [open] · 2026-12-17T07:39 · How bout a 1 button, copy contacts from thunderbird?
 - [12934](https://tbpro.zendesk.com/agent/tickets/12934) · [pending] · 2026-12-17T09:16 · Money Back 
-- [12935](https://tbpro.zendesk.com/agent/tickets/12935) · [open] · 2026-12-17T09:20 · problemi su emais l tim ; in particolareì   [email]  non esegue linvio di messggi mentre riceve corr
+- [12935](https://tbpro.zendesk.com/agent/tickets/12935) · [pending] · 2026-12-17T09:20 · problemi su emais l tim ; in particolareì   [email]  non esegue linvio di messggi mentre riceve corr
 - [12951](https://tbpro.zendesk.com/agent/tickets/12951) · [open] · 2026-12-17T14:17 · Account Deletion 
 - [12961](https://tbpro.zendesk.com/agent/tickets/12961) · [open] · 2026-12-17T17:09 · Account closure
+- [12965](https://tbpro.zendesk.com/agent/tickets/12965) · [open] · 2026-12-17T17:59 · forgot thunderbird email, may need to create new account 
+- [12966](https://tbpro.zendesk.com/agent/tickets/12966) · [open] · 2026-12-17T18:07 · DNS not verifying
 
 ## Solved — last 24h
 
@@ -646,6 +661,7 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - · [12921](https://tbpro.zendesk.com/agent/tickets/12921) · 2026-12-17T16:31 · Custom Domain Set up Issues
 - · [12763](https://tbpro.zendesk.com/agent/tickets/12763) · 2026-12-17T17:01 · new identity now not working
 - · [12541](https://tbpro.zendesk.com/agent/tickets/12541) · 2026-12-17T17:01 · Account Deletion
+- · [12527](https://tbpro.zendesk.com/agent/tickets/12527) · 2026-12-17T18:02 · Miffed at the Early Sign UP.
 
 ---
 _**Legend:** 🔎 emerging pattern · 🔧 open GitHub issue · ✅ closed GitHub issue · 🔗 linked issue · 👍 positive CSAT · 👎 negative CSAT_
