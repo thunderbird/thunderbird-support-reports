@@ -1,6 +1,6 @@
 # Thundermail — Flight 8 Live Report · 2026-12-16
 
-_Updated: **2026-12-16 19:31 ET** · refreshes hourly_  
+_Updated: **2026-12-16 20:15 ET** · refreshes hourly_  
 _24h window: 2026-12-15T16:00 → 2026-12-16T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
@@ -9,12 +9,12 @@ Flight 8 is **day 129** of rollout — **35,000 invitees**, **1735 tickets** so 
 
 ## At a glance
 
-- **17** new tickets in last 24h · **40** solved in last 24h
+- **17** new tickets in last 24h · **37** solved in last 24h
 - **1735** tickets total since launch · contact rate **5%** of 35000 invitees
 - **CSAT (24h)**: 100%  (10 good / 0 bad)
 - **CSAT (since launch)**: 94%  (295 good / 19 bad)
 - **New FeatureOS ideas (24h)**: 1 · **since launch**: 100
-- **Median AHT**: 170.3h · mean 200.1h (proxy: updated_at − created_at, 130 solved tickets)
+- **Median AHT**: 170.5h · mean 200.7h (proxy: updated_at − created_at, 130 solved tickets)
 
 ## Known problems — 27 problem(s), 243 incident(s)
 
@@ -668,9 +668,6 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - · [12433](https://tbpro.zendesk.com/agent/tickets/12433) · 2026-12-15T23:01 · Synchronization between Thunderbird and Thunderbird Webmail
 - · [12419](https://tbpro.zendesk.com/agent/tickets/12419) · 2026-12-15T23:01 · I have cancelled my account and require a full refund under your 14 day refund condition.
 - · [12418](https://tbpro.zendesk.com/agent/tickets/12418) · 2026-12-15T23:01 · Lost email
-- · [12520](https://tbpro.zendesk.com/agent/tickets/12520) · 2026-12-16T00:01 · Domain Hosting
-- · [12462](https://tbpro.zendesk.com/agent/tickets/12462) · 2026-12-16T00:01 · Questions before paying: refund window, trial, and name reservation
-- · [12287](https://tbpro.zendesk.com/agent/tickets/12287) · 2026-12-16T00:01 · Paid Thundermail
 - · [12441](https://tbpro.zendesk.com/agent/tickets/12441) · 2026-12-16T01:01 · Cannot sign in on new laptop, my password is gone
 - · [11651](https://tbpro.zendesk.com/agent/tickets/11651) · 2026-12-16T01:01 · Problem with mail, calendar and contacts
 - · [12503](https://tbpro.zendesk.com/agent/tickets/12503) · 2026-12-16T01:01 · cancel my membership
