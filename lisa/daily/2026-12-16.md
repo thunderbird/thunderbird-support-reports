@@ -1,6 +1,6 @@
 # Thundermail — Flight 8 Live Report · 2026-12-16
 
-_Updated: **2026-12-16 22:15 ET** · refreshes hourly_  
+_Updated: **2026-12-16 23:16 ET** · refreshes hourly_  
 _24h window: 2026-12-15T16:00 → 2026-12-16T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
@@ -332,7 +332,7 @@ Flight 8 is **day 129** of rollout — **35,000 invitees**, **1735 tickets** so 
 - 3 incident(s):
   - [#12031](https://tbpro.zendesk.com/agent/tickets/12031) · [solved] · 2026-12-01 · _Catch-all SMTP sending fails_
   - [#12521](https://tbpro.zendesk.com/agent/tickets/12521) · [solved] · 2026-12-10 · _can't send email_
-  - [#12543](https://tbpro.zendesk.com/agent/tickets/12543) · [pending] · 2026-12-11 · _Cannot send from my Catch-All alias anymore_
+  - [#12543](https://tbpro.zendesk.com/agent/tickets/12543) · [open] · 2026-12-11 · _Cannot send from my Catch-All alias anymore_
 
 ### [#12102](https://tbpro.zendesk.com/agent/tickets/12102) · [hold] · [stormbox/81] Webmail users can 'see' previously logged in Thundermail account
 - 🔧 GitHub: [thunderbird/stormbox#81](https://github.com/thunderbird/stormbox/issues/81) · _Use an independent browser database per signed-in user_
@@ -485,16 +485,16 @@ Do I need this?  Cost too high.  In nursing home.  0 income._
 
 **Last 24h** — 1 new:
 
-- [Referral System](https://ideas.tb.pro/p/referral-system) · 1 votes · _Accounts & Subscriptions_
+- [Referral System](https://ideas.tb.pro/p/referral-system) · 2 votes · _Accounts & Subscriptions_
   > I'd like to see a referral system so I can invite others who would appreciate using Thundermail.
 
 ## Status breakdown (cumulative)
 
 - **closed**: 1490
 - **solved**: 132
-- **pending**: 67
+- **pending**: 66
 - **hold**: 32
-- **open**: 12
+- **open**: 13
 - **new**: 2
 
 ## Service (cumulative)
