@@ -1,19 +1,19 @@
-# Thundermail — Flight 8 Live Report · 2026-12-16
+# Thundermail — Flight 8 Live Report · 2026-12-17
 
-_Updated: **2026-12-16 23:16 ET** · refreshes hourly_  
-_24h window: 2026-12-15T16:00 → 2026-12-16T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
+_Updated: **2026-12-17 00:15 ET** · refreshes hourly_  
+_24h window: 2026-12-16T16:00 → 2026-12-17T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
 
-Flight 8 is **day 129** of rollout — **35,000 invitees**, **1735 tickets** so far (5.0% contact rate). CSAT since launch: **94%**. Top theme: **Aliases**. **27 known problem(s)** being tracked.
+Flight 8 is **day 130** of rollout — **35,000 invitees**, **1735 tickets** so far (5.0% contact rate). CSAT since launch: **94%**. Top theme: **Aliases**. **27 known problem(s)** being tracked.
 
 ## At a glance
 
-- **17** new tickets in last 24h · **32** solved in last 24h
+- **3** new tickets in last 24h · **23** solved in last 24h
 - **1735** tickets total since launch · contact rate **5%** of 35000 invitees
-- **CSAT (24h)**: 100%  (10 good / 0 bad)
+- **CSAT (24h)**: 80%  (4 good / 1 bad)
 - **CSAT (since launch)**: 94%  (296 good / 19 bad)
-- **New FeatureOS ideas (24h)**: 1 · **since launch**: 100
+- **New FeatureOS ideas (24h)**: 0 · **since launch**: 100
 - **Median AHT**: 171.3h · mean 201.6h (proxy: updated_at − created_at, 130 solved tickets)
 
 ## Known problems — 27 problem(s), 243 incident(s)
@@ -476,25 +476,23 @@ Do I need this?  Cost too high.  In nursing home.  0 income._
 - 👎 [12068](https://tbpro.zendesk.com/agent/tickets/12068) · _With out check _  
   - Reason: **I'm still waiting for a response** · Comment: _We clearly ourself ,we have so many requirment,so what I got._
 
-## Refund & cancellation tickets (last 24h) — 1
+## Refund & cancellation tickets (last 24h) — 0
 
-- [12874](https://tbpro.zendesk.com/agent/tickets/12874) · [pending] · _What happens to my email address when I cancel?_
-  > it is my understanding that thundermail accounts an aliases use the domain @[domain] (to be clear we are only talking about non-custom domain email accounts): What happens to my email account/alias when I cancel your…
+_(none in last 24h)_
 
 ## New ideas on FeatureOS
 
-**Last 24h** — 1 new:
+**Last 24h** — 0 new:
 
-- [Referral System](https://ideas.tb.pro/p/referral-system) · 2 votes · _Accounts & Subscriptions_
-  > I'd like to see a referral system so I can invite others who would appreciate using Thundermail.
+- _(none)_
 
 ## Status breakdown (cumulative)
 
 - **closed**: 1490
 - **solved**: 132
-- **pending**: 66
+- **pending**: 67
 - **hold**: 32
-- **open**: 13
+- **open**: 12
 - **new**: 2
 
 ## Service (cumulative)
@@ -510,7 +508,7 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 
 - **curious** + **explained**: 330
 - **change request** + **actioned**: 227
-- **blocked** + **explained**: 145
+- **blocked** + **explained**: 146
 - **confused** + **explained**: 143
 - **confused** + **redirected**: 95
 - **curious** + **informed**: 94
@@ -571,127 +569,52 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 
 ## Tickets in last 24h — by theme
 
-### Other / uncategorized — 3 tickets
+### Appointment / calendar — 1 tickets
 
-- **[#12909](https://tbpro.zendesk.com/agent/tickets/12909)** · File sharing, drop box
-  > We need a file sharing/drop box capability for our consulting company for 7-8 users. Can Thundermail perform those functions? Thx, Robert
-- **[#12813](https://tbpro.zendesk.com/agent/tickets/12813)** · handy
-  > Passwort vergessen
-- **[#12816](https://tbpro.zendesk.com/agent/tickets/12816)** · Thunderbird should only open to emails — why: **change request** · how: **explained**
-  > Often when I open Thunderbird, it's asking me for money. It's inappropriate for software to use my computer for that purpose; this email client should open to my email, never to…
+- **[#12922](https://tbpro.zendesk.com/agent/tickets/12922)** · Caldav Connection 
+  > I have tried removing a connection but it won't go away. "The connection to the CalDAV server could not be established. Please reconnect or remove the account."
 
-### Early bird signup — 3 tickets
+### Pricing / monthly plan / free tier — 1 tickets
 
-- **[#12902](https://tbpro.zendesk.com/agent/tickets/12902)** · Transfering existing email addresses from a 3rd party (@[domain]) — why: **curious** · how: **explained**
-  > Hi, I have a number of existing email addresses that I setup originally many years ago with my ISP - they've since ported these out to Greenby as they no longer wish to support…
-- **[#12876](https://tbpro.zendesk.com/agent/tickets/12876)** · Subscribe  — why: **blocked**
-  > I have registered my email address but cannot pay my subscription.
-- **[#12850](https://tbpro.zendesk.com/agent/tickets/12850)** · Thundermail invite  — why: **curious** · how: **explained**
-  > Attempting to complete payment for my invite and it's saying the account doesn't exist, password reset also does not work.
-
-### Thunderbird for Android + Thundermail — 2 tickets
-
-- **[#12870](https://tbpro.zendesk.com/agent/tickets/12870)** · Can not add email to phone or log in
-  > Please can you help me gain access to my email account on my phone
-- **[#12866](https://tbpro.zendesk.com/agent/tickets/12866)** · Address book — why: **curious** · how: **n/a**
-  > Hi, Is there any way to have an adress book in Thunderbird android? Thanks
-
-### Email Protocols (IMAP/SMTP/POP) — 2 tickets
-
-- **[#12904](https://tbpro.zendesk.com/agent/tickets/12904)** · Documentation and POP3 — why: **confused** · how: **explained**
-  > I wondered if there was any documentation for Thundermail. Maybe no one reads anymore so documentation is no longer created. Also, I wondered if it's possible to use Thundermail…
-- **[#12818](https://tbpro.zendesk.com/agent/tickets/12818)** · Thunderbird Account Questions — why: **curious** · how: **informed**
-  > 1. Your invitation to join Thunderbird suggests I can use my own domain name ("[domain].au"), but on signing up I only see the details for a Thunderbird account. When / where can…
-
-### Privacy / data / jurisdiction concerns — 1 tickets
-
-- **[#12893](https://tbpro.zendesk.com/agent/tickets/12893)** · Delete account — why: **curious** · how: **explained**
-  > Hello, I'd like to delete my account, thank you!
-
-### Pricing — annual-only inquiry — 1 tickets
-
-- **[#12889](https://tbpro.zendesk.com/agent/tickets/12889)** · Can i pay month not year ? — why: **curious** · how: **explained**
-  > Hi [name]. Can i pay month not year ? now i need to pay for full year. My mail adress is [email] Thanks, [name]
-
-### Account access issues — Account Hub trouble — 1 tickets
-
-- **[#12888](https://tbpro.zendesk.com/agent/tickets/12888)** · kan Thunderbird niet meer openen op mijn PC maar wel nog op tablet en laptop  — why: **confused** · how: **redirected**
-  > account terug zetten in oorspronkelijke versie
+- **[#12914](https://tbpro.zendesk.com/agent/tickets/12914)** · Change Billing Email to My Thundermail Address
+  > Hello, I would like to replace my current Paddle billing email address ([email]) with my newly created Thundermail email address. New email address: [email] Please ensure that my…
 
 ### Subscription / billing / refund / cancel — 1 tickets
 
-- **[#12874](https://tbpro.zendesk.com/agent/tickets/12874)** · What happens to my email address when I cancel? — why: **curious** · how: **informed**
-  > it is my understanding that thundermail accounts an aliases use the domain @[domain] (to be clear we are only talking about non-custom domain email accounts): What happens to my…
-
-### Aliases — 1 tickets
-
-- **[#12863](https://tbpro.zendesk.com/agent/tickets/12863)** · Request for Permanent Account and Data Deletion — why: **change request** · how: **investigated**
-  > Hello [name] Team, I would like to permanently delete my Thundermail (Thunderbird Pro) account and all associated data from your servers. Account Details: - Account Email Address:…
-
-### Account access issues — wrong product, redirected to SUMO — 1 tickets
-
-- **[#12811](https://tbpro.zendesk.com/agent/tickets/12811)** · Carpetas locales duplicadas en la vista "Mover" — why: **blocked** · how: **redirected**
-  > Carpetas locales duplicadas en la vista "Mover", solo tengo una cuenta configursda" y solo duplica en esa vista. En el directorio de carpetas NO se ven duplicadas, pero si al…
-
-### Pricing — general pricing concern — 1 tickets
-
-- **[#12800](https://tbpro.zendesk.com/agent/tickets/12800)** · refuz beta — why: **curious** · how: **explained**
-  > Regret dar momentan nu sunt dispusa sa accept beta. Nu am stiut ca este cu plata.
+- **[#12921](https://tbpro.zendesk.com/agent/tickets/12921)** · Custom Domain Set up Issues — why: **blocked** · how: **explained**
+  > Hello there, I am having trouble setting up my first Custom Domain and spent a good portion of yesterday trying to figure it out with the Domains at Cost support ticket. When…
 
 ## New tickets — last 24h
 
-- [12800](https://tbpro.zendesk.com/agent/tickets/12800) · [pending] · 2026-12-16T00:26 · refuz beta
-- [12811](https://tbpro.zendesk.com/agent/tickets/12811) · [pending] · 2026-12-16T03:37 · Carpetas locales duplicadas en la vista "Mover"
-- [12813](https://tbpro.zendesk.com/agent/tickets/12813) · [open] · 2026-12-16T04:50 · handy
-- [12816](https://tbpro.zendesk.com/agent/tickets/12816) · [pending] · 2026-12-16T05:29 · Thunderbird should only open to emails
-- [12818](https://tbpro.zendesk.com/agent/tickets/12818) · [pending] · 2026-12-16T06:07 · Thunderbird Account Questions
-- [12850](https://tbpro.zendesk.com/agent/tickets/12850) · [pending] · 2026-12-16T10:53 · Thundermail invite 
-- [12863](https://tbpro.zendesk.com/agent/tickets/12863) · [pending] · 2026-12-16T12:34 · Request for Permanent Account and Data Deletion
-- [12866](https://tbpro.zendesk.com/agent/tickets/12866) · [pending] · 2026-12-16T12:47 · Address book
-- [12870](https://tbpro.zendesk.com/agent/tickets/12870) · [open] · 2026-12-16T13:34 · Can not add email to phone or log in
-- [12874](https://tbpro.zendesk.com/agent/tickets/12874) · [pending] · 2026-12-16T13:42 · What happens to my email address when I cancel?
-- [12876](https://tbpro.zendesk.com/agent/tickets/12876) · [pending] · 2026-12-16T14:20 · Subscribe 
-- [12888](https://tbpro.zendesk.com/agent/tickets/12888) · [pending] · 2026-12-16T15:35 · kan Thunderbird niet meer openen op mijn PC maar wel nog op tablet en laptop 
-- [12889](https://tbpro.zendesk.com/agent/tickets/12889) · [pending] · 2026-12-16T15:36 · Can i pay month not year ?
-- [12893](https://tbpro.zendesk.com/agent/tickets/12893) · [pending] · 2026-12-16T16:00 · Delete account
-- [12902](https://tbpro.zendesk.com/agent/tickets/12902) · [pending] · 2026-12-16T18:26 · Transfering existing email addresses from a 3rd party (@[domain])
-- [12904](https://tbpro.zendesk.com/agent/tickets/12904) · [pending] · 2026-12-16T18:48 · Documentation and POP3
-- [12909](https://tbpro.zendesk.com/agent/tickets/12909) · [open] · 2026-12-16T20:25 · File sharing, drop box
+- [12914](https://tbpro.zendesk.com/agent/tickets/12914) · [new] · 2026-12-16T21:29 · Change Billing Email to My Thundermail Address
+- [12921](https://tbpro.zendesk.com/agent/tickets/12921) · [pending] · 2026-12-16T22:33 · Custom Domain Set up Issues
+- [12922](https://tbpro.zendesk.com/agent/tickets/12922) · [new] · 2026-12-16T22:45 · Caldav Connection 
 
 ## Solved — last 24h
 
-- · [12409](https://tbpro.zendesk.com/agent/tickets/12409) · 2026-12-15T21:02 · Security and Privacy
-- · [12496](https://tbpro.zendesk.com/agent/tickets/12496) · 2026-12-15T22:02 · Forgot login
-- · [12411](https://tbpro.zendesk.com/agent/tickets/12411) · 2026-12-15T22:02 · Gmail deliverability issues despite successful SPF, DKIM, and DMARC authentication
-- 👍 [12602](https://tbpro.zendesk.com/agent/tickets/12602) · 2026-12-15T22:11 · Custom domain, DKIM Keys missing while CNAME is correct
-- · [12438](https://tbpro.zendesk.com/agent/tickets/12438) · 2026-12-15T23:01 · Profile pictures + address question
-- · [12433](https://tbpro.zendesk.com/agent/tickets/12433) · 2026-12-15T23:01 · Synchronization between Thunderbird and Thunderbird Webmail
-- · [12419](https://tbpro.zendesk.com/agent/tickets/12419) · 2026-12-15T23:01 · I have cancelled my account and require a full refund under your 14 day refund condition.
-- · [12418](https://tbpro.zendesk.com/agent/tickets/12418) · 2026-12-15T23:01 · Lost email
-- · [12441](https://tbpro.zendesk.com/agent/tickets/12441) · 2026-12-16T01:01 · Cannot sign in on new laptop, my password is gone
-- · [11651](https://tbpro.zendesk.com/agent/tickets/11651) · 2026-12-16T01:01 · Problem with mail, calendar and contacts
-- · [12443](https://tbpro.zendesk.com/agent/tickets/12443) · 2026-12-16T02:01 · como rescatar el correo hecho por invitación
-- · [12539](https://tbpro.zendesk.com/agent/tickets/12539) · 2026-12-16T15:02 · 技術士
-- · [12359](https://tbpro.zendesk.com/agent/tickets/12359) · 2026-12-16T16:01 · Request for IP Delisting — [ip] and [ip]
-- · [12541](https://tbpro.zendesk.com/agent/tickets/12541) · 2026-12-16T16:01 · Account Deletion
-- · [12763](https://tbpro.zendesk.com/agent/tickets/12763) · 2026-12-16T16:52 · new identity now not working
-- · [12492](https://tbpro.zendesk.com/agent/tickets/12492) · 2026-12-16T17:01 · Cancellation and full refund request
-- · [12420](https://tbpro.zendesk.com/agent/tickets/12420) · 2026-12-16T17:01 · J'ai changé de fournisseur internet et je n'arrive plus à me connecter 
-- · [12157](https://tbpro.zendesk.com/agent/tickets/12157) · 2026-12-16T17:01 · Can not create an account (email or password)
-- · [12527](https://tbpro.zendesk.com/agent/tickets/12527) · 2026-12-16T17:01 · Miffed at the Early Sign UP.
-- · [12514](https://tbpro.zendesk.com/agent/tickets/12514) · 2026-12-16T18:01 · No puedo verificar mi correo de thundermail
-- · [12448](https://tbpro.zendesk.com/agent/tickets/12448) · 2026-12-16T18:01 · want to cancel
-- 👍 [12318](https://tbpro.zendesk.com/agent/tickets/12318) · 2026-12-16T18:11 · custom domain SRV record
-- 👍 [12236](https://tbpro.zendesk.com/agent/tickets/12236) · 2026-12-16T18:50 · change recovery email address
-- 👍 [12521](https://tbpro.zendesk.com/agent/tickets/12521) · 2026-12-16T19:00 · can't send email
-- 👍 [12510](https://tbpro.zendesk.com/agent/tickets/12510) · 2026-12-16T19:00 · Can't log in after registration
-- · [12451](https://tbpro.zendesk.com/agent/tickets/12451) · 2026-12-16T19:02 · Cancellation and Refund
-- · [12281](https://tbpro.zendesk.com/agent/tickets/12281) · 2026-12-16T19:02 · Inbox vs email address
-- · [12469](https://tbpro.zendesk.com/agent/tickets/12469) · 2026-12-16T19:02 · Custom domain for family setup
-- · [12372](https://tbpro.zendesk.com/agent/tickets/12372) · 2026-12-16T20:01 · Thunderbirdmaill
-- · [12477](https://tbpro.zendesk.com/agent/tickets/12477) · 2026-12-16T20:01 · Change my recovery email
-- · [12317](https://tbpro.zendesk.com/agent/tickets/12317) · 2026-12-16T20:01 · Mailing address 
-- · [12284](https://tbpro.zendesk.com/agent/tickets/12284) · 2026-12-16T20:01 · Connexion impossible à Thundermail
+- · [12476](https://tbpro.zendesk.com/agent/tickets/12476) · 2026-12-16T21:01 · Forgot username
+- · [12473](https://tbpro.zendesk.com/agent/tickets/12473) · 2026-12-16T21:01 · I accidently said I would sign up for thundermail
+- 👍 [12601](https://tbpro.zendesk.com/agent/tickets/12601) · 2026-12-16T21:01 · Mail originating at yahoo.com heading for my [domain] account is marked as undeliverable.
+- · [12337](https://tbpro.zendesk.com/agent/tickets/12337) · 2026-12-16T21:01 · NON riesco ad inviare mail a tutti, perche'???
+- · [12533](https://tbpro.zendesk.com/agent/tickets/12533) · 2026-12-16T21:02 · Missing DKIM TXT record for [domain] causing dkim=permerror
+- · [12526](https://tbpro.zendesk.com/agent/tickets/12526) · 2026-12-16T21:02 · Registration gone awry
+- · [12252](https://tbpro.zendesk.com/agent/tickets/12252) · 2026-12-16T21:02 · Update requested for Thundermail FAQ - re: Security issues
+- · [12542](https://tbpro.zendesk.com/agent/tickets/12542) · 2026-12-16T21:48 · Depuis hier, l'appli réclame le mot de passe de mon adresse de courrier principale (ci-dessus). Refu
+- 👍 [12251](https://tbpro.zendesk.com/agent/tickets/12251) · 2026-12-16T21:54 · Blank Payment Screen
+- · [12293](https://tbpro.zendesk.com/agent/tickets/12293) · 2026-12-16T22:01 · Setup custom email hosting
+- 👍 [12730](https://tbpro.zendesk.com/agent/tickets/12730) · 2026-12-16T22:47 · Filters
+- · [12516](https://tbpro.zendesk.com/agent/tickets/12516) · 2026-12-16T23:01 · Passwort Änderung
+- · [11751](https://tbpro.zendesk.com/agent/tickets/11751) · 2026-12-16T23:01 · Feedback - Saving Contacts
+- · [12554](https://tbpro.zendesk.com/agent/tickets/12554) · 2026-12-16T23:01 · Thundermail anticipated fee structure
+- · [12425](https://tbpro.zendesk.com/agent/tickets/12425) · 2026-12-16T23:01 · Changing my email
+- · [12520](https://tbpro.zendesk.com/agent/tickets/12520) · 2026-12-17T01:01 · Domain Hosting
+- · [12462](https://tbpro.zendesk.com/agent/tickets/12462) · 2026-12-17T01:01 · Questions before paying: refund window, trial, and name reservation
+- · [12287](https://tbpro.zendesk.com/agent/tickets/12287) · 2026-12-17T01:01 · Paid Thundermail
+- · [12503](https://tbpro.zendesk.com/agent/tickets/12503) · 2026-12-17T02:01 · cancel my membership
+- · [12463](https://tbpro.zendesk.com/agent/tickets/12463) · 2026-12-17T02:01 · My iphone 13 pro will not work using your instructions , when I get to the outgoing server It wont a
+- · [11919](https://tbpro.zendesk.com/agent/tickets/11919) · 2026-12-17T02:01 · Having copies of sent messages
+- · [11662](https://tbpro.zendesk.com/agent/tickets/11662) · 2026-12-17T02:01 · Delivered-To headers are inconsistent for custom domain
+- 👍 [12472](https://tbpro.zendesk.com/agent/tickets/12472) · 2026-12-17T02:27 · Question about Hosting
 
 ---
 _**Legend:** 🔎 emerging pattern · 🔧 open GitHub issue · ✅ closed GitHub issue · 🔗 linked issue · 👍 positive CSAT · 👎 negative CSAT_
