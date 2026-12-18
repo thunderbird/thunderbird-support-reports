@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Thundermail · Weekly Summary · 2026-12-07 → 2026-12-11</title>
+<title>Thundermail · Weekly Summary · 2026-12-14 → 2026-12-18</title>
 <style>
 
 :root {
@@ -92,14 +92,13 @@ ul.report-list{list-style:none;padding:0;}
 ul.report-list li{font-size:.82rem;padding:.2rem 0;border-bottom:1px solid var(--border);}
 ul.report-list li:last-child{border-bottom:none;}
 
-/* ── Verdict banner ── */
-.verdict-banner{border-radius:10px;overflow:hidden;margin-bottom:1.5rem;border:1px solid var(--critical);}
-.verdict-head{background:var(--critical);padding:.8rem 1.25rem;display:flex;align-items:center;gap:.9rem;}
-.verdict-pill{font-size:.75rem;font-weight:800;text-transform:uppercase;letter-spacing:.1em;color:#0d0c14;flex-shrink:0;}
-.verdict-title{font-size:.82rem;color:#0d0c14;opacity:.8;font-weight:500;}
+/* ── This week signals ── */
+.verdict-banner{border-radius:10px;overflow:hidden;margin-bottom:1.5rem;border:1px solid var(--border-ia);}
+.verdict-head{background:var(--primary-bg);padding:.8rem 1.25rem;display:flex;align-items:center;gap:.9rem;}
+.verdict-title{font-size:.82rem;color:var(--text);font-weight:600;}
 .verdict-body{background:var(--bg-card);padding:.65rem 1.25rem;}
 .verdict-signal{display:flex;align-items:baseline;gap:.5rem;font-size:.8rem;color:var(--text-2);padding:.2rem 0;}
-.verdict-signal-arrow{color:var(--critical);font-weight:700;flex-shrink:0;font-size:.75rem;}
+.verdict-signal-arrow{color:var(--primary);font-weight:700;flex-shrink:0;font-size:.75rem;}
 .verdict-clear{font-size:.8rem;color:var(--text-3);font-style:italic;padding:.25rem 0;}
 /* ── Theme drilldown ── */
 .theme-details{border-bottom:1px solid var(--border);}
@@ -130,193 +129,162 @@ ul.report-list li:last-child{border-bottom:none;}
 <div class="header">
   <div class="header-badge">Thundermail · Weekly</div>
   <div class="header-title">Weekly Executive Summary — Flight 8</div>
-  <div class="header-meta">2026-12-07 → 2026-12-11 &nbsp;·&nbsp; Flight 8 launch: 2026-08-10 &nbsp;·&nbsp; 35000 invitees &nbsp;·&nbsp; 0.2% contact rate</div>
+  <div class="header-meta">2026-12-14 → 2026-12-18 &nbsp;·&nbsp; Flight 8 launch: 2026-08-10 &nbsp;·&nbsp; 35000 invitees &nbsp;·&nbsp; 0.2% contact rate</div>
 </div>
 
-<div class="verdict-banner"><div class="verdict-head"><span class="verdict-pill">BLOCK</span><span class="verdict-title">Wave invite status</span></div>
+<div class="verdict-banner"><div class="verdict-head"><span class="verdict-title">This week</span></div>
 <div class="verdict-body">
-<div class="verdict-signal"><span class="verdict-signal-arrow">→</span><span style="color:var(--critical)">7 unresolved escalated tickets this week: <a href="https://tbpro.zendesk.com/agent/tickets/12493">#12493</a> <em style="color:var(--text-2)">Failing to received emails - never fixed</em>; <a href="https://tbpro.zendesk.com/agent/tickets/12521">#12521</a> <em style="color:var(--text-2)">can&#x27;t send email</em>; <a href="https://tbpro.zendesk.com/agent/tickets/12465">#12465</a> <em style="color:var(--text-2)">[thunderbird-accounts/1570] Adding a custom domain…</em>; <a href="https://tbpro.zendesk.com/agent/tickets/12460">#12460</a> <em style="color:var(--text-2)">[stormbox 268] Folder panel stays open after switching…</em>; <a href="https://tbpro.zendesk.com/agent/tickets/12450">#12450</a> <em style="color:var(--text-2)">[thunderbird-accounts 1141] /tos-privacy shows &quot;Failed…</em>; <a href="https://tbpro.zendesk.com/agent/tickets/12361">#12361</a> <em style="color:var(--text-2)">OAuth client for JMAP Connect, a JMAP mail app for…</em>; <a href="https://tbpro.zendesk.com/agent/tickets/12359">#12359</a> <em style="color:var(--text-2)">Request for IP Delisting — [ip] and [ip]</em></span></div>
+<div class="verdict-signal"><span class="verdict-signal-arrow">→</span><span>2 unresolved escalated ticket(s) this week: <a href="https://tbpro.zendesk.com/agent/tickets/12777">#12777</a> <em style="color:var(--text-2)">your own mails are rendered hardly readable</em>; <a href="https://tbpro.zendesk.com/agent/tickets/12750">#12750</a> <em style="color:var(--text-2)">Need to migrate emails</em></span></div>
 <div class="verdict-signal"><span class="verdict-signal-arrow">→</span><span>1 known problem with 5 linked reports (2 open) — <a href="https://tbpro.zendesk.com/agent/tickets/9007">[send/1068] Uploading files fails with CORS and POST errors</a></span></div>
-<div class="verdict-signal"><span class="verdict-signal-arrow">→</span><span>1 known problem with 3 open reports — <a href="https://tbpro.zendesk.com/agent/tickets/12087">[thunderbird-accounts/1542] Fix sending from addresses covered by a…</a></span></div>
-<div class="verdict-signal"><span class="verdict-signal-arrow">→</span><span>Refund/cancel rate 12% of real subscriber tickets (10 / 84)</span></div>
-<div class="verdict-signal"><span class="verdict-signal-arrow">→</span><span>13 ticket(s) with user urgency: critical still open: <a href="https://tbpro.zendesk.com/agent/tickets/12542">#12542</a> <em style="color:var(--text-2)">Depuis hier, l&#x27;appli réclame le mot de passe de mon…</em>; <a href="https://tbpro.zendesk.com/agent/tickets/12526">#12526</a> <em style="color:var(--text-2)">Registration gone awry</em>; <a href="https://tbpro.zendesk.com/agent/tickets/12527">#12527</a> <em style="color:var(--text-2)">Miffed at the Early Sign UP.</em>; <a href="https://tbpro.zendesk.com/agent/tickets/12521">#12521</a> <em style="color:var(--text-2)">can&#x27;t send email</em>; <a href="https://tbpro.zendesk.com/agent/tickets/12514">#12514</a> <em style="color:var(--text-2)">No puedo verificar mi correo de thundermail</em>; <a href="https://tbpro.zendesk.com/agent/tickets/12419">#12419</a> <em style="color:var(--text-2)">I have cancelled my account and require a full refund…</em>; <a href="https://tbpro.zendesk.com/agent/tickets/12393">#12393</a> <em style="color:var(--text-2)">manage identies ?</em>; <a href="https://tbpro.zendesk.com/agent/tickets/12344">#12344</a> <em style="color:var(--text-2)">Cannot sign in</em>; <a href="https://tbpro.zendesk.com/agent/tickets/12314">#12314</a> <em style="color:var(--text-2)">Forgot password</em>; <a href="https://tbpro.zendesk.com/agent/tickets/12298">#12298</a> <em style="color:var(--text-2)">toegang tot thunderbird</em>; <a href="https://tbpro.zendesk.com/agent/tickets/12295">#12295</a> <em style="color:var(--text-2)">my entree to my emails</em>; <a href="https://tbpro.zendesk.com/agent/tickets/12267">#12267</a> <em style="color:var(--text-2)">Refund / Close account</em>; <a href="https://tbpro.zendesk.com/agent/tickets/12263">#12263</a> <em style="color:var(--text-2)">MX record conflicting, despite no apparent conflict?</em></span></div>
-<div class="verdict-signal"><span class="verdict-signal-arrow">→</span><span>Open bug report linked to thunderbird/thunderbird-accounts#1565: OAuth client for JMAP Connect, a JMAP mail app for iPhone, iPad and Mac</span></div>
+<div class="verdict-signal"><span class="verdict-signal-arrow">→</span><span>8 ticket(s) with user urgency: critical still open: <a href="https://tbpro.zendesk.com/agent/tickets/12983">#12983</a> <em style="color:var(--text-2)">Refund</em>; <a href="https://tbpro.zendesk.com/agent/tickets/12976">#12976</a> <em style="color:var(--text-2)">Re: [Thundermail] IP unban request + custom domain…</em>; <a href="https://tbpro.zendesk.com/agent/tickets/12965">#12965</a> <em style="color:var(--text-2)">forgot thunderbird email, may need to create new…</em>; <a href="https://tbpro.zendesk.com/agent/tickets/12934">#12934</a> <em style="color:var(--text-2)">Money Back </em>; <a href="https://tbpro.zendesk.com/agent/tickets/12866">#12866</a> <em style="color:var(--text-2)">Address book</em>; <a href="https://tbpro.zendesk.com/agent/tickets/12750">#12750</a> <em style="color:var(--text-2)">Need to migrate emails</em>; <a href="https://tbpro.zendesk.com/agent/tickets/12724">#12724</a> <em style="color:var(--text-2)">refund subscription</em>; <a href="https://tbpro.zendesk.com/agent/tickets/12673">#12673</a> <em style="color:var(--text-2)">why have i been signed out of my account </em></span></div>
 </div>
 </div>
 
 <h2>Last week at a glance</h2>
 <div class="metrics">
-<div class="metric blue"><div class="metric-val">105</div><div class="metric-label">New tickets</div><div class="metric-sub">-35 (-25% WoW)</div></div>
-<div class="metric blue"><div class="metric-val">84</div><div class="metric-label">Real subscriber issues</div></div>
-<div class="metric blue"><div class="metric-val">21</div><div class="metric-label">Misdirected</div><div class="metric-sub">non-subscribers</div></div>
-<div class="metric green"><div class="metric-val">149</div><div class="metric-label">Solved</div></div>
-<div class="metric green"><div class="metric-val">84%</div><div class="metric-label">CSAT</div><div class="metric-sub">32 responses</div></div>
-<div class="metric orange"><div class="metric-val">10</div><div class="metric-label">Refunds / cancels</div></div>
-<div class="metric orange"><div class="metric-val">4</div><div class="metric-label">Other-brand queue (now)</div></div>
-<div class="metric teal"><div class="metric-val">12</div><div class="metric-label">New ideas this week</div></div>
+<div class="metric blue"><div class="metric-val">71</div><div class="metric-label">New tickets</div><div class="metric-sub">-54 (-43% WoW)</div></div>
+<div class="metric blue"><div class="metric-val">56</div><div class="metric-label">Real subscriber issues</div></div>
+<div class="metric blue"><div class="metric-val">15</div><div class="metric-label">Misdirected</div><div class="metric-sub">non-subscribers</div></div>
+<div class="metric green"><div class="metric-val">173</div><div class="metric-label">Solved</div></div>
+<div class="metric green"><div class="metric-val">82%</div><div class="metric-label">CSAT</div><div class="metric-sub">44 responses</div></div>
+<div class="metric orange"><div class="metric-val">4</div><div class="metric-label">Refunds / cancels</div></div>
+<div class="metric orange"><div class="metric-val">14</div><div class="metric-label">Other-brand queue (now)</div></div>
+<div class="metric teal"><div class="metric-val">5</div><div class="metric-label">New ideas this week</div></div>
 </div>
 
 <h2>Refund reasons</h2>
 
 <p class="theme-drill-meta">Accounts What dropdown, plus the free-text Refund Reason. Tickets created this week.</p>
-<p>7 ticket(s), 7 people.</p>
-<div class="theme-sample"><span style="color:var(--text-3);min-width:2rem;display:inline-block;text-align:right;margin-right:.4rem">3</span>Missing features</div>
-<div class="theme-sample"><span style="color:var(--text-3);min-width:2rem;display:inline-block;text-align:right;margin-right:.4rem">2</span>Immature product / not yet ready</div>
+<p>2 ticket(s), 2 people.</p>
 <div class="theme-sample"><span style="color:var(--text-3);min-width:2rem;display:inline-block;text-align:right;margin-right:.4rem">1</span>Reason not shared</div>
-<div class="theme-sample"><span style="color:var(--text-3);min-width:2rem;display:inline-block;text-align:right;margin-right:.4rem">1</span>Pricing</div>
+<div class="theme-sample"><span style="color:var(--text-3);min-width:2rem;display:inline-block;text-align:right;margin-right:.4rem">1</span>Missing features</div>
 <p class="theme-drill-meta">What agents wrote</p>
-<div class="theme-sample"><a href="https://tbpro.zendesk.com/agent/tickets/12541">#12541</a> Missing features — Has own domain and email hosting</div>
-<div class="theme-sample"><a href="https://tbpro.zendesk.com/agent/tickets/12528">#12528</a> Immature product / not yet ready — Positive comments, doesn&#x27;t need that much storage</div>
-<div class="theme-sample"><a href="https://tbpro.zendesk.com/agent/tickets/12492">#12492</a> Missing features — Specifically referenced lack of data transfer if service is discontinued in Privacy Policy Sections 9(b), 12, and 14.</div>
-<div class="theme-sample"><a href="https://tbpro.zendesk.com/agent/tickets/12312">#12312</a> Missing features — No multi-user accounts/needs multiple mailboxes</div>
-<div class="theme-sample"><a href="https://tbpro.zendesk.com/agent/tickets/12287">#12287</a> Immature product / not yet ready — Confused between Thunderbird and Thundermail</div>
-<p class="theme-drill-meta">Refund or cancel tickets with no reason set: 7 <a href="https://tbpro.zendesk.com/agent/tickets/12462">#12462</a> <a href="https://tbpro.zendesk.com/agent/tickets/12451">#12451</a> <a href="https://tbpro.zendesk.com/agent/tickets/12419">#12419</a> <a href="https://tbpro.zendesk.com/agent/tickets/12365">#12365</a> <a href="https://tbpro.zendesk.com/agent/tickets/12267">#12267</a> <a href="https://tbpro.zendesk.com/agent/tickets/12503">#12503</a> <a href="https://tbpro.zendesk.com/agent/tickets/12448">#12448</a></p>
+<div class="theme-sample"><a href="https://tbpro.zendesk.com/agent/tickets/12765">#12765</a> Missing features — Encryption and ToS terms</div>
+<p class="theme-drill-meta">Refund or cancel tickets with no reason set: 3 <a href="https://tbpro.zendesk.com/agent/tickets/12983">#12983</a> <a href="https://tbpro.zendesk.com/agent/tickets/12724">#12724</a> <a href="https://tbpro.zendesk.com/agent/tickets/12874">#12874</a></p>
 
 
-<div class="csat-bar"><div class="csat-fill" style="width:84%"></div></div>
+<div class="csat-bar"><div class="csat-fill" style="width:81%"></div></div>
 
 <h2>Daily volume</h2>
 <div class="spark">
-<div class="spark-row"><span class="spark-date">2026-12-07</span><span class="spark-bar">██████████████</span><span class="spark-n">28</span></div>
-<div class="spark-row"><span class="spark-date">2026-12-08</span><span class="spark-bar">█████████████</span><span class="spark-n">26</span></div>
-<div class="spark-row"><span class="spark-date">2026-12-09</span><span class="spark-bar">███████████</span><span class="spark-n">23</span></div>
-<div class="spark-row"><span class="spark-date">2026-12-10</span><span class="spark-bar">███████</span><span class="spark-n">15</span></div>
-<div class="spark-row"><span class="spark-date">2026-12-11</span><span class="spark-bar">██████</span><span class="spark-n">13</span></div>
+<div class="spark-row"><span class="spark-date">2026-12-14</span><span class="spark-bar">█████████████████</span><span class="spark-n">17</span></div>
+<div class="spark-row"><span class="spark-date">2026-12-15</span><span class="spark-bar">████████████</span><span class="spark-n">12</span></div>
+<div class="spark-row"><span class="spark-date">2026-12-16</span><span class="spark-bar">████████████████████</span><span class="spark-n">20</span></div>
+<div class="spark-row"><span class="spark-date">2026-12-17</span><span class="spark-bar">██████████████</span><span class="spark-n">14</span></div>
+<div class="spark-row"><span class="spark-date">2026-12-18</span><span class="spark-bar">████████</span><span class="spark-n">8</span></div>
 </div>
 
 <h2>What we heard</h2>
 
 <details class="theme-details">
-<summary class="theme-summary"><span class="theme-name">Account access issues<span style="font-size:.68rem;color:var(--success);margin-left:.35rem">+2 WoW</span></span><span class="theme-count">13</span><span class="theme-bar-wrap"><span class="theme-bar-fill" style="width:100%"></span></span></summary>
+<summary class="theme-summary"><span class="theme-name">Misdirected contacts<span style="font-size:.68rem;color:var(--success);margin-left:.35rem">+2 WoW</span></span><span class="theme-count">10</span><span class="theme-bar-wrap"><span class="theme-bar-fill" style="width:100%"></span></span></summary>
 <div class="theme-drill">
-<div class="theme-drill-meta">13 ticket(s) this theme</div>
-<div class="theme-sample"><span style="color:var(--text-3);min-width:2rem;display:inline-block;text-align:right;margin-right:.4rem">5</span>Account hub trouble</div>
-<div class="theme-sample"><span style="color:var(--text-3);min-width:2rem;display:inline-block;text-align:right;margin-right:.4rem">1</span>Account recovery</div>
-<div class="theme-sample"><span style="color:var(--text-3);min-width:2rem;display:inline-block;text-align:right;margin-right:.4rem">1</span>Wrong product, redirected to sumo</div>
-<div style="font-size:.65rem;color:var(--text-3);padding:.25rem 0 0 .3rem"><a href="https://tbpro.zendesk.com/agent/tickets/12526">#12526</a>  <a href="https://tbpro.zendesk.com/agent/tickets/12510">#12510</a>  <a href="https://tbpro.zendesk.com/agent/tickets/12496">#12496</a>  <a href="https://tbpro.zendesk.com/agent/tickets/12477">#12477</a>  <a href="https://tbpro.zendesk.com/agent/tickets/12476">#12476</a>  <a href="https://tbpro.zendesk.com/agent/tickets/12361">#12361</a>  <a href="https://tbpro.zendesk.com/agent/tickets/12360">#12360</a>  <a href="https://tbpro.zendesk.com/agent/tickets/12344">#12344</a>  <a href="https://tbpro.zendesk.com/agent/tickets/12319">#12319</a>  <a href="https://tbpro.zendesk.com/agent/tickets/12314">#12314</a>  <a href="https://tbpro.zendesk.com/agent/tickets/12307">#12307</a>  <a href="https://tbpro.zendesk.com/agent/tickets/12291">#12291</a>  <a href="https://tbpro.zendesk.com/agent/tickets/12280">#12280</a></div>
+<div class="theme-drill-meta">10 ticket(s) this theme</div>
+<div class="theme-sample"><a href="https://tbpro.zendesk.com/agent/tickets/12996">#12996</a> App Initialization Error</div>
+<div class="theme-sample"><a href="https://tbpro.zendesk.com/agent/tickets/12975">#12975</a> Anmeldung</div>
+<div class="theme-sample"><a href="https://tbpro.zendesk.com/agent/tickets/12935">#12935</a> problemi su emais l tim ; in particolareì   [email]  non esegue linvio di messggi mentre riceve correttamenti i messagi in arrivo</div>
+<div class="theme-sample"><a href="https://tbpro.zendesk.com/agent/tickets/12888">#12888</a> kan Thunderbird niet meer openen op mijn PC maar wel nog op tablet en laptop </div>
+<div class="theme-sample"><a href="https://tbpro.zendesk.com/agent/tickets/12813">#12813</a> handy</div>
 </div>
 </details>
 <details class="theme-details">
-<summary class="theme-summary"><span class="theme-name">Aliases<span style="font-size:.68rem;color:var(--text-3);margin-left:.35rem">-5 WoW</span></span><span class="theme-count">12</span><span class="theme-bar-wrap"><span class="theme-bar-fill" style="width:92%"></span></span></summary>
+<summary class="theme-summary"><span class="theme-name">Pricing<span style="font-size:.68rem;color:var(--success);margin-left:.35rem">+3 WoW</span></span><span class="theme-count">7</span><span class="theme-bar-wrap"><span class="theme-bar-fill" style="width:70%"></span></span></summary>
 <div class="theme-drill">
-<div class="theme-drill-meta">12 ticket(s) this theme</div>
-<div class="theme-sample"><a href="https://tbpro.zendesk.com/agent/tickets/12518">#12518</a> Domain Move</div>
-<div class="theme-sample"><a href="https://tbpro.zendesk.com/agent/tickets/12425">#12425</a> Changing my email</div>
-<div class="theme-sample"><a href="https://tbpro.zendesk.com/agent/tickets/12543">#12543</a> Cannot send from my Catch-All alias anymore</div>
-<div class="theme-sample"><a href="https://tbpro.zendesk.com/agent/tickets/12521">#12521</a> can&#x27;t send email</div>
-<div class="theme-sample"><a href="https://tbpro.zendesk.com/agent/tickets/12469">#12469</a> Custom domain for family setup</div>
+<div class="theme-drill-meta">7 ticket(s) this theme</div>
+<div class="theme-sample"><span style="color:var(--text-3);min-width:2rem;display:inline-block;text-align:right;margin-right:.4rem">4</span>General pricing concern</div>
+<div class="theme-sample"><span style="color:var(--text-3);min-width:2rem;display:inline-block;text-align:right;margin-right:.4rem">3</span>Annual-only inquiry</div>
+<div style="font-size:.65rem;color:var(--text-3);padding:.25rem 0 0 .3rem"><a href="https://tbpro.zendesk.com/agent/tickets/13012">#13012</a>  <a href="https://tbpro.zendesk.com/agent/tickets/12889">#12889</a>  <a href="https://tbpro.zendesk.com/agent/tickets/12800">#12800</a>  <a href="https://tbpro.zendesk.com/agent/tickets/12793">#12793</a>  <a href="https://tbpro.zendesk.com/agent/tickets/12764">#12764</a>  <a href="https://tbpro.zendesk.com/agent/tickets/12695">#12695</a>  <a href="https://tbpro.zendesk.com/agent/tickets/12635">#12635</a></div>
 </div>
 </details>
 <details class="theme-details">
-<summary class="theme-summary"><span class="theme-name">Subscription / billing / refund / cancel<span style="font-size:.68rem;color:var(--text-3);margin-left:.35rem">-1 WoW</span></span><span class="theme-count">11</span><span class="theme-bar-wrap"><span class="theme-bar-fill" style="width:84%"></span></span></summary>
-<div class="theme-drill">
-<div class="theme-drill-meta">11 ticket(s) this theme</div>
-<div class="theme-sample"><a href="https://tbpro.zendesk.com/agent/tickets/12528">#12528</a> Account Deletion</div>
-<div class="theme-sample"><a href="https://tbpro.zendesk.com/agent/tickets/12503">#12503</a> cancel my membership</div>
-<div class="theme-sample"><a href="https://tbpro.zendesk.com/agent/tickets/12465">#12465</a> [thunderbird-accounts/1570] Adding a custom domain fails with a raw JSON SyntaxError instead of an error message</div>
-<div class="theme-sample"><a href="https://tbpro.zendesk.com/agent/tickets/12451">#12451</a> Cancellation and Refund</div>
-<div class="theme-sample"><a href="https://tbpro.zendesk.com/agent/tickets/12448">#12448</a> want to cancel</div>
-</div>
-</details>
-<details class="theme-details">
-<summary class="theme-summary"><span class="theme-name">Other / uncategorized<span style="font-size:.68rem;color:var(--text-3);margin-left:.35rem">-5 WoW</span></span><span class="theme-count">9</span><span class="theme-bar-wrap"><span class="theme-bar-fill" style="width:69%"></span></span></summary>
-<div class="theme-drill">
-<div class="theme-drill-meta">9 ticket(s) this theme</div>
-<div class="theme-sample"><a href="https://tbpro.zendesk.com/agent/tickets/12554">#12554</a> Thundermail anticipated fee structure</div>
-<div class="theme-sample"><a href="https://tbpro.zendesk.com/agent/tickets/12354">#12354</a> new user experience</div>
-<div class="theme-sample"><a href="https://tbpro.zendesk.com/agent/tickets/12514">#12514</a> No puedo verificar mi correo de thundermail</div>
-<div class="theme-sample"><a href="https://tbpro.zendesk.com/agent/tickets/12441">#12441</a> Cannot sign in on new laptop, my password is gone</div>
-<div class="theme-sample"><a href="https://tbpro.zendesk.com/agent/tickets/12372">#12372</a> Thunderbirdmaill</div>
-</div>
-</details>
-<details class="theme-details">
-<summary class="theme-summary"><span class="theme-name">Custom domain / DKIM / DNS<span style="font-size:.68rem;color:var(--text-3);margin-left:.35rem">+0 WoW</span></span><span class="theme-count">8</span><span class="theme-bar-wrap"><span class="theme-bar-fill" style="width:61%"></span></span></summary>
-<div class="theme-drill">
-<div class="theme-drill-meta">8 ticket(s) this theme</div>
-<div class="theme-sample"><a href="https://tbpro.zendesk.com/agent/tickets/12557">#12557</a> Custom domain DNS test failures</div>
-<div class="theme-sample"><a href="https://tbpro.zendesk.com/agent/tickets/12533">#12533</a> Missing DKIM TXT record for [domain] causing dkim=permerror</div>
-<div class="theme-sample"><a href="https://tbpro.zendesk.com/agent/tickets/12541">#12541</a> Account Deletion</div>
-<div class="theme-sample"><a href="https://tbpro.zendesk.com/agent/tickets/12348">#12348</a> DNS</div>
-<div class="theme-sample"><a href="https://tbpro.zendesk.com/agent/tickets/12347">#12347</a> DNS Verification - custom domain</div>
-</div>
-</details>
-<details class="theme-details">
-<summary class="theme-summary"><span class="theme-name">Misdirected contacts<span style="font-size:.68rem;color:var(--success);margin-left:.35rem">+3 WoW</span></span><span class="theme-count">8</span><span class="theme-bar-wrap"><span class="theme-bar-fill" style="width:61%"></span></span></summary>
-<div class="theme-drill">
-<div class="theme-drill-meta">8 ticket(s) this theme</div>
-<div class="theme-sample"><a href="https://tbpro.zendesk.com/agent/tickets/12542">#12542</a> Depuis hier, l&#x27;appli réclame le mot de passe de mon adresse de courrier principale (ci-dessus). Refus systématique.</div>
-<div class="theme-sample"><a href="https://tbpro.zendesk.com/agent/tickets/12539">#12539</a> 技術士</div>
-<div class="theme-sample"><a href="https://tbpro.zendesk.com/agent/tickets/12516">#12516</a> Passwort Änderung</div>
-<div class="theme-sample"><a href="https://tbpro.zendesk.com/agent/tickets/12420">#12420</a> J&#x27;ai changé de fournisseur internet et je n&#x27;arrive plus à me connecter </div>
-<div class="theme-sample"><a href="https://tbpro.zendesk.com/agent/tickets/12337">#12337</a> NON riesco ad inviare mail a tutti, perche&#x27;???</div>
-</div>
-</details>
-<details class="theme-details">
-<summary class="theme-summary"><span class="theme-name">Account creation / signup confusion<span style="font-size:.68rem;color:var(--success);margin-left:.35rem">+3 WoW</span></span><span class="theme-count">6</span><span class="theme-bar-wrap"><span class="theme-bar-fill" style="width:46%"></span></span></summary>
+<summary class="theme-summary"><span class="theme-name">Account access issues<span style="font-size:.68rem;color:var(--text-3);margin-left:.35rem">-6 WoW</span></span><span class="theme-count">6</span><span class="theme-bar-wrap"><span class="theme-bar-fill" style="width:60%"></span></span></summary>
 <div class="theme-drill">
 <div class="theme-drill-meta">6 ticket(s) this theme</div>
-<div class="theme-sample"><a href="https://tbpro.zendesk.com/agent/tickets/12520">#12520</a> Domain Hosting</div>
-<div class="theme-sample"><a href="https://tbpro.zendesk.com/agent/tickets/12473">#12473</a> I accidently said I would sign up for thundermail</div>
-<div class="theme-sample"><a href="https://tbpro.zendesk.com/agent/tickets/12450">#12450</a> [thunderbird-accounts 1141] /tos-privacy shows &quot;Failed to load legal documents&quot; and won&#x27;t record acceptance until reload</div>
-<div class="theme-sample"><a href="https://tbpro.zendesk.com/agent/tickets/12362">#12362</a> Question</div>
-<div class="theme-sample"><a href="https://tbpro.zendesk.com/agent/tickets/12312">#12312</a> account</div>
+<div class="theme-sample"><span style="color:var(--text-3);min-width:2rem;display:inline-block;text-align:right;margin-right:.4rem">2</span>Account hub trouble</div>
+<div class="theme-sample"><span style="color:var(--text-3);min-width:2rem;display:inline-block;text-align:right;margin-right:.4rem">1</span>Email lookup required</div>
+<div class="theme-sample"><span style="color:var(--text-3);min-width:2rem;display:inline-block;text-align:right;margin-right:.4rem">1</span>Account recovery</div>
+<div style="font-size:.65rem;color:var(--text-3);padding:.25rem 0 0 .3rem"><a href="https://tbpro.zendesk.com/agent/tickets/12980">#12980</a>  <a href="https://tbpro.zendesk.com/agent/tickets/12968">#12968</a>  <a href="https://tbpro.zendesk.com/agent/tickets/12965">#12965</a>  <a href="https://tbpro.zendesk.com/agent/tickets/12870">#12870</a>  <a href="https://tbpro.zendesk.com/agent/tickets/12752">#12752</a>  <a href="https://tbpro.zendesk.com/agent/tickets/12673">#12673</a></div>
 </div>
 </details>
 <details class="theme-details">
-<summary class="theme-summary"><span class="theme-name">Spam / Junk Filtering<span style="font-size:.68rem;color:var(--success);margin-left:.35rem">+1 WoW</span></span><span class="theme-count">5</span><span class="theme-bar-wrap"><span class="theme-bar-fill" style="width:38%"></span></span></summary>
+<summary class="theme-summary"><span class="theme-name">Subscription / billing / refund / cancel<span style="font-size:.68rem;color:var(--text-3);margin-left:.35rem">-8 WoW</span></span><span class="theme-count">6</span><span class="theme-bar-wrap"><span class="theme-bar-fill" style="width:60%"></span></span></summary>
+<div class="theme-drill">
+<div class="theme-drill-meta">6 ticket(s) this theme</div>
+<div class="theme-sample"><a href="https://tbpro.zendesk.com/agent/tickets/12974">#12974</a> Need to change root name due to recent discovery of extremely negative connotation</div>
+<div class="theme-sample"><a href="https://tbpro.zendesk.com/agent/tickets/12934">#12934</a> Money Back </div>
+<div class="theme-sample"><a href="https://tbpro.zendesk.com/agent/tickets/12921">#12921</a> Custom Domain Set up Issues</div>
+<div class="theme-sample"><a href="https://tbpro.zendesk.com/agent/tickets/12874">#12874</a> What happens to my email address when I cancel?</div>
+<div class="theme-sample"><a href="https://tbpro.zendesk.com/agent/tickets/12728">#12728</a> Thundermail Partner Program &amp; Family</div>
+</div>
+</details>
+<details class="theme-details">
+<summary class="theme-summary"><span class="theme-name">Other / uncategorized<span style="font-size:.68rem;color:var(--text-3);margin-left:.35rem">-4 WoW</span></span><span class="theme-count">6</span><span class="theme-bar-wrap"><span class="theme-bar-fill" style="width:60%"></span></span></summary>
+<div class="theme-drill">
+<div class="theme-drill-meta">6 ticket(s) this theme</div>
+<div class="theme-sample"><a href="https://tbpro.zendesk.com/agent/tickets/12961">#12961</a> Account closure</div>
+<div class="theme-sample"><a href="https://tbpro.zendesk.com/agent/tickets/12909">#12909</a> File sharing, drop box</div>
+<div class="theme-sample"><a href="https://tbpro.zendesk.com/agent/tickets/12816">#12816</a> Thunderbird should only open to emails</div>
+<div class="theme-sample"><a href="https://tbpro.zendesk.com/agent/tickets/12777">#12777</a> your own mails are rendered hardly readable</div>
+<div class="theme-sample"><a href="https://tbpro.zendesk.com/agent/tickets/12750">#12750</a> Need to migrate emails</div>
+</div>
+</details>
+<details class="theme-details">
+<summary class="theme-summary"><span class="theme-name">Aliases<span style="font-size:.68rem;color:var(--text-3);margin-left:.35rem">-7 WoW</span></span><span class="theme-count">6</span><span class="theme-bar-wrap"><span class="theme-bar-fill" style="width:60%"></span></span></summary>
+<div class="theme-drill">
+<div class="theme-drill-meta">6 ticket(s) this theme</div>
+<div class="theme-sample"><a href="https://tbpro.zendesk.com/agent/tickets/12863">#12863</a> Request for Permanent Account and Data Deletion</div>
+<div class="theme-sample"><a href="https://tbpro.zendesk.com/agent/tickets/12972">#12972</a> setting up my personal domain</div>
+<div class="theme-sample"><a href="https://tbpro.zendesk.com/agent/tickets/12966">#12966</a> DNS not verifying</div>
+<div class="theme-sample"><a href="https://tbpro.zendesk.com/agent/tickets/12753">#12753</a> Disappointed in capabilities of Thundermail Pro</div>
+<div class="theme-sample"><a href="https://tbpro.zendesk.com/agent/tickets/12703">#12703</a> Re: Multiple accounts: still need help?</div>
+</div>
+</details>
+<details class="theme-details">
+<summary class="theme-summary"><span class="theme-name">Email Protocols (IMAP/SMTP/POP)<span style="font-size:.68rem;color:var(--success);margin-left:.35rem">+1 WoW</span></span><span class="theme-count">5</span><span class="theme-bar-wrap"><span class="theme-bar-fill" style="width:50%"></span></span></summary>
 <div class="theme-drill">
 <div class="theme-drill-meta">5 ticket(s) this theme</div>
-<div class="theme-sample"><a href="https://tbpro.zendesk.com/agent/tickets/12351">#12351</a> Emails flagged as spam</div>
-<div class="theme-sample"><a href="https://tbpro.zendesk.com/agent/tickets/12411">#12411</a> Gmail deliverability issues despite successful SPF, DKIM, and DMARC authentication</div>
-<div class="theme-sample"><a href="https://tbpro.zendesk.com/agent/tickets/12323">#12323</a> Account confirmation email never received – unable to log in</div>
-<div class="theme-sample"><a href="https://tbpro.zendesk.com/agent/tickets/12316">#12316</a> Paying for plan. </div>
-<div class="theme-sample"><a href="https://tbpro.zendesk.com/agent/tickets/12261">#12261</a> Can&#x27;t send</div>
+<div class="theme-sample"><a href="https://tbpro.zendesk.com/agent/tickets/12977">#12977</a> Cant attach images to send</div>
+<div class="theme-sample"><a href="https://tbpro.zendesk.com/agent/tickets/12904">#12904</a> Documentation and POP3</div>
+<div class="theme-sample"><a href="https://tbpro.zendesk.com/agent/tickets/12818">#12818</a> Thunderbird Account Questions</div>
+<div class="theme-sample"><a href="https://tbpro.zendesk.com/agent/tickets/12746">#12746</a> Question: sending limits, JMAP sending and Trash retention</div>
+<div class="theme-sample"><a href="https://tbpro.zendesk.com/agent/tickets/12683">#12683</a> POP3</div>
+</div>
+</details>
+<details class="theme-details">
+<summary class="theme-summary"><span class="theme-name">Early bird signup<span style="font-size:.68rem;color:var(--text-3);margin-left:.35rem">+0 WoW</span></span><span class="theme-count">5</span><span class="theme-bar-wrap"><span class="theme-bar-fill" style="width:50%"></span></span></summary>
+<div class="theme-drill">
+<div class="theme-drill-meta">5 ticket(s) this theme</div>
+<div class="theme-sample"><a href="https://tbpro.zendesk.com/agent/tickets/12902">#12902</a> Transfering existing email addresses from a 3rd party (@[domain])</div>
+<div class="theme-sample"><a href="https://tbpro.zendesk.com/agent/tickets/12876">#12876</a> Subscribe </div>
+<div class="theme-sample"><a href="https://tbpro.zendesk.com/agent/tickets/12850">#12850</a> Thundermail invite </div>
+<div class="theme-sample"><a href="https://tbpro.zendesk.com/agent/tickets/12791">#12791</a> Invite friends and family?</div>
+<div class="theme-sample"><a href="https://tbpro.zendesk.com/agent/tickets/12697">#12697</a> invitation email</div>
 </div>
 </details>
 
 
 <h2>Known problems</h2>
 
-<div class="card" style="border-left:3px solid var(--critical);padding:.5rem 1rem;margin-bottom:.4rem"><strong><a href="https://tbpro.zendesk.com/agent/tickets/7053" style="color:inherit">[Tracker] Account refunded and canceled, purge queue</a></strong> &mdash; <span style="color:var(--text-2);font-size:.85rem">162 linked reports (12 open) <span style="font-size:.72rem;color:var(--critical);font-weight:600">+2 new this wk</span></span></div>
-<div class="card" style="border-left:3px solid var(--warning);padding:.5rem 1rem;margin-bottom:.4rem"><strong><a href="https://tbpro.zendesk.com/agent/tickets/6712" style="color:inherit">[Tracker] Who did we have to manually verify email for?</a></strong> &mdash; <span style="color:var(--text-2);font-size:.85rem">8 linked reports (1 open) <span style="font-size:.72rem;color:var(--success);font-weight:600">-2 new this wk</span></span></div>
-<div class="card" style="border-left:3px solid var(--warning);padding:.5rem 1rem;margin-bottom:.4rem"><strong><a href="https://tbpro.zendesk.com/agent/tickets/9007" style="color:inherit">[send/1068] Uploading files fails with CORS and POST errors</a></strong> &mdash; <span style="color:var(--text-2);font-size:.85rem">5 linked reports (2 open) <span style="font-size:.72rem;color:var(--success);font-weight:600">-1 new this wk</span></span></div>
-<div class="card" style="border-left:3px solid var(--warning);padding:.5rem 1rem;margin-bottom:.4rem"><strong><a href="https://tbpro.zendesk.com/agent/tickets/9810" style="color:inherit">[stormbox/208] Thundermail Spam Filter Does Not Recognize Emails Forwarded Through Firefox Relay.</a></strong> &mdash; <span style="color:var(--text-2);font-size:.85rem">5 linked reports (1 open)</span></div>
-<div class="card" style="border-left:3px solid var(--critical);padding:.5rem 1rem;margin-bottom:.4rem"><strong><a href="https://tbpro.zendesk.com/agent/tickets/10009" style="color:inherit">[mailstrom/265] Apple Contacts ignores vCard 4 contacts over CardDAV</a></strong> &mdash; <span style="color:var(--text-2);font-size:.85rem">3 open reports <span style="font-size:.72rem;color:var(--success);font-weight:600">-1 new this wk</span></span></div>
-<div class="card" style="border-left:3px solid var(--critical);padding:.5rem 1rem;margin-bottom:.4rem"><strong><a href="https://tbpro.zendesk.com/agent/tickets/12087" style="color:inherit">[thunderbird-accounts/1542] Fix sending from addresses covered by a catchall/wildcard</a></strong> &mdash; <span style="color:var(--text-2);font-size:.85rem">3 open reports <span style="font-size:.72rem;color:var(--critical);font-weight:600">+1 new this wk</span></span></div>
-<div class="card" style="border-left:3px solid var(--warning);padding:.5rem 1rem;margin-bottom:.4rem"><strong><a href="https://tbpro.zendesk.com/agent/tickets/12142" style="color:inherit">[Tracker] Custom Domain DKIM Public Keys Not Provisioned on `[domain]`</a></strong> &mdash; <span style="color:var(--text-2);font-size:.85rem">3 linked reports (1 open) <span style="font-size:.72rem;color:var(--success);font-weight:600">-3 new this wk</span></span></div>
+<div class="card" style="border-left:3px solid var(--critical);padding:.5rem 1rem;margin-bottom:.4rem"><strong><a href="https://tbpro.zendesk.com/agent/tickets/7053" style="color:inherit">[Tracker] Account refunded and canceled, purge queue</a></strong> &mdash; <span style="color:var(--text-2);font-size:.85rem">172 linked reports (10 open) <span style="font-size:.72rem;color:var(--success);font-weight:600">-12 new this wk</span></span></div>
+<div class="card" style="border-left:3px solid var(--warning);padding:.5rem 1rem;margin-bottom:.4rem"><strong><a href="https://tbpro.zendesk.com/agent/tickets/9007" style="color:inherit">[send/1068] Uploading files fails with CORS and POST errors</a></strong> &mdash; <span style="color:var(--text-2);font-size:.85rem">5 linked reports (2 open)</span></div>
+<div class="card" style="border-left:3px solid var(--warning);padding:.5rem 1rem;margin-bottom:.4rem"><strong><a href="https://tbpro.zendesk.com/agent/tickets/12142" style="color:inherit">[Tracker] Custom Domain DKIM Public Keys Not Provisioned on `[domain]`</a></strong> &mdash; <span style="color:var(--text-2);font-size:.85rem">5 linked reports (1 open) <span style="font-size:.72rem;color:var(--text-3);font-weight:600">+0 new this wk</span></span></div>
+<div class="card" style="border-left:3px solid var(--critical);padding:.5rem 1rem;margin-bottom:.4rem"><strong><a href="https://tbpro.zendesk.com/agent/tickets/10009" style="color:inherit">[mailstrom/265] Apple Contacts ignores vCard 4 contacts over CardDAV</a></strong> &mdash; <span style="color:var(--text-2);font-size:.85rem">3 open reports</span></div>
 <div class="card" style="border-left:3px solid var(--warning);padding:.5rem 1rem;margin-bottom:.4rem"><strong><a href="https://tbpro.zendesk.com/agent/tickets/10111" style="color:inherit">[stormbox/64] Mark or hide IMAP marked-as-deleted messages</a></strong> &mdash; <span style="color:var(--text-2);font-size:.85rem">2 linked reports (1 open)</span></div>
 <div class="card" style="border-left:3px solid var(--warning);padding:.5rem 1rem;margin-bottom:.4rem"><strong><a href="https://tbpro.zendesk.com/agent/tickets/10997" style="color:inherit">[tbpro-add-on/1397] SEND fails on slow internet connections for files larger than 100MB</a></strong> &mdash; <span style="color:var(--text-2);font-size:.85rem">2 linked reports (1 open)</span></div>
 <div class="card" style="border-left:3px solid var(--warning);padding:.5rem 1rem;margin-bottom:.4rem"><strong><a href="https://tbpro.zendesk.com/agent/tickets/8807" style="color:inherit">[routing/8] [domain] needs to be A record not CNAME</a></strong> &mdash; <span style="color:var(--text-2);font-size:.85rem">1 open report</span></div>
-<div class="card" style="border-left:3px solid var(--warning);padding:.5rem 1rem;margin-bottom:.4rem"><strong><a href="https://tbpro.zendesk.com/agent/tickets/8686" style="color:inherit">[stormbox/131] Aliases are not tied to JMAP identities</a></strong> &mdash; <span style="color:var(--text-2);font-size:.85rem">1 open report</span></div>
-<div class="card" style="border-left:3px solid var(--warning);padding:.5rem 1rem;margin-bottom:.4rem"><strong><a href="https://tbpro.zendesk.com/agent/tickets/12460" style="color:inherit">[stormbox 268] Folder panel stays open after switching folders on mobile webmail</a></strong> &mdash; <a href="https://github.com/thunderbird/stormbox/issues/268" style="color:var(--warning);font-size:.8rem">thunderbird/stormbox#268</a> <span style="font-size:.68rem;color:var(--text-3)">open</span> &mdash; <span style="color:var(--text-2);font-size:.85rem">1 open report</span></div>
-<div class="card" style="border-left:3px solid var(--warning);padding:.5rem 1rem;margin-bottom:.4rem"><strong><a href="https://tbpro.zendesk.com/agent/tickets/12465" style="color:inherit">[thunderbird-accounts/1570] Adding a custom domain fails with a raw JSON SyntaxError instead of an error message</a></strong> &mdash; <a href="https://github.com/thunderbird/thunderbird-accounts/issues/1570" style="color:var(--warning);font-size:.8rem">thunderbird/thunderbird-accounts#1570</a> <span style="font-size:.68rem;color:var(--text-3)">open</span> &mdash; <span style="color:var(--text-2);font-size:.85rem">1 open report <span style="font-size:.72rem;color:var(--critical);font-weight:600">+1 new this wk</span></span></div>
-<div class="card" style="border-left:3px solid var(--warning);padding:.5rem 1rem;margin-bottom:.4rem"><strong><a href="https://tbpro.zendesk.com/agent/tickets/12102" style="color:inherit">[stormbox/81] Webmail users can &#x27;see&#x27; previously logged in Thundermail account</a></strong> &mdash; <span style="color:var(--text-2);font-size:.85rem">1 open report <span style="font-size:.72rem;color:var(--success);font-weight:600">-1 new this wk</span></span></div>
+<div class="card" style="border-left:3px solid var(--warning);padding:.5rem 1rem;margin-bottom:.4rem"><strong><a href="https://tbpro.zendesk.com/agent/tickets/12460" style="color:inherit">[stormbox/268] Folder panel stays open after switching folders on mobile webmail</a></strong> &mdash; <span style="color:var(--text-2);font-size:.85rem">1 open report</span></div>
+<div class="card" style="border-left:3px solid var(--warning);padding:.5rem 1rem;margin-bottom:.4rem"><strong><a href="https://tbpro.zendesk.com/agent/tickets/12102" style="color:inherit">[stormbox/81] Webmail users can &#x27;see&#x27; previously logged in Thundermail account</a></strong> &mdash; <span style="color:var(--text-2);font-size:.85rem">1 open report</span></div>
 
-
-<h2>Reported bugs</h2>
-<div class="card">
-<div class="bug-item"><span class="bug-ref"><a href="https://github.com/thunderbird/thunderbird-accounts/issues/1565" style="color:var(--warning)">thunderbird/thunderbird-accounts#1565</a></span><span class="bug-title">OAuth client for JMAP Connect, a JMAP mail app for iPhone, iPad and Mac</span><span class="bug-state">open</span></div>
-<div class="bug-item"><span class="bug-ref"><a href="https://github.com/thunderbird/thunderbird-accounts/issues/1141" style="color:var(--warning)">thunderbird/thunderbird-accounts#1141</a></span><span class="bug-title">`/tos-privacy` returned “Failed to load legal documents. Please try again later”, and failed to record acceptance, upon its 1st visitation, until `reload`&#x27;d.</span><span class="bug-state">open</span></div>
-</div>
 
 <h2>New ideas this week</h2>
 <ul class="ideas-list">
-<li class="idea-item"><div class="idea-title"><a href="https://ideas.tb.pro/p/intent-based-email-a-dashboard-instead-of-a-pile">Intent-based email: a dashboard instead of a pile</a></div><div class="idea-meta">1 &#9651;</div></li>
-<li class="idea-item"><div class="idea-title"><a href="https://ideas.tb.pro/p/managing-emails-with-folders">Managing emails with folders.</a></div><div class="idea-meta">1 &#9651;</div></li>
-<li class="idea-item"><div class="idea-title"><a href="https://ideas.tb.pro/p/profile-pictures">Profile pictures</a></div><div class="idea-meta">1 &#9651;</div></li>
-<li class="idea-item"><div class="idea-title"><a href="https://ideas.tb.pro/p/fix-account-user-id-initial-icon-avatar-in-thundermail">fix account user ID initial icon/avatar in Thundermail!!!</a></div><div class="idea-meta">1 &#9651;</div></li>
-<li class="idea-item"><div class="idea-title"><a href="https://ideas.tb.pro/p/print-screen-in-webmail">Print screen in webmail</a></div><div class="idea-meta">1 &#9651;</div></li>
-<li class="idea-item"><div class="idea-title"><a href="https://ideas.tb.pro/p/ability-to-download-messages-in-webmail">Ability to download messages in webmail</a></div><div class="idea-meta">1 &#9651;</div></li>
-<li class="idea-item"><div class="idea-title"><a href="https://ideas.tb.pro/p/mark-folder-read">Mark Folder Read</a></div><div class="idea-meta">1 &#9651;</div></li>
-<li class="idea-item"><div class="idea-title"><a href="https://ideas.tb.pro/p/proper-pgp-support">Proper PGP support</a></div><div class="idea-meta">1 &#9651;</div></li>
-<li class="idea-item"><div class="idea-title"><a href="https://ideas.tb.pro/p/download-emails-from-webmail">Download emails from webmail</a></div><div class="idea-meta">1 &#9651;</div></li>
-<li class="idea-item"><div class="idea-title"><a href="https://ideas.tb.pro/p/export-of-existing-data-from-thunderbird-client-in-windows-to-thundermail">Export of existing data from Thunderbird client in Windows to Thundermail</a></div><div class="idea-meta">1 &#9651;</div></li>
-<li class="idea-item"><div class="idea-title"><a href="https://ideas.tb.pro/p/oauth2-api-to-send-authenticated-emails-via-automation-for-linux-admin-of-private-home-cluster">OAUTH2 API to send authenticated emails via automation for Linux admin of private home cluster</a></div><div class="idea-meta">1 &#9651;</div></li>
-<li class="idea-item"><div class="idea-title"><a href="https://ideas.tb.pro/p/be-able-to-move-composer-box-in-webmail-not-just-maximize-and-minimize">Be able to move composer box in webmail, not just maximize and minimize</a></div><div class="idea-meta">1 &#9651;</div></li>
+<li class="idea-item"><div class="idea-title"><a href="https://ideas.tb.pro/p/calendar-c574fdf2-5f23-4b59-a700-97ae6639e3cb">Calendar</a></div><div class="idea-meta">1 &#9651;</div></li>
+<li class="idea-item"><div class="idea-title"><a href="https://ideas.tb.pro/p/feature-request-true-sender-blocking-with-pre-delivery-rejection">Feature Request: True Sender Blocking With Pre-Delivery Rejection</a></div><div class="idea-meta">1 &#9651;</div></li>
+<li class="idea-item"><div class="idea-title"><a href="https://ideas.tb.pro/p/bring-a-pro-experience-to-thunderbird-desktop-for-thundermail-subscribers">Bring a Pro Experience to Thunderbird Desktop for Thundermail Subscribers</a></div><div class="idea-meta">1 &#9651;</div></li>
+<li class="idea-item"><div class="idea-title"><a href="https://ideas.tb.pro/p/referral-system">Referral System</a></div><div class="idea-meta">2 &#9651;</div></li>
+<li class="idea-item"><div class="idea-title"><a href="https://ideas.tb.pro/p/integrate-appointment-into-tb-pro-with-native-booking-pages-and-meeting-polls">Integrate Appointment into tb.pro with native booking pages and meeting polls</a></div><div class="idea-meta">1 &#9651;</div></li>
 </ul>
 
-<div style="font-size:.72rem;color:var(--text-3);margin:1.5rem 0 .5rem;padding-top:.75rem;border-top:1px solid var(--border)"><strong>Legend:</strong> ✅ CLEAR — no blockers, proceed &nbsp;&middot;&nbsp; 🟡 WATCH — monitor before acting &nbsp;&middot;&nbsp; 🔴 BLOCK — hold invites</div>
-
-<div class="footer">Auto-generated &nbsp;·&nbsp; 35000 TB Pro Wave 1 invitees &nbsp;·&nbsp; <a href="LATEST.html">Latest daily &rarr;</a></div>
+<div class="footer">Auto-generated &nbsp;·&nbsp; 35000 TB Pro Wave 1 invitees &nbsp;·&nbsp; <a href="../../thundermail/daily/launch_overview.html">Launch overview &rarr;</a></div>
 </body>
 </html>
