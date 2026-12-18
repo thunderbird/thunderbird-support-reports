@@ -1,6 +1,6 @@
 # Thundermail — Flight 8 Live Report · 2026-12-18
 
-_Updated: **2026-12-18 14:14 ET** · refreshes hourly_  
+_Updated: **2026-12-18 15:13 ET** · refreshes hourly_  
 _24h window: 2026-12-17T16:00 → 2026-12-18T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
@@ -9,12 +9,12 @@ Flight 8 is **day 131** of rollout — **35,000 invitees**, **1757 tickets** so 
 
 ## At a glance
 
-- **13** new tickets in last 24h · **18** solved in last 24h
+- **14** new tickets in last 24h · **18** solved in last 24h
 - **1757** tickets total since launch · contact rate **5%** of 35000 invitees
 - **CSAT (24h)**: 67%  (4 good / 2 bad)
 - **CSAT (since launch)**: 93%  (298 good / 21 bad)
 - **New FeatureOS ideas (24h)**: 4 · **since launch**: 100
-- **Median AHT**: 169.5h · mean 215.8h (proxy: updated_at − created_at, 97 solved tickets)
+- **Median AHT**: 169.5h · mean 214.5h (proxy: updated_at − created_at, 93 solved tickets)
 
 ## Known problems — 27 problem(s), 249 incident(s)
 
@@ -350,7 +350,7 @@ Flight 8 is **day 131** of rollout — **35,000 invitees**, **1757 tickets** so 
   - [#12126](https://tbpro.zendesk.com/agent/tickets/12126) · [closed] · 2026-12-03 · _Custom domain DKIM authentication failure. Public keys unavailable ([domain])_
   - [#12160](https://tbpro.zendesk.com/agent/tickets/12160) · [closed] · 2026-12-04 · _tm2 No DKIM key_
   - [#12602](https://tbpro.zendesk.com/agent/tickets/12602) · [solved] · 2026-12-13 · _Custom domain, DKIM Keys missing while CNAME is correct_
-  - [#12976](https://tbpro.zendesk.com/agent/tickets/12976) · [open] · 2026-12-17 · _Re: [Thundermail] IP unban request + custom domain verified but refusing mail [ZLPRR5-XE45P]_
+  - [#12976](https://tbpro.zendesk.com/agent/tickets/12976) · [hold] · 2026-12-17 · _Re: [Thundermail] IP unban request + custom domain verified but refusing mail [ZLPRR5-XE45P]_
 
 ### [#12450](https://tbpro.zendesk.com/agent/tickets/12450) · [hold] · [thunderbird-accounts 1141] /tos-privacy shows "Failed to load legal documents" and won't record acceptance until reload
 - 🔧 GitHub: [thunderbird/thunderbird-accounts#1141](https://github.com/thunderbird/thunderbird-accounts/issues/1141) · _`/tos-privacy` returned “Failed to load legal documents. Please try again later”_
@@ -506,16 +506,16 @@ Do I need this?  Cost too high.  In nursing home.  0 income._
 
 ## Status breakdown (cumulative)
 
-- **closed**: 1529
-- **solved**: 99
-- **pending**: 90
-- **hold**: 28
-- **open**: 11
+- **closed**: 1533
+- **solved**: 95
+- **pending**: 92
+- **hold**: 29
+- **open**: 8
 
 ## Service (cumulative)
 
-- **Account Hub**: 981
-- **Thundermail**: 642
+- **Account Hub**: 980
+- **Thundermail**: 643
 - **Send**: 37
 - **Appointment**: 21
 
@@ -523,15 +523,15 @@ Do I need this?  Cost too high.  In nursing home.  0 income._
 
 _How the user arrived (why) and how we resolved it (how) — agent-assigned per ticket._
 
-- **curious** + **explained**: 332
+- **curious** + **explained**: 333
 - **change request** + **actioned**: 234
 - **blocked** + **explained**: 148
 - **confused** + **explained**: 143
 - **confused** + **redirected**: 99
 - **curious** + **informed**: 94
 - **confused** + **informed**: 82
+- **blocked** + **investigated**: 74
 - **blocked** + **redirected**: 74
-- **blocked** + **investigated**: 73
 - **blocked** + **escalated**: 60
 - **request** + **redirected**: 58
 - **concerned** + **explained**: 42
@@ -553,13 +553,13 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - **curious** + **actioned**: 6
 - **request** + **informed**: 6
 - **curious** + **n/a**: 5
-- **change request** + **investigated**: 5
 - **change request** + **escalated**: 5
 - **telling us** + **n/a**: 5
 - **telling us** + **—**: 5
 - **change request** + **informed**: 5
 - **curious** + **escalated**: 4
 - **other** + **n/a**: 4
+- **change request** + **investigated**: 4
 - **curious** + **redirected**: 4
 - **blocked** + **n/a**: 4
 - **confused** + **n/a**: 4
@@ -607,6 +607,11 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - **[#12975](https://tbpro.zendesk.com/agent/tickets/12975)** · Anmeldung — why: **confused** · how: **redirected**
   > Wie kann ich mein Passwort andern. Ich bekomme von Ihnen unter meiner e mail Adresse keine Anleitung
 
+### Other / uncategorized — 1 tickets
+
+- **[#13020](https://tbpro.zendesk.com/agent/tickets/13020)** · Wife's Addresss
+  > Hate to be pushy. But ... I'm ok with my thundermail address but we are getting close to the date when 99webstreet gives up the server but y'all are making my wife nervous. She…
+
 ### Spam / Junk Filtering — 1 tickets
 
 - **[#12998](https://tbpro.zendesk.com/agent/tickets/12998)** · Sent as spam
@@ -622,33 +627,33 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - **[#12980](https://tbpro.zendesk.com/agent/tickets/12980)** · I am trying to subscribe
   > I cannot get to a page where I can pay. See below: this asks me to login ([email]) with my password. it then says username/password not valid. How can I pay?
 
-### Email Protocols (IMAP/SMTP/POP) — 1 tickets
-
-- **[#12977](https://tbpro.zendesk.com/agent/tickets/12977)** · Cant attach images to send
-  > Trying to send an email with pictures. 4 pictures with a total size of 4.7MB I get the following error Upload failed: JMAP upload failed: 429 Too Many Requests…
-
-### Bug report / app crash / not working — 1 tickets
-
-- **[#12973](https://tbpro.zendesk.com/agent/tickets/12973)** · Backup
-  > Does thundermail have a mirror or other backup in case the german site goes down or transalantic comms are broken
-
 ### Pricing — general pricing concern — 1 tickets
 
 - **[#13012](https://tbpro.zendesk.com/agent/tickets/13012)** · Migrating away from yahoo/turbify business email — why: **curious** · how: **explained**
   > I really need to get away from the yahoo/turbify business emails I've had or used over the last 20/years. I own the domain and can easily transfer (with a little assistance. I…
+
+### Email Protocols (IMAP/SMTP/POP) — 1 tickets
+
+- **[#12977](https://tbpro.zendesk.com/agent/tickets/12977)** · Cant attach images to send — why: **blocked** · how: **investigated**
+  > Trying to send an email with pictures. 4 pictures with a total size of 4.7MB I get the following error Upload failed: JMAP upload failed: 429 Too Many Requests…
 
 ### Aliases — 1 tickets
 
 - **[#12974](https://tbpro.zendesk.com/agent/tickets/12974)** · Need to change root name due to recent discovery of extremely negative connotation — why: **change request** · how: **actioned**
   > Hi, I recently set up a single new Thundermail account, as root-main-core of a planned group, and did a simple test from another account to confirm functionality. no other use. I…
 
+### Bug report / app crash / not working — 1 tickets
+
+- **[#12973](https://tbpro.zendesk.com/agent/tickets/12973)** · Backup — why: **curious** · how: **explained**
+  > Does thundermail have a mirror or other backup in case the german site goes down or transalantic comms are broken
+
 ## New tickets — last 24h
 
-- [12973](https://tbpro.zendesk.com/agent/tickets/12973) · [open] · 2026-12-17T21:06 · Backup
+- [12973](https://tbpro.zendesk.com/agent/tickets/12973) · [pending] · 2026-12-17T21:06 · Backup
 - [12974](https://tbpro.zendesk.com/agent/tickets/12974) · [pending] · 2026-12-17T21:43 · Need to change root name due to recent discovery of extremely negative connotation
 - [12975](https://tbpro.zendesk.com/agent/tickets/12975) · [pending] · 2026-12-17T21:48 · Anmeldung
-- [12976](https://tbpro.zendesk.com/agent/tickets/12976) · [open] · 2026-12-17T22:05 · Re: [Thundermail] IP unban request + custom domain verified but refusing mail [ZLPRR5-XE45P]
-- [12977](https://tbpro.zendesk.com/agent/tickets/12977) · [open] · 2026-12-17T23:53 · Cant attach images to send
+- [12976](https://tbpro.zendesk.com/agent/tickets/12976) · [hold] · 2026-12-17T22:05 · Re: [Thundermail] IP unban request + custom domain verified but refusing mail [ZLPRR5-XE45P]
+- [12977](https://tbpro.zendesk.com/agent/tickets/12977) · [pending] · 2026-12-17T23:53 · Cant attach images to send
 - [12980](https://tbpro.zendesk.com/agent/tickets/12980) · [open] · 2026-12-18T00:56 · I am trying to subscribe
 - [12983](https://tbpro.zendesk.com/agent/tickets/12983) · [pending] · 2026-12-18T02:54 · Refund
 - [12985](https://tbpro.zendesk.com/agent/tickets/12985) · [open] · 2026-12-18T04:52 · Thundermail Waitlist Invitation
@@ -657,6 +662,7 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - [12998](https://tbpro.zendesk.com/agent/tickets/12998) · [open] · 2026-12-18T11:03 · Sent as spam
 - [13012](https://tbpro.zendesk.com/agent/tickets/13012) · [pending] · 2026-12-18T15:50 · Migrating away from yahoo/turbify business email
 - [13013](https://tbpro.zendesk.com/agent/tickets/13013) · [open] · 2026-12-18T17:15 · domain
+- [13020](https://tbpro.zendesk.com/agent/tickets/13020) · [open] · 2026-12-18T19:50 · Wife's Addresss
 
 ## Solved — last 24h
 
