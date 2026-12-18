@@ -1,16 +1,16 @@
 # Thundermail — Flight 8 Live Report · 2026-12-18
 
-_Updated: **2026-12-18 08:14 ET** · refreshes hourly_  
+_Updated: **2026-12-18 09:17 ET** · refreshes hourly_  
 _24h window: 2026-12-17T16:00 → 2026-12-18T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
 
-Flight 8 is **day 131** of rollout — **35,000 invitees**, **1756 tickets** so far (5.0% contact rate). CSAT since launch: **93%**. Top theme: **Aliases**. **27 known problem(s)** being tracked.
+Flight 8 is **day 131** of rollout — **35,000 invitees**, **1755 tickets** so far (5.0% contact rate). CSAT since launch: **93%**. Top theme: **Aliases**. **27 known problem(s)** being tracked.
 
 ## At a glance
 
-- **12** new tickets in last 24h · **11** solved in last 24h
-- **1756** tickets total since launch · contact rate **5%** of 35000 invitees
+- **11** new tickets in last 24h · **11** solved in last 24h
+- **1755** tickets total since launch · contact rate **5%** of 35000 invitees
 - **CSAT (24h)**: 50%  (1 good / 1 bad)
 - **CSAT (since launch)**: 93%  (296 good / 21 bad)
 - **New FeatureOS ideas (24h)**: 1 · **since launch**: 100
@@ -502,11 +502,11 @@ Do I need this?  Cost too high.  In nursing home.  0 income._
 - **pending**: 81
 - **hold**: 28
 - **open**: 15
-- **new**: 6
+- **new**: 5
 
 ## Service (cumulative)
 
-- **Account Hub**: 980
+- **Account Hub**: 979
 - **Thundermail**: 641
 - **Send**: 37
 - **Appointment**: 21
@@ -602,11 +602,6 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - **[#12985](https://tbpro.zendesk.com/agent/tickets/12985)** · Thundermail Waitlist Invitation
   > The email attached to this request went inactive for a month due to personal reasons, and it just so happens to be the same email that was used to sign up for the Thundermail…
 
-### Other / uncategorized — 1 tickets
-
-- **[#12984](https://tbpro.zendesk.com/agent/tickets/12984)** · Subscription
-  > Hello. 9.12.2026 at 8:05 UTC+5 i was done donate to thunderbird mail. But at 8:30 a had new purchase by 1,4$ (see the screenshot) I was opened request to the thunderbird mail…
-
 ### Account creation / signup confusion — 1 tickets
 
 - **[#12983](https://tbpro.zendesk.com/agent/tickets/12983)** · Refund
@@ -641,7 +636,6 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - [12977](https://tbpro.zendesk.com/agent/tickets/12977) · [new] · 2026-12-17T23:53 · Cant attach images to send
 - [12980](https://tbpro.zendesk.com/agent/tickets/12980) · [new] · 2026-12-18T00:56 · I am trying to subscribe
 - [12983](https://tbpro.zendesk.com/agent/tickets/12983) · [open] · 2026-12-18T02:54 · Refund
-- [12984](https://tbpro.zendesk.com/agent/tickets/12984) · [new] · 2026-12-18T03:29 · Subscription
 - [12985](https://tbpro.zendesk.com/agent/tickets/12985) · [open] · 2026-12-18T04:52 · Thundermail Waitlist Invitation
 - [12992](https://tbpro.zendesk.com/agent/tickets/12992) · [new] · 2026-12-18T09:22 · Custom domain and accounts
 - [12996](https://tbpro.zendesk.com/agent/tickets/12996) · [new] · 2026-12-18T10:47 · App Initialization Error
