@@ -1,6 +1,6 @@
 # Thundermail — Flight 8 Live Report · 2026-12-18
 
-_Updated: **2026-12-18 10:14 ET** · refreshes hourly_  
+_Updated: **2026-12-18 11:15 ET** · refreshes hourly_  
 _24h window: 2026-12-17T16:00 → 2026-12-18T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
@@ -9,14 +9,14 @@ Flight 8 is **day 131** of rollout — **35,000 invitees**, **1756 tickets** so 
 
 ## At a glance
 
-- **12** new tickets in last 24h · **12** solved in last 24h
+- **12** new tickets in last 24h · **14** solved in last 24h
 - **1756** tickets total since launch · contact rate **5%** of 35000 invitees
-- **CSAT (24h)**: 50%  (1 good / 1 bad)
-- **CSAT (since launch)**: 93%  (296 good / 21 bad)
+- **CSAT (24h)**: 60%  (3 good / 2 bad)
+- **CSAT (since launch)**: 93%  (297 good / 21 bad)
 - **New FeatureOS ideas (24h)**: 1 · **since launch**: 100
-- **Median AHT**: 166.5h · mean 208.2h (proxy: updated_at − created_at, 107 solved tickets)
+- **Median AHT**: 167.6h · mean 213.0h (proxy: updated_at − created_at, 106 solved tickets)
 
-## Known problems — 27 problem(s), 246 incident(s)
+## Known problems — 27 problem(s), 247 incident(s)
 
 ### [#6712](https://tbpro.zendesk.com/agent/tickets/6712) · [hold] · [Tracker] Who did we have to manually verify email for?
 - 🔧 GitHub: [thunderbird/mailstrom#255](https://github.com/thunderbird/mailstrom/issues/255) · _Reach out to Mailfence to delist our sending IPs_
@@ -36,7 +36,7 @@ Flight 8 is **day 131** of rollout — **35,000 invitees**, **1756 tickets** so 
   - [#7714](https://tbpro.zendesk.com/agent/tickets/7714) · [closed] · 2026-08-17 · _Unable to Send From Custom Domain in Thundermail Webmail_
 
 ### [#7053](https://tbpro.zendesk.com/agent/tickets/7053) · [hold] · [Tracker] Account refunded and canceled, purge queue
-- 171 incident(s):
+- 172 incident(s):
   - [#7558](https://tbpro.zendesk.com/agent/tickets/7558) · [closed] · 2026-08-10 · _Delete Account and Refund Request_
   - [#7572](https://tbpro.zendesk.com/agent/tickets/7572) · [closed] · 2026-08-10 · _Refund request_
   - [#7580](https://tbpro.zendesk.com/agent/tickets/7580) · [closed] · 2026-08-10 · _Refund and account deletion_
@@ -208,6 +208,7 @@ Flight 8 is **day 131** of rollout — **35,000 invitees**, **1756 tickets** so 
   - [#12765](https://tbpro.zendesk.com/agent/tickets/12765) · [pending] · 2026-12-15 · _Refund_
   - [#12934](https://tbpro.zendesk.com/agent/tickets/12934) · [pending] · 2026-12-17 · _Money Back _
   - [#12951](https://tbpro.zendesk.com/agent/tickets/12951) · [pending] · 2026-12-17 · _Account Deletion _
+  - [#12961](https://tbpro.zendesk.com/agent/tickets/12961) · [open] · 2026-12-17 · _Account closure_
 
 ### [#8686](https://tbpro.zendesk.com/agent/tickets/8686) · [solved] · [stormbox/131] Aliases are not tied to JMAP identities
 - ✅ GitHub: [thunderbird/stormbox#131](https://github.com/thunderbird/stormbox/issues/131) · _Aliases are not tied to JMAP identities_
@@ -304,7 +305,7 @@ Flight 8 is **day 131** of rollout — **35,000 invitees**, **1756 tickets** so 
   - [#11573](https://tbpro.zendesk.com/agent/tickets/11573) · [closed] · 2026-11-22 · _Cannot create [email] or a catch-all - "You cannot use this email address", while other aliases on the same domain work_
   - [#11678](https://tbpro.zendesk.com/agent/tickets/11678) · [closed] · 2026-11-24 · _After recent maintenance can't send emails from Thunderbird (desktop, Android)_
 
-### [#11632](https://tbpro.zendesk.com/agent/tickets/11632) · [open] · [thunderbird-accounts/#1507] Cannot create a new catch-all account or see existing catch-all
+### [#11632](https://tbpro.zendesk.com/agent/tickets/11632) · [solved] · [thunderbird-accounts/#1507] Cannot create a new catch-all account or see existing catch-all
 - ✅ GitHub: [thunderbird/thunderbird-accounts#1507](https://github.com/thunderbird/thunderbird-accounts/issues/1507) · _Stalwart Upgrade: Adding catch-all fails_
 - 9 incident(s):
   - [#11521](https://tbpro.zendesk.com/agent/tickets/11521) · [closed] · 2026-11-20 · _can't add my main email address_
@@ -471,12 +472,12 @@ Finally, I have been using FireFox for years because I love the browser.
 
 Herb Lippe
  still need help? …_
-- 👎 [12157](https://tbpro.zendesk.com/agent/tickets/12157) · _Can not create an account (email or password)_  
-  - Reason: **Other (please share more)** · Comment: _I just haven't done this yet. I do plan of getting to it._
 - 👎 [12337](https://tbpro.zendesk.com/agent/tickets/12337) · _NON riesco ad inviare mail a tutti, perche'???_  
   - Reason: **My issue wasn't resolved** · Comment: _non trovo una persona a cui rivolgermi per collegarsi sul mio PC e perfezionare mail in uscita , non so il motivo di questo blonna vostro mail..._
 - 👎 [12212](https://tbpro.zendesk.com/agent/tickets/12212) · _Thundermail sign up_  
   - Reason: **Other (please share more)** · Comment: _I think I lacked the technical expertise to set this up under my current privacy settings. Your help was very useful and I have no complaints there at all. I will speak again with my friend who knows it things and get back on the wait list._
+- 👎 [12157](https://tbpro.zendesk.com/agent/tickets/12157) · _Can not create an account (email or password)_  
+  - Reason: **Other (please share more)** · Comment: _I just haven't done this yet. I do plan of getting to it._
 - 👎 [12152](https://tbpro.zendesk.com/agent/tickets/12152) · _Can't afford $6/Mo_  
   - Reason: **I'm still waiting for a response** · Comment: _Hi,
 Do I need this?  Cost too high.  In nursing home.  0 income._
@@ -497,16 +498,15 @@ Do I need this?  Cost too high.  In nursing home.  0 income._
 
 ## Status breakdown (cumulative)
 
-- **closed**: 1517
-- **solved**: 109
-- **pending**: 81
+- **closed**: 1519
+- **solved**: 108
+- **pending**: 86
 - **hold**: 28
-- **open**: 18
-- **new**: 3
+- **open**: 15
 
 ## Service (cumulative)
 
-- **Account Hub**: 979
+- **Account Hub**: 980
 - **Thundermail**: 641
 - **Send**: 37
 - **Appointment**: 21
@@ -515,8 +515,8 @@ Do I need this?  Cost too high.  In nursing home.  0 income._
 
 _How the user arrived (why) and how we resolved it (how) — agent-assigned per ticket._
 
-- **curious** + **explained**: 331
-- **change request** + **actioned**: 230
+- **curious** + **explained**: 332
+- **change request** + **actioned**: 232
 - **blocked** + **explained**: 148
 - **confused** + **explained**: 143
 - **confused** + **redirected**: 98
@@ -578,13 +578,6 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 
 ## Tickets in last 24h — by theme
 
-### Subscription / billing / refund / cancel — 2 tickets
-
-- **[#13009](https://tbpro.zendesk.com/agent/tickets/13009)** · Re: Details of your bank donation
-  > Dear [name] or Madame. Yesterday I wanted to send you a small contribution to help you with your Thunderbird project. The idea was, that a donation should be "Give it once", what…
-- **[#12974](https://tbpro.zendesk.com/agent/tickets/12974)** · Need to change root name due to recent discovery of extremely negative connotation
-  > Hi, I recently set up a single new Thundermail account, as root-main-core of a planned group, and did a simple test from another account to confirm functionality. no other use. I…
-
 ### Bug report / app crash / not working — 2 tickets
 
 - **[#12996](https://tbpro.zendesk.com/agent/tickets/12996)** · App Initialization Error
@@ -624,6 +617,16 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - **[#12977](https://tbpro.zendesk.com/agent/tickets/12977)** · Cant attach images to send
   > Trying to send an email with pictures. 4 pictures with a total size of 4.7MB I get the following error Upload failed: JMAP upload failed: 429 Too Many Requests…
 
+### Subscription / billing / refund / cancel — 1 tickets
+
+- **[#12974](https://tbpro.zendesk.com/agent/tickets/12974)** · Need to change root name due to recent discovery of extremely negative connotation
+  > Hi, I recently set up a single new Thundermail account, as root-main-core of a planned group, and did a simple test from another account to confirm functionality. no other use. I…
+
+### Pricing — general pricing concern — 1 tickets
+
+- **[#13012](https://tbpro.zendesk.com/agent/tickets/13012)** · Migrating away from yahoo/turbify business email — why: **curious** · how: **explained**
+  > I really need to get away from the yahoo/turbify business emails I've had or used over the last 20/years. I own the domain and can easily transfer (with a little assistance. I…
+
 ### Account access issues — Account Hub trouble — 1 tickets
 
 - **[#12975](https://tbpro.zendesk.com/agent/tickets/12975)** · Anmeldung — why: **confused** · how: **redirected**
@@ -636,13 +639,13 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - [12975](https://tbpro.zendesk.com/agent/tickets/12975) · [pending] · 2026-12-17T21:48 · Anmeldung
 - [12976](https://tbpro.zendesk.com/agent/tickets/12976) · [open] · 2026-12-17T22:05 · Re: [Thundermail] IP unban request + custom domain verified but refusing mail [ZLPRR5-XE45P]
 - [12977](https://tbpro.zendesk.com/agent/tickets/12977) · [open] · 2026-12-17T23:53 · Cant attach images to send
-- [12980](https://tbpro.zendesk.com/agent/tickets/12980) · [new] · 2026-12-18T00:56 · I am trying to subscribe
+- [12980](https://tbpro.zendesk.com/agent/tickets/12980) · [open] · 2026-12-18T00:56 · I am trying to subscribe
 - [12983](https://tbpro.zendesk.com/agent/tickets/12983) · [open] · 2026-12-18T02:54 · Refund
 - [12985](https://tbpro.zendesk.com/agent/tickets/12985) · [open] · 2026-12-18T04:52 · Thundermail Waitlist Invitation
-- [12992](https://tbpro.zendesk.com/agent/tickets/12992) · [new] · 2026-12-18T09:22 · Custom domain and accounts
+- [12992](https://tbpro.zendesk.com/agent/tickets/12992) · [open] · 2026-12-18T09:22 · Custom domain and accounts
 - [12996](https://tbpro.zendesk.com/agent/tickets/12996) · [open] · 2026-12-18T10:47 · App Initialization Error
 - [12998](https://tbpro.zendesk.com/agent/tickets/12998) · [open] · 2026-12-18T11:03 · Sent as spam
-- [13009](https://tbpro.zendesk.com/agent/tickets/13009) · [new] · 2026-12-18T14:21 · Re: Details of your bank donation
+- [13012](https://tbpro.zendesk.com/agent/tickets/13012) · [pending] · 2026-12-18T15:50 · Migrating away from yahoo/turbify business email
 
 ## Solved — last 24h
 
@@ -657,7 +660,9 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - · [9810](https://tbpro.zendesk.com/agent/tickets/9810) · 2026-12-17T22:08 · [stormbox/208] Thundermail Spam Filter Does Not Recognize Emails Forwarded Through Firefox Relay.
 - · [12293](https://tbpro.zendesk.com/agent/tickets/12293) · 2026-12-17T23:01 · Setup custom email hosting
 - · [12554](https://tbpro.zendesk.com/agent/tickets/12554) · 2026-12-18T00:01 · Thundermail anticipated fee structure
-- · [12540](https://tbpro.zendesk.com/agent/tickets/12540) · 2026-12-18T15:01 · Send setup fails in TB Desktop
+- 👍 [12540](https://tbpro.zendesk.com/agent/tickets/12540) · 2026-12-18T15:55 · Send setup fails in TB Desktop
+- · [11632](https://tbpro.zendesk.com/agent/tickets/11632) · 2026-12-18T16:02 · [thunderbird-accounts/#1507] Cannot create a new catch-all account or see existing catch-all
+- · [12557](https://tbpro.zendesk.com/agent/tickets/12557) · 2026-12-18T16:02 · Custom domain DNS test failures
 
 ---
 _**Legend:** 🔎 emerging pattern · 🔧 open GitHub issue · ✅ closed GitHub issue · 🔗 linked issue · 👍 positive CSAT · 👎 negative CSAT_
