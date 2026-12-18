@@ -52,7 +52,10 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add reports/tbpro/
+          # Keep only the live weekly. Dated copies still get written in the
+          # runner, but committing a new YYYY-MM-DD file every Friday is what
+          # grew the repo.
+          git add reports/tbpro/LATEST_WEEKLY.html reports/tbpro/LATEST_WEEKLY.md
           if git diff --staged --quiet; then
             echo "No changes to commit."
           else
