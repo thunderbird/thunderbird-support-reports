@@ -1,6 +1,6 @@
 # Thundermail — Flight 8 Live Report · 2026-12-18
 
-_Updated: **2026-12-18 11:15 ET** · refreshes hourly_  
+_Updated: **2026-12-18 12:13 ET** · refreshes hourly_  
 _24h window: 2026-12-17T16:00 → 2026-12-18T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
@@ -9,12 +9,12 @@ Flight 8 is **day 131** of rollout — **35,000 invitees**, **1756 tickets** so 
 
 ## At a glance
 
-- **12** new tickets in last 24h · **14** solved in last 24h
+- **12** new tickets in last 24h · **16** solved in last 24h
 - **1756** tickets total since launch · contact rate **5%** of 35000 invitees
-- **CSAT (24h)**: 60%  (3 good / 2 bad)
-- **CSAT (since launch)**: 93%  (297 good / 21 bad)
+- **CSAT (24h)**: 67%  (4 good / 2 bad)
+- **CSAT (since launch)**: 93%  (298 good / 21 bad)
 - **New FeatureOS ideas (24h)**: 1 · **since launch**: 100
-- **Median AHT**: 167.6h · mean 213.0h (proxy: updated_at − created_at, 106 solved tickets)
+- **Median AHT**: 168.8h · mean 214.0h (proxy: updated_at − created_at, 105 solved tickets)
 
 ## Known problems — 27 problem(s), 247 incident(s)
 
@@ -498,15 +498,15 @@ Do I need this?  Cost too high.  In nursing home.  0 income._
 
 ## Status breakdown (cumulative)
 
-- **closed**: 1519
-- **solved**: 108
-- **pending**: 86
+- **closed**: 1520
+- **solved**: 107
+- **pending**: 88
 - **hold**: 28
-- **open**: 15
+- **open**: 13
 
 ## Service (cumulative)
 
-- **Account Hub**: 980
+- **Account Hub**: 981
 - **Thundermail**: 641
 - **Send**: 37
 - **Appointment**: 21
@@ -519,7 +519,7 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - **change request** + **actioned**: 232
 - **blocked** + **explained**: 148
 - **confused** + **explained**: 143
-- **confused** + **redirected**: 98
+- **confused** + **redirected**: 99
 - **curious** + **informed**: 94
 - **confused** + **informed**: 82
 - **blocked** + **redirected**: 74
@@ -578,19 +578,19 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 
 ## Tickets in last 24h — by theme
 
-### Bug report / app crash / not working — 2 tickets
-
-- **[#12996](https://tbpro.zendesk.com/agent/tickets/12996)** · App Initialization Error
-  > Error Code: DATABASE_INIT_FAILED Error Message: Database did not become ready within 30s io
-- **[#12973](https://tbpro.zendesk.com/agent/tickets/12973)** · Backup
-  > Does thundermail have a mirror or other backup in case the german site goes down or transalantic comms are broken
-
 ### Custom domain / DKIM / DNS — 2 tickets
 
 - **[#12992](https://tbpro.zendesk.com/agent/tickets/12992)** · Custom domain and accounts
   > Hi! I have a personal domain I'd like to use with Thundermail. I have some family members that also have email addresses on this custom domain, how does that work with accounts on…
 - **[#12976](https://tbpro.zendesk.com/agent/tickets/12976)** · Re: [Thundermail] IP unban request + custom domain verified but refusing mail [ZLPRR5-XE45P] — why: **blocked** · how: **escalated**
   > This is a follow-up to your previous request #11344 "IP unban request + custom d..." Hello, I still need help with custom-domain DKIM provisioning on this account. Thundermail is…
+
+### Account access issues — Account Hub trouble — 2 tickets
+
+- **[#12996](https://tbpro.zendesk.com/agent/tickets/12996)** · App Initialization Error — why: **confused** · how: **redirected**
+  > Error Code: DATABASE_INIT_FAILED Error Message: Database did not become ready within 30s io
+- **[#12975](https://tbpro.zendesk.com/agent/tickets/12975)** · Anmeldung — why: **confused** · how: **redirected**
+  > Wie kann ich mein Passwort andern. Ich bekomme von Ihnen unter meiner e mail Adresse keine Anleitung
 
 ### Spam / Junk Filtering — 1 tickets
 
@@ -622,15 +622,15 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - **[#12974](https://tbpro.zendesk.com/agent/tickets/12974)** · Need to change root name due to recent discovery of extremely negative connotation
   > Hi, I recently set up a single new Thundermail account, as root-main-core of a planned group, and did a simple test from another account to confirm functionality. no other use. I…
 
+### Bug report / app crash / not working — 1 tickets
+
+- **[#12973](https://tbpro.zendesk.com/agent/tickets/12973)** · Backup
+  > Does thundermail have a mirror or other backup in case the german site goes down or transalantic comms are broken
+
 ### Pricing — general pricing concern — 1 tickets
 
 - **[#13012](https://tbpro.zendesk.com/agent/tickets/13012)** · Migrating away from yahoo/turbify business email — why: **curious** · how: **explained**
   > I really need to get away from the yahoo/turbify business emails I've had or used over the last 20/years. I own the domain and can easily transfer (with a little assistance. I…
-
-### Account access issues — Account Hub trouble — 1 tickets
-
-- **[#12975](https://tbpro.zendesk.com/agent/tickets/12975)** · Anmeldung — why: **confused** · how: **redirected**
-  > Wie kann ich mein Passwort andern. Ich bekomme von Ihnen unter meiner e mail Adresse keine Anleitung
 
 ## New tickets — last 24h
 
@@ -643,7 +643,7 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - [12983](https://tbpro.zendesk.com/agent/tickets/12983) · [open] · 2026-12-18T02:54 · Refund
 - [12985](https://tbpro.zendesk.com/agent/tickets/12985) · [open] · 2026-12-18T04:52 · Thundermail Waitlist Invitation
 - [12992](https://tbpro.zendesk.com/agent/tickets/12992) · [open] · 2026-12-18T09:22 · Custom domain and accounts
-- [12996](https://tbpro.zendesk.com/agent/tickets/12996) · [open] · 2026-12-18T10:47 · App Initialization Error
+- [12996](https://tbpro.zendesk.com/agent/tickets/12996) · [pending] · 2026-12-18T10:47 · App Initialization Error
 - [12998](https://tbpro.zendesk.com/agent/tickets/12998) · [open] · 2026-12-18T11:03 · Sent as spam
 - [13012](https://tbpro.zendesk.com/agent/tickets/13012) · [pending] · 2026-12-18T15:50 · Migrating away from yahoo/turbify business email
 
@@ -662,7 +662,9 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - · [12554](https://tbpro.zendesk.com/agent/tickets/12554) · 2026-12-18T00:01 · Thundermail anticipated fee structure
 - 👍 [12540](https://tbpro.zendesk.com/agent/tickets/12540) · 2026-12-18T15:55 · Send setup fails in TB Desktop
 - · [11632](https://tbpro.zendesk.com/agent/tickets/11632) · 2026-12-18T16:02 · [thunderbird-accounts/#1507] Cannot create a new catch-all account or see existing catch-all
-- · [12557](https://tbpro.zendesk.com/agent/tickets/12557) · 2026-12-18T16:02 · Custom domain DNS test failures
+- 👍 [12557](https://tbpro.zendesk.com/agent/tickets/12557) · 2026-12-18T16:31 · Custom domain DNS test failures
+- · [12921](https://tbpro.zendesk.com/agent/tickets/12921) · 2026-12-18T17:02 · Custom Domain Set up Issues
+- · [12543](https://tbpro.zendesk.com/agent/tickets/12543) · 2026-12-18T17:02 · Cannot send from my Catch-All alias anymore
 
 ---
 _**Legend:** 🔎 emerging pattern · 🔧 open GitHub issue · ✅ closed GitHub issue · 🔗 linked issue · 👍 positive CSAT · 👎 negative CSAT_
