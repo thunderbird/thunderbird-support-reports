@@ -1,20 +1,20 @@
 # Thundermail — Flight 8 Live Report · 2026-12-18
 
-_Updated: **2026-12-18 16:12 ET** · refreshes hourly_  
+_Updated: **2026-12-18 17:12 ET** · refreshes hourly_  
 _24h window: 2026-12-17T16:00 → 2026-12-18T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
 
-Flight 8 is **day 131** of rollout — **35,000 invitees**, **1758 tickets** so far (5.0% contact rate). CSAT since launch: **93%**. Top theme: **Aliases**. **27 known problem(s)** being tracked.
+Flight 8 is **day 131** of rollout — **35,000 invitees**, **1760 tickets** so far (5.0% contact rate). CSAT since launch: **93%**. Top theme: **Aliases**. **27 known problem(s)** being tracked.
 
 ## At a glance
 
-- **15** new tickets in last 24h · **19** solved in last 24h
-- **1758** tickets total since launch · contact rate **5%** of 35000 invitees
+- **15** new tickets in last 24h · **18** solved in last 24h
+- **1760** tickets total since launch · contact rate **5%** of 35000 invitees
 - **CSAT (24h)**: 71%  (5 good / 2 bad)
-- **CSAT (since launch)**: 93%  (299 good / 21 bad)
+- **CSAT (since launch)**: 93%  (300 good / 21 bad)
 - **New FeatureOS ideas (24h)**: 4 · **since launch**: 100
-- **Median AHT**: 169.4h · mean 212.7h (proxy: updated_at − created_at, 93 solved tickets)
+- **Median AHT**: 169.4h · mean 213.8h (proxy: updated_at − created_at, 91 solved tickets)
 
 ## Known problems — 27 problem(s), 249 incident(s)
 
@@ -506,15 +506,16 @@ Do I need this?  Cost too high.  In nursing home.  0 income._
 
 ## Status breakdown (cumulative)
 
-- **closed**: 1534
-- **solved**: 95
-- **pending**: 93
+- **closed**: 1536
+- **pending**: 94
+- **solved**: 93
 - **hold**: 29
 - **open**: 7
+- **new**: 1
 
 ## Service (cumulative)
 
-- **Account Hub**: 981
+- **Account Hub**: 984
 - **Thundermail**: 643
 - **Send**: 37
 - **Appointment**: 21
@@ -523,10 +524,10 @@ Do I need this?  Cost too high.  In nursing home.  0 income._
 
 _How the user arrived (why) and how we resolved it (how) — agent-assigned per ticket._
 
-- **curious** + **explained**: 333
+- **curious** + **explained**: 334
 - **change request** + **actioned**: 234
 - **blocked** + **explained**: 148
-- **confused** + **explained**: 144
+- **confused** + **explained**: 145
 - **confused** + **redirected**: 99
 - **curious** + **informed**: 94
 - **confused** + **informed**: 82
@@ -607,6 +608,13 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - **[#12976](https://tbpro.zendesk.com/agent/tickets/12976)** · Re: [Thundermail] IP unban request + custom domain verified but refusing mail [ZLPRR5-XE45P] — why: **concerned**
   > This is a follow-up to your previous request #11344 "IP unban request + custom d..." Hello, I still need help with custom-domain DKIM provisioning on this account. Thundermail is…
 
+### Early bird signup — 2 tickets
+
+- **[#13020](https://tbpro.zendesk.com/agent/tickets/13020)** · Wife's Addresss — why: **curious** · how: **explained**
+  > Hate to be pushy. But ... I'm ok with my thundermail address but we are getting close to the date when 99webstreet gives up the server but y'all are making my wife nervous. She…
+- **[#12985](https://tbpro.zendesk.com/agent/tickets/12985)** · Thundermail Waitlist Invitation — why: **confused** · how: **explained**
+  > The email attached to this request went inactive for a month due to personal reasons, and it just so happens to be the same email that was used to sign up for the Thundermail…
+
 ### Account access issues — Account Hub trouble — 2 tickets
 
 - **[#12996](https://tbpro.zendesk.com/agent/tickets/12996)** · App Initialization Error — why: **confused** · how: **redirected**
@@ -614,25 +622,15 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - **[#12975](https://tbpro.zendesk.com/agent/tickets/12975)** · Anmeldung — why: **confused** · how: **redirected**
   > Wie kann ich mein Passwort andern. Ich bekomme von Ihnen unter meiner e mail Adresse keine Anleitung
 
-### Other / uncategorized — 1 tickets
-
-- **[#13020](https://tbpro.zendesk.com/agent/tickets/13020)** · Wife's Addresss
-  > Hate to be pushy. But ... I'm ok with my thundermail address but we are getting close to the date when 99webstreet gives up the server but y'all are making my wife nervous. She…
-
-### Spam / Junk Filtering — 1 tickets
-
-- **[#12998](https://tbpro.zendesk.com/agent/tickets/12998)** · Sent as spam
-  > Hi there I have noticed that my Thundermail emails usually get delivered as spam and, to be honest, it limits my usage. I'd like to connect my domain, but would fear the same…
-
 ### Pricing — general pricing concern — 1 tickets
 
 - **[#13012](https://tbpro.zendesk.com/agent/tickets/13012)** · Migrating away from yahoo/turbify business email — why: **curious** · how: **explained**
   > I really need to get away from the yahoo/turbify business emails I've had or used over the last 20/years. I own the domain and can easily transfer (with a little assistance. I…
 
-### Early bird signup — 1 tickets
+### Spam / Junk Filtering — 1 tickets
 
-- **[#12985](https://tbpro.zendesk.com/agent/tickets/12985)** · Thundermail Waitlist Invitation — why: **confused** · how: **explained**
-  > The email attached to this request went inactive for a month due to personal reasons, and it just so happens to be the same email that was used to sign up for the Thundermail…
+- **[#12998](https://tbpro.zendesk.com/agent/tickets/12998)** · Sent as spam — why: **confused** · how: **explained**
+  > Hi there I have noticed that my Thundermail emails usually get delivered as spam and, to be honest, it limits my usage. I'd like to connect my domain, but would fear the same…
 
 ### Email Protocols (IMAP/SMTP/POP) — 1 tickets
 
@@ -661,10 +659,10 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - [12985](https://tbpro.zendesk.com/agent/tickets/12985) · [pending] · 2026-12-18T04:52 · Thundermail Waitlist Invitation
 - [12992](https://tbpro.zendesk.com/agent/tickets/12992) · [open] · 2026-12-18T09:22 · Custom domain and accounts
 - [12996](https://tbpro.zendesk.com/agent/tickets/12996) · [pending] · 2026-12-18T10:47 · App Initialization Error
-- [12998](https://tbpro.zendesk.com/agent/tickets/12998) · [open] · 2026-12-18T11:03 · Sent as spam
+- [12998](https://tbpro.zendesk.com/agent/tickets/12998) · [pending] · 2026-12-18T11:03 · Sent as spam
 - [13012](https://tbpro.zendesk.com/agent/tickets/13012) · [pending] · 2026-12-18T15:50 · Migrating away from yahoo/turbify business email
 - [13013](https://tbpro.zendesk.com/agent/tickets/13013) · [open] · 2026-12-18T17:15 · domain
-- [13020](https://tbpro.zendesk.com/agent/tickets/13020) · [open] · 2026-12-18T19:50 · Wife's Addresss
+- [13020](https://tbpro.zendesk.com/agent/tickets/13020) · [pending] · 2026-12-18T19:50 · Wife's Addresss
 - [13021](https://tbpro.zendesk.com/agent/tickets/13021) · [open] · 2026-12-18T20:26 · Reset Password Failed
 
 ## Solved — last 24h
@@ -686,7 +684,6 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - · [12921](https://tbpro.zendesk.com/agent/tickets/12921) · 2026-12-18T17:02 · Custom Domain Set up Issues
 - · [12543](https://tbpro.zendesk.com/agent/tickets/12543) · 2026-12-18T17:02 · Cannot send from my Catch-All alias anymore
 - · [12961](https://tbpro.zendesk.com/agent/tickets/12961) · 2026-12-18T18:15 · Account closure
-- · [12542](https://tbpro.zendesk.com/agent/tickets/12542) · 2026-12-18T19:01 · Depuis hier, l'appli réclame le mot de passe de mon adresse de courrier principale (ci-dessus). Refu
 - · [12811](https://tbpro.zendesk.com/agent/tickets/12811) · 2026-12-18T20:28 · Carpetas locales duplicadas en la vista "Mover"
 
 ---
