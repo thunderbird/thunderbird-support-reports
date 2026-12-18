@@ -1,20 +1,20 @@
 # Thundermail — Flight 8 Live Report · 2026-12-18
 
-_Updated: **2026-12-18 09:17 ET** · refreshes hourly_  
+_Updated: **2026-12-18 10:14 ET** · refreshes hourly_  
 _24h window: 2026-12-17T16:00 → 2026-12-18T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
 
-Flight 8 is **day 131** of rollout — **35,000 invitees**, **1755 tickets** so far (5.0% contact rate). CSAT since launch: **93%**. Top theme: **Aliases**. **27 known problem(s)** being tracked.
+Flight 8 is **day 131** of rollout — **35,000 invitees**, **1756 tickets** so far (5.0% contact rate). CSAT since launch: **93%**. Top theme: **Aliases**. **27 known problem(s)** being tracked.
 
 ## At a glance
 
-- **11** new tickets in last 24h · **11** solved in last 24h
-- **1755** tickets total since launch · contact rate **5%** of 35000 invitees
+- **12** new tickets in last 24h · **12** solved in last 24h
+- **1756** tickets total since launch · contact rate **5%** of 35000 invitees
 - **CSAT (24h)**: 50%  (1 good / 1 bad)
 - **CSAT (since launch)**: 93%  (296 good / 21 bad)
 - **New FeatureOS ideas (24h)**: 1 · **since launch**: 100
-- **Median AHT**: 166.3h · mean 208.0h (proxy: updated_at − created_at, 107 solved tickets)
+- **Median AHT**: 166.5h · mean 208.2h (proxy: updated_at − created_at, 107 solved tickets)
 
 ## Known problems — 27 problem(s), 246 incident(s)
 
@@ -501,8 +501,8 @@ Do I need this?  Cost too high.  In nursing home.  0 income._
 - **solved**: 109
 - **pending**: 81
 - **hold**: 28
-- **open**: 15
-- **new**: 5
+- **open**: 18
+- **new**: 3
 
 ## Service (cumulative)
 
@@ -578,6 +578,13 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 
 ## Tickets in last 24h — by theme
 
+### Subscription / billing / refund / cancel — 2 tickets
+
+- **[#13009](https://tbpro.zendesk.com/agent/tickets/13009)** · Re: Details of your bank donation
+  > Dear [name] or Madame. Yesterday I wanted to send you a small contribution to help you with your Thunderbird project. The idea was, that a donation should be "Give it once", what…
+- **[#12974](https://tbpro.zendesk.com/agent/tickets/12974)** · Need to change root name due to recent discovery of extremely negative connotation
+  > Hi, I recently set up a single new Thundermail account, as root-main-core of a planned group, and did a simple test from another account to confirm functionality. no other use. I…
+
 ### Bug report / app crash / not working — 2 tickets
 
 - **[#12996](https://tbpro.zendesk.com/agent/tickets/12996)** · App Initialization Error
@@ -617,11 +624,6 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - **[#12977](https://tbpro.zendesk.com/agent/tickets/12977)** · Cant attach images to send
   > Trying to send an email with pictures. 4 pictures with a total size of 4.7MB I get the following error Upload failed: JMAP upload failed: 429 Too Many Requests…
 
-### Subscription / billing / refund / cancel — 1 tickets
-
-- **[#12974](https://tbpro.zendesk.com/agent/tickets/12974)** · Need to change root name due to recent discovery of extremely negative connotation
-  > Hi, I recently set up a single new Thundermail account, as root-main-core of a planned group, and did a simple test from another account to confirm functionality. no other use. I…
-
 ### Account access issues — Account Hub trouble — 1 tickets
 
 - **[#12975](https://tbpro.zendesk.com/agent/tickets/12975)** · Anmeldung — why: **confused** · how: **redirected**
@@ -633,13 +635,14 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - [12974](https://tbpro.zendesk.com/agent/tickets/12974) · [open] · 2026-12-17T21:43 · Need to change root name due to recent discovery of extremely negative connotation
 - [12975](https://tbpro.zendesk.com/agent/tickets/12975) · [pending] · 2026-12-17T21:48 · Anmeldung
 - [12976](https://tbpro.zendesk.com/agent/tickets/12976) · [open] · 2026-12-17T22:05 · Re: [Thundermail] IP unban request + custom domain verified but refusing mail [ZLPRR5-XE45P]
-- [12977](https://tbpro.zendesk.com/agent/tickets/12977) · [new] · 2026-12-17T23:53 · Cant attach images to send
+- [12977](https://tbpro.zendesk.com/agent/tickets/12977) · [open] · 2026-12-17T23:53 · Cant attach images to send
 - [12980](https://tbpro.zendesk.com/agent/tickets/12980) · [new] · 2026-12-18T00:56 · I am trying to subscribe
 - [12983](https://tbpro.zendesk.com/agent/tickets/12983) · [open] · 2026-12-18T02:54 · Refund
 - [12985](https://tbpro.zendesk.com/agent/tickets/12985) · [open] · 2026-12-18T04:52 · Thundermail Waitlist Invitation
 - [12992](https://tbpro.zendesk.com/agent/tickets/12992) · [new] · 2026-12-18T09:22 · Custom domain and accounts
-- [12996](https://tbpro.zendesk.com/agent/tickets/12996) · [new] · 2026-12-18T10:47 · App Initialization Error
-- [12998](https://tbpro.zendesk.com/agent/tickets/12998) · [new] · 2026-12-18T11:03 · Sent as spam
+- [12996](https://tbpro.zendesk.com/agent/tickets/12996) · [open] · 2026-12-18T10:47 · App Initialization Error
+- [12998](https://tbpro.zendesk.com/agent/tickets/12998) · [open] · 2026-12-18T11:03 · Sent as spam
+- [13009](https://tbpro.zendesk.com/agent/tickets/13009) · [new] · 2026-12-18T14:21 · Re: Details of your bank donation
 
 ## Solved — last 24h
 
@@ -654,6 +657,7 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - · [9810](https://tbpro.zendesk.com/agent/tickets/9810) · 2026-12-17T22:08 · [stormbox/208] Thundermail Spam Filter Does Not Recognize Emails Forwarded Through Firefox Relay.
 - · [12293](https://tbpro.zendesk.com/agent/tickets/12293) · 2026-12-17T23:01 · Setup custom email hosting
 - · [12554](https://tbpro.zendesk.com/agent/tickets/12554) · 2026-12-18T00:01 · Thundermail anticipated fee structure
+- · [12540](https://tbpro.zendesk.com/agent/tickets/12540) · 2026-12-18T15:01 · Send setup fails in TB Desktop
 
 ---
 _**Legend:** 🔎 emerging pattern · 🔧 open GitHub issue · ✅ closed GitHub issue · 🔗 linked issue · 👍 positive CSAT · 👎 negative CSAT_
