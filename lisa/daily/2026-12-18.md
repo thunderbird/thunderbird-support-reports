@@ -1,20 +1,20 @@
 # Thundermail — Flight 8 Live Report · 2026-12-18
 
-_Updated: **2026-12-18 04:15 ET** · refreshes hourly_  
+_Updated: **2026-12-18 05:14 ET** · refreshes hourly_  
 _24h window: 2026-12-17T16:00 → 2026-12-18T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
 
-Flight 8 is **day 131** of rollout — **35,000 invitees**, **1753 tickets** so far (5.0% contact rate). CSAT since launch: **93%**. Top theme: **Aliases**. **27 known problem(s)** being tracked.
+Flight 8 is **day 131** of rollout — **35,000 invitees**, **1754 tickets** so far (5.0% contact rate). CSAT since launch: **93%**. Top theme: **Aliases**. **27 known problem(s)** being tracked.
 
 ## At a glance
 
-- **9** new tickets in last 24h · **11** solved in last 24h
-- **1753** tickets total since launch · contact rate **5%** of 35000 invitees
+- **10** new tickets in last 24h · **11** solved in last 24h
+- **1754** tickets total since launch · contact rate **5%** of 35000 invitees
 - **CSAT (24h)**: 50%  (1 good / 1 bad)
 - **CSAT (since launch)**: 93%  (296 good / 21 bad)
 - **New FeatureOS ideas (24h)**: 1 · **since launch**: 100
-- **Median AHT**: 166.4h · mean 211.1h (proxy: updated_at − created_at, 108 solved tickets)
+- **Median AHT**: 166.3h · mean 208.0h (proxy: updated_at − created_at, 107 solved tickets)
 
 ## Known problems — 27 problem(s), 246 incident(s)
 
@@ -498,15 +498,15 @@ Do I need this?  Cost too high.  In nursing home.  0 income._
 ## Status breakdown (cumulative)
 
 - **closed**: 1517
-- **solved**: 110
+- **solved**: 109
 - **pending**: 81
 - **hold**: 28
-- **open**: 14
-- **new**: 3
+- **open**: 15
+- **new**: 4
 
 ## Service (cumulative)
 
-- **Account Hub**: 979
+- **Account Hub**: 980
 - **Thundermail**: 640
 - **Send**: 37
 - **Appointment**: 21
@@ -578,6 +578,13 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 
 ## Tickets in last 24h — by theme
 
+### Custom domain / DKIM / DNS — 2 tickets
+
+- **[#12992](https://tbpro.zendesk.com/agent/tickets/12992)** · Custom domain and accounts
+  > Hi! I have a personal domain I'd like to use with Thundermail. I have some family members that also have email addresses on this custom domain, how does that work with accounts on…
+- **[#12976](https://tbpro.zendesk.com/agent/tickets/12976)** · Re: [Thundermail] IP unban request + custom domain verified but refusing mail [ZLPRR5-XE45P] — why: **blocked** · how: **escalated**
+  > This is a follow-up to your previous request #11344 "IP unban request + custom d..." Hello, I still need help with custom-domain DKIM provisioning on this account. Thundermail is…
+
 ### Early bird / invite / waitlist — 1 tickets
 
 - **[#12985](https://tbpro.zendesk.com/agent/tickets/12985)** · Thundermail Waitlist Invitation
@@ -602,11 +609,6 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 
 - **[#12977](https://tbpro.zendesk.com/agent/tickets/12977)** · Cant attach images to send
   > Trying to send an email with pictures. 4 pictures with a total size of 4.7MB I get the following error Upload failed: JMAP upload failed: 429 Too Many Requests…
-
-### Custom domain / DKIM / DNS — 1 tickets
-
-- **[#12976](https://tbpro.zendesk.com/agent/tickets/12976)** · Re: [Thundermail] IP unban request + custom domain verified but refusing mail [ZLPRR5-XE45P] — why: **blocked** · how: **escalated**
-  > This is a follow-up to your previous request #11344 "IP unban request + custom d..." Hello, I still need help with custom-domain DKIM provisioning on this account. Thundermail is…
 
 ### Subscription / billing / refund / cancel — 1 tickets
 
@@ -634,6 +636,7 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - [12983](https://tbpro.zendesk.com/agent/tickets/12983) · [open] · 2026-12-18T02:54 · Refund
 - [12984](https://tbpro.zendesk.com/agent/tickets/12984) · [new] · 2026-12-18T03:29 · Subscription
 - [12985](https://tbpro.zendesk.com/agent/tickets/12985) · [open] · 2026-12-18T04:52 · Thundermail Waitlist Invitation
+- [12992](https://tbpro.zendesk.com/agent/tickets/12992) · [new] · 2026-12-18T09:22 · Custom domain and accounts
 
 ## Solved — last 24h
 
