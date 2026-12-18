@@ -1,20 +1,20 @@
 # Thundermail — Flight 8 Live Report · 2026-12-17
 
-_Updated: **2026-12-17 18:13 ET** · refreshes hourly_  
+_Updated: **2026-12-17 19:31 ET** · refreshes hourly_  
 _24h window: 2026-12-16T16:00 → 2026-12-17T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
 
-Flight 8 is **day 130** of rollout — **35,000 invitees**, **1748 tickets** so far (5.0% contact rate). CSAT since launch: **93%**. Top theme: **Aliases**. **27 known problem(s)** being tracked.
+Flight 8 is **day 130** of rollout — **35,000 invitees**, **1749 tickets** so far (5.0% contact rate). CSAT since launch: **93%**. Top theme: **Aliases**. **27 known problem(s)** being tracked.
 
 ## At a glance
 
-- **12** new tickets in last 24h · **28** solved in last 24h
-- **1748** tickets total since launch · contact rate **5%** of 35000 invitees
+- **12** new tickets in last 24h · **27** solved in last 24h
+- **1749** tickets total since launch · contact rate **5%** of 35000 invitees
 - **CSAT (24h)**: 64%  (7 good / 4 bad)
 - **CSAT (since launch)**: 93%  (296 good / 21 bad)
 - **New FeatureOS ideas (24h)**: 2 · **since launch**: 100
-- **Median AHT**: 166.4h · mean 209.5h (proxy: updated_at − created_at, 114 solved tickets)
+- **Median AHT**: 166.3h · mean 210.7h (proxy: updated_at − created_at, 111 solved tickets)
 
 ## 🔎 Emerging patterns to investigate
 
@@ -192,8 +192,8 @@ _Phrases appearing in 24h tickets at significantly above-baseline rates. If a ro
   - [#12088](https://tbpro.zendesk.com/agent/tickets/12088) · [closed] · 2026-12-02 · _Cancel Account _
   - [#12146](https://tbpro.zendesk.com/agent/tickets/12146) · [closed] · 2026-12-03 · _Cancel Thundermail_
   - [#12155](https://tbpro.zendesk.com/agent/tickets/12155) · [closed] · 2026-12-03 · _Early Bird Subscription Refund Request_
-  - [#12248](https://tbpro.zendesk.com/agent/tickets/12248) · [solved] · 2026-12-06 · _Refund and Cancel_
-  - [#12267](https://tbpro.zendesk.com/agent/tickets/12267) · [solved] · 2026-12-07 · _Refund / Close account_
+  - [#12248](https://tbpro.zendesk.com/agent/tickets/12248) · [closed] · 2026-12-06 · _Refund and Cancel_
+  - [#12267](https://tbpro.zendesk.com/agent/tickets/12267) · [closed] · 2026-12-07 · _Refund / Close account_
   - [#12287](https://tbpro.zendesk.com/agent/tickets/12287) · [solved] · 2026-12-07 · _Paid Thundermail_
   - [#12312](https://tbpro.zendesk.com/agent/tickets/12312) · [closed] · 2026-12-07 · _account_
   - [#12365](https://tbpro.zendesk.com/agent/tickets/12365) · [solved] · 2026-12-08 · _Refund for Subscription for thunderbird beta_
@@ -504,16 +504,17 @@ _(none in last 24h)_
 
 ## Status breakdown (cumulative)
 
-- **closed**: 1511
-- **solved**: 116
-- **pending**: 81
+- **closed**: 1514
+- **solved**: 113
+- **pending**: 82
 - **hold**: 28
-- **open**: 12
+- **open**: 11
+- **new**: 1
 
 ## Service (cumulative)
 
 - **Account Hub**: 976
-- **Thundermail**: 638
+- **Thundermail**: 639
 - **Send**: 37
 - **Appointment**: 21
 
@@ -523,7 +524,7 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 
 - **curious** + **explained**: 331
 - **change request** + **actioned**: 230
-- **blocked** + **explained**: 147
+- **blocked** + **explained**: 148
 - **confused** + **explained**: 143
 - **confused** + **redirected**: 98
 - **curious** + **informed**: 94
@@ -584,6 +585,13 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 
 ## Tickets in last 24h — by theme
 
+### Aliases — 2 tickets
+
+- **[#12972](https://tbpro.zendesk.com/agent/tickets/12972)** · setting up my personal domain — why: **blocked** · how: **explained**
+  > I am trying to move my personal domain to Thundermail, and say goodbye to my shared hosting. There are a *lot* of dns entries to make, and the first time I tried, I failed. I'd…
+- **[#12966](https://tbpro.zendesk.com/agent/tickets/12966)** · DNS not verifying — why: **blocked** · how: **investigated**
+  > I’ve updated my custom dns, it ls been about 12 hours with no verification, says it’s missing. I’ve also noticed that the values include periods at the end of .com on a lot of the…
+
 ### Account access issues — Account Hub trouble — 2 tickets
 
 - **[#12965](https://tbpro.zendesk.com/agent/tickets/12965)** · forgot thunderbird email, may need to create new account  — why: **blocked** · how: **informed**
@@ -598,11 +606,6 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - **[#12921](https://tbpro.zendesk.com/agent/tickets/12921)** · Custom Domain Set up Issues — why: **blocked** · how: **explained**
   > Hello there, I am having trouble setting up my first Custom Domain and spent a good portion of yesterday trying to figure it out with the Domains at Cost support ticket. When…
 
-### Email migration / import — 1 tickets
-
-- **[#12972](https://tbpro.zendesk.com/agent/tickets/12972)** · setting up my personal domain
-  > I am trying to move my personal domain to Thundermail, and say goodbye to my shared hosting. There are a *lot* of dns entries to make, and the first time I tried, I failed. I'd…
-
 ### Account access issues — 1 tickets
 
 - **[#12968](https://tbpro.zendesk.com/agent/tickets/12968)** · i change recovery mail adress
@@ -612,11 +615,6 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 
 - **[#12961](https://tbpro.zendesk.com/agent/tickets/12961)** · Account closure
   > Hello. I’d like to close this account at your earliest convenience. Thank you.
-
-### Aliases — 1 tickets
-
-- **[#12966](https://tbpro.zendesk.com/agent/tickets/12966)** · DNS not verifying — why: **blocked** · how: **investigated**
-  > I’ve updated my custom dns, it ls been about 12 hours with no verification, says it’s missing. I’ve also noticed that the values include periods at the end of .com on a lot of the…
 
 ### Privacy / data / jurisdiction concerns — 1 tickets
 
@@ -651,7 +649,7 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - [12965](https://tbpro.zendesk.com/agent/tickets/12965) · [pending] · 2026-12-17T17:59 · forgot thunderbird email, may need to create new account 
 - [12966](https://tbpro.zendesk.com/agent/tickets/12966) · [pending] · 2026-12-17T18:07 · DNS not verifying
 - [12968](https://tbpro.zendesk.com/agent/tickets/12968) · [open] · 2026-12-17T19:00 · i change recovery mail adress
-- [12972](https://tbpro.zendesk.com/agent/tickets/12972) · [open] · 2026-12-17T20:39 · setting up my personal domain
+- [12972](https://tbpro.zendesk.com/agent/tickets/12972) · [pending] · 2026-12-17T20:39 · setting up my personal domain
 
 ## Solved — last 24h
 
@@ -662,7 +660,6 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - 👍 [12730](https://tbpro.zendesk.com/agent/tickets/12730) · 2026-12-16T22:47 · Filters
 - · [12516](https://tbpro.zendesk.com/agent/tickets/12516) · 2026-12-16T23:01 · Passwort Änderung
 - · [11751](https://tbpro.zendesk.com/agent/tickets/11751) · 2026-12-16T23:01 · Feedback - Saving Contacts
-- · [12554](https://tbpro.zendesk.com/agent/tickets/12554) · 2026-12-16T23:01 · Thundermail anticipated fee structure
 - · [12520](https://tbpro.zendesk.com/agent/tickets/12520) · 2026-12-17T01:01 · Domain Hosting
 - · [12462](https://tbpro.zendesk.com/agent/tickets/12462) · 2026-12-17T01:01 · Questions before paying: refund window, trial, and name reservation
 - · [12287](https://tbpro.zendesk.com/agent/tickets/12287) · 2026-12-17T01:01 · Paid Thundermail
