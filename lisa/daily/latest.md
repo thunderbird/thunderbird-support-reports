@@ -1,20 +1,20 @@
 # Thundermail — Flight 8 Live Report · 2026-12-18
 
-_Updated: **2026-12-18 15:13 ET** · refreshes hourly_  
+_Updated: **2026-12-18 16:12 ET** · refreshes hourly_  
 _24h window: 2026-12-17T16:00 → 2026-12-18T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
 
-Flight 8 is **day 131** of rollout — **35,000 invitees**, **1757 tickets** so far (5.0% contact rate). CSAT since launch: **93%**. Top theme: **Aliases**. **27 known problem(s)** being tracked.
+Flight 8 is **day 131** of rollout — **35,000 invitees**, **1758 tickets** so far (5.0% contact rate). CSAT since launch: **93%**. Top theme: **Aliases**. **27 known problem(s)** being tracked.
 
 ## At a glance
 
-- **14** new tickets in last 24h · **18** solved in last 24h
-- **1757** tickets total since launch · contact rate **5%** of 35000 invitees
-- **CSAT (24h)**: 67%  (4 good / 2 bad)
-- **CSAT (since launch)**: 93%  (298 good / 21 bad)
+- **15** new tickets in last 24h · **19** solved in last 24h
+- **1758** tickets total since launch · contact rate **5%** of 35000 invitees
+- **CSAT (24h)**: 71%  (5 good / 2 bad)
+- **CSAT (since launch)**: 93%  (299 good / 21 bad)
 - **New FeatureOS ideas (24h)**: 4 · **since launch**: 100
-- **Median AHT**: 169.5h · mean 214.5h (proxy: updated_at − created_at, 93 solved tickets)
+- **Median AHT**: 169.4h · mean 212.7h (proxy: updated_at − created_at, 93 solved tickets)
 
 ## Known problems — 27 problem(s), 249 incident(s)
 
@@ -499,22 +499,22 @@ Do I need this?  Cost too high.  In nursing home.  0 income._
   > What you’d like to see ? Total private storage. What problem does this solve, or what benefit does it bring? Total Private Storage! Your use case Share an example of how you’d use this feature in…
 - [Independent Send accounts for a team](https://ideas.tb.pro/p/independent-send-accounts-for-a-team) · 1 votes · _untagged_
   > What you’d like to see A way for a team to have independent Send accounts for each person under one plan. Similar to the request for separate mailboxes for each user on a custom domain, but for Send.…
-- [Government contractor cybersecurity requirements](https://ideas.tb.pro/p/government-contractor-cybersecurity-requirements) · 1 votes · _untagged_
+- [Government contractor cybersecurity requirements](https://ideas.tb.pro/p/government-contractor-cybersecurity-requirements) · 2 votes · _untagged_
   > What you’d like to see Thundermail support for the cybersecurity requirements government contractors must meet. Why it matters Contractors that handle sensitive government information must use tools…
 - [Calendar](https://ideas.tb.pro/p/calendar-c574fdf2-5f23-4b59-a700-97ae6639e3cb) · 1 votes · _untagged_
   > What you’d like to see Would like to see the Thunderbird calendar available online, as is. It works great, it looks great, and I don’t really have use for only the specific appointments feature…
 
 ## Status breakdown (cumulative)
 
-- **closed**: 1533
+- **closed**: 1534
 - **solved**: 95
-- **pending**: 92
+- **pending**: 93
 - **hold**: 29
-- **open**: 8
+- **open**: 7
 
 ## Service (cumulative)
 
-- **Account Hub**: 980
+- **Account Hub**: 981
 - **Thundermail**: 643
 - **Send**: 37
 - **Appointment**: 21
@@ -526,7 +526,7 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - **curious** + **explained**: 333
 - **change request** + **actioned**: 234
 - **blocked** + **explained**: 148
-- **confused** + **explained**: 143
+- **confused** + **explained**: 144
 - **confused** + **redirected**: 99
 - **curious** + **informed**: 94
 - **confused** + **informed**: 82
@@ -586,6 +586,13 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 
 ## Tickets in last 24h — by theme
 
+### Account access issues — 2 tickets
+
+- **[#13021](https://tbpro.zendesk.com/agent/tickets/13021)** · Reset Password Failed
+  > First was prompted to re-enter my password in Thundermail, then attempted to update password and it failed. So I deleted the account in Thundermail and I am attempting to add…
+- **[#12980](https://tbpro.zendesk.com/agent/tickets/12980)** · I am trying to subscribe
+  > I cannot get to a page where I can pay. See below: this asks me to login ([email]) with my password. it then says username/password not valid. How can I pay?
+
 ### Account creation / signup confusion — 2 tickets
 
 - **[#13013](https://tbpro.zendesk.com/agent/tickets/13013)** · domain
@@ -617,20 +624,15 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - **[#12998](https://tbpro.zendesk.com/agent/tickets/12998)** · Sent as spam
   > Hi there I have noticed that my Thundermail emails usually get delivered as spam and, to be honest, it limits my usage. I'd like to connect my domain, but would fear the same…
 
-### Early bird / invite / waitlist — 1 tickets
-
-- **[#12985](https://tbpro.zendesk.com/agent/tickets/12985)** · Thundermail Waitlist Invitation
-  > The email attached to this request went inactive for a month due to personal reasons, and it just so happens to be the same email that was used to sign up for the Thundermail…
-
-### Account access issues — 1 tickets
-
-- **[#12980](https://tbpro.zendesk.com/agent/tickets/12980)** · I am trying to subscribe
-  > I cannot get to a page where I can pay. See below: this asks me to login ([email]) with my password. it then says username/password not valid. How can I pay?
-
 ### Pricing — general pricing concern — 1 tickets
 
 - **[#13012](https://tbpro.zendesk.com/agent/tickets/13012)** · Migrating away from yahoo/turbify business email — why: **curious** · how: **explained**
   > I really need to get away from the yahoo/turbify business emails I've had or used over the last 20/years. I own the domain and can easily transfer (with a little assistance. I…
+
+### Early bird signup — 1 tickets
+
+- **[#12985](https://tbpro.zendesk.com/agent/tickets/12985)** · Thundermail Waitlist Invitation — why: **confused** · how: **explained**
+  > The email attached to this request went inactive for a month due to personal reasons, and it just so happens to be the same email that was used to sign up for the Thundermail…
 
 ### Email Protocols (IMAP/SMTP/POP) — 1 tickets
 
@@ -656,13 +658,14 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - [12977](https://tbpro.zendesk.com/agent/tickets/12977) · [pending] · 2026-12-17T23:53 · Cant attach images to send
 - [12980](https://tbpro.zendesk.com/agent/tickets/12980) · [open] · 2026-12-18T00:56 · I am trying to subscribe
 - [12983](https://tbpro.zendesk.com/agent/tickets/12983) · [pending] · 2026-12-18T02:54 · Refund
-- [12985](https://tbpro.zendesk.com/agent/tickets/12985) · [open] · 2026-12-18T04:52 · Thundermail Waitlist Invitation
+- [12985](https://tbpro.zendesk.com/agent/tickets/12985) · [pending] · 2026-12-18T04:52 · Thundermail Waitlist Invitation
 - [12992](https://tbpro.zendesk.com/agent/tickets/12992) · [open] · 2026-12-18T09:22 · Custom domain and accounts
 - [12996](https://tbpro.zendesk.com/agent/tickets/12996) · [pending] · 2026-12-18T10:47 · App Initialization Error
 - [12998](https://tbpro.zendesk.com/agent/tickets/12998) · [open] · 2026-12-18T11:03 · Sent as spam
 - [13012](https://tbpro.zendesk.com/agent/tickets/13012) · [pending] · 2026-12-18T15:50 · Migrating away from yahoo/turbify business email
 - [13013](https://tbpro.zendesk.com/agent/tickets/13013) · [open] · 2026-12-18T17:15 · domain
 - [13020](https://tbpro.zendesk.com/agent/tickets/13020) · [open] · 2026-12-18T19:50 · Wife's Addresss
+- [13021](https://tbpro.zendesk.com/agent/tickets/13021) · [open] · 2026-12-18T20:26 · Reset Password Failed
 
 ## Solved — last 24h
 
@@ -684,6 +687,7 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - · [12543](https://tbpro.zendesk.com/agent/tickets/12543) · 2026-12-18T17:02 · Cannot send from my Catch-All alias anymore
 - · [12961](https://tbpro.zendesk.com/agent/tickets/12961) · 2026-12-18T18:15 · Account closure
 - · [12542](https://tbpro.zendesk.com/agent/tickets/12542) · 2026-12-18T19:01 · Depuis hier, l'appli réclame le mot de passe de mon adresse de courrier principale (ci-dessus). Refu
+- · [12811](https://tbpro.zendesk.com/agent/tickets/12811) · 2026-12-18T20:28 · Carpetas locales duplicadas en la vista "Mover"
 
 ---
 _**Legend:** 🔎 emerging pattern · 🔧 open GitHub issue · ✅ closed GitHub issue · 🔗 linked issue · 👍 positive CSAT · 👎 negative CSAT_
