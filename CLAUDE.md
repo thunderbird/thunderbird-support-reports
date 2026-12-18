@@ -241,11 +241,12 @@ patterns — consult it when building new months. `analyze_march.py` is frozen.
 
 Launch overview redesign lives in `launch_overview_sample.html`; see maintenance block below.
 
-Three scripts track the Thundermail (TB Pro) subscriber launch. All output goes to
-`lisa/daily/` and is published to GitHub Pages. GH Actions runs the daily script hourly.
+Three scripts track the Thundermail (TB Pro) subscriber launch. Launch overview
+and the Friday weekly recap are published to GitHub Pages. The hourly daily
+report is retired; `tbpro_daily.py` remains for local or on-demand runs.
 
-### `scripts/tbpro_daily.py` — Flight 2 live report
-Generates `lisa/daily/latest.html` + `latest.md`. Run locally or via GH Actions.
+### `scripts/tbpro_daily.py` — retired hourly snapshot
+Generates `lisa/daily/latest.html` + `latest.md`. Run locally if needed. CI no longer schedules it.
 
 ```
 uv run scripts/tbpro_daily.py                    # today
@@ -270,17 +271,17 @@ uv run scripts/tbpro_daily.py --public           # PII-redacted (used in CI)
 
 **Theme classification:** Two layers — tag-based (`TAG_THEMES`) first, regex fallback (`brand_summary.py` `THEMES`). For one-off corrections use `MANUAL_THEMES`. The `brand_summary.py` file is shared with the monthly report.
 
-### `scripts/tbpro_weekly.py` — weekly executive summary
-Runs every Friday via GH Actions. Covers **launch date → today** (not Mon–Sun calendar week).
-The `week_bounds()` function floors the start at `LAUNCH_DATE` automatically.
-Output: `reports/tbpro/weekly/YYYY-MM-DD.html` + `reports/tbpro/LATEST_WEEKLY.html`
+### `scripts/tbpro_weekly.py` — Friday support recap
+Runs every Friday via GH Actions. Covers the completed week. Invites are no
+longer gated on this report, so the page has no CLEAR / WATCH / BLOCK verdict.
+CI commits only `reports/tbpro/LATEST_WEEKLY.html` + `.md`.
 
 ### `scripts/tbpro_launch_overview.py` — full-launch overview
 Covers Early Bird (May 4) through today. Run manually to refresh.
 ```
 uv run scripts/tbpro_launch_overview.py
 ```
-Also runs in GH Actions daily alongside `tbpro_daily.py`.
+Also runs in GH Actions every 6 hours.
 
 **Invitee counts (update per wave):**
 - Early Bird: 600 (May 4, 2026)

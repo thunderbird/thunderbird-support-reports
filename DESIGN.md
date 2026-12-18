@@ -30,7 +30,7 @@ When the current month's sample needs a drill-down link, create **current-month*
 ### Active reports to redesign
 | File | URL | Description |
 |---|---|---|
-| `lisa/daily/latest.html` | https://thunderbird.github.io/thunderbird-support-reports/lisa/daily/latest.html | Thundermail Flight 2 live report (hourly) |
+| `lisa/daily/latest.html` | https://thunderbird.github.io/thunderbird-support-reports/lisa/daily/latest.html | Retired hourly Thundermail snapshot |
 | `lisa/daily/launch_overview.html` | https://thunderbird.github.io/thunderbird-support-reports/lisa/daily/launch_overview.html | Full launch overview, Early Bird → today |
 | `reports/tbpro/LATEST_WEEKLY.html` | https://thunderbird.github.io/thunderbird-support-reports/reports/tbpro/LATEST_WEEKLY.html | Weekly executive summary |
 | `lisa/daily/macro_improvements.html` | https://thunderbird.github.io/thunderbird-support-reports/lisa/daily/macro_improvements.html | Macro improvement recommendations |
