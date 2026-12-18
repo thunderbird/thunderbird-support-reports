@@ -1,22 +1,22 @@
 # Thundermail — Flight 8 Live Report · 2026-12-18
 
-_Updated: **2026-12-18 12:13 ET** · refreshes hourly_  
+_Updated: **2026-12-18 13:19 ET** · refreshes hourly_  
 _24h window: 2026-12-17T16:00 → 2026-12-18T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
 
-Flight 8 is **day 131** of rollout — **35,000 invitees**, **1756 tickets** so far (5.0% contact rate). CSAT since launch: **93%**. Top theme: **Aliases**. **27 known problem(s)** being tracked.
+Flight 8 is **day 131** of rollout — **35,000 invitees**, **1757 tickets** so far (5.0% contact rate). CSAT since launch: **93%**. Top theme: **Aliases**. **27 known problem(s)** being tracked.
 
 ## At a glance
 
-- **12** new tickets in last 24h · **16** solved in last 24h
-- **1756** tickets total since launch · contact rate **5%** of 35000 invitees
+- **13** new tickets in last 24h · **17** solved in last 24h
+- **1757** tickets total since launch · contact rate **5%** of 35000 invitees
 - **CSAT (24h)**: 67%  (4 good / 2 bad)
 - **CSAT (since launch)**: 93%  (298 good / 21 bad)
-- **New FeatureOS ideas (24h)**: 1 · **since launch**: 100
-- **Median AHT**: 168.8h · mean 214.0h (proxy: updated_at − created_at, 105 solved tickets)
+- **New FeatureOS ideas (24h)**: 3 · **since launch**: 100
+- **Median AHT**: 169.5h · mean 215.7h (proxy: updated_at − created_at, 98 solved tickets)
 
-## Known problems — 27 problem(s), 247 incident(s)
+## Known problems — 27 problem(s), 248 incident(s)
 
 ### [#6712](https://tbpro.zendesk.com/agent/tickets/6712) · [hold] · [Tracker] Who did we have to manually verify email for?
 - 🔧 GitHub: [thunderbird/mailstrom#255](https://github.com/thunderbird/mailstrom/issues/255) · _Reach out to Mailfence to delist our sending IPs_
@@ -208,7 +208,7 @@ Flight 8 is **day 131** of rollout — **35,000 invitees**, **1756 tickets** so 
   - [#12765](https://tbpro.zendesk.com/agent/tickets/12765) · [pending] · 2026-12-15 · _Refund_
   - [#12934](https://tbpro.zendesk.com/agent/tickets/12934) · [pending] · 2026-12-17 · _Money Back _
   - [#12951](https://tbpro.zendesk.com/agent/tickets/12951) · [pending] · 2026-12-17 · _Account Deletion _
-  - [#12961](https://tbpro.zendesk.com/agent/tickets/12961) · [open] · 2026-12-17 · _Account closure_
+  - [#12961](https://tbpro.zendesk.com/agent/tickets/12961) · [solved] · 2026-12-17 · _Account closure_
 
 ### [#8686](https://tbpro.zendesk.com/agent/tickets/8686) · [solved] · [stormbox/131] Aliases are not tied to JMAP identities
 - ✅ GitHub: [thunderbird/stormbox#131](https://github.com/thunderbird/stormbox/issues/131) · _Aliases are not tied to JMAP identities_
@@ -344,18 +344,19 @@ Flight 8 is **day 131** of rollout — **35,000 invitees**, **1756 tickets** so 
   - [#12066](https://tbpro.zendesk.com/agent/tickets/12066) · [hold] · 2026-12-02 · _Privacy / security issue_
 
 ### [#12142](https://tbpro.zendesk.com/agent/tickets/12142) · [hold] · [Tracker] Custom Domain DKIM Public Keys Not Provisioned on `[domain]`
-- 4 incident(s):
+- 5 incident(s):
   - [#12092](https://tbpro.zendesk.com/agent/tickets/12092) · [closed] · 2026-12-02 · _DKIM keys missing for saidani.tn_
   - [#12126](https://tbpro.zendesk.com/agent/tickets/12126) · [closed] · 2026-12-03 · _Custom domain DKIM authentication failure. Public keys unavailable ([domain])_
   - [#12160](https://tbpro.zendesk.com/agent/tickets/12160) · [closed] · 2026-12-04 · _tm2 No DKIM key_
   - [#12602](https://tbpro.zendesk.com/agent/tickets/12602) · [solved] · 2026-12-13 · _Custom domain, DKIM Keys missing while CNAME is correct_
+  - [#12976](https://tbpro.zendesk.com/agent/tickets/12976) · [open] · 2026-12-17 · _Re: [Thundermail] IP unban request + custom domain verified but refusing mail [ZLPRR5-XE45P]_
 
 ### [#12450](https://tbpro.zendesk.com/agent/tickets/12450) · [hold] · [thunderbird-accounts 1141] /tos-privacy shows "Failed to load legal documents" and won't record acceptance until reload
 - 🔧 GitHub: [thunderbird/thunderbird-accounts#1141](https://github.com/thunderbird/thunderbird-accounts/issues/1141) · _`/tos-privacy` returned “Failed to load legal documents. Please try again later”_
 - 1 incident(s):
   - [#12119](https://tbpro.zendesk.com/agent/tickets/12119) · [solved] · 2026-12-03 · _Re: [Thundermail] Re: Servers and support_
 
-### [#12460](https://tbpro.zendesk.com/agent/tickets/12460) · [hold] · [stormbox 268] Folder panel stays open after switching folders on mobile webmail
+### [#12460](https://tbpro.zendesk.com/agent/tickets/12460) · [hold] · [stormbox/268] Folder panel stays open after switching folders on mobile webmail
 - 🔧 GitHub: [thunderbird/stormbox#268](https://github.com/thunderbird/stormbox/issues/268) · _Mails display_
 - 1 incident(s):
   - [#11502](https://tbpro.zendesk.com/agent/tickets/11502) · [hold] · 2026-11-20 · _Mails display_
@@ -491,23 +492,27 @@ Do I need this?  Cost too high.  In nursing home.  0 income._
 
 ## New ideas on FeatureOS
 
-**Last 24h** — 1 new:
+**Last 24h** — 3 new:
 
+- [Independent Send accounts for a team](https://ideas.tb.pro/p/independent-send-accounts-for-a-team) · 1 votes · _untagged_
+  > What you’d like to see A way for a team to have independent Send accounts for each person under one plan. Similar to the request for separate mailboxes for each user on a custom domain, but for Send.…
+- [Government contractor cybersecurity requirements](https://ideas.tb.pro/p/government-contractor-cybersecurity-requirements) · 1 votes · _untagged_
+  > What you’d like to see Thundermail support for the cybersecurity requirements government contractors must meet. Why it matters Contractors that handle sensitive government information must use tools…
 - [Calendar](https://ideas.tb.pro/p/calendar-c574fdf2-5f23-4b59-a700-97ae6639e3cb) · 1 votes · _untagged_
   > What you’d like to see Would like to see the Thunderbird calendar available online, as is. It works great, it looks great, and I don’t really have use for only the specific appointments feature…
 
 ## Status breakdown (cumulative)
 
-- **closed**: 1520
-- **solved**: 107
-- **pending**: 88
+- **closed**: 1528
+- **solved**: 100
+- **pending**: 89
 - **hold**: 28
-- **open**: 13
+- **open**: 12
 
 ## Service (cumulative)
 
 - **Account Hub**: 981
-- **Thundermail**: 641
+- **Thundermail**: 642
 - **Send**: 37
 - **Appointment**: 21
 
@@ -524,7 +529,7 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - **confused** + **informed**: 82
 - **blocked** + **redirected**: 74
 - **blocked** + **investigated**: 73
-- **blocked** + **escalated**: 61
+- **blocked** + **escalated**: 60
 - **request** + **redirected**: 58
 - **concerned** + **explained**: 42
 - **blocked** + **informed**: 37
@@ -532,8 +537,8 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - **change request** + **explained**: 19
 - **concerned** + **investigated**: 16
 - **blocked** + **—**: 15
+- **concerned** + **—**: 13
 - **request** + **explained**: 13
-- **concerned** + **—**: 12
 - **blocked** + **actioned**: 12
 - **telling us** + **explained**: 11
 - **confused** + **investigated**: 11
@@ -578,11 +583,18 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 
 ## Tickets in last 24h — by theme
 
+### Account creation / signup confusion — 2 tickets
+
+- **[#13013](https://tbpro.zendesk.com/agent/tickets/13013)** · domain
+  > #### user domain name hi, I am happy to have been accepted for sign up of thundermail! in my acceptance email, it shows I can “pick” between the domains [domain] & [domain] my…
+- **[#12983](https://tbpro.zendesk.com/agent/tickets/12983)** · Refund
+  > I've signed up for Thundermail, but it's not for me. I'd like to cancel my account and get my full refund.
+
 ### Custom domain / DKIM / DNS — 2 tickets
 
 - **[#12992](https://tbpro.zendesk.com/agent/tickets/12992)** · Custom domain and accounts
   > Hi! I have a personal domain I'd like to use with Thundermail. I have some family members that also have email addresses on this custom domain, how does that work with accounts on…
-- **[#12976](https://tbpro.zendesk.com/agent/tickets/12976)** · Re: [Thundermail] IP unban request + custom domain verified but refusing mail [ZLPRR5-XE45P] — why: **blocked** · how: **escalated**
+- **[#12976](https://tbpro.zendesk.com/agent/tickets/12976)** · Re: [Thundermail] IP unban request + custom domain verified but refusing mail [ZLPRR5-XE45P] — why: **concerned**
   > This is a follow-up to your previous request #11344 "IP unban request + custom d..." Hello, I still need help with custom-domain DKIM provisioning on this account. Thundermail is…
 
 ### Account access issues — Account Hub trouble — 2 tickets
@@ -601,11 +613,6 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 
 - **[#12985](https://tbpro.zendesk.com/agent/tickets/12985)** · Thundermail Waitlist Invitation
   > The email attached to this request went inactive for a month due to personal reasons, and it just so happens to be the same email that was used to sign up for the Thundermail…
-
-### Account creation / signup confusion — 1 tickets
-
-- **[#12983](https://tbpro.zendesk.com/agent/tickets/12983)** · Refund
-  > I've signed up for Thundermail, but it's not for me. I'd like to cancel my account and get my full refund.
 
 ### Account access issues — 1 tickets
 
@@ -646,6 +653,7 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - [12996](https://tbpro.zendesk.com/agent/tickets/12996) · [pending] · 2026-12-18T10:47 · App Initialization Error
 - [12998](https://tbpro.zendesk.com/agent/tickets/12998) · [open] · 2026-12-18T11:03 · Sent as spam
 - [13012](https://tbpro.zendesk.com/agent/tickets/13012) · [pending] · 2026-12-18T15:50 · Migrating away from yahoo/turbify business email
+- [13013](https://tbpro.zendesk.com/agent/tickets/13013) · [open] · 2026-12-18T17:15 · domain
 
 ## Solved — last 24h
 
@@ -665,6 +673,7 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - 👍 [12557](https://tbpro.zendesk.com/agent/tickets/12557) · 2026-12-18T16:31 · Custom domain DNS test failures
 - · [12921](https://tbpro.zendesk.com/agent/tickets/12921) · 2026-12-18T17:02 · Custom Domain Set up Issues
 - · [12543](https://tbpro.zendesk.com/agent/tickets/12543) · 2026-12-18T17:02 · Cannot send from my Catch-All alias anymore
+- · [12961](https://tbpro.zendesk.com/agent/tickets/12961) · 2026-12-18T18:15 · Account closure
 
 ---
 _**Legend:** 🔎 emerging pattern · 🔧 open GitHub issue · ✅ closed GitHub issue · 🔗 linked issue · 👍 positive CSAT · 👎 negative CSAT_
