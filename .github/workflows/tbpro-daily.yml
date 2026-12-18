@@ -47,7 +47,9 @@ jobs:
         run: |
           git config user.name "Moment"
           git config user.email "lisajill@users.noreply.github.com"
-          git add lisa/daily/ reports/tbpro/LATEST.html reports/tbpro/LATEST.md
+          # Keep only the live snapshots. Dated copies still get written in the
+          # runner, but committing them every hour is what grew the repo.
+          git add lisa/daily/latest.html lisa/daily/latest.md reports/tbpro/LATEST.html reports/tbpro/LATEST.md
           if git diff --staged --quiet; then
             echo "No changes to commit."
           else
