@@ -1,20 +1,26 @@
 # Thundermail — Flight 8 Live Report · 2026-12-19
 
-_Updated: **2026-12-19 13:14 ET** · refreshes hourly_  
+_Updated: **2026-12-19 14:13 ET** · refreshes hourly_  
 _24h window: 2026-12-18T16:00 → 2026-12-19T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
 
-Flight 8 is **day 132** of rollout — **35,000 invitees**, **1770 tickets** so far (5.1% contact rate). CSAT since launch: **94%**. Top theme: **Aliases**. **27 known problem(s)** being tracked.
+Flight 8 is **day 132** of rollout — **35,000 invitees**, **1771 tickets** so far (5.1% contact rate). CSAT since launch: **94%**. Top theme: **Aliases**. **27 known problem(s)** being tracked.
 
 ## At a glance
 
-- **12** new tickets in last 24h · **11** solved in last 24h
-- **1770** tickets total since launch · contact rate **5%** of 35000 invitees
-- **CSAT (24h)**: 83%  (10 good / 2 bad)
-- **CSAT (since launch)**: 94%  (303 good / 21 bad)
-- **New FeatureOS ideas (24h)**: 0 · **since launch**: 100
-- **Median AHT**: 169.4h · mean 213.7h (proxy: updated_at − created_at, 79 solved tickets)
+- **13** new tickets in last 24h · **13** solved in last 24h
+- **1771** tickets total since launch · contact rate **5%** of 35000 invitees
+- **CSAT (24h)**: 86%  (12 good / 2 bad)
+- **CSAT (since launch)**: 94%  (304 good / 21 bad)
+- **New FeatureOS ideas (24h)**: 1 · **since launch**: 100
+- **Median AHT**: 167.1h · mean 212.7h (proxy: updated_at − created_at, 77 solved tickets)
+
+## 🔎 Emerging patterns to investigate
+
+_Phrases appearing in 24h tickets at significantly above-baseline rates. If a row points at multiple new tickets and the phrase doesn't match an existing known problem, it's a candidate for a new one._
+
+- **"start working"** — 2 tickets in 24h (new; baseline 0 cum) — [#13027](https://tbpro.zendesk.com/agent/tickets/13027), [#13058](https://tbpro.zendesk.com/agent/tickets/13058)
 
 ## Known problems — 27 problem(s), 250 incident(s)
 
@@ -197,7 +203,7 @@ Flight 8 is **day 132** of rollout — **35,000 invitees**, **1770 tickets** so 
   - [#12448](https://tbpro.zendesk.com/agent/tickets/12448) · [solved] · 2026-12-09 · _want to cancel_
   - [#12451](https://tbpro.zendesk.com/agent/tickets/12451) · [solved] · 2026-12-09 · _Cancellation and Refund_
   - [#12492](https://tbpro.zendesk.com/agent/tickets/12492) · [solved] · 2026-12-10 · _Cancellation and full refund request_
-  - [#12493](https://tbpro.zendesk.com/agent/tickets/12493) · [solved] · 2026-12-10 · _Failing to received emails - never fixed_
+  - [#12493](https://tbpro.zendesk.com/agent/tickets/12493) · [closed] · 2026-12-10 · _Failing to received emails - never fixed_
   - [#12528](https://tbpro.zendesk.com/agent/tickets/12528) · [solved] · 2026-12-11 · _Account Deletion_
   - [#12541](https://tbpro.zendesk.com/agent/tickets/12541) · [solved] · 2026-12-11 · _Account Deletion_
   - [#12578](https://tbpro.zendesk.com/agent/tickets/12578) · [solved] · 2026-12-12 · _Please delete my account_
@@ -493,23 +499,24 @@ _(none in last 24h)_
 
 ## New ideas on FeatureOS
 
-**Last 24h** — 0 new:
+**Last 24h** — 1 new:
 
-- _(none)_
+- [Import and export featueres for MBOX and EML files](https://ideas.tb.pro/p/import-and-export-featueres-for-mbox-and-eml-files) · 1 votes · _untagged_
+  > What you’d like to see Briefly describe the feature or improvement. Why it matters What problem does this solve, or what benefit does it bring? Your use case Share an example of how you’d use this…
 
 ## Status breakdown (cumulative)
 
-- **closed**: 1557
-- **pending**: 83
-- **solved**: 79
+- **closed**: 1561
+- **pending**: 81
+- **solved**: 77
 - **hold**: 28
 - **open**: 13
-- **new**: 10
+- **new**: 11
 
 ## Service (cumulative)
 
 - **Account Hub**: 985
-- **Thundermail**: 649
+- **Thundermail**: 650
 - **Send**: 38
 - **Appointment**: 22
 
@@ -580,6 +587,13 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 
 ## Tickets in last 24h — by theme
 
+### Custom domain / DKIM / DNS — 2 tickets
+
+- **[#13058](https://tbpro.zendesk.com/agent/tickets/13058)** · Thundermail ONLY Forwarding Generated Email Mask
+  > I had a Thundermail/Firefox Relay debacle very recently involving my Firefox Relay emails not being sent to my Thundermail address. The fix for this was to add the Firefox Relay…
+- **[#13027](https://tbpro.zendesk.com/agent/tickets/13027)** · Thundermail can't see my dns records
+  > I just moved my domain to Thundermail yesterday. After a false start, I got it working, and confirmed by having several people email from different email servers and locations. I…
+
 ### Aliases — 2 tickets
 
 - **[#13030](https://tbpro.zendesk.com/agent/tickets/13030)** · Identities in mobile app
@@ -632,11 +646,6 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - **[#13028](https://tbpro.zendesk.com/agent/tickets/13028)** · Thundermail signup
   > I signed up for the username “pedro@thundermail”. I realized I hadn’t finished the transaction. It’s not letting me back into the account/checkout. Please let me know how I can…
 
-### Custom domain / DKIM / DNS — 1 tickets
-
-- **[#13027](https://tbpro.zendesk.com/agent/tickets/13027)** · Thundermail can't see my dns records
-  > I just moved my domain to Thundermail yesterday. After a false start, I got it working, and confirmed by having several people email from different email servers and locations. I…
-
 ## New tickets — last 24h
 
 - [13024](https://tbpro.zendesk.com/agent/tickets/13024) · [new] · 2026-12-18T22:08 · Multiple accounts
@@ -651,12 +660,12 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - [13042](https://tbpro.zendesk.com/agent/tickets/13042) · [new] · 2026-12-19T10:25 · Daily appointments in “appointment”
 - [13047](https://tbpro.zendesk.com/agent/tickets/13047) · [new] · 2026-12-19T12:53 · Thunderbird Pro activation
 - [13055](https://tbpro.zendesk.com/agent/tickets/13055) · [new] · 2026-12-19T17:47 · Donate to Thunderbird
+- [13058](https://tbpro.zendesk.com/agent/tickets/13058) · [new] · 2026-12-19T18:16 · Thundermail ONLY Forwarding Generated Email Mask
 
 ## Solved — last 24h
 
 - 👍 [12542](https://tbpro.zendesk.com/agent/tickets/12542) · 2026-12-18T21:21 · Depuis hier, l'appli réclame le mot de passe de mon adresse de courrier principale (ci-dessus). Refu
 - · [12800](https://tbpro.zendesk.com/agent/tickets/12800) · 2026-12-18T23:01 · refuz beta
-- 👍 [12344](https://tbpro.zendesk.com/agent/tickets/12344) · 2026-12-19T03:16 · Cannot sign in
 - 👍 [11584](https://tbpro.zendesk.com/agent/tickets/11584) · 2026-12-19T12:53 · Firefox Relay emails to spam
 - · [12528](https://tbpro.zendesk.com/agent/tickets/12528) · 2026-12-19T16:01 · Account Deletion
 - · [12578](https://tbpro.zendesk.com/agent/tickets/12578) · 2026-12-19T17:02 · Please delete my account
@@ -665,6 +674,9 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - · [12563](https://tbpro.zendesk.com/agent/tickets/12563) · 2026-12-19T18:01 · More than one Calendar
 - · [12391](https://tbpro.zendesk.com/agent/tickets/12391) · 2026-12-19T18:01 · I have installed in my long-standing Thunderbird & via webmail send/receive not happening
 - · [12351](https://tbpro.zendesk.com/agent/tickets/12351) · 2026-12-19T18:01 · Emails flagged as spam
+- · [12673](https://tbpro.zendesk.com/agent/tickets/12673) · 2026-12-19T19:02 · why have i been signed out of my account 
+- · [12579](https://tbpro.zendesk.com/agent/tickets/12579) · 2026-12-19T19:02 · full refund within 14 days
+- 👍 [12961](https://tbpro.zendesk.com/agent/tickets/12961) · 2026-12-19T19:03 · Account closure
 
 ---
 _**Legend:** 🔎 emerging pattern · 🔧 open GitHub issue · ✅ closed GitHub issue · 🔗 linked issue · 👍 positive CSAT · 👎 negative CSAT_
