@@ -1,16 +1,16 @@
 # Thundermail — Flight 8 Live Report · 2026-12-19
 
-_Updated: **2026-12-19 05:12 ET** · refreshes hourly_  
+_Updated: **2026-12-19 06:12 ET** · refreshes hourly_  
 _24h window: 2026-12-18T16:00 → 2026-12-19T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
 
-Flight 8 is **day 132** of rollout — **35,000 invitees**, **1768 tickets** so far (5.1% contact rate). CSAT since launch: **94%**. Top theme: **Aliases**. **27 known problem(s)** being tracked.
+Flight 8 is **day 132** of rollout — **35,000 invitees**, **1769 tickets** so far (5.1% contact rate). CSAT since launch: **94%**. Top theme: **Aliases**. **27 known problem(s)** being tracked.
 
 ## At a glance
 
-- **10** new tickets in last 24h · **3** solved in last 24h
-- **1768** tickets total since launch · contact rate **5%** of 35000 invitees
+- **11** new tickets in last 24h · **3** solved in last 24h
+- **1769** tickets total since launch · contact rate **5%** of 35000 invitees
 - **CSAT (24h)**: 80%  (4 good / 1 bad)
 - **CSAT (since launch)**: 94%  (303 good / 21 bad)
 - **New FeatureOS ideas (24h)**: 0 · **since launch**: 100
@@ -500,11 +500,11 @@ _(none in last 24h)_
 ## Status breakdown (cumulative)
 
 - **closed**: 1546
-- **pending**: 91
+- **pending**: 90
 - **solved**: 82
 - **hold**: 29
-- **open**: 12
-- **new**: 8
+- **open**: 13
+- **new**: 9
 
 ## Service (cumulative)
 
@@ -587,6 +587,11 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - **[#13024](https://tbpro.zendesk.com/agent/tickets/13024)** · Multiple accounts
   > Hi. I set up my thundermail account with a custom domain and several aliases. I had hoped to use thunderbird filters to separate each alias into its own folder, but that won't…
 
+### Pricing / monthly plan / free tier — 1 tickets
+
+- **[#13042](https://tbpro.zendesk.com/agent/tickets/13042)** · Daily appointments in “appointment”
+  > Sehr geehrte Damen und Herren, ich habe mich jetzt etwas mehr mit den Kalender beschäftigt und habe dabei festgestellt das Tagestermine überhaupt nicht oder nur für einen Tag…
+
 ### Appointment / calendar — 1 tickets
 
 - **[#13041](https://tbpro.zendesk.com/agent/tickets/13041)** · Caldav synchronisation bug
@@ -639,6 +644,7 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - [13037](https://tbpro.zendesk.com/agent/tickets/13037) · [new] · 2026-12-19T06:41 · How Italy managed $208 billion in pandemic recovery funds, by the numbers | The Independent
 - [13039](https://tbpro.zendesk.com/agent/tickets/13039) · [open] · 2026-12-19T07:31 · Re: [Thundermail] Re: login credentials please
 - [13041](https://tbpro.zendesk.com/agent/tickets/13041) · [new] · 2026-12-19T09:55 · Caldav synchronisation bug
+- [13042](https://tbpro.zendesk.com/agent/tickets/13042) · [new] · 2026-12-19T10:25 · Daily appointments in “appointment”
 
 ## Solved — last 24h
 
