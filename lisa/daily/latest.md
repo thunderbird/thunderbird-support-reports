@@ -1,6 +1,6 @@
 # Thundermail — Flight 8 Live Report · 2026-12-19
 
-_Updated: **2026-12-19 00:13 ET** · refreshes hourly_  
+_Updated: **2026-12-19 01:20 ET** · refreshes hourly_  
 _24h window: 2026-12-18T16:00 → 2026-12-19T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
@@ -11,10 +11,10 @@ Flight 8 is **day 132** of rollout — **35,000 invitees**, **1765 tickets** so 
 
 - **7** new tickets in last 24h · **4** solved in last 24h
 - **1765** tickets total since launch · contact rate **5%** of 35000 invitees
-- **CSAT (24h)**: 100%  (2 good / 0 bad)
-- **CSAT (since launch)**: 93%  (301 good / 21 bad)
+- **CSAT (24h)**: 75%  (3 good / 1 bad)
+- **CSAT (since launch)**: 93%  (302 good / 21 bad)
 - **New FeatureOS ideas (24h)**: 0 · **since launch**: 100
-- **Median AHT**: 169.5h · mean 217.8h (proxy: updated_at − created_at, 82 solved tickets)
+- **Median AHT**: 169.4h · mean 215.2h (proxy: updated_at − created_at, 81 solved tickets)
 
 ## Known problems — 27 problem(s), 250 incident(s)
 
@@ -442,6 +442,8 @@ Wenn ich da das gleiche Passwort verwenden, wie bei Thunderbird auf dem Mac-PC, 
 Danke für Ihr Hilfe. 
 Mfg
 Henning Gerken_
+- 👎 [11914](https://tbpro.zendesk.com/agent/tickets/11914) · _comment retouver mot de passe_  
+  - Reason: **My issue wasn't resolved** · Comment: _Bonjour. Je sais pas installé j'ai perdu mon mot de passe Merci de m'aider_
 - 👎 [11798](https://tbpro.zendesk.com/agent/tickets/11798) · _Inundaed by emails_  
   - Reason: **Other (please share more)** · Comment: _Hi there,
 
@@ -455,8 +457,6 @@ I'm now prepared to give you a more explicit description of my main Thunderbird 
 Question is: now the ticket is closed, where do I send this?
 
 Thanks, [name]_
-- 👎 [11914](https://tbpro.zendesk.com/agent/tickets/11914) · _comment retouver mot de passe_  
-  - Reason: **My issue wasn't resolved** · Comment: _Bonjour. Je sais pas installé j'ai perdu mon mot de passe Merci de m'aider_
 - 👎 [11549](https://tbpro.zendesk.com/agent/tickets/11549) · _CalDAV-Synchronisierung fehlerhaft – Thunderbird, DAVx⁵ und Appointment_  
   - Reason: **My issue wasn't resolved** · Comment: _musste mir alleine helfen und ein anderem weg nehmen aber das problem wurde nicht gelösst und es hat sich auch keiner gemeldet._
 - 👎 [11346](https://tbpro.zendesk.com/agent/tickets/11346) · _How Can I create a Contact List like for a mailing list for a club?_  
@@ -499,9 +499,9 @@ _(none in last 24h)_
 
 ## Status breakdown (cumulative)
 
-- **closed**: 1545
+- **closed**: 1546
 - **pending**: 93
-- **solved**: 84
+- **solved**: 83
 - **hold**: 29
 - **open**: 8
 - **new**: 6
