@@ -1,6 +1,6 @@
 # Thundermail — Flight 8 Live Report · 2026-12-19
 
-_Updated: **2026-12-19 06:12 ET** · refreshes hourly_  
+_Updated: **2026-12-19 07:17 ET** · refreshes hourly_  
 _24h window: 2026-12-18T16:00 → 2026-12-19T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
@@ -224,7 +224,7 @@ Flight 8 is **day 132** of rollout — **35,000 invitees**, **1769 tickets** so 
 
 ### [#8807](https://tbpro.zendesk.com/agent/tickets/8807) · [hold] · [routing/8] [domain] needs to be A record not CNAME
 - 1 incident(s):
-  - [#8704](https://tbpro.zendesk.com/agent/tickets/8704) · [hold] · 2026-09-15 · _Configuration custom domains_
+  - [#8704](https://tbpro.zendesk.com/agent/tickets/8704) · [open] · 2026-09-15 · _Configuration custom domains_
 
 ### [#8949](https://tbpro.zendesk.com/agent/tickets/8949) · [hold] · [thunderbird-accounts/1335] CORS error on contact form submission
 - 🔧 GitHub: [thunderbird/thunderbird-accounts#1335](https://github.com/thunderbird/thunderbird-accounts/issues/1335) · _[thunderbird-accounts/CORS error on contact form submission]_
@@ -502,8 +502,8 @@ _(none in last 24h)_
 - **closed**: 1546
 - **pending**: 90
 - **solved**: 82
-- **hold**: 29
-- **open**: 13
+- **hold**: 28
+- **open**: 14
 - **new**: 9
 
 ## Service (cumulative)
