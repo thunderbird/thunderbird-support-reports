@@ -1,27 +1,27 @@
 # Thundermail — Flight 8 Live Report · 2026-12-19
 
-_Updated: **2026-12-19 15:13 ET** · refreshes hourly_  
+_Updated: **2026-12-19 16:11 ET** · refreshes hourly_  
 _24h window: 2026-12-18T16:00 → 2026-12-19T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
 
-Flight 8 is **day 132** of rollout — **35,000 invitees**, **1774 tickets** so far (5.1% contact rate). CSAT since launch: **94%**. Top theme: **Aliases**. **27 known problem(s)** being tracked.
+Flight 8 is **day 132** of rollout — **35,000 invitees**, **1775 tickets** so far (5.1% contact rate). CSAT since launch: **94%**. Top theme: **Aliases**. **27 known problem(s)** being tracked.
 
 ## At a glance
 
-- **16** new tickets in last 24h · **20** solved in last 24h
-- **1774** tickets total since launch · contact rate **5%** of 35000 invitees
-- **CSAT (24h)**: 87%  (13 good / 2 bad)
+- **17** new tickets in last 24h · **20** solved in last 24h
+- **1775** tickets total since launch · contact rate **5%** of 35000 invitees
+- **CSAT (24h)**: 88%  (14 good / 2 bad)
 - **CSAT (since launch)**: 94%  (304 good / 21 bad)
 - **New FeatureOS ideas (24h)**: 1 · **since launch**: 100
-- **Median AHT**: 166.6h · mean 207.2h (proxy: updated_at − created_at, 81 solved tickets)
+- **Median AHT**: 166.8h · mean 210.4h (proxy: updated_at − created_at, 80 solved tickets)
 
 ## 🔎 Emerging patterns to investigate
 
 _Phrases appearing in 24h tickets at significantly above-baseline rates. If a row points at multiple new tickets and the phrase doesn't match an existing known problem, it's a candidate for a new one._
 
-- **"each these"** — 2 tickets in 24h (new; baseline 0 cum) — [#13058](https://tbpro.zendesk.com/agent/tickets/13058), [#13066](https://tbpro.zendesk.com/agent/tickets/13066)
 - **"image below"** — 2 tickets in 24h (new; baseline 0 cum) — [#13065](https://tbpro.zendesk.com/agent/tickets/13065), [#13066](https://tbpro.zendesk.com/agent/tickets/13066)
+- **"each these"** — 2 tickets in 24h (new; baseline 0 cum) — [#13058](https://tbpro.zendesk.com/agent/tickets/13058), [#13066](https://tbpro.zendesk.com/agent/tickets/13066)
 - **"start working"** — 2 tickets in 24h (new; baseline 0 cum) — [#13027](https://tbpro.zendesk.com/agent/tickets/13027), [#13058](https://tbpro.zendesk.com/agent/tickets/13058)
 
 ## Known problems — 27 problem(s), 250 incident(s)
@@ -508,16 +508,16 @@ _(none in last 24h)_
 
 ## Status breakdown (cumulative)
 
-- **closed**: 1564
-- **solved**: 81
-- **pending**: 74
-- **hold**: 28
-- **new**: 14
+- **closed**: 1566
+- **solved**: 80
+- **pending**: 72
+- **hold**: 29
+- **new**: 15
 - **open**: 13
 
 ## Service (cumulative)
 
-- **Account Hub**: 985
+- **Account Hub**: 986
 - **Thundermail**: 652
 - **Send**: 38
 - **Appointment**: 23
@@ -589,6 +589,15 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 
 ## Tickets in last 24h — by theme
 
+### Aliases — 3 tickets
+
+- **[#13069](https://tbpro.zendesk.com/agent/tickets/13069)** · Alias question
+  > Hello, I haven't found a concrete answer about this. If I register an alias under the @[domain] domain, will someone else be able to register the same alias under @[domain]? My…
+- **[#13030](https://tbpro.zendesk.com/agent/tickets/13030)** · Identities in mobile app
+  > I cannot find how to use my alias mail accounts (to send) on the mobile app. It only offers my default master account. We have set up sync and notification settings in the app as…
+- **[#13024](https://tbpro.zendesk.com/agent/tickets/13024)** · Multiple accounts
+  > Hi. I set up my thundermail account with a custom domain and several aliases. I had hoped to use thunderbird filters to separate each alias into its own folder, but that won't…
+
 ### Custom domain / DKIM / DNS — 3 tickets
 
 - **[#13066](https://tbpro.zendesk.com/agent/tickets/13066)** · Help creating DNS records for custom domain
@@ -604,13 +613,6 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
   > Good evening The GUIDE on URL https://[domain]/hc/en-us/articles/[number]-How-do-I-get-started-with-Appointment says i must LINK my APPOINTMENT to my CALENDAR. When I attemt to…
 - **[#13041](https://tbpro.zendesk.com/agent/tickets/13041)** · Caldav synchronisation bug
   > Hi, We are developers of the OneCalendar app which support CalDAV connections. We received some issues from users regarding connecting to Thundermail. After investigation we think…
-
-### Aliases — 2 tickets
-
-- **[#13030](https://tbpro.zendesk.com/agent/tickets/13030)** · Identities in mobile app
-  > I cannot find how to use my alias mail accounts (to send) on the mobile app. It only offers my default master account. We have set up sync and notification settings in the app as…
-- **[#13024](https://tbpro.zendesk.com/agent/tickets/13024)** · Multiple accounts
-  > Hi. I set up my thundermail account with a custom domain and several aliases. I had hoped to use thunderbird filters to separate each alias into its own folder, but that won't…
 
 ### Other / uncategorized — 1 tickets
 
@@ -675,6 +677,7 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - [13063](https://tbpro.zendesk.com/agent/tickets/13063) · [new] · 2026-12-19T19:15 · DOUBT
 - [13065](https://tbpro.zendesk.com/agent/tickets/13065) · [new] · 2026-12-19T19:56 · LINK APPOINTMENT to my CALENDAR
 - [13066](https://tbpro.zendesk.com/agent/tickets/13066) · [new] · 2026-12-19T20:00 · Help creating DNS records for custom domain
+- [13069](https://tbpro.zendesk.com/agent/tickets/13069) · [new] · 2026-12-19T20:31 · Alias question
 
 ## Solved — last 24h
 
