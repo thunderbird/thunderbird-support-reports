@@ -1,20 +1,20 @@
 # Thundermail — Flight 8 Live Report · 2026-12-19
 
-_Updated: **2026-12-19 16:11 ET** · refreshes hourly_  
+_Updated: **2026-12-19 17:12 ET** · refreshes hourly_  
 _24h window: 2026-12-18T16:00 → 2026-12-19T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
 
-Flight 8 is **day 132** of rollout — **35,000 invitees**, **1775 tickets** so far (5.1% contact rate). CSAT since launch: **94%**. Top theme: **Aliases**. **27 known problem(s)** being tracked.
+Flight 8 is **day 132** of rollout — **35,000 invitees**, **1776 tickets** so far (5.1% contact rate). CSAT since launch: **94%**. Top theme: **Aliases**. **27 known problem(s)** being tracked.
 
 ## At a glance
 
 - **17** new tickets in last 24h · **20** solved in last 24h
-- **1775** tickets total since launch · contact rate **5%** of 35000 invitees
+- **1776** tickets total since launch · contact rate **5%** of 35000 invitees
 - **CSAT (24h)**: 88%  (14 good / 2 bad)
 - **CSAT (since launch)**: 94%  (304 good / 21 bad)
 - **New FeatureOS ideas (24h)**: 1 · **since launch**: 100
-- **Median AHT**: 166.8h · mean 210.4h (proxy: updated_at − created_at, 80 solved tickets)
+- **Median AHT**: 167.1h · mean 210.9h (proxy: updated_at − created_at, 81 solved tickets)
 
 ## 🔎 Emerging patterns to investigate
 
@@ -358,7 +358,7 @@ _Phrases appearing in 24h tickets at significantly above-baseline rates. If a ro
   - [#12092](https://tbpro.zendesk.com/agent/tickets/12092) · [closed] · 2026-12-02 · _DKIM keys missing for saidani.tn_
   - [#12126](https://tbpro.zendesk.com/agent/tickets/12126) · [closed] · 2026-12-03 · _Custom domain DKIM authentication failure. Public keys unavailable ([domain])_
   - [#12160](https://tbpro.zendesk.com/agent/tickets/12160) · [closed] · 2026-12-04 · _tm2 No DKIM key_
-  - [#12602](https://tbpro.zendesk.com/agent/tickets/12602) · [solved] · 2026-12-13 · _Custom domain, DKIM Keys missing while CNAME is correct_
+  - [#12602](https://tbpro.zendesk.com/agent/tickets/12602) · [closed] · 2026-12-13 · _Custom domain, DKIM Keys missing while CNAME is correct_
   - [#12976](https://tbpro.zendesk.com/agent/tickets/12976) · [hold] · 2026-12-17 · _Re: [Thundermail] IP unban request + custom domain verified but refusing mail [ZLPRR5-XE45P]_
 
 ### [#12450](https://tbpro.zendesk.com/agent/tickets/12450) · [hold] · [thunderbird-accounts 1141] /tos-privacy shows "Failed to load legal documents" and won't record acceptance until reload
@@ -508,12 +508,12 @@ _(none in last 24h)_
 
 ## Status breakdown (cumulative)
 
-- **closed**: 1566
-- **solved**: 80
-- **pending**: 72
-- **hold**: 29
-- **new**: 15
-- **open**: 13
+- **closed**: 1569
+- **solved**: 81
+- **pending**: 68
+- **hold**: 28
+- **new**: 16
+- **open**: 14
 
 ## Service (cumulative)
 
