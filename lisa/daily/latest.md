@@ -1,6 +1,6 @@
 # Thundermail — Flight 8 Live Report · 2026-12-18
 
-_Updated: **2026-12-18 18:13 ET** · refreshes hourly_  
+_Updated: **2026-12-18 19:30 ET** · refreshes hourly_  
 _24h window: 2026-12-17T16:00 → 2026-12-18T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
@@ -14,7 +14,7 @@ Flight 8 is **day 131** of rollout — **35,000 invitees**, **1761 tickets** so 
 - **CSAT (24h)**: 71%  (5 good / 2 bad)
 - **CSAT (since launch)**: 93%  (300 good / 21 bad)
 - **New FeatureOS ideas (24h)**: 4 · **since launch**: 100
-- **Median AHT**: 169.4h · mean 214.3h (proxy: updated_at − created_at, 91 solved tickets)
+- **Median AHT**: 169.4h · mean 215.6h (proxy: updated_at − created_at, 89 solved tickets)
 
 ## Known problems — 27 problem(s), 249 incident(s)
 
@@ -506,17 +506,17 @@ Do I need this?  Cost too high.  In nursing home.  0 income._
 
 ## Status breakdown (cumulative)
 
-- **closed**: 1536
-- **solved**: 93
-- **pending**: 93
+- **closed**: 1538
+- **solved**: 91
+- **pending**: 91
 - **hold**: 29
-- **open**: 8
+- **open**: 10
 - **new**: 2
 
 ## Service (cumulative)
 
-- **Account Hub**: 984
-- **Thundermail**: 644
+- **Account Hub**: 983
+- **Thundermail**: 645
 - **Send**: 37
 - **Appointment**: 21
 
@@ -622,6 +622,11 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - **[#12975](https://tbpro.zendesk.com/agent/tickets/12975)** · Anmeldung — why: **confused** · how: **redirected**
   > Wie kann ich mein Passwort andern. Ich bekomme von Ihnen unter meiner e mail Adresse keine Anleitung
 
+### Aliases — 1 tickets
+
+- **[#12974](https://tbpro.zendesk.com/agent/tickets/12974)** · Need to change root name due to recent discovery of extremely negative connotation — why: **change request** · how: **actioned**
+  > Hi, I recently set up a single new Thundermail account, as root-main-core of a planned group, and did a simple test from another account to confirm functionality. no other use. I…
+
 ### Pricing — general pricing concern — 1 tickets
 
 - **[#13012](https://tbpro.zendesk.com/agent/tickets/13012)** · Migrating away from yahoo/turbify business email — why: **curious** · how: **explained**
@@ -637,11 +642,6 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - **[#12977](https://tbpro.zendesk.com/agent/tickets/12977)** · Cant attach images to send — why: **blocked** · how: **investigated**
   > Trying to send an email with pictures. 4 pictures with a total size of 4.7MB I get the following error Upload failed: JMAP upload failed: 429 Too Many Requests…
 
-### Aliases — 1 tickets
-
-- **[#12974](https://tbpro.zendesk.com/agent/tickets/12974)** · Need to change root name due to recent discovery of extremely negative connotation — why: **change request** · how: **actioned**
-  > Hi, I recently set up a single new Thundermail account, as root-main-core of a planned group, and did a simple test from another account to confirm functionality. no other use. I…
-
 ### Bug report / app crash / not working — 1 tickets
 
 - **[#12973](https://tbpro.zendesk.com/agent/tickets/12973)** · Backup — why: **curious** · how: **explained**
@@ -650,7 +650,7 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 ## New tickets — last 24h
 
 - [12973](https://tbpro.zendesk.com/agent/tickets/12973) · [pending] · 2026-12-17T21:06 · Backup
-- [12974](https://tbpro.zendesk.com/agent/tickets/12974) · [pending] · 2026-12-17T21:43 · Need to change root name due to recent discovery of extremely negative connotation
+- [12974](https://tbpro.zendesk.com/agent/tickets/12974) · [open] · 2026-12-17T21:43 · Need to change root name due to recent discovery of extremely negative connotation
 - [12975](https://tbpro.zendesk.com/agent/tickets/12975) · [pending] · 2026-12-17T21:48 · Anmeldung
 - [12976](https://tbpro.zendesk.com/agent/tickets/12976) · [hold] · 2026-12-17T22:05 · Re: [Thundermail] IP unban request + custom domain verified but refusing mail [ZLPRR5-XE45P]
 - [12977](https://tbpro.zendesk.com/agent/tickets/12977) · [pending] · 2026-12-17T23:53 · Cant attach images to send
