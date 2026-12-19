@@ -1,25 +1,27 @@
 # Thundermail — Flight 8 Live Report · 2026-12-19
 
-_Updated: **2026-12-19 14:13 ET** · refreshes hourly_  
+_Updated: **2026-12-19 15:13 ET** · refreshes hourly_  
 _24h window: 2026-12-18T16:00 → 2026-12-19T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
 
-Flight 8 is **day 132** of rollout — **35,000 invitees**, **1771 tickets** so far (5.1% contact rate). CSAT since launch: **94%**. Top theme: **Aliases**. **27 known problem(s)** being tracked.
+Flight 8 is **day 132** of rollout — **35,000 invitees**, **1774 tickets** so far (5.1% contact rate). CSAT since launch: **94%**. Top theme: **Aliases**. **27 known problem(s)** being tracked.
 
 ## At a glance
 
-- **13** new tickets in last 24h · **13** solved in last 24h
-- **1771** tickets total since launch · contact rate **5%** of 35000 invitees
-- **CSAT (24h)**: 86%  (12 good / 2 bad)
+- **16** new tickets in last 24h · **20** solved in last 24h
+- **1774** tickets total since launch · contact rate **5%** of 35000 invitees
+- **CSAT (24h)**: 87%  (13 good / 2 bad)
 - **CSAT (since launch)**: 94%  (304 good / 21 bad)
 - **New FeatureOS ideas (24h)**: 1 · **since launch**: 100
-- **Median AHT**: 167.1h · mean 212.7h (proxy: updated_at − created_at, 77 solved tickets)
+- **Median AHT**: 166.6h · mean 207.2h (proxy: updated_at − created_at, 81 solved tickets)
 
 ## 🔎 Emerging patterns to investigate
 
 _Phrases appearing in 24h tickets at significantly above-baseline rates. If a row points at multiple new tickets and the phrase doesn't match an existing known problem, it's a candidate for a new one._
 
+- **"each these"** — 2 tickets in 24h (new; baseline 0 cum) — [#13058](https://tbpro.zendesk.com/agent/tickets/13058), [#13066](https://tbpro.zendesk.com/agent/tickets/13066)
+- **"image below"** — 2 tickets in 24h (new; baseline 0 cum) — [#13065](https://tbpro.zendesk.com/agent/tickets/13065), [#13066](https://tbpro.zendesk.com/agent/tickets/13066)
 - **"start working"** — 2 tickets in 24h (new; baseline 0 cum) — [#13027](https://tbpro.zendesk.com/agent/tickets/13027), [#13058](https://tbpro.zendesk.com/agent/tickets/13058)
 
 ## Known problems — 27 problem(s), 250 incident(s)
@@ -198,7 +200,7 @@ _Phrases appearing in 24h tickets at significantly above-baseline rates. If a ro
   - [#12312](https://tbpro.zendesk.com/agent/tickets/12312) · [closed] · 2026-12-07 · _account_
   - [#12365](https://tbpro.zendesk.com/agent/tickets/12365) · [closed] · 2026-12-08 · _Refund for Subscription for thunderbird beta_
   - [#12383](https://tbpro.zendesk.com/agent/tickets/12383) · [closed] · 2026-12-09 · _Please delete Account Subscription_
-  - [#12393](https://tbpro.zendesk.com/agent/tickets/12393) · [solved] · 2026-12-09 · _manage identies ?_
+  - [#12393](https://tbpro.zendesk.com/agent/tickets/12393) · [closed] · 2026-12-09 · _manage identies ?_
   - [#12419](https://tbpro.zendesk.com/agent/tickets/12419) · [solved] · 2026-12-09 · _I have cancelled my account and require a full refund under your 14 day refund condition._
   - [#12448](https://tbpro.zendesk.com/agent/tickets/12448) · [solved] · 2026-12-09 · _want to cancel_
   - [#12451](https://tbpro.zendesk.com/agent/tickets/12451) · [solved] · 2026-12-09 · _Cancellation and Refund_
@@ -207,9 +209,9 @@ _Phrases appearing in 24h tickets at significantly above-baseline rates. If a ro
   - [#12528](https://tbpro.zendesk.com/agent/tickets/12528) · [solved] · 2026-12-11 · _Account Deletion_
   - [#12541](https://tbpro.zendesk.com/agent/tickets/12541) · [solved] · 2026-12-11 · _Account Deletion_
   - [#12578](https://tbpro.zendesk.com/agent/tickets/12578) · [solved] · 2026-12-12 · _Please delete my account_
-  - [#12582](https://tbpro.zendesk.com/agent/tickets/12582) · [pending] · 2026-12-12 · _Account Cancellation and Refund_
+  - [#12582](https://tbpro.zendesk.com/agent/tickets/12582) · [solved] · 2026-12-12 · _Account Cancellation and Refund_
   - [#12585](https://tbpro.zendesk.com/agent/tickets/12585) · [pending] · 2026-12-13 · _Cancel refund _
-  - [#12597](https://tbpro.zendesk.com/agent/tickets/12597) · [pending] · 2026-12-13 · _Refund of Thundermail_
+  - [#12597](https://tbpro.zendesk.com/agent/tickets/12597) · [solved] · 2026-12-13 · _Refund of Thundermail_
   - [#12724](https://tbpro.zendesk.com/agent/tickets/12724) · [pending] · 2026-12-14 · _refund subscription_
   - [#12765](https://tbpro.zendesk.com/agent/tickets/12765) · [pending] · 2026-12-15 · _Refund_
   - [#12934](https://tbpro.zendesk.com/agent/tickets/12934) · [pending] · 2026-12-17 · _Money Back _
@@ -342,7 +344,7 @@ _Phrases appearing in 24h tickets at significantly above-baseline rates. If a ro
 ### [#12087](https://tbpro.zendesk.com/agent/tickets/12087) · [solved] · [thunderbird-accounts/1542] Fix sending from addresses covered by a catchall/wildcard
 - ✅ GitHub: [thunderbird/thunderbird-accounts#1517](https://github.com/thunderbird/thunderbird-accounts/issues/1517) · _Stalwart 0.16 regression: Sending from an address covered only by a catch-all fa_
 - 3 incident(s):
-  - [#12031](https://tbpro.zendesk.com/agent/tickets/12031) · [solved] · 2026-12-01 · _Catch-all SMTP sending fails_
+  - [#12031](https://tbpro.zendesk.com/agent/tickets/12031) · [closed] · 2026-12-01 · _Catch-all SMTP sending fails_
   - [#12521](https://tbpro.zendesk.com/agent/tickets/12521) · [solved] · 2026-12-10 · _can't send email_
   - [#12543](https://tbpro.zendesk.com/agent/tickets/12543) · [solved] · 2026-12-11 · _Cannot send from my Catch-All alias anymore_
 
@@ -506,19 +508,19 @@ _(none in last 24h)_
 
 ## Status breakdown (cumulative)
 
-- **closed**: 1561
-- **pending**: 81
-- **solved**: 77
+- **closed**: 1564
+- **solved**: 81
+- **pending**: 74
 - **hold**: 28
+- **new**: 14
 - **open**: 13
-- **new**: 11
 
 ## Service (cumulative)
 
 - **Account Hub**: 985
-- **Thundermail**: 650
+- **Thundermail**: 652
 - **Send**: 38
-- **Appointment**: 22
+- **Appointment**: 23
 
 ## Why × How (cumulative)
 
@@ -587,12 +589,21 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 
 ## Tickets in last 24h — by theme
 
-### Custom domain / DKIM / DNS — 2 tickets
+### Custom domain / DKIM / DNS — 3 tickets
 
+- **[#13066](https://tbpro.zendesk.com/agent/tickets/13066)** · Help creating DNS records for custom domain
+  > I am trying to use the instructions on this page…
 - **[#13058](https://tbpro.zendesk.com/agent/tickets/13058)** · Thundermail ONLY Forwarding Generated Email Mask
   > I had a Thundermail/Firefox Relay debacle very recently involving my Firefox Relay emails not being sent to my Thundermail address. The fix for this was to add the Firefox Relay…
 - **[#13027](https://tbpro.zendesk.com/agent/tickets/13027)** · Thundermail can't see my dns records
   > I just moved my domain to Thundermail yesterday. After a false start, I got it working, and confirmed by having several people email from different email servers and locations. I…
+
+### Appointment / calendar — 2 tickets
+
+- **[#13065](https://tbpro.zendesk.com/agent/tickets/13065)** · LINK APPOINTMENT to my CALENDAR
+  > Good evening The GUIDE on URL https://[domain]/hc/en-us/articles/[number]-How-do-I-get-started-with-Appointment says i must LINK my APPOINTMENT to my CALENDAR. When I attemt to…
+- **[#13041](https://tbpro.zendesk.com/agent/tickets/13041)** · Caldav synchronisation bug
+  > Hi, We are developers of the OneCalendar app which support CalDAV connections. We received some issues from users regarding connecting to Thundermail. After investigation we think…
 
 ### Aliases — 2 tickets
 
@@ -600,6 +611,11 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
   > I cannot find how to use my alias mail accounts (to send) on the mobile app. It only offers my default master account. We have set up sync and notification settings in the app as…
 - **[#13024](https://tbpro.zendesk.com/agent/tickets/13024)** · Multiple accounts
   > Hi. I set up my thundermail account with a custom domain and several aliases. I had hoped to use thunderbird filters to separate each alias into its own folder, but that won't…
+
+### Other / uncategorized — 1 tickets
+
+- **[#13063](https://tbpro.zendesk.com/agent/tickets/13063)** · DOUBT
+  > I don’t know much about computing, but this information—especially coming from a browser I’m familiar with—is a bit unsettling. Could you put my mind at ease by explaining exactly…
 
 ### Thunderbird for Android + Thundermail — 1 tickets
 
@@ -615,11 +631,6 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 
 - **[#13042](https://tbpro.zendesk.com/agent/tickets/13042)** · Daily appointments in “appointment”
   > Sehr geehrte Damen und Herren, ich habe mich jetzt etwas mehr mit den Kalender beschäftigt und habe dabei festgestellt das Tagestermine überhaupt nicht oder nur für einen Tag…
-
-### Appointment / calendar — 1 tickets
-
-- **[#13041](https://tbpro.zendesk.com/agent/tickets/13041)** · Caldav synchronisation bug
-  > Hi, We are developers of the OneCalendar app which support CalDAV connections. We received some issues from users regarding connecting to Thundermail. After investigation we think…
 
 ### Account access issues — Account Hub trouble — 1 tickets
 
@@ -661,6 +672,9 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - [13047](https://tbpro.zendesk.com/agent/tickets/13047) · [new] · 2026-12-19T12:53 · Thunderbird Pro activation
 - [13055](https://tbpro.zendesk.com/agent/tickets/13055) · [new] · 2026-12-19T17:47 · Donate to Thunderbird
 - [13058](https://tbpro.zendesk.com/agent/tickets/13058) · [new] · 2026-12-19T18:16 · Thundermail ONLY Forwarding Generated Email Mask
+- [13063](https://tbpro.zendesk.com/agent/tickets/13063) · [new] · 2026-12-19T19:15 · DOUBT
+- [13065](https://tbpro.zendesk.com/agent/tickets/13065) · [new] · 2026-12-19T19:56 · LINK APPOINTMENT to my CALENDAR
+- [13066](https://tbpro.zendesk.com/agent/tickets/13066) · [new] · 2026-12-19T20:00 · Help creating DNS records for custom domain
 
 ## Solved — last 24h
 
@@ -677,6 +691,13 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - · [12673](https://tbpro.zendesk.com/agent/tickets/12673) · 2026-12-19T19:02 · why have i been signed out of my account 
 - · [12579](https://tbpro.zendesk.com/agent/tickets/12579) · 2026-12-19T19:02 · full refund within 14 days
 - 👍 [12961](https://tbpro.zendesk.com/agent/tickets/12961) · 2026-12-19T19:03 · Account closure
+- · [12714](https://tbpro.zendesk.com/agent/tickets/12714) · 2026-12-19T20:02 · Unable to add Thundermail account to Thunderbird
+- · [12683](https://tbpro.zendesk.com/agent/tickets/12683) · 2026-12-19T20:02 · POP3
+- · [12634](https://tbpro.zendesk.com/agent/tickets/12634) · 2026-12-19T20:02 · パスワード変更方法
+- · [12597](https://tbpro.zendesk.com/agent/tickets/12597) · 2026-12-19T20:02 · Refund of Thundermail
+- · [12582](https://tbpro.zendesk.com/agent/tickets/12582) · 2026-12-19T20:02 · Account Cancellation and Refund
+- · [12577](https://tbpro.zendesk.com/agent/tickets/12577) · 2026-12-19T20:02 · resources to store data
+- · [12568](https://tbpro.zendesk.com/agent/tickets/12568) · 2026-12-19T20:02 · Delete
 
 ---
 _**Legend:** 🔎 emerging pattern · 🔧 open GitHub issue · ✅ closed GitHub issue · 🔗 linked issue · 👍 positive CSAT · 👎 negative CSAT_
