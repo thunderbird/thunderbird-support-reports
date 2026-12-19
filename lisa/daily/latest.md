@@ -1,20 +1,20 @@
 # Thundermail — Flight 8 Live Report · 2026-12-19
 
-_Updated: **2026-12-19 12:11 ET** · refreshes hourly_  
+_Updated: **2026-12-19 13:14 ET** · refreshes hourly_  
 _24h window: 2026-12-18T16:00 → 2026-12-19T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
 
-Flight 8 is **day 132** of rollout — **35,000 invitees**, **1769 tickets** so far (5.1% contact rate). CSAT since launch: **94%**. Top theme: **Aliases**. **27 known problem(s)** being tracked.
+Flight 8 is **day 132** of rollout — **35,000 invitees**, **1770 tickets** so far (5.1% contact rate). CSAT since launch: **94%**. Top theme: **Aliases**. **27 known problem(s)** being tracked.
 
 ## At a glance
 
-- **11** new tickets in last 24h · **6** solved in last 24h
-- **1769** tickets total since launch · contact rate **5%** of 35000 invitees
-- **CSAT (24h)**: 82%  (9 good / 2 bad)
+- **12** new tickets in last 24h · **11** solved in last 24h
+- **1770** tickets total since launch · contact rate **5%** of 35000 invitees
+- **CSAT (24h)**: 83%  (10 good / 2 bad)
 - **CSAT (since launch)**: 94%  (303 good / 21 bad)
 - **New FeatureOS ideas (24h)**: 0 · **since launch**: 100
-- **Median AHT**: 168.0h · mean 214.7h (proxy: updated_at − created_at, 76 solved tickets)
+- **Median AHT**: 169.4h · mean 213.7h (proxy: updated_at − created_at, 79 solved tickets)
 
 ## Known problems — 27 problem(s), 250 incident(s)
 
@@ -356,7 +356,7 @@ Flight 8 is **day 132** of rollout — **35,000 invitees**, **1769 tickets** so 
 ### [#12450](https://tbpro.zendesk.com/agent/tickets/12450) · [hold] · [thunderbird-accounts 1141] /tos-privacy shows "Failed to load legal documents" and won't record acceptance until reload
 - 🔧 GitHub: [thunderbird/thunderbird-accounts#1141](https://github.com/thunderbird/thunderbird-accounts/issues/1141) · _`/tos-privacy` returned “Failed to load legal documents. Please try again later”_
 - 1 incident(s):
-  - [#12119](https://tbpro.zendesk.com/agent/tickets/12119) · [solved] · 2026-12-03 · _Re: [Thundermail] Re: Servers and support_
+  - [#12119](https://tbpro.zendesk.com/agent/tickets/12119) · [closed] · 2026-12-03 · _Re: [Thundermail] Re: Servers and support_
 
 ### [#12460](https://tbpro.zendesk.com/agent/tickets/12460) · [hold] · [stormbox/268] Folder panel stays open after switching folders on mobile webmail
 - 🔧 GitHub: [thunderbird/stormbox#268](https://github.com/thunderbird/stormbox/issues/268) · _Mails display_
@@ -499,17 +499,17 @@ _(none in last 24h)_
 
 ## Status breakdown (cumulative)
 
-- **closed**: 1555
-- **pending**: 88
-- **solved**: 76
+- **closed**: 1557
+- **pending**: 83
+- **solved**: 79
 - **hold**: 28
 - **open**: 13
-- **new**: 9
+- **new**: 10
 
 ## Service (cumulative)
 
 - **Account Hub**: 985
-- **Thundermail**: 648
+- **Thundermail**: 649
 - **Send**: 38
 - **Appointment**: 22
 
@@ -587,6 +587,11 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - **[#13024](https://tbpro.zendesk.com/agent/tickets/13024)** · Multiple accounts
   > Hi. I set up my thundermail account with a custom domain and several aliases. I had hoped to use thunderbird filters to separate each alias into its own folder, but that won't…
 
+### Thunderbird for Android + Thundermail — 1 tickets
+
+- **[#13055](https://tbpro.zendesk.com/agent/tickets/13055)** · Donate to Thunderbird
+  > Hey, I'm paying for Thundermail. So far thunderbird android, thunderbird desktop have been interrupting me with messages asking me to donate. I think I've seen four so far in…
+
 ### Account access issues — 1 tickets
 
 - **[#13047](https://tbpro.zendesk.com/agent/tickets/13047)** · Thunderbird Pro activation
@@ -645,6 +650,7 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - [13041](https://tbpro.zendesk.com/agent/tickets/13041) · [new] · 2026-12-19T09:55 · Caldav synchronisation bug
 - [13042](https://tbpro.zendesk.com/agent/tickets/13042) · [new] · 2026-12-19T10:25 · Daily appointments in “appointment”
 - [13047](https://tbpro.zendesk.com/agent/tickets/13047) · [new] · 2026-12-19T12:53 · Thunderbird Pro activation
+- [13055](https://tbpro.zendesk.com/agent/tickets/13055) · [new] · 2026-12-19T17:47 · Donate to Thunderbird
 
 ## Solved — last 24h
 
@@ -654,6 +660,11 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - 👍 [11584](https://tbpro.zendesk.com/agent/tickets/11584) · 2026-12-19T12:53 · Firefox Relay emails to spam
 - · [12528](https://tbpro.zendesk.com/agent/tickets/12528) · 2026-12-19T16:01 · Account Deletion
 - · [12578](https://tbpro.zendesk.com/agent/tickets/12578) · 2026-12-19T17:02 · Please delete my account
+- · [12671](https://tbpro.zendesk.com/agent/tickets/12671) · 2026-12-19T18:01 · HELP DOCUMENTATION APPARENT ERROR
+- · [12575](https://tbpro.zendesk.com/agent/tickets/12575) · 2026-12-19T18:01 · Cannot Subscribe to Thundermail
+- · [12563](https://tbpro.zendesk.com/agent/tickets/12563) · 2026-12-19T18:01 · More than one Calendar
+- · [12391](https://tbpro.zendesk.com/agent/tickets/12391) · 2026-12-19T18:01 · I have installed in my long-standing Thunderbird & via webmail send/receive not happening
+- · [12351](https://tbpro.zendesk.com/agent/tickets/12351) · 2026-12-19T18:01 · Emails flagged as spam
 
 ---
 _**Legend:** 🔎 emerging pattern · 🔧 open GitHub issue · ✅ closed GitHub issue · 🔗 linked issue · 👍 positive CSAT · 👎 negative CSAT_
