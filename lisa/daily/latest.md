@@ -1,6 +1,6 @@
 # Thundermail — Flight 8 Live Report · 2026-12-19
 
-_Updated: **2026-12-19 09:12 ET** · refreshes hourly_  
+_Updated: **2026-12-19 10:12 ET** · refreshes hourly_  
 _24h window: 2026-12-18T16:00 → 2026-12-19T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
@@ -11,10 +11,10 @@ Flight 8 is **day 132** of rollout — **35,000 invitees**, **1769 tickets** so 
 
 - **11** new tickets in last 24h · **4** solved in last 24h
 - **1769** tickets total since launch · contact rate **5%** of 35000 invitees
-- **CSAT (24h)**: 80%  (4 good / 1 bad)
+- **CSAT (24h)**: 67%  (4 good / 2 bad)
 - **CSAT (since launch)**: 94%  (303 good / 21 bad)
 - **New FeatureOS ideas (24h)**: 0 · **since launch**: 100
-- **Median AHT**: 169.4h · mean 215.4h (proxy: updated_at − created_at, 81 solved tickets)
+- **Median AHT**: 169.1h · mean 214.7h (proxy: updated_at − created_at, 80 solved tickets)
 
 ## Known problems — 27 problem(s), 250 incident(s)
 
@@ -499,9 +499,9 @@ _(none in last 24h)_
 
 ## Status breakdown (cumulative)
 
-- **closed**: 1546
+- **closed**: 1547
 - **pending**: 90
-- **solved**: 83
+- **solved**: 82
 - **hold**: 28
 - **open**: 13
 - **new**: 9
