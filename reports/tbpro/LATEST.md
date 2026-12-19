@@ -1,16 +1,16 @@
 # Thundermail — Flight 8 Live Report · 2026-12-19
 
-_Updated: **2026-12-19 02:13 ET** · refreshes hourly_  
+_Updated: **2026-12-19 03:16 ET** · refreshes hourly_  
 _24h window: 2026-12-18T16:00 → 2026-12-19T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
 
-Flight 8 is **day 132** of rollout — **35,000 invitees**, **1766 tickets** so far (5.0% contact rate). CSAT since launch: **93%**. Top theme: **Aliases**. **27 known problem(s)** being tracked.
+Flight 8 is **day 132** of rollout — **35,000 invitees**, **1767 tickets** so far (5.0% contact rate). CSAT since launch: **93%**. Top theme: **Aliases**. **27 known problem(s)** being tracked.
 
 ## At a glance
 
-- **8** new tickets in last 24h · **4** solved in last 24h
-- **1766** tickets total since launch · contact rate **5%** of 35000 invitees
+- **9** new tickets in last 24h · **4** solved in last 24h
+- **1767** tickets total since launch · contact rate **5%** of 35000 invitees
 - **CSAT (24h)**: 75%  (3 good / 1 bad)
 - **CSAT (since launch)**: 93%  (302 good / 21 bad)
 - **New FeatureOS ideas (24h)**: 0 · **since launch**: 100
@@ -500,15 +500,15 @@ _(none in last 24h)_
 ## Status breakdown (cumulative)
 
 - **closed**: 1546
-- **pending**: 93
+- **pending**: 92
 - **solved**: 83
 - **hold**: 29
-- **open**: 8
+- **open**: 10
 - **new**: 7
 
 ## Service (cumulative)
 
-- **Account Hub**: 983
+- **Account Hub**: 984
 - **Thundermail**: 648
 - **Send**: 38
 - **Appointment**: 21
@@ -523,7 +523,7 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - **confused** + **explained**: 145
 - **confused** + **redirected**: 99
 - **curious** + **informed**: 95
-- **confused** + **informed**: 82
+- **confused** + **informed**: 83
 - **blocked** + **investigated**: 74
 - **blocked** + **redirected**: 74
 - **blocked** + **escalated**: 60
@@ -587,6 +587,11 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - **[#13024](https://tbpro.zendesk.com/agent/tickets/13024)** · Multiple accounts
   > Hi. I set up my thundermail account with a custom domain and several aliases. I had hoped to use thunderbird filters to separate each alias into its own folder, but that won't…
 
+### Account access issues — Account Hub trouble — 1 tickets
+
+- **[#13039](https://tbpro.zendesk.com/agent/tickets/13039)** · Re: [Thundermail] Re: login credentials please — why: **confused** · how: **informed**
+  > This is a follow-up to your previous request #11299 "login credentials please" In this regard yes my question concerning the online App is about multiple computer access? My…
+
 ### Other / uncategorized — 1 tickets
 
 - **[#13037](https://tbpro.zendesk.com/agent/tickets/13037)** · How Italy managed $208 billion in pandemic recovery funds, by the numbers | The Independent
@@ -627,6 +632,7 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - [13032](https://tbpro.zendesk.com/agent/tickets/13032) · [new] · 2026-12-19T02:25 · Send doesn't work
 - [13033](https://tbpro.zendesk.com/agent/tickets/13033) · [new] · 2026-12-19T02:30 · Thundermail inbound delivery failure — [email] (SMTP accepts, mail never reaches the mailbox)
 - [13037](https://tbpro.zendesk.com/agent/tickets/13037) · [new] · 2026-12-19T06:41 · How Italy managed $208 billion in pandemic recovery funds, by the numbers | The Independent
+- [13039](https://tbpro.zendesk.com/agent/tickets/13039) · [open] · 2026-12-19T07:31 · Re: [Thundermail] Re: login credentials please
 
 ## Solved — last 24h
 
