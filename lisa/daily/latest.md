@@ -1,6 +1,6 @@
 # Thundermail — Flight 8 Live Report · 2026-12-19
 
-_Updated: **2026-12-19 11:14 ET** · refreshes hourly_  
+_Updated: **2026-12-19 12:11 ET** · refreshes hourly_  
 _24h window: 2026-12-18T16:00 → 2026-12-19T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
@@ -9,12 +9,12 @@ Flight 8 is **day 132** of rollout — **35,000 invitees**, **1769 tickets** so 
 
 ## At a glance
 
-- **11** new tickets in last 24h · **5** solved in last 24h
+- **11** new tickets in last 24h · **6** solved in last 24h
 - **1769** tickets total since launch · contact rate **5%** of 35000 invitees
 - **CSAT (24h)**: 82%  (9 good / 2 bad)
 - **CSAT (since launch)**: 94%  (303 good / 21 bad)
 - **New FeatureOS ideas (24h)**: 0 · **since launch**: 100
-- **Median AHT**: 168.8h · mean 215.4h (proxy: updated_at − created_at, 75 solved tickets)
+- **Median AHT**: 168.0h · mean 214.7h (proxy: updated_at − created_at, 76 solved tickets)
 
 ## Known problems — 27 problem(s), 250 incident(s)
 
@@ -200,7 +200,7 @@ Flight 8 is **day 132** of rollout — **35,000 invitees**, **1769 tickets** so 
   - [#12493](https://tbpro.zendesk.com/agent/tickets/12493) · [solved] · 2026-12-10 · _Failing to received emails - never fixed_
   - [#12528](https://tbpro.zendesk.com/agent/tickets/12528) · [solved] · 2026-12-11 · _Account Deletion_
   - [#12541](https://tbpro.zendesk.com/agent/tickets/12541) · [solved] · 2026-12-11 · _Account Deletion_
-  - [#12578](https://tbpro.zendesk.com/agent/tickets/12578) · [pending] · 2026-12-12 · _Please delete my account_
+  - [#12578](https://tbpro.zendesk.com/agent/tickets/12578) · [solved] · 2026-12-12 · _Please delete my account_
   - [#12582](https://tbpro.zendesk.com/agent/tickets/12582) · [pending] · 2026-12-12 · _Account Cancellation and Refund_
   - [#12585](https://tbpro.zendesk.com/agent/tickets/12585) · [pending] · 2026-12-13 · _Cancel refund _
   - [#12597](https://tbpro.zendesk.com/agent/tickets/12597) · [pending] · 2026-12-13 · _Refund of Thundermail_
@@ -500,8 +500,8 @@ _(none in last 24h)_
 ## Status breakdown (cumulative)
 
 - **closed**: 1555
-- **pending**: 89
-- **solved**: 75
+- **pending**: 88
+- **solved**: 76
 - **hold**: 28
 - **open**: 13
 - **new**: 9
@@ -653,6 +653,7 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - 👍 [12344](https://tbpro.zendesk.com/agent/tickets/12344) · 2026-12-19T03:16 · Cannot sign in
 - 👍 [11584](https://tbpro.zendesk.com/agent/tickets/11584) · 2026-12-19T12:53 · Firefox Relay emails to spam
 - · [12528](https://tbpro.zendesk.com/agent/tickets/12528) · 2026-12-19T16:01 · Account Deletion
+- · [12578](https://tbpro.zendesk.com/agent/tickets/12578) · 2026-12-19T17:02 · Please delete my account
 
 ---
 _**Legend:** 🔎 emerging pattern · 🔧 open GitHub issue · ✅ closed GitHub issue · 🔗 linked issue · 👍 positive CSAT · 👎 negative CSAT_
