@@ -1,20 +1,20 @@
 # Thundermail — Flight 8 Live Report · 2026-12-19
 
-_Updated: **2026-12-19 04:14 ET** · refreshes hourly_  
+_Updated: **2026-12-19 05:12 ET** · refreshes hourly_  
 _24h window: 2026-12-18T16:00 → 2026-12-19T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
 
-Flight 8 is **day 132** of rollout — **35,000 invitees**, **1767 tickets** so far (5.0% contact rate). CSAT since launch: **93%**. Top theme: **Aliases**. **27 known problem(s)** being tracked.
+Flight 8 is **day 132** of rollout — **35,000 invitees**, **1768 tickets** so far (5.1% contact rate). CSAT since launch: **94%**. Top theme: **Aliases**. **27 known problem(s)** being tracked.
 
 ## At a glance
 
-- **9** new tickets in last 24h · **4** solved in last 24h
-- **1767** tickets total since launch · contact rate **5%** of 35000 invitees
-- **CSAT (24h)**: 75%  (3 good / 1 bad)
-- **CSAT (since launch)**: 93%  (302 good / 21 bad)
+- **10** new tickets in last 24h · **3** solved in last 24h
+- **1768** tickets total since launch · contact rate **5%** of 35000 invitees
+- **CSAT (24h)**: 80%  (4 good / 1 bad)
+- **CSAT (since launch)**: 94%  (303 good / 21 bad)
 - **New FeatureOS ideas (24h)**: 0 · **since launch**: 100
-- **Median AHT**: 169.4h · mean 215.2h (proxy: updated_at − created_at, 81 solved tickets)
+- **Median AHT**: 169.1h · mean 210.0h (proxy: updated_at − created_at, 80 solved tickets)
 
 ## Known problems — 27 problem(s), 250 incident(s)
 
@@ -256,7 +256,7 @@ Flight 8 is **day 132** of rollout — **35,000 invitees**, **1767 tickets** so 
 - 5 incident(s):
   - [#9638](https://tbpro.zendesk.com/agent/tickets/9638) · [closed] · 2026-10-11 · _Mails coming from Firefox Relax are always marked as Spam_
   - [#10076](https://tbpro.zendesk.com/agent/tickets/10076) · [closed] · 2026-10-15 · _Thundermail Spam Filter Not Recognizing Firefox Relay Addresses _
-  - [#11584](https://tbpro.zendesk.com/agent/tickets/11584) · [solved] · 2026-11-22 · _Firefox Relay emails to spam_
+  - [#11584](https://tbpro.zendesk.com/agent/tickets/11584) · [open] · 2026-11-22 · _Firefox Relay emails to spam_
   - [#11649](https://tbpro.zendesk.com/agent/tickets/11649) · [closed] · 2026-11-23 · _my relay forwarded emails keep going to junk._
   - [#11855](https://tbpro.zendesk.com/agent/tickets/11855) · [closed] · 2026-11-27 · _Firefox Relay_
 
@@ -501,17 +501,17 @@ _(none in last 24h)_
 
 - **closed**: 1546
 - **pending**: 91
-- **solved**: 83
+- **solved**: 82
 - **hold**: 29
-- **open**: 11
-- **new**: 7
+- **open**: 12
+- **new**: 8
 
 ## Service (cumulative)
 
 - **Account Hub**: 984
 - **Thundermail**: 648
 - **Send**: 38
-- **Appointment**: 21
+- **Appointment**: 22
 
 ## Why × How (cumulative)
 
@@ -587,6 +587,11 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - **[#13024](https://tbpro.zendesk.com/agent/tickets/13024)** · Multiple accounts
   > Hi. I set up my thundermail account with a custom domain and several aliases. I had hoped to use thunderbird filters to separate each alias into its own folder, but that won't…
 
+### Appointment / calendar — 1 tickets
+
+- **[#13041](https://tbpro.zendesk.com/agent/tickets/13041)** · Caldav synchronisation bug
+  > Hi, We are developers of the OneCalendar app which support CalDAV connections. We received some issues from users regarding connecting to Thundermail. After investigation we think…
+
 ### Account access issues — Account Hub trouble — 1 tickets
 
 - **[#13039](https://tbpro.zendesk.com/agent/tickets/13039)** · Re: [Thundermail] Re: login credentials please — why: **confused** · how: **informed**
@@ -633,11 +638,11 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - [13033](https://tbpro.zendesk.com/agent/tickets/13033) · [new] · 2026-12-19T02:30 · Thundermail inbound delivery failure — [email] (SMTP accepts, mail never reaches the mailbox)
 - [13037](https://tbpro.zendesk.com/agent/tickets/13037) · [new] · 2026-12-19T06:41 · How Italy managed $208 billion in pandemic recovery funds, by the numbers | The Independent
 - [13039](https://tbpro.zendesk.com/agent/tickets/13039) · [open] · 2026-12-19T07:31 · Re: [Thundermail] Re: login credentials please
+- [13041](https://tbpro.zendesk.com/agent/tickets/13041) · [new] · 2026-12-19T09:55 · Caldav synchronisation bug
 
 ## Solved — last 24h
 
 - 👍 [12542](https://tbpro.zendesk.com/agent/tickets/12542) · 2026-12-18T21:21 · Depuis hier, l'appli réclame le mot de passe de mon adresse de courrier principale (ci-dessus). Refu
-- · [11584](https://tbpro.zendesk.com/agent/tickets/11584) · 2026-12-18T23:01 · Firefox Relay emails to spam
 - · [12800](https://tbpro.zendesk.com/agent/tickets/12800) · 2026-12-18T23:01 · refuz beta
 - 👍 [12344](https://tbpro.zendesk.com/agent/tickets/12344) · 2026-12-19T03:16 · Cannot sign in
 
