@@ -1,6 +1,6 @@
 # Thundermail — Flight 8 Live Report · 2026-12-19
 
-_Updated: **2026-12-19 17:12 ET** · refreshes hourly_  
+_Updated: **2026-12-19 18:11 ET** · refreshes hourly_  
 _24h window: 2026-12-18T16:00 → 2026-12-19T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
@@ -12,16 +12,16 @@ Flight 8 is **day 132** of rollout — **35,000 invitees**, **1776 tickets** so 
 - **17** new tickets in last 24h · **20** solved in last 24h
 - **1776** tickets total since launch · contact rate **5%** of 35000 invitees
 - **CSAT (24h)**: 88%  (14 good / 2 bad)
-- **CSAT (since launch)**: 94%  (304 good / 21 bad)
+- **CSAT (since launch)**: 94%  (305 good / 21 bad)
 - **New FeatureOS ideas (24h)**: 1 · **since launch**: 100
-- **Median AHT**: 167.1h · mean 210.9h (proxy: updated_at − created_at, 81 solved tickets)
+- **Median AHT**: 169.4h · mean 216.0h (proxy: updated_at − created_at, 79 solved tickets)
 
 ## 🔎 Emerging patterns to investigate
 
 _Phrases appearing in 24h tickets at significantly above-baseline rates. If a row points at multiple new tickets and the phrase doesn't match an existing known problem, it's a candidate for a new one._
 
-- **"image below"** — 2 tickets in 24h (new; baseline 0 cum) — [#13065](https://tbpro.zendesk.com/agent/tickets/13065), [#13066](https://tbpro.zendesk.com/agent/tickets/13066)
 - **"each these"** — 2 tickets in 24h (new; baseline 0 cum) — [#13058](https://tbpro.zendesk.com/agent/tickets/13058), [#13066](https://tbpro.zendesk.com/agent/tickets/13066)
+- **"image below"** — 2 tickets in 24h (new; baseline 0 cum) — [#13065](https://tbpro.zendesk.com/agent/tickets/13065), [#13066](https://tbpro.zendesk.com/agent/tickets/13066)
 - **"start working"** — 2 tickets in 24h (new; baseline 0 cum) — [#13027](https://tbpro.zendesk.com/agent/tickets/13027), [#13058](https://tbpro.zendesk.com/agent/tickets/13058)
 
 ## Known problems — 27 problem(s), 250 incident(s)
@@ -201,7 +201,7 @@ _Phrases appearing in 24h tickets at significantly above-baseline rates. If a ro
   - [#12365](https://tbpro.zendesk.com/agent/tickets/12365) · [closed] · 2026-12-08 · _Refund for Subscription for thunderbird beta_
   - [#12383](https://tbpro.zendesk.com/agent/tickets/12383) · [closed] · 2026-12-09 · _Please delete Account Subscription_
   - [#12393](https://tbpro.zendesk.com/agent/tickets/12393) · [closed] · 2026-12-09 · _manage identies ?_
-  - [#12419](https://tbpro.zendesk.com/agent/tickets/12419) · [solved] · 2026-12-09 · _I have cancelled my account and require a full refund under your 14 day refund condition._
+  - [#12419](https://tbpro.zendesk.com/agent/tickets/12419) · [closed] · 2026-12-09 · _I have cancelled my account and require a full refund under your 14 day refund condition._
   - [#12448](https://tbpro.zendesk.com/agent/tickets/12448) · [solved] · 2026-12-09 · _want to cancel_
   - [#12451](https://tbpro.zendesk.com/agent/tickets/12451) · [solved] · 2026-12-09 · _Cancellation and Refund_
   - [#12492](https://tbpro.zendesk.com/agent/tickets/12492) · [solved] · 2026-12-10 · _Cancellation and full refund request_
@@ -212,7 +212,7 @@ _Phrases appearing in 24h tickets at significantly above-baseline rates. If a ro
   - [#12582](https://tbpro.zendesk.com/agent/tickets/12582) · [solved] · 2026-12-12 · _Account Cancellation and Refund_
   - [#12585](https://tbpro.zendesk.com/agent/tickets/12585) · [pending] · 2026-12-13 · _Cancel refund _
   - [#12597](https://tbpro.zendesk.com/agent/tickets/12597) · [solved] · 2026-12-13 · _Refund of Thundermail_
-  - [#12724](https://tbpro.zendesk.com/agent/tickets/12724) · [pending] · 2026-12-14 · _refund subscription_
+  - [#12724](https://tbpro.zendesk.com/agent/tickets/12724) · [solved] · 2026-12-14 · _refund subscription_
   - [#12765](https://tbpro.zendesk.com/agent/tickets/12765) · [pending] · 2026-12-15 · _Refund_
   - [#12934](https://tbpro.zendesk.com/agent/tickets/12934) · [pending] · 2026-12-17 · _Money Back _
   - [#12951](https://tbpro.zendesk.com/agent/tickets/12951) · [pending] · 2026-12-17 · _Account Deletion _
@@ -508,12 +508,12 @@ _(none in last 24h)_
 
 ## Status breakdown (cumulative)
 
-- **closed**: 1569
-- **solved**: 81
-- **pending**: 68
+- **closed**: 1573
+- **solved**: 79
+- **pending**: 65
 - **hold**: 28
 - **new**: 16
-- **open**: 14
+- **open**: 15
 
 ## Service (cumulative)
 
