@@ -1,6 +1,6 @@
 # Thundermail — Flight 8 Live Report · 2026-12-19
 
-_Updated: **2026-12-19 10:12 ET** · refreshes hourly_  
+_Updated: **2026-12-19 11:14 ET** · refreshes hourly_  
 _24h window: 2026-12-18T16:00 → 2026-12-19T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
@@ -9,12 +9,12 @@ Flight 8 is **day 132** of rollout — **35,000 invitees**, **1769 tickets** so 
 
 ## At a glance
 
-- **11** new tickets in last 24h · **4** solved in last 24h
+- **11** new tickets in last 24h · **5** solved in last 24h
 - **1769** tickets total since launch · contact rate **5%** of 35000 invitees
-- **CSAT (24h)**: 67%  (4 good / 2 bad)
+- **CSAT (24h)**: 82%  (9 good / 2 bad)
 - **CSAT (since launch)**: 94%  (303 good / 21 bad)
 - **New FeatureOS ideas (24h)**: 0 · **since launch**: 100
-- **Median AHT**: 169.1h · mean 214.7h (proxy: updated_at − created_at, 80 solved tickets)
+- **Median AHT**: 168.8h · mean 215.4h (proxy: updated_at − created_at, 75 solved tickets)
 
 ## Known problems — 27 problem(s), 250 incident(s)
 
@@ -198,7 +198,7 @@ Flight 8 is **day 132** of rollout — **35,000 invitees**, **1769 tickets** so 
   - [#12451](https://tbpro.zendesk.com/agent/tickets/12451) · [solved] · 2026-12-09 · _Cancellation and Refund_
   - [#12492](https://tbpro.zendesk.com/agent/tickets/12492) · [solved] · 2026-12-10 · _Cancellation and full refund request_
   - [#12493](https://tbpro.zendesk.com/agent/tickets/12493) · [solved] · 2026-12-10 · _Failing to received emails - never fixed_
-  - [#12528](https://tbpro.zendesk.com/agent/tickets/12528) · [pending] · 2026-12-11 · _Account Deletion_
+  - [#12528](https://tbpro.zendesk.com/agent/tickets/12528) · [solved] · 2026-12-11 · _Account Deletion_
   - [#12541](https://tbpro.zendesk.com/agent/tickets/12541) · [solved] · 2026-12-11 · _Account Deletion_
   - [#12578](https://tbpro.zendesk.com/agent/tickets/12578) · [pending] · 2026-12-12 · _Please delete my account_
   - [#12582](https://tbpro.zendesk.com/agent/tickets/12582) · [pending] · 2026-12-12 · _Account Cancellation and Refund_
@@ -212,10 +212,10 @@ Flight 8 is **day 132** of rollout — **35,000 invitees**, **1769 tickets** so 
   - [#12974](https://tbpro.zendesk.com/agent/tickets/12974) · [pending] · 2026-12-17 · _Need to change root name due to recent discovery of extremely negative connotation_
   - [#12983](https://tbpro.zendesk.com/agent/tickets/12983) · [pending] · 2026-12-18 · _Refund_
 
-### [#8686](https://tbpro.zendesk.com/agent/tickets/8686) · [solved] · [stormbox/131] Aliases are not tied to JMAP identities
+### [#8686](https://tbpro.zendesk.com/agent/tickets/8686) · [closed] · [stormbox/131] Aliases are not tied to JMAP identities
 - ✅ GitHub: [thunderbird/stormbox#131](https://github.com/thunderbird/stormbox/issues/131) · _Aliases are not tied to JMAP identities_
 - 1 incident(s):
-  - [#8399](https://tbpro.zendesk.com/agent/tickets/8399) · [solved] · 2026-09-05 · _Alias and Pro Email Address_
+  - [#8399](https://tbpro.zendesk.com/agent/tickets/8399) · [closed] · 2026-09-05 · _Alias and Pro Email Address_
 
 ### [#8715](https://tbpro.zendesk.com/agent/tickets/8715) · [closed] · [private-issue-tracking/54] Unsubscribed users can access Thundermail via Thunderbird
 - 2 incident(s):
@@ -366,7 +366,7 @@ Flight 8 is **day 132** of rollout — **35,000 invitees**, **1769 tickets** so 
 ### [#12465](https://tbpro.zendesk.com/agent/tickets/12465) · [hold] · [thunderbird-accounts/1570] Adding a custom domain fails with a raw JSON SyntaxError instead of an error message
 - 🔧 GitHub: [thunderbird/thunderbird-accounts#1570](https://github.com/thunderbird/thunderbird-accounts/issues/1570) · _Title: Adding a custom domain shows a raw JSON SyntaxError instead of an error m_
 - 1 incident(s):
-  - [#12297](https://tbpro.zendesk.com/agent/tickets/12297) · [solved] · 2026-12-07 · _Connecting my 2 domains...._
+  - [#12297](https://tbpro.zendesk.com/agent/tickets/12297) · [closed] · 2026-12-07 · _Connecting my 2 domains...._
 
 ## Other tickets linked to GitHub — 12 ticket(s) → 13 issue(s)
 
@@ -499,9 +499,9 @@ _(none in last 24h)_
 
 ## Status breakdown (cumulative)
 
-- **closed**: 1547
-- **pending**: 90
-- **solved**: 82
+- **closed**: 1555
+- **pending**: 89
+- **solved**: 75
 - **hold**: 28
 - **open**: 13
 - **new**: 9
@@ -652,6 +652,7 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - · [12800](https://tbpro.zendesk.com/agent/tickets/12800) · 2026-12-18T23:01 · refuz beta
 - 👍 [12344](https://tbpro.zendesk.com/agent/tickets/12344) · 2026-12-19T03:16 · Cannot sign in
 - 👍 [11584](https://tbpro.zendesk.com/agent/tickets/11584) · 2026-12-19T12:53 · Firefox Relay emails to spam
+- · [12528](https://tbpro.zendesk.com/agent/tickets/12528) · 2026-12-19T16:01 · Account Deletion
 
 ---
 _**Legend:** 🔎 emerging pattern · 🔧 open GitHub issue · ✅ closed GitHub issue · 🔗 linked issue · 👍 positive CSAT · 👎 negative CSAT_
