@@ -1,6 +1,6 @@
 # Thundermail — Flight 8 Live Report · 2026-12-19
 
-_Updated: **2026-12-19 20:14 ET** · refreshes hourly_  
+_Updated: **2026-12-19 21:18 ET** · refreshes hourly_  
 _24h window: 2026-12-18T16:00 → 2026-12-19T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
@@ -14,14 +14,14 @@ Flight 8 is **day 132** of rollout — **35,000 invitees**, **1776 tickets** so 
 - **CSAT (24h)**: 88%  (14 good / 2 bad)
 - **CSAT (since launch)**: 94%  (305 good / 21 bad)
 - **New FeatureOS ideas (24h)**: 1 · **since launch**: 100
-- **Median AHT**: 168.8h · mean 211.4h (proxy: updated_at − created_at, 77 solved tickets)
+- **Median AHT**: 168.8h · mean 212.2h (proxy: updated_at − created_at, 75 solved tickets)
 
 ## 🔎 Emerging patterns to investigate
 
 _Phrases appearing in 24h tickets at significantly above-baseline rates. If a row points at multiple new tickets and the phrase doesn't match an existing known problem, it's a candidate for a new one._
 
-- **"each these"** — 2 tickets in 24h (new; baseline 0 cum) — [#13058](https://tbpro.zendesk.com/agent/tickets/13058), [#13066](https://tbpro.zendesk.com/agent/tickets/13066)
 - **"image below"** — 2 tickets in 24h (new; baseline 0 cum) — [#13065](https://tbpro.zendesk.com/agent/tickets/13065), [#13066](https://tbpro.zendesk.com/agent/tickets/13066)
+- **"each these"** — 2 tickets in 24h (new; baseline 0 cum) — [#13058](https://tbpro.zendesk.com/agent/tickets/13058), [#13066](https://tbpro.zendesk.com/agent/tickets/13066)
 - **"start working"** — 2 tickets in 24h (new; baseline 0 cum) — [#13027](https://tbpro.zendesk.com/agent/tickets/13027), [#13058](https://tbpro.zendesk.com/agent/tickets/13058)
 
 ## Known problems — 27 problem(s), 250 incident(s)
@@ -508,12 +508,12 @@ _(none in last 24h)_
 
 ## Status breakdown (cumulative)
 
-- **closed**: 1576
-- **solved**: 77
-- **pending**: 64
+- **closed**: 1578
+- **solved**: 75
+- **pending**: 63
 - **hold**: 28
+- **open**: 16
 - **new**: 16
-- **open**: 15
 
 ## Service (cumulative)
 
