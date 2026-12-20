@@ -1,6 +1,6 @@
 # Thundermail — Flight 8 Live Report · 2026-12-19
 
-_Updated: **2026-12-19 18:11 ET** · refreshes hourly_  
+_Updated: **2026-12-19 19:31 ET** · refreshes hourly_  
 _24h window: 2026-12-18T16:00 → 2026-12-19T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
@@ -14,7 +14,7 @@ Flight 8 is **day 132** of rollout — **35,000 invitees**, **1776 tickets** so 
 - **CSAT (24h)**: 88%  (14 good / 2 bad)
 - **CSAT (since launch)**: 94%  (305 good / 21 bad)
 - **New FeatureOS ideas (24h)**: 1 · **since launch**: 100
-- **Median AHT**: 169.4h · mean 216.0h (proxy: updated_at − created_at, 79 solved tickets)
+- **Median AHT**: 168.8h · mean 211.4h (proxy: updated_at − created_at, 77 solved tickets)
 
 ## 🔎 Emerging patterns to investigate
 
@@ -210,7 +210,7 @@ _Phrases appearing in 24h tickets at significantly above-baseline rates. If a ro
   - [#12541](https://tbpro.zendesk.com/agent/tickets/12541) · [solved] · 2026-12-11 · _Account Deletion_
   - [#12578](https://tbpro.zendesk.com/agent/tickets/12578) · [solved] · 2026-12-12 · _Please delete my account_
   - [#12582](https://tbpro.zendesk.com/agent/tickets/12582) · [solved] · 2026-12-12 · _Account Cancellation and Refund_
-  - [#12585](https://tbpro.zendesk.com/agent/tickets/12585) · [pending] · 2026-12-13 · _Cancel refund _
+  - [#12585](https://tbpro.zendesk.com/agent/tickets/12585) · [solved] · 2026-12-13 · _Cancel refund _
   - [#12597](https://tbpro.zendesk.com/agent/tickets/12597) · [solved] · 2026-12-13 · _Refund of Thundermail_
   - [#12724](https://tbpro.zendesk.com/agent/tickets/12724) · [solved] · 2026-12-14 · _refund subscription_
   - [#12765](https://tbpro.zendesk.com/agent/tickets/12765) · [pending] · 2026-12-15 · _Refund_
@@ -489,11 +489,11 @@ Herb Lippe
   - Reason: **Other (please share more)** · Comment: _I think I lacked the technical expertise to set this up under my current privacy settings. Your help was very useful and I have no complaints there at all. I will speak again with my friend who knows it things and get back on the wait list._
 - 👎 [12157](https://tbpro.zendesk.com/agent/tickets/12157) · _Can not create an account (email or password)_  
   - Reason: **Other (please share more)** · Comment: _I just haven't done this yet. I do plan of getting to it._
+- 👎 [12068](https://tbpro.zendesk.com/agent/tickets/12068) · _With out check _  
+  - Reason: **I'm still waiting for a response** · Comment: _We clearly ourself ,we have so many requirment,so what I got._
 - 👎 [12152](https://tbpro.zendesk.com/agent/tickets/12152) · _Can't afford $6/Mo_  
   - Reason: **I'm still waiting for a response** · Comment: _Hi,
 Do I need this?  Cost too high.  In nursing home.  0 income._
-- 👎 [12068](https://tbpro.zendesk.com/agent/tickets/12068) · _With out check _  
-  - Reason: **I'm still waiting for a response** · Comment: _We clearly ourself ,we have so many requirment,so what I got._
 
 ## Refund & cancellation tickets (last 24h) — 0
 
@@ -508,9 +508,9 @@ _(none in last 24h)_
 
 ## Status breakdown (cumulative)
 
-- **closed**: 1573
-- **solved**: 79
-- **pending**: 65
+- **closed**: 1576
+- **solved**: 77
+- **pending**: 64
 - **hold**: 28
 - **new**: 16
 - **open**: 15
