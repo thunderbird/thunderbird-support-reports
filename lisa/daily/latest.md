@@ -1,20 +1,20 @@
 # Thundermail — Flight 8 Live Report · 2026-12-20
 
-_Updated: **2026-12-20 13:17 ET** · refreshes hourly_  
+_Updated: **2026-12-20 14:13 ET** · refreshes hourly_  
 _24h window: 2026-12-19T16:00 → 2026-12-20T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
 
-Flight 8 is **day 133** of rollout — **35,000 invitees**, **1781 tickets** so far (5.1% contact rate). CSAT since launch: **94%**. Top theme: **Aliases**. **27 known problem(s)** being tracked.
+Flight 8 is **day 133** of rollout — **35,000 invitees**, **1782 tickets** so far (5.1% contact rate). CSAT since launch: **94%**. Top theme: **Aliases**. **27 known problem(s)** being tracked.
 
 ## At a glance
 
-- **6** new tickets in last 24h · **18** solved in last 24h
-- **1781** tickets total since launch · contact rate **5%** of 35000 invitees
+- **7** new tickets in last 24h · **24** solved in last 24h
+- **1782** tickets total since launch · contact rate **5%** of 35000 invitees
 - **CSAT (24h)**: 56%  (5 good / 4 bad)
 - **CSAT (since launch)**: 94%  (306 good / 21 bad)
 - **New FeatureOS ideas (24h)**: 1 · **since launch**: 100
-- **Median AHT**: 167.4h · mean 212.5h (proxy: updated_at − created_at, 76 solved tickets)
+- **Median AHT**: 166.6h · mean 213.7h (proxy: updated_at − created_at, 75 solved tickets)
 
 ## Known problems — 27 problem(s), 250 incident(s)
 
@@ -195,7 +195,7 @@ Flight 8 is **day 133** of rollout — **35,000 invitees**, **1781 tickets** so 
   - [#12393](https://tbpro.zendesk.com/agent/tickets/12393) · [closed] · 2026-12-09 · _manage identies ?_
   - [#12419](https://tbpro.zendesk.com/agent/tickets/12419) · [closed] · 2026-12-09 · _I have cancelled my account and require a full refund under your 14 day refund condition._
   - [#12448](https://tbpro.zendesk.com/agent/tickets/12448) · [closed] · 2026-12-09 · _want to cancel_
-  - [#12451](https://tbpro.zendesk.com/agent/tickets/12451) · [solved] · 2026-12-09 · _Cancellation and Refund_
+  - [#12451](https://tbpro.zendesk.com/agent/tickets/12451) · [closed] · 2026-12-09 · _Cancellation and Refund_
   - [#12492](https://tbpro.zendesk.com/agent/tickets/12492) · [closed] · 2026-12-10 · _Cancellation and full refund request_
   - [#12493](https://tbpro.zendesk.com/agent/tickets/12493) · [closed] · 2026-12-10 · _Failing to received emails - never fixed_
   - [#12528](https://tbpro.zendesk.com/agent/tickets/12528) · [solved] · 2026-12-11 · _Account Deletion_
@@ -501,17 +501,17 @@ Do I need this?  Cost too high.  In nursing home.  0 income._
 
 ## Status breakdown (cumulative)
 
-- **closed**: 1583
-- **solved**: 76
-- **pending**: 54
+- **closed**: 1585
+- **solved**: 75
+- **pending**: 53
 - **hold**: 28
-- **new**: 21
+- **new**: 22
 - **open**: 19
 
 ## Service (cumulative)
 
 - **Account Hub**: 987
-- **Thundermail**: 654
+- **Thundermail**: 655
 - **Send**: 39
 - **Appointment**: 23
 
@@ -591,6 +591,11 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - **[#13070](https://tbpro.zendesk.com/agent/tickets/13070)** · adding thunderbird to my laptop
   > I have a thunderbird retrieval account for [email]. I am adding thunderbird to my laptop to retrieve the [email] mail account.
 
+### Spam / Junk Filtering — 1 tickets
+
+- **[#13094](https://tbpro.zendesk.com/agent/tickets/13094)** · Test emails from [email] land in spam at Gmail and iCloud
+  > Hi [name], I’m testing outgoing mail from [email], an alias on my custom domain [domain], using Thundermail Webmail. Test messages landed in spam at Gmail and at an iCloud Mail…
+
 ### Subscription / billing / refund / cancel — 1 tickets
 
 - **[#13090](https://tbpro.zendesk.com/agent/tickets/13090)** · Refund request
@@ -614,6 +619,7 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - [13081](https://tbpro.zendesk.com/agent/tickets/13081) · [new] · 2026-12-20T11:02 · mail 
 - [13089](https://tbpro.zendesk.com/agent/tickets/13089) · [new] · 2026-12-20T16:43 · Je n'ai plus accès à mes boites mail
 - [13090](https://tbpro.zendesk.com/agent/tickets/13090) · [new] · 2026-12-20T17:26 · Refund request
+- [13094](https://tbpro.zendesk.com/agent/tickets/13094) · [new] · 2026-12-20T18:42 · Test emails from [email] land in spam at Gmail and iCloud
 
 ## Solved — last 24h
 
@@ -635,6 +641,12 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - · [12578](https://tbpro.zendesk.com/agent/tickets/12578) · 2026-12-20T18:01 · Please delete my account
 - · [12703](https://tbpro.zendesk.com/agent/tickets/12703) · 2026-12-20T18:01 · Re: Multiple accounts: still need help?
 - · [12518](https://tbpro.zendesk.com/agent/tickets/12518) · 2026-12-20T18:01 · Domain Move
+- · [12671](https://tbpro.zendesk.com/agent/tickets/12671) · 2026-12-20T19:01 · HELP DOCUMENTATION APPARENT ERROR
+- · [12575](https://tbpro.zendesk.com/agent/tickets/12575) · 2026-12-20T19:01 · Cannot Subscribe to Thundermail
+- · [12563](https://tbpro.zendesk.com/agent/tickets/12563) · 2026-12-20T19:01 · More than one Calendar
+- · [12391](https://tbpro.zendesk.com/agent/tickets/12391) · 2026-12-20T19:01 · I have installed in my long-standing Thunderbird & via webmail send/receive not happening
+- · [12351](https://tbpro.zendesk.com/agent/tickets/12351) · 2026-12-20T19:01 · Emails flagged as spam
+- · [12753](https://tbpro.zendesk.com/agent/tickets/12753) · 2026-12-20T19:01 · Disappointed in capabilities of Thundermail Pro
 
 ---
 _**Legend:** 🔎 emerging pattern · 🔧 open GitHub issue · ✅ closed GitHub issue · 🔗 linked issue · 👍 positive CSAT · 👎 negative CSAT_
