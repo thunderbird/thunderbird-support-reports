@@ -1,6 +1,6 @@
 # Thundermail — Flight 8 Live Report · 2026-12-20
 
-_Updated: **2026-12-20 14:13 ET** · refreshes hourly_  
+_Updated: **2026-12-20 15:17 ET** · refreshes hourly_  
 _24h window: 2026-12-19T16:00 → 2026-12-20T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
@@ -9,12 +9,12 @@ Flight 8 is **day 133** of rollout — **35,000 invitees**, **1782 tickets** so 
 
 ## At a glance
 
-- **7** new tickets in last 24h · **24** solved in last 24h
+- **7** new tickets in last 24h · **26** solved in last 24h
 - **1782** tickets total since launch · contact rate **5%** of 35000 invitees
 - **CSAT (24h)**: 56%  (5 good / 4 bad)
 - **CSAT (since launch)**: 94%  (306 good / 21 bad)
 - **New FeatureOS ideas (24h)**: 1 · **since launch**: 100
-- **Median AHT**: 166.6h · mean 213.7h (proxy: updated_at − created_at, 75 solved tickets)
+- **Median AHT**: 166.8h · mean 214.8h (proxy: updated_at − created_at, 74 solved tickets)
 
 ## Known problems — 27 problem(s), 250 incident(s)
 
@@ -501,8 +501,8 @@ Do I need this?  Cost too high.  In nursing home.  0 income._
 
 ## Status breakdown (cumulative)
 
-- **closed**: 1585
-- **solved**: 75
+- **closed**: 1586
+- **solved**: 74
 - **pending**: 53
 - **hold**: 28
 - **new**: 22
@@ -647,6 +647,8 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - · [12391](https://tbpro.zendesk.com/agent/tickets/12391) · 2026-12-20T19:01 · I have installed in my long-standing Thunderbird & via webmail send/receive not happening
 - · [12351](https://tbpro.zendesk.com/agent/tickets/12351) · 2026-12-20T19:01 · Emails flagged as spam
 - · [12753](https://tbpro.zendesk.com/agent/tickets/12753) · 2026-12-20T19:01 · Disappointed in capabilities of Thundermail Pro
+- · [12673](https://tbpro.zendesk.com/agent/tickets/12673) · 2026-12-20T20:01 · why have i been signed out of my account 
+- · [12579](https://tbpro.zendesk.com/agent/tickets/12579) · 2026-12-20T20:01 · full refund within 14 days
 
 ---
 _**Legend:** 🔎 emerging pattern · 🔧 open GitHub issue · ✅ closed GitHub issue · 🔗 linked issue · 👍 positive CSAT · 👎 negative CSAT_
