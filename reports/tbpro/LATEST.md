@@ -1,20 +1,20 @@
 # Thundermail — Flight 8 Live Report · 2026-12-20
 
-_Updated: **2026-12-20 15:17 ET** · refreshes hourly_  
+_Updated: **2026-12-20 16:15 ET** · refreshes hourly_  
 _24h window: 2026-12-19T16:00 → 2026-12-20T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
 
-Flight 8 is **day 133** of rollout — **35,000 invitees**, **1782 tickets** so far (5.1% contact rate). CSAT since launch: **94%**. Top theme: **Aliases**. **27 known problem(s)** being tracked.
+Flight 8 is **day 133** of rollout — **35,000 invitees**, **1784 tickets** so far (5.1% contact rate). CSAT since launch: **94%**. Top theme: **Aliases**. **27 known problem(s)** being tracked.
 
 ## At a glance
 
-- **7** new tickets in last 24h · **26** solved in last 24h
-- **1782** tickets total since launch · contact rate **5%** of 35000 invitees
+- **8** new tickets in last 24h · **26** solved in last 24h
+- **1784** tickets total since launch · contact rate **5%** of 35000 invitees
 - **CSAT (24h)**: 56%  (5 good / 4 bad)
 - **CSAT (since launch)**: 94%  (306 good / 21 bad)
 - **New FeatureOS ideas (24h)**: 1 · **since launch**: 100
-- **Median AHT**: 166.8h · mean 214.8h (proxy: updated_at − created_at, 74 solved tickets)
+- **Median AHT**: 173.6h · mean 219.0h (proxy: updated_at − created_at, 75 solved tickets)
 
 ## Known problems — 27 problem(s), 250 incident(s)
 
@@ -487,10 +487,12 @@ Herb Lippe
   - Reason: **I'm still waiting for a response** · Comment: _Hi,
 Do I need this?  Cost too high.  In nursing home.  0 income._
 
-## Refund & cancellation tickets (last 24h) — 1
+## Refund & cancellation tickets (last 24h) — 2
 
 - [13090](https://tbpro.zendesk.com/agent/tickets/13090) · [new] · _Refund request_
   > Hi, I would like to cnacel and request a refund.
+- [13096](https://tbpro.zendesk.com/agent/tickets/13096) · [new] · _Cancel and Refund Subscription_
+  > Hello! I have accidentally purchased Thundermail Subscription, can you please refund and cancel it?
 
 ## New ideas on FeatureOS
 
@@ -501,17 +503,17 @@ Do I need this?  Cost too high.  In nursing home.  0 income._
 
 ## Status breakdown (cumulative)
 
-- **closed**: 1586
-- **solved**: 74
-- **pending**: 53
+- **closed**: 1589
+- **solved**: 75
+- **pending**: 49
 - **hold**: 28
-- **new**: 22
+- **new**: 24
 - **open**: 19
 
 ## Service (cumulative)
 
-- **Account Hub**: 987
-- **Thundermail**: 655
+- **Account Hub**: 988
+- **Thundermail**: 656
 - **Send**: 39
 - **Appointment**: 23
 
@@ -591,15 +593,17 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - **[#13070](https://tbpro.zendesk.com/agent/tickets/13070)** · adding thunderbird to my laptop
   > I have a thunderbird retrieval account for [email]. I am adding thunderbird to my laptop to retrieve the [email] mail account.
 
+### Subscription / billing / refund / cancel — 2 tickets
+
+- **[#13096](https://tbpro.zendesk.com/agent/tickets/13096)** · Cancel and Refund Subscription
+  > Hello! I have accidentally purchased Thundermail Subscription, can you please refund and cancel it?
+- **[#13090](https://tbpro.zendesk.com/agent/tickets/13090)** · Refund request
+  > Hi, I would like to cnacel and request a refund.
+
 ### Spam / Junk Filtering — 1 tickets
 
 - **[#13094](https://tbpro.zendesk.com/agent/tickets/13094)** · Test emails from [email] land in spam at Gmail and iCloud
   > Hi [name], I’m testing outgoing mail from [email], an alias on my custom domain [domain], using Thundermail Webmail. Test messages landed in spam at Gmail and at an iCloud Mail…
-
-### Subscription / billing / refund / cancel — 1 tickets
-
-- **[#13090](https://tbpro.zendesk.com/agent/tickets/13090)** · Refund request
-  > Hi, I would like to cnacel and request a refund.
 
 ### Account access issues — 1 tickets
 
@@ -620,6 +624,7 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - [13089](https://tbpro.zendesk.com/agent/tickets/13089) · [new] · 2026-12-20T16:43 · Je n'ai plus accès à mes boites mail
 - [13090](https://tbpro.zendesk.com/agent/tickets/13090) · [new] · 2026-12-20T17:26 · Refund request
 - [13094](https://tbpro.zendesk.com/agent/tickets/13094) · [new] · 2026-12-20T18:42 · Test emails from [email] land in spam at Gmail and iCloud
+- [13096](https://tbpro.zendesk.com/agent/tickets/13096) · [new] · 2026-12-20T20:49 · Cancel and Refund Subscription
 
 ## Solved — last 24h
 
