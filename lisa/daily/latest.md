@@ -1,6 +1,6 @@
 # Thundermail — Flight 8 Live Report · 2026-12-20
 
-_Updated: **2026-12-20 17:16 ET** · refreshes hourly_  
+_Updated: **2026-12-20 18:15 ET** · refreshes hourly_  
 _24h window: 2026-12-19T16:00 → 2026-12-20T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
@@ -9,12 +9,12 @@ Flight 8 is **day 133** of rollout — **35,000 invitees**, **1784 tickets** so 
 
 ## At a glance
 
-- **8** new tickets in last 24h · **25** solved in last 24h
+- **8** new tickets in last 24h · **21** solved in last 24h
 - **1784** tickets total since launch · contact rate **5%** of 35000 invitees
 - **CSAT (24h)**: 56%  (5 good / 4 bad)
 - **CSAT (since launch)**: 94%  (307 good / 21 bad)
 - **New FeatureOS ideas (24h)**: 1 · **since launch**: 100
-- **Median AHT**: 173.6h · mean 218.8h (proxy: updated_at − created_at, 75 solved tickets)
+- **Median AHT**: 171.5h · mean 219.2h (proxy: updated_at − created_at, 76 solved tickets)
 
 ## Known problems — 27 problem(s), 250 incident(s)
 
@@ -504,11 +504,11 @@ Do I need this?  Cost too high.  In nursing home.  0 income._
 ## Status breakdown (cumulative)
 
 - **closed**: 1590
-- **solved**: 75
-- **pending**: 48
-- **hold**: 28
+- **solved**: 76
+- **pending**: 47
+- **hold**: 27
 - **new**: 24
-- **open**: 19
+- **open**: 20
 
 ## Service (cumulative)
 
@@ -629,10 +629,6 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 ## Solved — last 24h
 
 - · [12197](https://tbpro.zendesk.com/agent/tickets/12197) · 2026-12-19T21:01 · Own Domain number of eMail addresses
-- · [12728](https://tbpro.zendesk.com/agent/tickets/12728) · 2026-12-19T22:01 · Thundermail Partner Program & Family
-- · [12691](https://tbpro.zendesk.com/agent/tickets/12691) · 2026-12-19T22:01 · [domain] and [domain] email parity
-- · [12674](https://tbpro.zendesk.com/agent/tickets/12674) · 2026-12-19T22:01 · How do I migrate my mail from my current housing service to Thundermail?
-- · [12532](https://tbpro.zendesk.com/agent/tickets/12532) · 2026-12-19T22:01 · One problem after the other
 - · [12724](https://tbpro.zendesk.com/agent/tickets/12724) · 2026-12-19T23:01 · refund subscription
 - · [12610](https://tbpro.zendesk.com/agent/tickets/12610) · 2026-12-19T23:01 · Refund Request Question
 - 👎 [12068](https://tbpro.zendesk.com/agent/tickets/12068) · 2026-12-19T23:01 · With out check 
