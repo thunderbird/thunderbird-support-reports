@@ -1,6 +1,6 @@
 # Thundermail — Flight 8 Live Report · 2026-12-20
 
-_Updated: **2026-12-20 16:15 ET** · refreshes hourly_  
+_Updated: **2026-12-20 17:16 ET** · refreshes hourly_  
 _24h window: 2026-12-19T16:00 → 2026-12-20T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
@@ -9,12 +9,12 @@ Flight 8 is **day 133** of rollout — **35,000 invitees**, **1784 tickets** so 
 
 ## At a glance
 
-- **8** new tickets in last 24h · **26** solved in last 24h
+- **8** new tickets in last 24h · **25** solved in last 24h
 - **1784** tickets total since launch · contact rate **5%** of 35000 invitees
 - **CSAT (24h)**: 56%  (5 good / 4 bad)
-- **CSAT (since launch)**: 94%  (306 good / 21 bad)
+- **CSAT (since launch)**: 94%  (307 good / 21 bad)
 - **New FeatureOS ideas (24h)**: 1 · **since launch**: 100
-- **Median AHT**: 173.6h · mean 219.0h (proxy: updated_at − created_at, 75 solved tickets)
+- **Median AHT**: 173.6h · mean 218.8h (proxy: updated_at − created_at, 75 solved tickets)
 
 ## Known problems — 27 problem(s), 250 incident(s)
 
@@ -503,9 +503,9 @@ Do I need this?  Cost too high.  In nursing home.  0 income._
 
 ## Status breakdown (cumulative)
 
-- **closed**: 1589
+- **closed**: 1590
 - **solved**: 75
-- **pending**: 49
+- **pending**: 48
 - **hold**: 28
 - **new**: 24
 - **open**: 19
@@ -650,7 +650,6 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - · [12575](https://tbpro.zendesk.com/agent/tickets/12575) · 2026-12-20T19:01 · Cannot Subscribe to Thundermail
 - · [12563](https://tbpro.zendesk.com/agent/tickets/12563) · 2026-12-20T19:01 · More than one Calendar
 - · [12391](https://tbpro.zendesk.com/agent/tickets/12391) · 2026-12-20T19:01 · I have installed in my long-standing Thunderbird & via webmail send/receive not happening
-- · [12351](https://tbpro.zendesk.com/agent/tickets/12351) · 2026-12-20T19:01 · Emails flagged as spam
 - · [12753](https://tbpro.zendesk.com/agent/tickets/12753) · 2026-12-20T19:01 · Disappointed in capabilities of Thundermail Pro
 - · [12673](https://tbpro.zendesk.com/agent/tickets/12673) · 2026-12-20T20:01 · why have i been signed out of my account 
 - · [12579](https://tbpro.zendesk.com/agent/tickets/12579) · 2026-12-20T20:01 · full refund within 14 days
