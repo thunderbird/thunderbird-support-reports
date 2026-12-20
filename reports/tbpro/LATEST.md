@@ -1,20 +1,20 @@
 # Thundermail — Flight 8 Live Report · 2026-12-20
 
-_Updated: **2026-12-20 11:21 ET** · refreshes hourly_  
+_Updated: **2026-12-20 12:17 ET** · refreshes hourly_  
 _24h window: 2026-12-19T16:00 → 2026-12-20T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
 
-Flight 8 is **day 133** of rollout — **35,000 invitees**, **1779 tickets** so far (5.1% contact rate). CSAT since launch: **94%**. Top theme: **Aliases**. **27 known problem(s)** being tracked.
+Flight 8 is **day 133** of rollout — **35,000 invitees**, **1780 tickets** so far (5.1% contact rate). CSAT since launch: **94%**. Top theme: **Aliases**. **27 known problem(s)** being tracked.
 
 ## At a glance
 
-- **4** new tickets in last 24h · **11** solved in last 24h
-- **1779** tickets total since launch · contact rate **5%** of 35000 invitees
+- **5** new tickets in last 24h · **15** solved in last 24h
+- **1780** tickets total since launch · contact rate **5%** of 35000 invitees
 - **CSAT (24h)**: 56%  (5 good / 4 bad)
 - **CSAT (since launch)**: 94%  (306 good / 21 bad)
 - **New FeatureOS ideas (24h)**: 1 · **since launch**: 100
-- **Median AHT**: 168.3h · mean 213.4h (proxy: updated_at − created_at, 74 solved tickets)
+- **Median AHT**: 167.1h · mean 212.2h (proxy: updated_at − created_at, 75 solved tickets)
 
 ## Known problems — 27 problem(s), 250 incident(s)
 
@@ -196,7 +196,7 @@ Flight 8 is **day 133** of rollout — **35,000 invitees**, **1779 tickets** so 
   - [#12419](https://tbpro.zendesk.com/agent/tickets/12419) · [closed] · 2026-12-09 · _I have cancelled my account and require a full refund under your 14 day refund condition._
   - [#12448](https://tbpro.zendesk.com/agent/tickets/12448) · [solved] · 2026-12-09 · _want to cancel_
   - [#12451](https://tbpro.zendesk.com/agent/tickets/12451) · [solved] · 2026-12-09 · _Cancellation and Refund_
-  - [#12492](https://tbpro.zendesk.com/agent/tickets/12492) · [solved] · 2026-12-10 · _Cancellation and full refund request_
+  - [#12492](https://tbpro.zendesk.com/agent/tickets/12492) · [closed] · 2026-12-10 · _Cancellation and full refund request_
   - [#12493](https://tbpro.zendesk.com/agent/tickets/12493) · [closed] · 2026-12-10 · _Failing to received emails - never fixed_
   - [#12528](https://tbpro.zendesk.com/agent/tickets/12528) · [solved] · 2026-12-11 · _Account Deletion_
   - [#12541](https://tbpro.zendesk.com/agent/tickets/12541) · [solved] · 2026-12-11 · _Account Deletion_
@@ -500,12 +500,12 @@ _(none in last 24h)_
 
 ## Status breakdown (cumulative)
 
-- **closed**: 1580
-- **solved**: 74
-- **pending**: 59
+- **closed**: 1582
+- **solved**: 75
+- **pending**: 56
 - **hold**: 28
+- **new**: 20
 - **open**: 19
-- **new**: 19
 
 ## Service (cumulative)
 
@@ -581,8 +581,10 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 
 ## Tickets in last 24h — by theme
 
-### Other / uncategorized — 2 tickets
+### Other / uncategorized — 3 tickets
 
+- **[#13089](https://tbpro.zendesk.com/agent/tickets/13089)** · Je n'ai plus accès à mes boites mail
+  > Je n'ai plus accès à mes boites mail
 - **[#13081](https://tbpro.zendesk.com/agent/tickets/13081)** · mail 
   > door mijn server en acount toe te voegen
 - **[#13070](https://tbpro.zendesk.com/agent/tickets/13070)** · adding thunderbird to my laptop
@@ -604,6 +606,7 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - [13076](https://tbpro.zendesk.com/agent/tickets/13076) · [new] · 2026-12-20T07:33 · Invitation email sent November 4 not working. I did not start sign up
 - [13079](https://tbpro.zendesk.com/agent/tickets/13079) · [new] · 2026-12-20T09:38 · forgotten password
 - [13081](https://tbpro.zendesk.com/agent/tickets/13081) · [new] · 2026-12-20T11:02 · mail 
+- [13089](https://tbpro.zendesk.com/agent/tickets/13089) · [new] · 2026-12-20T16:43 · Je n'ai plus accès à mes boites mail
 
 ## Solved — last 24h
 
@@ -618,6 +621,10 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - · [12585](https://tbpro.zendesk.com/agent/tickets/12585) · 2026-12-20T00:01 · Cancel refund 
 - · [12764](https://tbpro.zendesk.com/agent/tickets/12764) · 2026-12-20T16:01 · Subscription Currency
 - · [12348](https://tbpro.zendesk.com/agent/tickets/12348) · 2026-12-20T16:01 · DNS
+- · [12528](https://tbpro.zendesk.com/agent/tickets/12528) · 2026-12-20T17:01 · Account Deletion
+- · [12738](https://tbpro.zendesk.com/agent/tickets/12738) · 2026-12-20T17:01 · je ne voit pas mes émails
+- · [12735](https://tbpro.zendesk.com/agent/tickets/12735) · 2026-12-20T17:01 · can't get started with thundermai
+- · [12697](https://tbpro.zendesk.com/agent/tickets/12697) · 2026-12-20T17:01 · invitation email
 
 ---
 _**Legend:** 🔎 emerging pattern · 🔧 open GitHub issue · ✅ closed GitHub issue · 🔗 linked issue · 👍 positive CSAT · 👎 negative CSAT_
