@@ -1,6 +1,6 @@
 # Thundermail — Flight 8 Live Report · 2026-12-20
 
-_Updated: **2026-12-20 10:13 ET** · refreshes hourly_  
+_Updated: **2026-12-20 11:21 ET** · refreshes hourly_  
 _24h window: 2026-12-19T16:00 → 2026-12-20T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
@@ -9,12 +9,12 @@ Flight 8 is **day 133** of rollout — **35,000 invitees**, **1779 tickets** so 
 
 ## At a glance
 
-- **4** new tickets in last 24h · **9** solved in last 24h
+- **4** new tickets in last 24h · **11** solved in last 24h
 - **1779** tickets total since launch · contact rate **5%** of 35000 invitees
-- **CSAT (24h)**: 62%  (5 good / 3 bad)
+- **CSAT (24h)**: 56%  (5 good / 4 bad)
 - **CSAT (since launch)**: 94%  (306 good / 21 bad)
 - **New FeatureOS ideas (24h)**: 1 · **since launch**: 100
-- **Median AHT**: 168.8h · mean 213.2h (proxy: updated_at − created_at, 73 solved tickets)
+- **Median AHT**: 168.3h · mean 213.4h (proxy: updated_at − created_at, 74 solved tickets)
 
 ## Known problems — 27 problem(s), 250 incident(s)
 
@@ -500,9 +500,9 @@ _(none in last 24h)_
 
 ## Status breakdown (cumulative)
 
-- **closed**: 1579
-- **solved**: 73
-- **pending**: 61
+- **closed**: 1580
+- **solved**: 74
+- **pending**: 59
 - **hold**: 28
 - **open**: 19
 - **new**: 19
@@ -616,6 +616,8 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - · [12610](https://tbpro.zendesk.com/agent/tickets/12610) · 2026-12-19T23:01 · Refund Request Question
 - 👎 [12068](https://tbpro.zendesk.com/agent/tickets/12068) · 2026-12-19T23:01 · With out check 
 - · [12585](https://tbpro.zendesk.com/agent/tickets/12585) · 2026-12-20T00:01 · Cancel refund 
+- · [12764](https://tbpro.zendesk.com/agent/tickets/12764) · 2026-12-20T16:01 · Subscription Currency
+- · [12348](https://tbpro.zendesk.com/agent/tickets/12348) · 2026-12-20T16:01 · DNS
 
 ---
 _**Legend:** 🔎 emerging pattern · 🔧 open GitHub issue · ✅ closed GitHub issue · 🔗 linked issue · 👍 positive CSAT · 👎 negative CSAT_
