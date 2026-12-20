@@ -1,20 +1,20 @@
 # Thundermail — Flight 8 Live Report · 2026-12-20
 
-_Updated: **2026-12-20 04:13 ET** · refreshes hourly_  
+_Updated: **2026-12-20 05:13 ET** · refreshes hourly_  
 _24h window: 2026-12-19T16:00 → 2026-12-20T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
 
-Flight 8 is **day 133** of rollout — **35,000 invitees**, **1777 tickets** so far (5.1% contact rate). CSAT since launch: **94%**. Top theme: **Aliases**. **27 known problem(s)** being tracked.
+Flight 8 is **day 133** of rollout — **35,000 invitees**, **1778 tickets** so far (5.1% contact rate). CSAT since launch: **94%**. Top theme: **Aliases**. **27 known problem(s)** being tracked.
 
 ## At a glance
 
-- **2** new tickets in last 24h · **9** solved in last 24h
-- **1777** tickets total since launch · contact rate **5%** of 35000 invitees
+- **3** new tickets in last 24h · **9** solved in last 24h
+- **1778** tickets total since launch · contact rate **5%** of 35000 invitees
 - **CSAT (24h)**: 67%  (4 good / 2 bad)
 - **CSAT (since launch)**: 94%  (306 good / 21 bad)
 - **New FeatureOS ideas (24h)**: 1 · **since launch**: 100
-- **Median AHT**: 168.8h · mean 212.2h (proxy: updated_at − created_at, 75 solved tickets)
+- **Median AHT**: 169.1h · mean 214.2h (proxy: updated_at − created_at, 74 solved tickets)
 
 ## Known problems — 27 problem(s), 250 incident(s)
 
@@ -501,16 +501,16 @@ _(none in last 24h)_
 ## Status breakdown (cumulative)
 
 - **closed**: 1578
-- **solved**: 75
+- **solved**: 74
 - **pending**: 63
 - **hold**: 28
-- **new**: 17
-- **open**: 16
+- **new**: 18
+- **open**: 17
 
 ## Service (cumulative)
 
 - **Account Hub**: 986
-- **Thundermail**: 653
+- **Thundermail**: 654
 - **Send**: 38
 - **Appointment**: 23
 
@@ -581,6 +581,11 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 
 ## Tickets in last 24h — by theme
 
+### Account access issues — 1 tickets
+
+- **[#13079](https://tbpro.zendesk.com/agent/tickets/13079)** · forgotten password
+  > need to reset forgotten password for thunderbird email have access to gmx thanks
+
 ### Early bird / invite / waitlist — 1 tickets
 
 - **[#13076](https://tbpro.zendesk.com/agent/tickets/13076)** · Invitation email sent November 4 not working. I did not start sign up
@@ -595,6 +600,7 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 
 - [13070](https://tbpro.zendesk.com/agent/tickets/13070) · [new] · 2026-12-19T21:18 · adding thunderbird to my laptop
 - [13076](https://tbpro.zendesk.com/agent/tickets/13076) · [new] · 2026-12-20T07:33 · Invitation email sent November 4 not working. I did not start sign up
+- [13079](https://tbpro.zendesk.com/agent/tickets/13079) · [new] · 2026-12-20T09:38 · forgotten password
 
 ## Solved — last 24h
 
