@@ -1,6 +1,6 @@
 # Thundermail — Flight 8 Live Report · 2026-12-21
 
-_Updated: **2026-12-21 02:17 ET** · refreshes hourly_  
+_Updated: **2026-12-21 03:21 ET** · refreshes hourly_  
 _24h window: 2026-12-20T16:00 → 2026-12-21T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
@@ -489,7 +489,7 @@ Do I need this?  Cost too high.  In nursing home.  0 income._
 
 ## Refund & cancellation tickets (last 24h) — 1
 
-- [13108](https://tbpro.zendesk.com/agent/tickets/13108) · [new] · _Cancellation of Thunderbird Pro Services and Request for Full Refund (14-Day Withdrawal Period)_
+- [13108](https://tbpro.zendesk.com/agent/tickets/13108) · [open] · _Cancellation of Thunderbird Pro Services and Request for Full Refund (14-Day Withdrawal Period)_
   > Juergen Petschick-Sieg [email] Thunderbird Technologies Corporation. Customer Support / Billing Department Dear [name] or Madam, I hereby cancel my contract for Thunderbird Pro Services and declare my withdrawal from…
 
 ## New ideas on FeatureOS
@@ -504,9 +504,9 @@ Do I need this?  Cost too high.  In nursing home.  0 income._
 - **closed**: 1597
 - **solved**: 70
 - **pending**: 45
-- **open**: 29
+- **open**: 30
 - **hold**: 27
-- **new**: 19
+- **new**: 18
 
 ## Service (cumulative)
 
@@ -604,7 +604,7 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - [13097](https://tbpro.zendesk.com/agent/tickets/13097) · [new] · 2026-12-20T21:14 · Thundermail login
 - [13104](https://tbpro.zendesk.com/agent/tickets/13104) · [open] · 2026-12-21T03:50 · app passwords
 - [13107](https://tbpro.zendesk.com/agent/tickets/13107) · [new] · 2026-12-21T06:29 · thundermail not accessible
-- [13108](https://tbpro.zendesk.com/agent/tickets/13108) · [new] · 2026-12-21T07:04 · Cancellation of Thunderbird Pro Services and Request for Full Refund (14-Day Withdrawal Period)
+- [13108](https://tbpro.zendesk.com/agent/tickets/13108) · [open] · 2026-12-21T07:04 · Cancellation of Thunderbird Pro Services and Request for Full Refund (14-Day Withdrawal Period)
 
 ## Solved — last 24h
 
