@@ -1,25 +1,26 @@
 # Thundermail — Flight 8 Live Report · 2026-12-21
 
-_Updated: **2026-12-21 13:17 ET** · refreshes hourly_  
+_Updated: **2026-12-21 14:12 ET** · refreshes hourly_  
 _24h window: 2026-12-20T16:00 → 2026-12-21T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
 
-Flight 8 is **day 134** of rollout — **35,000 invitees**, **1796 tickets** so far (5.1% contact rate). CSAT since launch: **94%**. Top theme: **Aliases**. **27 known problem(s)** being tracked.
+Flight 8 is **day 134** of rollout — **35,000 invitees**, **1798 tickets** so far (5.1% contact rate). CSAT since launch: **94%**. Top theme: **Aliases**. **27 known problem(s)** being tracked.
 
 ## At a glance
 
-- **13** new tickets in last 24h · **29** solved in last 24h
-- **1796** tickets total since launch · contact rate **5%** of 35000 invitees
+- **15** new tickets in last 24h · **33** solved in last 24h
+- **1798** tickets total since launch · contact rate **5%** of 35000 invitees
 - **CSAT (24h)**: 75%  (3 good / 1 bad)
 - **CSAT (since launch)**: 94%  (307 good / 21 bad)
 - **New FeatureOS ideas (24h)**: 2 · **since launch**: 100
-- **Median AHT**: 174.4h · mean 224.2h (proxy: updated_at − created_at, 69 solved tickets)
+- **Median AHT**: 176.4h · mean 225.7h (proxy: updated_at − created_at, 70 solved tickets)
 
 ## 🔎 Emerging patterns to investigate
 
 _Phrases appearing in 24h tickets at significantly above-baseline rates. If a row points at multiple new tickets and the phrase doesn't match an existing known problem, it's a candidate for a new one._
 
+- **"address book"** — 2 tickets in 24h (26.6× baseline; baseline 10 cum) — [#13129](https://tbpro.zendesk.com/agent/tickets/13129), [#13133](https://tbpro.zendesk.com/agent/tickets/13133)
 - **"cancel subscription"** — 2 tickets in 24h (6.5× baseline; baseline 41 cum) — [#13113](https://tbpro.zendesk.com/agent/tickets/13113), [#13125](https://tbpro.zendesk.com/agent/tickets/13125)
 
 ## Known problems — 27 problem(s), 251 incident(s)
@@ -514,17 +515,17 @@ Do I need this?  Cost too high.  In nursing home.  0 income._
 
 ## Status breakdown (cumulative)
 
-- **closed**: 1601
-- **solved**: 69
-- **pending**: 56
+- **closed**: 1602
+- **solved**: 70
+- **pending**: 50
 - **hold**: 29
-- **open**: 21
-- **new**: 20
+- **open**: 25
+- **new**: 22
 
 ## Service (cumulative)
 
-- **Account Hub**: 994
-- **Thundermail**: 661
+- **Account Hub**: 995
+- **Thundermail**: 662
 - **Send**: 40
 - **Appointment**: 22
 
@@ -624,6 +625,16 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - **[#13097](https://tbpro.zendesk.com/agent/tickets/13097)** · Thundermail login
   > some weeks ago I subscribed for thundermail under either [email] or [email] but I unfornunatly cannot login Could you please send me a new invitation
 
+### Custom domain / DKIM / DNS — 1 tickets
+
+- **[#13133](https://tbpro.zendesk.com/agent/tickets/13133)** · carddav and caldav services
+  > For users with their own domain, there are two suggested dns records for caldav and carddav. I have an Ubuntu pc, and also an imac and iphone. Because I have some apple products,…
+
+### Privacy / data / jurisdiction concerns — 1 tickets
+
+- **[#13131](https://tbpro.zendesk.com/agent/tickets/13131)** · Delete Account
+  > Hi [name] delete this account ([email]). I decided to go in a different direction for email.
+
 ### Webmail — 1 tickets
 
 - **[#13129](https://tbpro.zendesk.com/agent/tickets/13129)** · Contact "Custom 1–4" fields entered in Thunderbird are not saved to the Thundermail account
@@ -654,6 +665,8 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - [13127](https://tbpro.zendesk.com/agent/tickets/13127) · [new] · 2026-12-21T16:40 · Cannot find the 'down arrow' to attach via 'send' 
 - [13129](https://tbpro.zendesk.com/agent/tickets/13129) · [new] · 2026-12-21T17:19 · Contact "Custom 1–4" fields entered in Thunderbird are not saved to the Thundermail account
 - [13130](https://tbpro.zendesk.com/agent/tickets/13130) · [new] · 2026-12-21T17:27 · different passwords?
+- [13131](https://tbpro.zendesk.com/agent/tickets/13131) · [new] · 2026-12-21T18:44 · Delete Account
+- [13133](https://tbpro.zendesk.com/agent/tickets/13133) · [new] · 2026-12-21T18:51 · carddav and caldav services
 
 ## Solved — last 24h
 
@@ -686,6 +699,10 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - · [12738](https://tbpro.zendesk.com/agent/tickets/12738) · 2026-12-21T18:02 · je ne voit pas mes émails
 - · [12697](https://tbpro.zendesk.com/agent/tickets/12697) · 2026-12-21T18:02 · invitation email
 - · [12888](https://tbpro.zendesk.com/agent/tickets/12888) · 2026-12-21T18:02 · kan Thunderbird niet meer openen op mijn PC maar wel nog op tablet en laptop 
+- · [12703](https://tbpro.zendesk.com/agent/tickets/12703) · 2026-12-21T19:02 · Re: Multiple accounts: still need help?
+- · [12518](https://tbpro.zendesk.com/agent/tickets/12518) · 2026-12-21T19:02 · Domain Move
+- · [12816](https://tbpro.zendesk.com/agent/tickets/12816) · 2026-12-21T19:02 · Thunderbird should only open to emails
+- · [12354](https://tbpro.zendesk.com/agent/tickets/12354) · 2026-12-21T19:02 · new user experience
 
 ---
 _**Legend:** 🔎 emerging pattern · 🔧 open GitHub issue · ✅ closed GitHub issue · 🔗 linked issue · 👍 positive CSAT · 👎 negative CSAT_
