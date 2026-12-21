@@ -1,6 +1,6 @@
 # Thundermail — Flight 8 Live Report · 2026-12-21
 
-_Updated: **2026-12-21 14:12 ET** · refreshes hourly_  
+_Updated: **2026-12-21 15:15 ET** · refreshes hourly_  
 _24h window: 2026-12-20T16:00 → 2026-12-21T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
@@ -9,12 +9,12 @@ Flight 8 is **day 134** of rollout — **35,000 invitees**, **1798 tickets** so 
 
 ## At a glance
 
-- **15** new tickets in last 24h · **33** solved in last 24h
+- **15** new tickets in last 24h · **35** solved in last 24h
 - **1798** tickets total since launch · contact rate **5%** of 35000 invitees
-- **CSAT (24h)**: 75%  (3 good / 1 bad)
-- **CSAT (since launch)**: 94%  (307 good / 21 bad)
+- **CSAT (24h)**: 86%  (6 good / 1 bad)
+- **CSAT (since launch)**: 94%  (308 good / 21 bad)
 - **New FeatureOS ideas (24h)**: 2 · **since launch**: 100
-- **Median AHT**: 176.4h · mean 225.7h (proxy: updated_at − created_at, 70 solved tickets)
+- **Median AHT**: 176.4h · mean 227.6h (proxy: updated_at − created_at, 68 solved tickets)
 
 ## 🔎 Emerging patterns to investigate
 
@@ -345,7 +345,7 @@ _Phrases appearing in 24h tickets at significantly above-baseline rates. If a ro
 - ✅ GitHub: [thunderbird/thunderbird-accounts#1517](https://github.com/thunderbird/thunderbird-accounts/issues/1517) · _Stalwart 0.16 regression: Sending from an address covered only by a catch-all fa_
 - 3 incident(s):
   - [#12031](https://tbpro.zendesk.com/agent/tickets/12031) · [closed] · 2026-12-01 · _Catch-all SMTP sending fails_
-  - [#12521](https://tbpro.zendesk.com/agent/tickets/12521) · [solved] · 2026-12-10 · _can't send email_
+  - [#12521](https://tbpro.zendesk.com/agent/tickets/12521) · [closed] · 2026-12-10 · _can't send email_
   - [#12543](https://tbpro.zendesk.com/agent/tickets/12543) · [solved] · 2026-12-11 · _Cannot send from my Catch-All alias anymore_
 
 ### [#12102](https://tbpro.zendesk.com/agent/tickets/12102) · [hold] · [stormbox/81] Webmail users can 'see' previously logged in Thundermail account
@@ -515,17 +515,17 @@ Do I need this?  Cost too high.  In nursing home.  0 income._
 
 ## Status breakdown (cumulative)
 
-- **closed**: 1602
-- **solved**: 70
-- **pending**: 50
+- **closed**: 1605
+- **solved**: 68
+- **pending**: 51
 - **hold**: 29
-- **open**: 25
+- **open**: 23
 - **new**: 22
 
 ## Service (cumulative)
 
-- **Account Hub**: 995
-- **Thundermail**: 662
+- **Account Hub**: 996
+- **Thundermail**: 661
 - **Send**: 40
 - **Appointment**: 22
 
@@ -533,10 +533,10 @@ Do I need this?  Cost too high.  In nursing home.  0 income._
 
 _How the user arrived (why) and how we resolved it (how) — agent-assigned per ticket._
 
-- **curious** + **explained**: 337
+- **curious** + **explained**: 338
 - **change request** + **actioned**: 235
 - **blocked** + **explained**: 148
-- **confused** + **explained**: 147
+- **confused** + **explained**: 146
 - **confused** + **redirected**: 99
 - **curious** + **informed**: 95
 - **confused** + **informed**: 83
@@ -546,8 +546,8 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - **request** + **redirected**: 58
 - **concerned** + **explained**: 42
 - **blocked** + **informed**: 37
+- **change request** + **explained**: 21
 - **confused** + **—**: 21
-- **change request** + **explained**: 20
 - **concerned** + **investigated**: 16
 - **blocked** + **—**: 15
 - **concerned** + **—**: 13
@@ -696,13 +696,15 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - · [12764](https://tbpro.zendesk.com/agent/tickets/12764) · 2026-12-21T17:02 · Subscription Currency
 - · [12555](https://tbpro.zendesk.com/agent/tickets/12555) · 2026-12-21T17:45 · When, How much
 - · [13029](https://tbpro.zendesk.com/agent/tickets/13029) · 2026-12-21T17:53 · Early Bird Feedback & Complete Engineering Report: Migrating a 25-Year / 10.3+ GB Thunderbird Archiv
-- · [12738](https://tbpro.zendesk.com/agent/tickets/12738) · 2026-12-21T18:02 · je ne voit pas mes émails
 - · [12697](https://tbpro.zendesk.com/agent/tickets/12697) · 2026-12-21T18:02 · invitation email
 - · [12888](https://tbpro.zendesk.com/agent/tickets/12888) · 2026-12-21T18:02 · kan Thunderbird niet meer openen op mijn PC maar wel nog op tablet en laptop 
 - · [12703](https://tbpro.zendesk.com/agent/tickets/12703) · 2026-12-21T19:02 · Re: Multiple accounts: still need help?
 - · [12518](https://tbpro.zendesk.com/agent/tickets/12518) · 2026-12-21T19:02 · Domain Move
 - · [12816](https://tbpro.zendesk.com/agent/tickets/12816) · 2026-12-21T19:02 · Thunderbird should only open to emails
 - · [12354](https://tbpro.zendesk.com/agent/tickets/12354) · 2026-12-21T19:02 · new user experience
+- 👍 [12738](https://tbpro.zendesk.com/agent/tickets/12738) · 2026-12-21T19:21 · je ne voit pas mes émails
+- · [12753](https://tbpro.zendesk.com/agent/tickets/12753) · 2026-12-21T20:01 · Disappointed in capabilities of Thundermail Pro
+- · [12889](https://tbpro.zendesk.com/agent/tickets/12889) · 2026-12-21T20:01 · Can i pay month not year ?
 
 ---
 _**Legend:** 🔎 emerging pattern · 🔧 open GitHub issue · ✅ closed GitHub issue · 🔗 linked issue · 👍 positive CSAT · 👎 negative CSAT_
