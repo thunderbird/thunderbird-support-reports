@@ -1,16 +1,16 @@
 # Thundermail — Flight 8 Live Report · 2026-12-21
 
-_Updated: **2026-12-21 06:15 ET** · refreshes hourly_  
+_Updated: **2026-12-21 07:20 ET** · refreshes hourly_  
 _24h window: 2026-12-20T16:00 → 2026-12-21T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
 
-Flight 8 is **day 134** of rollout — **35,000 invitees**, **1789 tickets** so far (5.1% contact rate). CSAT since launch: **94%**. Top theme: **Aliases**. **27 known problem(s)** being tracked.
+Flight 8 is **day 134** of rollout — **35,000 invitees**, **1790 tickets** so far (5.1% contact rate). CSAT since launch: **94%**. Top theme: **Aliases**. **27 known problem(s)** being tracked.
 
 ## At a glance
 
-- **6** new tickets in last 24h · **22** solved in last 24h
-- **1789** tickets total since launch · contact rate **5%** of 35000 invitees
+- **7** new tickets in last 24h · **22** solved in last 24h
+- **1790** tickets total since launch · contact rate **5%** of 35000 invitees
 - **CSAT (24h)**: 75%  (3 good / 1 bad)
 - **CSAT (since launch)**: 94%  (307 good / 21 bad)
 - **New FeatureOS ideas (24h)**: 1 · **since launch**: 100
@@ -508,7 +508,7 @@ Do I need this?  Cost too high.  In nursing home.  0 income._
 - **pending**: 45
 - **open**: 30
 - **hold**: 27
-- **new**: 20
+- **new**: 21
 
 ## Service (cumulative)
 
@@ -584,6 +584,15 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 
 ## Tickets in last 24h — by theme
 
+### Other / uncategorized — 3 tickets
+
+- **[#13118](https://tbpro.zendesk.com/agent/tickets/13118)** · Anmeldung für Thunderbird eMail
+  > Ich habe keine Thunderbird eMail-Adresse und benötige sie auch nicht. Wozu soll ich mich dann anmelöden?
+- **[#13107](https://tbpro.zendesk.com/agent/tickets/13107)** · thundermail not accessible
+  > NetworkError when attempting to fetch resource. I can not access my mails from the webgui
+- **[#13104](https://tbpro.zendesk.com/agent/tickets/13104)** · app passwords
+  > Users should be able to choose their own app password instead of being required to accept an impossible to remember string of random letters and digits. I like to try Thundermail…
+
 ### Subscription / billing / refund / cancel — 3 tickets
 
 - **[#13115](https://tbpro.zendesk.com/agent/tickets/13115)** · recording of payement information
@@ -592,13 +601,6 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
   > Hi team, Sorry to ask, but I didn't realise that you do not offer separate mail accounts. May I please cancel my subscription and get a refund please? My apologies, my bad, I did…
 - **[#13108](https://tbpro.zendesk.com/agent/tickets/13108)** · Cancellation of Thunderbird Pro Services and Request for Full Refund (14-Day Withdrawal Period)
   > Juergen Petschick-Sieg [email] Thunderbird Technologies Corporation. Customer Support / Billing Department Dear [name] or Madam, I hereby cancel my contract for Thunderbird Pro…
-
-### Other / uncategorized — 2 tickets
-
-- **[#13107](https://tbpro.zendesk.com/agent/tickets/13107)** · thundermail not accessible
-  > NetworkError when attempting to fetch resource. I can not access my mails from the webgui
-- **[#13104](https://tbpro.zendesk.com/agent/tickets/13104)** · app passwords
-  > Users should be able to choose their own app password instead of being required to accept an impossible to remember string of random letters and digits. I like to try Thundermail…
 
 ### Account access issues — 1 tickets
 
@@ -613,6 +615,7 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - [13108](https://tbpro.zendesk.com/agent/tickets/13108) · [open] · 2026-12-21T07:04 · Cancellation of Thunderbird Pro Services and Request for Full Refund (14-Day Withdrawal Period)
 - [13113](https://tbpro.zendesk.com/agent/tickets/13113) · [new] · 2026-12-21T08:30 · Cancel subscription
 - [13115](https://tbpro.zendesk.com/agent/tickets/13115) · [new] · 2026-12-21T09:43 · recording of payement information
+- [13118](https://tbpro.zendesk.com/agent/tickets/13118) · [new] · 2026-12-21T12:10 · Anmeldung für Thunderbird eMail
 
 ## Solved — last 24h
 
