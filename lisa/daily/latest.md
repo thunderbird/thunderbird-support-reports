@@ -1,20 +1,20 @@
 # Thundermail — Flight 8 Live Report · 2026-12-21
 
-_Updated: **2026-12-21 12:13 ET** · refreshes hourly_  
+_Updated: **2026-12-21 13:17 ET** · refreshes hourly_  
 _24h window: 2026-12-20T16:00 → 2026-12-21T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
 
-Flight 8 is **day 134** of rollout — **35,000 invitees**, **1794 tickets** so far (5.1% contact rate). CSAT since launch: **94%**. Top theme: **Aliases**. **27 known problem(s)** being tracked.
+Flight 8 is **day 134** of rollout — **35,000 invitees**, **1796 tickets** so far (5.1% contact rate). CSAT since launch: **94%**. Top theme: **Aliases**. **27 known problem(s)** being tracked.
 
 ## At a glance
 
-- **11** new tickets in last 24h · **24** solved in last 24h
-- **1794** tickets total since launch · contact rate **5%** of 35000 invitees
+- **13** new tickets in last 24h · **29** solved in last 24h
+- **1796** tickets total since launch · contact rate **5%** of 35000 invitees
 - **CSAT (24h)**: 75%  (3 good / 1 bad)
 - **CSAT (since launch)**: 94%  (307 good / 21 bad)
 - **New FeatureOS ideas (24h)**: 2 · **since launch**: 100
-- **Median AHT**: 173.7h · mean 222.4h (proxy: updated_at − created_at, 69 solved tickets)
+- **Median AHT**: 174.4h · mean 224.2h (proxy: updated_at − created_at, 69 solved tickets)
 
 ## 🔎 Emerging patterns to investigate
 
@@ -514,17 +514,17 @@ Do I need this?  Cost too high.  In nursing home.  0 income._
 
 ## Status breakdown (cumulative)
 
-- **closed**: 1599
+- **closed**: 1601
 - **solved**: 69
-- **pending**: 55
-- **hold**: 28
-- **open**: 24
-- **new**: 19
+- **pending**: 56
+- **hold**: 29
+- **open**: 21
+- **new**: 20
 
 ## Service (cumulative)
 
 - **Account Hub**: 994
-- **Thundermail**: 659
+- **Thundermail**: 661
 - **Send**: 40
 - **Appointment**: 22
 
@@ -532,7 +532,7 @@ Do I need this?  Cost too high.  In nursing home.  0 income._
 
 _How the user arrived (why) and how we resolved it (how) — agent-assigned per ticket._
 
-- **curious** + **explained**: 336
+- **curious** + **explained**: 337
 - **change request** + **actioned**: 235
 - **blocked** + **explained**: 148
 - **confused** + **explained**: 147
@@ -553,9 +553,9 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - **request** + **explained**: 13
 - **blocked** + **actioned**: 12
 - **telling us** + **explained**: 11
+- **concerned** + **escalated**: 11
 - **confused** + **investigated**: 11
 - **concerned** + **informed**: 10
-- **concerned** + **escalated**: 10
 - **curious** + **investigated**: 8
 - **curious** + **—**: 7
 - **request** + **actioned**: 7
@@ -617,15 +617,22 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - **[#13104](https://tbpro.zendesk.com/agent/tickets/13104)** · app passwords
   > Users should be able to choose their own app password instead of being required to accept an impossible to remember string of random letters and digits. I like to try Thundermail…
 
+### Account access issues — 2 tickets
+
+- **[#13130](https://tbpro.zendesk.com/agent/tickets/13130)** · different passwords?
+  > I have 2 thundermail addresses, [email] and [email] It seems the passwords are different and I can't access my machinewhisperer account. Can you please send a password reset link…
+- **[#13097](https://tbpro.zendesk.com/agent/tickets/13097)** · Thundermail login
+  > some weeks ago I subscribed for thundermail under either [email] or [email] but I unfornunatly cannot login Could you please send me a new invitation
+
+### Webmail — 1 tickets
+
+- **[#13129](https://tbpro.zendesk.com/agent/tickets/13129)** · Contact "Custom 1–4" fields entered in Thunderbird are not saved to the Thundermail account
+  > Summary Values entered in a contact's Custom 1–4 fields in Thunderbird never appear on the Thundermail server. The contact syncs and its other fields arrive, but the custom values…
+
 ### App setup / configuration — 1 tickets
 
 - **[#13127](https://tbpro.zendesk.com/agent/tickets/13127)** · Cannot find the 'down arrow' to attach via 'send' 
   > I'd like to send large files via emails. The guide mentions a down arrow beside the attach button but there is none. I have setup encryption and backed up my key but it's still…
-
-### Account access issues — 1 tickets
-
-- **[#13097](https://tbpro.zendesk.com/agent/tickets/13097)** · Thundermail login
-  > some weeks ago I subscribed for thundermail under either [email] or [email] but I unfornunatly cannot login Could you please send me a new invitation
 
 ### Aliases — 1 tickets
 
@@ -645,6 +652,8 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - [13120](https://tbpro.zendesk.com/agent/tickets/13120) · [pending] · 2026-12-21T13:02 · Migration from Proton
 - [13125](https://tbpro.zendesk.com/agent/tickets/13125) · [new] · 2026-12-21T15:13 · Cancellation
 - [13127](https://tbpro.zendesk.com/agent/tickets/13127) · [new] · 2026-12-21T16:40 · Cannot find the 'down arrow' to attach via 'send' 
+- [13129](https://tbpro.zendesk.com/agent/tickets/13129) · [new] · 2026-12-21T17:19 · Contact "Custom 1–4" fields entered in Thunderbird are not saved to the Thundermail account
+- [13130](https://tbpro.zendesk.com/agent/tickets/13130) · [new] · 2026-12-21T17:27 · different passwords?
 
 ## Solved — last 24h
 
@@ -672,6 +681,11 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - · [12584](https://tbpro.zendesk.com/agent/tickets/12584) · 2026-12-21T05:01 · Archiving Calendar Events
 - · [12791](https://tbpro.zendesk.com/agent/tickets/12791) · 2026-12-21T16:01 · Invite friends and family?
 - · [12764](https://tbpro.zendesk.com/agent/tickets/12764) · 2026-12-21T17:02 · Subscription Currency
+- · [12555](https://tbpro.zendesk.com/agent/tickets/12555) · 2026-12-21T17:45 · When, How much
+- · [13029](https://tbpro.zendesk.com/agent/tickets/13029) · 2026-12-21T17:53 · Early Bird Feedback & Complete Engineering Report: Migrating a 25-Year / 10.3+ GB Thunderbird Archiv
+- · [12738](https://tbpro.zendesk.com/agent/tickets/12738) · 2026-12-21T18:02 · je ne voit pas mes émails
+- · [12697](https://tbpro.zendesk.com/agent/tickets/12697) · 2026-12-21T18:02 · invitation email
+- · [12888](https://tbpro.zendesk.com/agent/tickets/12888) · 2026-12-21T18:02 · kan Thunderbird niet meer openen op mijn PC maar wel nog op tablet en laptop 
 
 ---
 _**Legend:** 🔎 emerging pattern · 🔧 open GitHub issue · ✅ closed GitHub issue · 🔗 linked issue · 👍 positive CSAT · 👎 negative CSAT_
