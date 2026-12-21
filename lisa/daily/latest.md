@@ -1,6 +1,6 @@
 # Thundermail — Flight 8 Live Report · 2026-12-21
 
-_Updated: **2026-12-21 15:15 ET** · refreshes hourly_  
+_Updated: **2026-12-21 16:14 ET** · refreshes hourly_  
 _24h window: 2026-12-20T16:00 → 2026-12-21T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
@@ -14,7 +14,7 @@ Flight 8 is **day 134** of rollout — **35,000 invitees**, **1798 tickets** so 
 - **CSAT (24h)**: 86%  (6 good / 1 bad)
 - **CSAT (since launch)**: 94%  (308 good / 21 bad)
 - **New FeatureOS ideas (24h)**: 2 · **since launch**: 100
-- **Median AHT**: 176.4h · mean 227.6h (proxy: updated_at − created_at, 68 solved tickets)
+- **Median AHT**: 173.6h · mean 225.4h (proxy: updated_at − created_at, 67 solved tickets)
 
 ## 🔎 Emerging patterns to investigate
 
@@ -23,7 +23,7 @@ _Phrases appearing in 24h tickets at significantly above-baseline rates. If a ro
 - **"address book"** — 2 tickets in 24h (26.6× baseline; baseline 10 cum) — [#13129](https://tbpro.zendesk.com/agent/tickets/13129), [#13133](https://tbpro.zendesk.com/agent/tickets/13133)
 - **"cancel subscription"** — 2 tickets in 24h (6.5× baseline; baseline 41 cum) — [#13113](https://tbpro.zendesk.com/agent/tickets/13113), [#13125](https://tbpro.zendesk.com/agent/tickets/13125)
 
-## Known problems — 27 problem(s), 251 incident(s)
+## Known problems — 27 problem(s), 254 incident(s)
 
 ### [#6712](https://tbpro.zendesk.com/agent/tickets/6712) · [hold] · [Tracker] Who did we have to manually verify email for?
 - 🔧 GitHub: [thunderbird/mailstrom#255](https://github.com/thunderbird/mailstrom/issues/255) · _Reach out to Mailfence to delist our sending IPs_
@@ -43,7 +43,7 @@ _Phrases appearing in 24h tickets at significantly above-baseline rates. If a ro
   - [#7714](https://tbpro.zendesk.com/agent/tickets/7714) · [closed] · 2026-08-17 · _Unable to Send From Custom Domain in Thundermail Webmail_
 
 ### [#7053](https://tbpro.zendesk.com/agent/tickets/7053) · [hold] · [Tracker] Account refunded and canceled, purge queue
-- 175 incident(s):
+- 178 incident(s):
   - [#7558](https://tbpro.zendesk.com/agent/tickets/7558) · [closed] · 2026-08-10 · _Delete Account and Refund Request_
   - [#7572](https://tbpro.zendesk.com/agent/tickets/7572) · [closed] · 2026-08-10 · _Refund request_
   - [#7580](https://tbpro.zendesk.com/agent/tickets/7580) · [closed] · 2026-08-10 · _Refund and account deletion_
@@ -218,7 +218,10 @@ _Phrases appearing in 24h tickets at significantly above-baseline rates. If a ro
   - [#12961](https://tbpro.zendesk.com/agent/tickets/12961) · [solved] · 2026-12-17 · _Account closure_
   - [#12974](https://tbpro.zendesk.com/agent/tickets/12974) · [pending] · 2026-12-17 · _Need to change root name due to recent discovery of extremely negative connotation_
   - [#12983](https://tbpro.zendesk.com/agent/tickets/12983) · [pending] · 2026-12-18 · _Refund_
+  - [#13090](https://tbpro.zendesk.com/agent/tickets/13090) · [pending] · 2026-12-20 · _Refund request_
+  - [#13096](https://tbpro.zendesk.com/agent/tickets/13096) · [pending] · 2026-12-20 · _Cancel and Refund Subscription_
   - [#13108](https://tbpro.zendesk.com/agent/tickets/13108) · [pending] · 2026-12-21 · _Cancellation of Thunderbird Pro Services and Request for Full Refund (14-Day Withdrawal Period)_
+  - [#13113](https://tbpro.zendesk.com/agent/tickets/13113) · [pending] · 2026-12-21 · _Cancel subscription_
 
 ### [#8686](https://tbpro.zendesk.com/agent/tickets/8686) · [closed] · [stormbox/131] Aliases are not tied to JMAP identities
 - ✅ GitHub: [thunderbird/stormbox#131](https://github.com/thunderbird/stormbox/issues/131) · _Aliases are not tied to JMAP identities_
@@ -499,9 +502,9 @@ Do I need this?  Cost too high.  In nursing home.  0 income._
 
 - [13108](https://tbpro.zendesk.com/agent/tickets/13108) · [pending] · _Cancellation of Thunderbird Pro Services and Request for Full Refund (14-Day Withdrawal Period)_
   > Juergen Petschick-Sieg [email] Thunderbird Technologies Corporation. Customer Support / Billing Department Dear [name] or Madam, I hereby cancel my contract for Thunderbird Pro Services and declare my withdrawal from…
-- [13113](https://tbpro.zendesk.com/agent/tickets/13113) · [new] · _Cancel subscription_
+- [13113](https://tbpro.zendesk.com/agent/tickets/13113) · [pending] · _Cancel subscription_
   > Hi team, Sorry to ask, but I didn't realise that you do not offer separate mail accounts. May I please cancel my subscription and get a refund please? My apologies, my bad, I did not do the proper research of the…
-- [13125](https://tbpro.zendesk.com/agent/tickets/13125) · [new] · _Cancellation_
+- [13125](https://tbpro.zendesk.com/agent/tickets/13125) · [open] · _Cancellation_
   > Hi. I am newly retired and have quickly realized that I don't need Thundermail/ThunderbirdPro after signing up for the account. I did cancel my subscription for Thunderbird Pro and received confirmation from Paddle. I…
 
 ## New ideas on FeatureOS
@@ -515,12 +518,12 @@ Do I need this?  Cost too high.  In nursing home.  0 income._
 
 ## Status breakdown (cumulative)
 
-- **closed**: 1605
-- **solved**: 68
-- **pending**: 51
-- **hold**: 29
-- **open**: 23
-- **new**: 22
+- **closed**: 1608
+- **solved**: 67
+- **pending**: 54
+- **hold**: 28
+- **open**: 24
+- **new**: 17
 
 ## Service (cumulative)
 
@@ -534,9 +537,9 @@ Do I need this?  Cost too high.  In nursing home.  0 income._
 _How the user arrived (why) and how we resolved it (how) — agent-assigned per ticket._
 
 - **curious** + **explained**: 338
-- **change request** + **actioned**: 235
-- **blocked** + **explained**: 148
-- **confused** + **explained**: 146
+- **change request** + **actioned**: 238
+- **blocked** + **explained**: 149
+- **confused** + **explained**: 147
 - **confused** + **redirected**: 99
 - **curious** + **informed**: 95
 - **confused** + **informed**: 83
@@ -563,13 +566,13 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - **curious** + **actioned**: 6
 - **request** + **informed**: 6
 - **curious** + **n/a**: 5
+- **change request** + **investigated**: 5
 - **change request** + **escalated**: 5
 - **telling us** + **n/a**: 5
 - **telling us** + **—**: 5
 - **change request** + **informed**: 5
 - **curious** + **escalated**: 4
 - **other** + **n/a**: 4
-- **change request** + **investigated**: 4
 - **curious** + **redirected**: 4
 - **blocked** + **n/a**: 4
 - **confused** + **n/a**: 4
@@ -604,7 +607,7 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
   > I am looking for a family plan type thing. Currently our email is hosted at Dreamhost with my existing hosting plan. Our emails are all [email] (mine is [email]). I just can't…
 - **[#13115](https://tbpro.zendesk.com/agent/tickets/13115)** · recording of payement information
   > I did not consent to the saving of my payment information, there was not option to opt out (or I did not see it even though I look for it). I do not know PADDLE and I do not…
-- **[#13113](https://tbpro.zendesk.com/agent/tickets/13113)** · Cancel subscription
+- **[#13113](https://tbpro.zendesk.com/agent/tickets/13113)** · Cancel subscription — why: **change request** · how: **actioned**
   > Hi team, Sorry to ask, but I didn't realise that you do not offer separate mail accounts. May I please cancel my subscription and get a refund please? My apologies, my bad, I did…
 - **[#13108](https://tbpro.zendesk.com/agent/tickets/13108)** · Cancellation of Thunderbird Pro Services and Request for Full Refund (14-Day Withdrawal Period) — why: **change request** · how: **actioned**
   > Juergen Petschick-Sieg [email] Thunderbird Technologies Corporation. Customer Support / Billing Department Dear [name] or Madam, I hereby cancel my contract for Thunderbird Pro…
@@ -656,12 +659,12 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - [13104](https://tbpro.zendesk.com/agent/tickets/13104) · [open] · 2026-12-21T03:50 · app passwords
 - [13107](https://tbpro.zendesk.com/agent/tickets/13107) · [new] · 2026-12-21T06:29 · thundermail not accessible
 - [13108](https://tbpro.zendesk.com/agent/tickets/13108) · [pending] · 2026-12-21T07:04 · Cancellation of Thunderbird Pro Services and Request for Full Refund (14-Day Withdrawal Period)
-- [13113](https://tbpro.zendesk.com/agent/tickets/13113) · [new] · 2026-12-21T08:30 · Cancel subscription
+- [13113](https://tbpro.zendesk.com/agent/tickets/13113) · [pending] · 2026-12-21T08:30 · Cancel subscription
 - [13115](https://tbpro.zendesk.com/agent/tickets/13115) · [new] · 2026-12-21T09:43 · recording of payement information
 - [13118](https://tbpro.zendesk.com/agent/tickets/13118) · [new] · 2026-12-21T12:10 · Anmeldung für Thunderbird eMail
 - [13119](https://tbpro.zendesk.com/agent/tickets/13119) · [new] · 2026-12-21T12:46 · Price for additional domains
 - [13120](https://tbpro.zendesk.com/agent/tickets/13120) · [pending] · 2026-12-21T13:02 · Migration from Proton
-- [13125](https://tbpro.zendesk.com/agent/tickets/13125) · [new] · 2026-12-21T15:13 · Cancellation
+- [13125](https://tbpro.zendesk.com/agent/tickets/13125) · [open] · 2026-12-21T15:13 · Cancellation
 - [13127](https://tbpro.zendesk.com/agent/tickets/13127) · [new] · 2026-12-21T16:40 · Cannot find the 'down arrow' to attach via 'send' 
 - [13129](https://tbpro.zendesk.com/agent/tickets/13129) · [new] · 2026-12-21T17:19 · Contact "Custom 1–4" fields entered in Thunderbird are not saved to the Thundermail account
 - [13130](https://tbpro.zendesk.com/agent/tickets/13130) · [new] · 2026-12-21T17:27 · different passwords?
