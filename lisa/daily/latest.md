@@ -1,20 +1,26 @@
 # Thundermail — Flight 8 Live Report · 2026-12-21
 
-_Updated: **2026-12-21 09:16 ET** · refreshes hourly_  
+_Updated: **2026-12-21 10:14 ET** · refreshes hourly_  
 _24h window: 2026-12-20T16:00 → 2026-12-21T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
 
-Flight 8 is **day 134** of rollout — **35,000 invitees**, **1792 tickets** so far (5.1% contact rate). CSAT since launch: **94%**. Top theme: **Aliases**. **27 known problem(s)** being tracked.
+Flight 8 is **day 134** of rollout — **35,000 invitees**, **1793 tickets** so far (5.1% contact rate). CSAT since launch: **94%**. Top theme: **Aliases**. **27 known problem(s)** being tracked.
 
 ## At a glance
 
-- **9** new tickets in last 24h · **22** solved in last 24h
-- **1792** tickets total since launch · contact rate **5%** of 35000 invitees
+- **10** new tickets in last 24h · **22** solved in last 24h
+- **1793** tickets total since launch · contact rate **5%** of 35000 invitees
 - **CSAT (24h)**: 75%  (3 good / 1 bad)
 - **CSAT (since launch)**: 94%  (307 good / 21 bad)
-- **New FeatureOS ideas (24h)**: 1 · **since launch**: 100
+- **New FeatureOS ideas (24h)**: 2 · **since launch**: 100
 - **Median AHT**: 173.6h · mean 221.2h (proxy: updated_at − created_at, 70 solved tickets)
+
+## 🔎 Emerging patterns to investigate
+
+_Phrases appearing in 24h tickets at significantly above-baseline rates. If a row points at multiple new tickets and the phrase doesn't match an existing known problem, it's a candidate for a new one._
+
+- **"cancel subscription"** — 2 tickets in 24h (6.5× baseline; baseline 41 cum) — [#13113](https://tbpro.zendesk.com/agent/tickets/13113), [#13125](https://tbpro.zendesk.com/agent/tickets/13125)
 
 ## Known problems — 27 problem(s), 250 incident(s)
 
@@ -487,17 +493,21 @@ Herb Lippe
   - Reason: **I'm still waiting for a response** · Comment: _Hi,
 Do I need this?  Cost too high.  In nursing home.  0 income._
 
-## Refund & cancellation tickets (last 24h) — 2
+## Refund & cancellation tickets (last 24h) — 3
 
 - [13108](https://tbpro.zendesk.com/agent/tickets/13108) · [open] · _Cancellation of Thunderbird Pro Services and Request for Full Refund (14-Day Withdrawal Period)_
   > Juergen Petschick-Sieg [email] Thunderbird Technologies Corporation. Customer Support / Billing Department Dear [name] or Madam, I hereby cancel my contract for Thunderbird Pro Services and declare my withdrawal from…
 - [13113](https://tbpro.zendesk.com/agent/tickets/13113) · [new] · _Cancel subscription_
   > Hi team, Sorry to ask, but I didn't realise that you do not offer separate mail accounts. May I please cancel my subscription and get a refund please? My apologies, my bad, I did not do the proper research of the…
+- [13125](https://tbpro.zendesk.com/agent/tickets/13125) · [new] · _Cancellation_
+  > Hi. I am newly retired and have quickly realized that I don't need Thundermail/ThunderbirdPro after signing up for the account. I did cancel my subscription for Thunderbird Pro and received confirmation from Paddle. I…
 
 ## New ideas on FeatureOS
 
-**Last 24h** — 1 new:
+**Last 24h** — 2 new:
 
+- [AI Connector](https://ideas.tb.pro/p/ai-connector) · 1 votes · _untagged_
+  > Easy path to link my existing AI Agent to my mail account. I have one AI agent that I use to manage my tasks and work. It reads my OMI transcripts, interfaces with Google Tasks, and generally help…
 - [Support JMAP push to client-supplied HTTPS endpoints (UnifiedPush)](https://ideas.tb.pro/p/support-jmap-push-to-client-supplied-https-endpoints-unifiedpush) · 1 votes · _untagged_
   > Request When a client creates a JMAP PushSubscription, POST the RFC 8620 verification and subsequent notifications to the url it supplied, including UnifiedPush distributor endpoints. Current…
 
@@ -505,15 +515,15 @@ Do I need this?  Cost too high.  In nursing home.  0 income._
 
 - **closed**: 1597
 - **solved**: 70
-- **pending**: 44
-- **open**: 31
-- **hold**: 27
-- **new**: 23
+- **pending**: 46
+- **open**: 30
+- **hold**: 28
+- **new**: 22
 
 ## Service (cumulative)
 
-- **Account Hub**: 992
-- **Thundermail**: 659
+- **Account Hub**: 991
+- **Thundermail**: 661
 - **Send**: 39
 - **Appointment**: 23
 
@@ -545,8 +555,8 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - **confused** + **investigated**: 11
 - **concerned** + **informed**: 10
 - **concerned** + **escalated**: 10
+- **curious** + **investigated**: 8
 - **curious** + **—**: 7
-- **curious** + **investigated**: 7
 - **request** + **actioned**: 7
 - **curious** + **actioned**: 6
 - **request** + **informed**: 6
@@ -584,8 +594,10 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 
 ## Tickets in last 24h — by theme
 
-### Subscription / billing / refund / cancel — 4 tickets
+### Subscription / billing / refund / cancel — 5 tickets
 
+- **[#13125](https://tbpro.zendesk.com/agent/tickets/13125)** · Cancellation
+  > Hi. I am newly retired and have quickly realized that I don't need Thundermail/ThunderbirdPro after signing up for the account. I did cancel my subscription for Thunderbird Pro…
 - **[#13119](https://tbpro.zendesk.com/agent/tickets/13119)** · Price for additional domains
   > I am looking for a family plan type thing. Currently our email is hosted at Dreamhost with my existing hosting plan. Our emails are all [email] (mine is [email]). I just can't…
 - **[#13115](https://tbpro.zendesk.com/agent/tickets/13115)** · recording of payement information
@@ -604,15 +616,15 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - **[#13104](https://tbpro.zendesk.com/agent/tickets/13104)** · app passwords
   > Users should be able to choose their own app password instead of being required to accept an impossible to remember string of random letters and digits. I like to try Thundermail…
 
-### Aliases — 1 tickets
-
-- **[#13120](https://tbpro.zendesk.com/agent/tickets/13120)** · Migration from Proton
-  > I’m migrating my custom domain from Proton Mail to Thundermail. I understand that the portal requires domain verification before I can create custom-domain aliases, while…
-
 ### Account access issues — 1 tickets
 
 - **[#13097](https://tbpro.zendesk.com/agent/tickets/13097)** · Thundermail login
   > some weeks ago I subscribed for thundermail under either [email] or [email] but I unfornunatly cannot login Could you please send me a new invitation
+
+### Aliases — 1 tickets
+
+- **[#13120](https://tbpro.zendesk.com/agent/tickets/13120)** · Migration from Proton — why: **curious** · how: **investigated**
+  > I’m migrating my custom domain from Proton Mail to Thundermail. I understand that the portal requires domain verification before I can create custom-domain aliases, while…
 
 ## New tickets — last 24h
 
@@ -624,7 +636,8 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - [13115](https://tbpro.zendesk.com/agent/tickets/13115) · [new] · 2026-12-21T09:43 · recording of payement information
 - [13118](https://tbpro.zendesk.com/agent/tickets/13118) · [new] · 2026-12-21T12:10 · Anmeldung für Thunderbird eMail
 - [13119](https://tbpro.zendesk.com/agent/tickets/13119) · [new] · 2026-12-21T12:46 · Price for additional domains
-- [13120](https://tbpro.zendesk.com/agent/tickets/13120) · [new] · 2026-12-21T13:02 · Migration from Proton
+- [13120](https://tbpro.zendesk.com/agent/tickets/13120) · [pending] · 2026-12-21T13:02 · Migration from Proton
+- [13125](https://tbpro.zendesk.com/agent/tickets/13125) · [new] · 2026-12-21T15:13 · Cancellation
 
 ## Solved — last 24h
 
