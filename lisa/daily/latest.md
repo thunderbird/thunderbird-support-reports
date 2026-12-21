@@ -1,17 +1,17 @@
 # Thundermail — Flight 8 Live Report · 2026-12-21
 
-_Updated: **2026-12-21 00:17 ET** · refreshes hourly_  
+_Updated: **2026-12-21 01:30 ET** · refreshes hourly_  
 _24h window: 2026-12-20T16:00 → 2026-12-21T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
 
-Flight 8 is **day 134** of rollout — **35,000 invitees**, **1785 tickets** so far (5.1% contact rate). CSAT since launch: **94%**. Top theme: **Aliases**. **27 known problem(s)** being tracked.
+Flight 8 is **day 134** of rollout — **35,000 invitees**, **1786 tickets** so far (5.1% contact rate). CSAT since launch: **94%**. Top theme: **Aliases**. **27 known problem(s)** being tracked.
 
 ## At a glance
 
-- **2** new tickets in last 24h · **22** solved in last 24h
-- **1785** tickets total since launch · contact rate **5%** of 35000 invitees
-- **CSAT (24h)**: 67%  (2 good / 1 bad)
+- **3** new tickets in last 24h · **22** solved in last 24h
+- **1786** tickets total since launch · contact rate **5%** of 35000 invitees
+- **CSAT (24h)**: 75%  (3 good / 1 bad)
 - **CSAT (since launch)**: 94%  (307 good / 21 bad)
 - **New FeatureOS ideas (24h)**: 1 · **since launch**: 100
 - **Median AHT**: 173.6h · mean 221.2h (proxy: updated_at − created_at, 70 solved tickets)
@@ -504,13 +504,13 @@ _(none in last 24h)_
 - **solved**: 70
 - **pending**: 45
 - **hold**: 27
-- **new**: 25
-- **open**: 21
+- **open**: 27
+- **new**: 20
 
 ## Service (cumulative)
 
 - **Account Hub**: 988
-- **Thundermail**: 657
+- **Thundermail**: 658
 - **Send**: 39
 - **Appointment**: 23
 
@@ -581,8 +581,10 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 
 ## Tickets in last 24h — by theme
 
-### Other / uncategorized — 1 tickets
+### Other / uncategorized — 2 tickets
 
+- **[#13107](https://tbpro.zendesk.com/agent/tickets/13107)** · thundermail not accessible
+  > NetworkError when attempting to fetch resource. I can not access my mails from the webgui
 - **[#13104](https://tbpro.zendesk.com/agent/tickets/13104)** · app passwords
   > Users should be able to choose their own app password instead of being required to accept an impossible to remember string of random letters and digits. I like to try Thundermail…
 
@@ -595,6 +597,7 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 
 - [13097](https://tbpro.zendesk.com/agent/tickets/13097) · [new] · 2026-12-20T21:14 · Thundermail login
 - [13104](https://tbpro.zendesk.com/agent/tickets/13104) · [new] · 2026-12-21T03:50 · app passwords
+- [13107](https://tbpro.zendesk.com/agent/tickets/13107) · [new] · 2026-12-21T06:29 · thundermail not accessible
 
 ## Solved — last 24h
 
