@@ -1,6 +1,6 @@
 # Thundermail — Flight 8 Live Report · 2026-12-21
 
-_Updated: **2026-12-21 10:14 ET** · refreshes hourly_  
+_Updated: **2026-12-21 11:15 ET** · refreshes hourly_  
 _24h window: 2026-12-20T16:00 → 2026-12-21T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
@@ -9,12 +9,12 @@ Flight 8 is **day 134** of rollout — **35,000 invitees**, **1793 tickets** so 
 
 ## At a glance
 
-- **10** new tickets in last 24h · **22** solved in last 24h
+- **10** new tickets in last 24h · **23** solved in last 24h
 - **1793** tickets total since launch · contact rate **5%** of 35000 invitees
 - **CSAT (24h)**: 75%  (3 good / 1 bad)
 - **CSAT (since launch)**: 94%  (307 good / 21 bad)
 - **New FeatureOS ideas (24h)**: 2 · **since launch**: 100
-- **Median AHT**: 173.6h · mean 221.2h (proxy: updated_at − created_at, 70 solved tickets)
+- **Median AHT**: 173.6h · mean 221.0h (proxy: updated_at − created_at, 70 solved tickets)
 
 ## 🔎 Emerging patterns to investigate
 
@@ -513,17 +513,17 @@ Do I need this?  Cost too high.  In nursing home.  0 income._
 
 ## Status breakdown (cumulative)
 
-- **closed**: 1597
+- **closed**: 1598
 - **solved**: 70
-- **pending**: 46
-- **open**: 30
+- **pending**: 48
+- **open**: 29
 - **hold**: 28
-- **new**: 22
+- **new**: 20
 
 ## Service (cumulative)
 
-- **Account Hub**: 991
-- **Thundermail**: 661
+- **Account Hub**: 992
+- **Thundermail**: 660
 - **Send**: 39
 - **Appointment**: 23
 
@@ -531,10 +531,10 @@ Do I need this?  Cost too high.  In nursing home.  0 income._
 
 _How the user arrived (why) and how we resolved it (how) — agent-assigned per ticket._
 
-- **curious** + **explained**: 334
+- **curious** + **explained**: 335
 - **change request** + **actioned**: 234
 - **blocked** + **explained**: 148
-- **confused** + **explained**: 145
+- **confused** + **explained**: 146
 - **confused** + **redirected**: 99
 - **curious** + **informed**: 95
 - **confused** + **informed**: 83
@@ -663,6 +663,7 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - · [12610](https://tbpro.zendesk.com/agent/tickets/12610) · 2026-12-21T00:01 · Refund Request Question
 - · [12585](https://tbpro.zendesk.com/agent/tickets/12585) · 2026-12-21T01:01 · Cancel refund 
 - · [12584](https://tbpro.zendesk.com/agent/tickets/12584) · 2026-12-21T05:01 · Archiving Calendar Events
+- · [12791](https://tbpro.zendesk.com/agent/tickets/12791) · 2026-12-21T16:01 · Invite friends and family?
 
 ---
 _**Legend:** 🔎 emerging pattern · 🔧 open GitHub issue · ✅ closed GitHub issue · 🔗 linked issue · 👍 positive CSAT · 👎 negative CSAT_
