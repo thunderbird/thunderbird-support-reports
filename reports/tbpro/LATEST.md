@@ -1,6 +1,6 @@
 # Thundermail — Flight 8 Live Report · 2026-12-22
 
-_Updated: **2026-12-22 00:16 ET** · refreshes hourly_  
+_Updated: **2026-12-22 01:23 ET** · refreshes hourly_  
 _24h window: 2026-12-21T16:00 → 2026-12-22T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
@@ -9,12 +9,12 @@ Flight 8 is **day 135** of rollout — **35,000 invitees**, **1802 tickets** so 
 
 ## At a glance
 
-- **5** new tickets in last 24h · **16** solved in last 24h
+- **5** new tickets in last 24h · **18** solved in last 24h
 - **1802** tickets total since launch · contact rate **5%** of 35000 invitees
 - **CSAT (24h)**: 100%  (3 good / 0 bad)
 - **CSAT (since launch)**: 94%  (308 good / 21 bad)
 - **New FeatureOS ideas (24h)**: 1 · **since launch**: 100
-- **Median AHT**: 169.5h · mean 217.2h (proxy: updated_at − created_at, 67 solved tickets)
+- **Median AHT**: 171.5h · mean 217.2h (proxy: updated_at − created_at, 68 solved tickets)
 
 ## Known problems — 27 problem(s), 255 incident(s)
 
@@ -506,11 +506,11 @@ _(none in last 24h)_
 ## Status breakdown (cumulative)
 
 - **closed**: 1617
-- **solved**: 67
-- **pending**: 58
+- **solved**: 68
+- **pending**: 56
 - **hold**: 30
-- **open**: 18
-- **new**: 12
+- **open**: 21
+- **new**: 10
 
 ## Service (cumulative)
 
@@ -616,7 +616,7 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - [13136](https://tbpro.zendesk.com/agent/tickets/13136) · [new] · 2026-12-21T21:23 · passwords?
 - [13138](https://tbpro.zendesk.com/agent/tickets/13138) · [new] · 2026-12-21T23:54 · login problem
 - [13139](https://tbpro.zendesk.com/agent/tickets/13139) · [new] · 2026-12-22T02:40 · SMTP tls
-- [13141](https://tbpro.zendesk.com/agent/tickets/13141) · [new] · 2026-12-22T03:03 · Custom Domain
+- [13141](https://tbpro.zendesk.com/agent/tickets/13141) · [open] · 2026-12-22T03:03 · Custom Domain
 - [13142](https://tbpro.zendesk.com/agent/tickets/13142) · [new] · 2026-12-22T05:11 · Thunderbird Send Uploads Failing
 
 ## Solved — last 24h
@@ -637,6 +637,8 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - · [12695](https://tbpro.zendesk.com/agent/tickets/12695) · 2026-12-22T00:01 · Payment options
 - · [12904](https://tbpro.zendesk.com/agent/tickets/12904) · 2026-12-22T00:01 · Documentation and POP3
 - · [13055](https://tbpro.zendesk.com/agent/tickets/13055) · 2026-12-22T00:05 · Donate to Thunderbird
+- · [12584](https://tbpro.zendesk.com/agent/tickets/12584) · 2026-12-22T06:01 · Archiving Calendar Events
+- · [12618](https://tbpro.zendesk.com/agent/tickets/12618) · 2026-12-22T06:01 · OAUTH2 access howto details for using JMAP API to send emails.
 
 ---
 _**Legend:** 🔎 emerging pattern · 🔧 open GitHub issue · ✅ closed GitHub issue · 🔗 linked issue · 👍 positive CSAT · 👎 negative CSAT_
