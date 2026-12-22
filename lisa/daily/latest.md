@@ -1,20 +1,20 @@
 # Thundermail — Flight 8 Live Report · 2026-12-22
 
-_Updated: **2026-12-22 11:16 ET** · refreshes hourly_  
+_Updated: **2026-12-22 12:13 ET** · refreshes hourly_  
 _24h window: 2026-12-21T16:00 → 2026-12-22T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
 
-Flight 8 is **day 135** of rollout — **35,000 invitees**, **1802 tickets** so far (5.1% contact rate). CSAT since launch: **94%**. Top theme: **Aliases**. **27 known problem(s)** being tracked.
+Flight 8 is **day 135** of rollout — **35,000 invitees**, **1803 tickets** so far (5.2% contact rate). CSAT since launch: **94%**. Top theme: **Aliases**. **27 known problem(s)** being tracked.
 
 ## At a glance
 
-- **5** new tickets in last 24h · **19** solved in last 24h
-- **1802** tickets total since launch · contact rate **5%** of 35000 invitees
+- **6** new tickets in last 24h · **22** solved in last 24h
+- **1803** tickets total since launch · contact rate **5%** of 35000 invitees
 - **CSAT (24h)**: 100%  (4 good / 0 bad)
 - **CSAT (since launch)**: 94%  (308 good / 21 bad)
-- **New FeatureOS ideas (24h)**: 1 · **since launch**: 100
-- **Median AHT**: 169.4h · mean 216.7h (proxy: updated_at − created_at, 68 solved tickets)
+- **New FeatureOS ideas (24h)**: 2 · **since launch**: 100
+- **Median AHT**: 169.1h · mean 217.8h (proxy: updated_at − created_at, 68 solved tickets)
 
 ## Known problems — 27 problem(s), 255 incident(s)
 
@@ -206,7 +206,7 @@ Flight 8 is **day 135** of rollout — **35,000 invitees**, **1802 tickets** so 
   - [#12597](https://tbpro.zendesk.com/agent/tickets/12597) · [solved] · 2026-12-13 · _Refund of Thundermail_
   - [#12724](https://tbpro.zendesk.com/agent/tickets/12724) · [solved] · 2026-12-14 · _refund subscription_
   - [#12765](https://tbpro.zendesk.com/agent/tickets/12765) · [solved] · 2026-12-15 · _Refund_
-  - [#12934](https://tbpro.zendesk.com/agent/tickets/12934) · [pending] · 2026-12-17 · _Money Back _
+  - [#12934](https://tbpro.zendesk.com/agent/tickets/12934) · [solved] · 2026-12-17 · _Money Back _
   - [#12951](https://tbpro.zendesk.com/agent/tickets/12951) · [pending] · 2026-12-17 · _Account Deletion _
   - [#12961](https://tbpro.zendesk.com/agent/tickets/12961) · [solved] · 2026-12-17 · _Account closure_
   - [#12974](https://tbpro.zendesk.com/agent/tickets/12974) · [pending] · 2026-12-17 · _Need to change root name due to recent discovery of extremely negative connotation_
@@ -343,7 +343,7 @@ Flight 8 is **day 135** of rollout — **35,000 invitees**, **1802 tickets** so 
 - 3 incident(s):
   - [#12031](https://tbpro.zendesk.com/agent/tickets/12031) · [closed] · 2026-12-01 · _Catch-all SMTP sending fails_
   - [#12521](https://tbpro.zendesk.com/agent/tickets/12521) · [closed] · 2026-12-10 · _can't send email_
-  - [#12543](https://tbpro.zendesk.com/agent/tickets/12543) · [solved] · 2026-12-11 · _Cannot send from my Catch-All alias anymore_
+  - [#12543](https://tbpro.zendesk.com/agent/tickets/12543) · [closed] · 2026-12-11 · _Cannot send from my Catch-All alias anymore_
 
 ### [#12102](https://tbpro.zendesk.com/agent/tickets/12102) · [hold] · [stormbox/81] Webmail users can 'see' previously logged in Thundermail account
 - 🔧 GitHub: [thunderbird/stormbox#81](https://github.com/thunderbird/stormbox/issues/81) · _Use an independent browser database per signed-in user_
@@ -498,24 +498,26 @@ _(none in last 24h)_
 
 ## New ideas on FeatureOS
 
-**Last 24h** — 1 new:
+**Last 24h** — 2 new:
 
+- [Attachments](https://ideas.tb.pro/p/attachments) · 1 votes · _untagged_
+  > What you’d like to see Briefly describe the feature or improvement. An easy way to securly open attachments, unless I am missing something, even after downloading them you cannot open many of them,…
 - [SSL Failure on New  DigiCert TLS RSA4096 Root G5 ](https://ideas.tb.pro/p/ssl-failure-on-new-digicert-tls-rsa4096-root-g5) · 1 votes · _untagged_
   > The Certificates need to be updated to recognize this new certificate. After Updating my server certificate thunderbird said the new certificate was not trusted. Using MAC laptops and desktops. I…
 
 ## Status breakdown (cumulative)
 
-- **closed**: 1618
+- **closed**: 1620
 - **solved**: 68
 - **pending**: 55
-- **hold**: 30
+- **hold**: 31
 - **open**: 23
-- **new**: 8
+- **new**: 6
 
 ## Service (cumulative)
 
 - **Account Hub**: 997
-- **Thundermail**: 662
+- **Thundermail**: 663
 - **Send**: 41
 - **Appointment**: 23
 
@@ -525,11 +527,11 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 
 - **curious** + **explained**: 340
 - **change request** + **actioned**: 240
+- **confused** + **explained**: 150
 - **blocked** + **explained**: 149
-- **confused** + **explained**: 149
 - **confused** + **redirected**: 99
 - **curious** + **informed**: 95
-- **confused** + **informed**: 83
+- **confused** + **informed**: 84
 - **blocked** + **investigated**: 76
 - **blocked** + **redirected**: 74
 - **blocked** + **escalated**: 61
@@ -586,6 +588,11 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 
 ## Tickets in last 24h — by theme
 
+### Webmail — 1 tickets
+
+- **[#13159](https://tbpro.zendesk.com/agent/tickets/13159)** · Typo in email address
+  > the email for my TB account has a typo in it and I cannot log in. The word "com" is incorrectly typed as "co,". I discovered this when I had to reinstall windows 11 and tried to…
+
 ### Send (file sharing) — 1 tickets
 
 - **[#13142](https://tbpro.zendesk.com/agent/tickets/13142)** · Thunderbird Send Uploads Failing
@@ -613,11 +620,12 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 
 ## New tickets — last 24h
 
-- [13136](https://tbpro.zendesk.com/agent/tickets/13136) · [new] · 2026-12-21T21:23 · passwords?
+- [13136](https://tbpro.zendesk.com/agent/tickets/13136) · [open] · 2026-12-21T21:23 · passwords?
 - [13138](https://tbpro.zendesk.com/agent/tickets/13138) · [new] · 2026-12-21T23:54 · login problem
-- [13139](https://tbpro.zendesk.com/agent/tickets/13139) · [new] · 2026-12-22T02:40 · SMTP tls
+- [13139](https://tbpro.zendesk.com/agent/tickets/13139) · [open] · 2026-12-22T02:40 · SMTP tls
 - [13141](https://tbpro.zendesk.com/agent/tickets/13141) · [open] · 2026-12-22T03:03 · Custom Domain
 - [13142](https://tbpro.zendesk.com/agent/tickets/13142) · [new] · 2026-12-22T05:11 · Thunderbird Send Uploads Failing
+- [13159](https://tbpro.zendesk.com/agent/tickets/13159) · [new] · 2026-12-22T16:25 · Typo in email address
 
 ## Solved — last 24h
 
@@ -640,6 +648,9 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - · [12584](https://tbpro.zendesk.com/agent/tickets/12584) · 2026-12-22T06:01 · Archiving Calendar Events
 - · [12618](https://tbpro.zendesk.com/agent/tickets/12618) · 2026-12-22T06:01 · OAUTH2 access howto details for using JMAP API to send emails.
 - · [12914](https://tbpro.zendesk.com/agent/tickets/12914) · 2026-12-22T16:02 · Change Billing Email to My Thundermail Address
+- · [12791](https://tbpro.zendesk.com/agent/tickets/12791) · 2026-12-22T17:02 · Invite friends and family?
+- · [12934](https://tbpro.zendesk.com/agent/tickets/12934) · 2026-12-22T17:02 · Money Back 
+- · [12922](https://tbpro.zendesk.com/agent/tickets/12922) · 2026-12-22T17:02 · Caldav Connection 
 
 ---
 _**Legend:** 🔎 emerging pattern · 🔧 open GitHub issue · ✅ closed GitHub issue · 🔗 linked issue · 👍 positive CSAT · 👎 negative CSAT_
