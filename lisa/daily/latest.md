@@ -1,20 +1,20 @@
 # Thundermail — Flight 8 Live Report · 2026-12-22
 
-_Updated: **2026-12-22 16:12 ET** · refreshes hourly_  
+_Updated: **2026-12-22 17:14 ET** · refreshes hourly_  
 _24h window: 2026-12-21T16:00 → 2026-12-22T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
 
-Flight 8 is **day 135** of rollout — **35,000 invitees**, **1807 tickets** so far (5.2% contact rate). CSAT since launch: **94%**. Top theme: **Aliases**. **27 known problem(s)** being tracked.
+Flight 8 is **day 135** of rollout — **35,000 invitees**, **1807 tickets** so far (5.2% contact rate). CSAT since launch: **93%**. Top theme: **Aliases**. **27 known problem(s)** being tracked.
 
 ## At a glance
 
-- **10** new tickets in last 24h · **37** solved in last 24h
+- **10** new tickets in last 24h · **34** solved in last 24h
 - **1807** tickets total since launch · contact rate **5%** of 35000 invitees
 - **CSAT (24h)**: 88%  (7 good / 1 bad)
-- **CSAT (since launch)**: 94%  (311 good / 21 bad)
+- **CSAT (since launch)**: 93%  (311 good / 22 bad)
 - **New FeatureOS ideas (24h)**: 2 · **since launch**: 100
-- **Median AHT**: 167.1h · mean 214.6h (proxy: updated_at − created_at, 77 solved tickets)
+- **Median AHT**: 166.7h · mean 211.7h (proxy: updated_at − created_at, 78 solved tickets)
 
 ## Known problems — 27 problem(s), 255 incident(s)
 
@@ -480,6 +480,10 @@ Finally, I have been using FireFox for years because I love the browser.
 
 Herb Lippe
  still need help? …_
+- 👎 [12354](https://tbpro.zendesk.com/agent/tickets/12354) · _new user experience_  
+  - Reason: **My issue wasn't resolved** · Comment: _I am told that my "initials" in the mailbox's bubble at the top right of the screen is based on the first two letter of my first name, not my first and last name initials...
+
+It is distracting and not a value add to a product for which I have just recently paid (upfront) a $72/yr subscription and now do not want to use because of this annoyance._
 - 👎 [12337](https://tbpro.zendesk.com/agent/tickets/12337) · _NON riesco ad inviare mail a tutti, perche'???_  
   - Reason: **My issue wasn't resolved** · Comment: _non trovo una persona a cui rivolgermi per collegarsi sul mio PC e perfezionare mail in uscita , non so il motivo di questo blonna vostro mail..._
 - 👎 [12212](https://tbpro.zendesk.com/agent/tickets/12212) · _Thundermail sign up_  
@@ -509,10 +513,10 @@ Do I need this?  Cost too high.  In nursing home.  0 income._
 ## Status breakdown (cumulative)
 
 - **closed**: 1621
-- **solved**: 77
-- **pending**: 60
+- **solved**: 78
+- **pending**: 57
 - **hold**: 31
-- **open**: 13
+- **open**: 15
 - **new**: 5
 
 ## Service (cumulative)
@@ -648,8 +652,6 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 
 ## Solved — last 24h
 
-- · [12893](https://tbpro.zendesk.com/agent/tickets/12893) · 2026-12-21T21:02 · Delete account
-- · [12750](https://tbpro.zendesk.com/agent/tickets/12750) · 2026-12-21T21:02 · Need to migrate emails
 - · [12635](https://tbpro.zendesk.com/agent/tickets/12635) · 2026-12-21T22:02 · Payment options
 - · [12586](https://tbpro.zendesk.com/agent/tickets/12586) · 2026-12-21T22:02 · Thunderbird no longer works
 - · [12570](https://tbpro.zendesk.com/agent/tickets/12570) · 2026-12-21T22:02 · Necesito poder ingresar de mi equipo móvil 
@@ -681,7 +683,6 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - 👍 [12811](https://tbpro.zendesk.com/agent/tickets/12811) · 2026-12-22T19:13 · Carpetas locales duplicadas en la vista "Mover"
 - · [13028](https://tbpro.zendesk.com/agent/tickets/13028) · 2026-12-22T19:50 · Thundermail signup
 - · [12816](https://tbpro.zendesk.com/agent/tickets/12816) · 2026-12-22T20:01 · Thunderbird should only open to emails
-- · [12354](https://tbpro.zendesk.com/agent/tickets/12354) · 2026-12-22T20:01 · new user experience
 - · [12951](https://tbpro.zendesk.com/agent/tickets/12951) · 2026-12-22T20:01 · Account Deletion 
 - · [12876](https://tbpro.zendesk.com/agent/tickets/12876) · 2026-12-22T20:01 · Subscribe 
 - · [12571](https://tbpro.zendesk.com/agent/tickets/12571) · 2026-12-22T20:01 · Re: [Thundermail] Re: User-configurable Filters
