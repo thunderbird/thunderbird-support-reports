@@ -1,20 +1,20 @@
 # Thundermail — Flight 8 Live Report · 2026-12-22
 
-_Updated: **2026-12-22 15:15 ET** · refreshes hourly_  
+_Updated: **2026-12-22 16:12 ET** · refreshes hourly_  
 _24h window: 2026-12-21T16:00 → 2026-12-22T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
 
-Flight 8 is **day 135** of rollout — **35,000 invitees**, **1806 tickets** so far (5.2% contact rate). CSAT since launch: **94%**. Top theme: **Aliases**. **27 known problem(s)** being tracked.
+Flight 8 is **day 135** of rollout — **35,000 invitees**, **1807 tickets** so far (5.2% contact rate). CSAT since launch: **94%**. Top theme: **Aliases**. **27 known problem(s)** being tracked.
 
 ## At a glance
 
-- **9** new tickets in last 24h · **37** solved in last 24h
-- **1806** tickets total since launch · contact rate **5%** of 35000 invitees
+- **10** new tickets in last 24h · **37** solved in last 24h
+- **1807** tickets total since launch · contact rate **5%** of 35000 invitees
 - **CSAT (24h)**: 88%  (7 good / 1 bad)
-- **CSAT (since launch)**: 94%  (310 good / 21 bad)
+- **CSAT (since launch)**: 94%  (311 good / 21 bad)
 - **New FeatureOS ideas (24h)**: 2 · **since launch**: 100
-- **Median AHT**: 166.7h · mean 213.2h (proxy: updated_at − created_at, 76 solved tickets)
+- **Median AHT**: 167.1h · mean 214.6h (proxy: updated_at − created_at, 77 solved tickets)
 
 ## Known problems — 27 problem(s), 255 incident(s)
 
@@ -492,9 +492,10 @@ Herb Lippe
   - Reason: **I'm still waiting for a response** · Comment: _Hi,
 Do I need this?  Cost too high.  In nursing home.  0 income._
 
-## Refund & cancellation tickets (last 24h) — 0
+## Refund & cancellation tickets (last 24h) — 1
 
-_(none in last 24h)_
+- [13169](https://tbpro.zendesk.com/agent/tickets/13169) · [new] · _Subscription Cancellation and Refund Request_
+  > I would like to cancel my subscription and request a full refund. Thank you for your assistance.
 
 ## New ideas on FeatureOS
 
@@ -508,15 +509,15 @@ _(none in last 24h)_
 ## Status breakdown (cumulative)
 
 - **closed**: 1621
-- **solved**: 76
-- **pending**: 62
+- **solved**: 77
+- **pending**: 60
 - **hold**: 31
-- **open**: 12
-- **new**: 4
+- **open**: 13
+- **new**: 5
 
 ## Service (cumulative)
 
-- **Account Hub**: 999
+- **Account Hub**: 1001
 - **Thundermail**: 665
 - **Send**: 41
 - **Appointment**: 23
@@ -525,7 +526,7 @@ _(none in last 24h)_
 
 _How the user arrived (why) and how we resolved it (how) — agent-assigned per ticket._
 
-- **curious** + **explained**: 341
+- **curious** + **explained**: 342
 - **change request** + **actioned**: 240
 - **blocked** + **explained**: 152
 - **confused** + **explained**: 151
@@ -602,6 +603,11 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - **[#13136](https://tbpro.zendesk.com/agent/tickets/13136)** · passwords? — why: **blocked** · how: **explained**
   > I own 2 different accounts with thundermail. machinewhisperer@ and maki.ericj@. I can log into maki.ericj@, but not machinewhisperer@. Is it the same password? Different?..ugh, I…
 
+### Subscription / billing / refund / cancel — 1 tickets
+
+- **[#13169](https://tbpro.zendesk.com/agent/tickets/13169)** · Subscription Cancellation and Refund Request
+  > I would like to cancel my subscription and request a full refund. Thank you for your assistance.
+
 ### Aliases — 1 tickets
 
 - **[#13161](https://tbpro.zendesk.com/agent/tickets/13161)** · email aliases and [domain] domain
@@ -638,6 +644,7 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - [13161](https://tbpro.zendesk.com/agent/tickets/13161) · [new] · 2026-12-22T17:56 · email aliases and [domain] domain
 - [13166](https://tbpro.zendesk.com/agent/tickets/13166) · [new] · 2026-12-22T19:22 · Account
 - [13168](https://tbpro.zendesk.com/agent/tickets/13168) · [new] · 2026-12-22T19:35 · Primary email and mobile app
+- [13169](https://tbpro.zendesk.com/agent/tickets/13169) · [new] · 2026-12-22T20:21 · Subscription Cancellation and Refund Request
 
 ## Solved — last 24h
 
