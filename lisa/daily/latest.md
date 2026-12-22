@@ -1,20 +1,20 @@
 # Thundermail — Flight 8 Live Report · 2026-12-22
 
-_Updated: **2026-12-22 12:13 ET** · refreshes hourly_  
+_Updated: **2026-12-22 13:17 ET** · refreshes hourly_  
 _24h window: 2026-12-21T16:00 → 2026-12-22T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
 
-Flight 8 is **day 135** of rollout — **35,000 invitees**, **1803 tickets** so far (5.2% contact rate). CSAT since launch: **94%**. Top theme: **Aliases**. **27 known problem(s)** being tracked.
+Flight 8 is **day 135** of rollout — **35,000 invitees**, **1804 tickets** so far (5.2% contact rate). CSAT since launch: **94%**. Top theme: **Aliases**. **27 known problem(s)** being tracked.
 
 ## At a glance
 
-- **6** new tickets in last 24h · **22** solved in last 24h
-- **1803** tickets total since launch · contact rate **5%** of 35000 invitees
+- **7** new tickets in last 24h · **25** solved in last 24h
+- **1804** tickets total since launch · contact rate **5%** of 35000 invitees
 - **CSAT (24h)**: 100%  (4 good / 0 bad)
 - **CSAT (since launch)**: 94%  (308 good / 21 bad)
 - **New FeatureOS ideas (24h)**: 2 · **since launch**: 100
-- **Median AHT**: 169.1h · mean 217.8h (proxy: updated_at − created_at, 68 solved tickets)
+- **Median AHT**: 168.9h · mean 217.2h (proxy: updated_at − created_at, 69 solved tickets)
 
 ## Known problems — 27 problem(s), 255 incident(s)
 
@@ -508,16 +508,16 @@ _(none in last 24h)_
 ## Status breakdown (cumulative)
 
 - **closed**: 1620
-- **solved**: 68
-- **pending**: 55
+- **solved**: 69
+- **pending**: 59
 - **hold**: 31
-- **open**: 23
-- **new**: 6
+- **open**: 21
+- **new**: 4
 
 ## Service (cumulative)
 
 - **Account Hub**: 997
-- **Thundermail**: 663
+- **Thundermail**: 664
 - **Send**: 41
 - **Appointment**: 23
 
@@ -527,10 +527,10 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 
 - **curious** + **explained**: 340
 - **change request** + **actioned**: 240
+- **blocked** + **explained**: 150
 - **confused** + **explained**: 150
-- **blocked** + **explained**: 149
 - **confused** + **redirected**: 99
-- **curious** + **informed**: 95
+- **curious** + **informed**: 96
 - **confused** + **informed**: 84
 - **blocked** + **investigated**: 76
 - **blocked** + **redirected**: 74
@@ -588,6 +588,11 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 
 ## Tickets in last 24h — by theme
 
+### Aliases — 1 tickets
+
+- **[#13161](https://tbpro.zendesk.com/agent/tickets/13161)** · email aliases and [domain] domain
+  > I notice that my subscription email (above) has an alias of [email]. I tested the alias and it works, but only for the primary email. Should it be working for the other email…
+
 ### Webmail — 1 tickets
 
 - **[#13159](https://tbpro.zendesk.com/agent/tickets/13159)** · Typo in email address
@@ -603,7 +608,7 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - **[#13141](https://tbpro.zendesk.com/agent/tickets/13141)** · Custom Domain
   > How do I set up a custom domain again? I did it once, but now I can't find the option.
 
-### Email Protocols (IMAP/SMTP/POP) — 1 tickets
+### Email sending / receiving / SMTP / IMAP — 1 tickets
 
 - **[#13139](https://tbpro.zendesk.com/agent/tickets/13139)** · SMTP tls
   > Why am I getting an smtp-tls report from Google? Do I need it?
@@ -615,17 +620,18 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 
 ### Other / uncategorized — 1 tickets
 
-- **[#13136](https://tbpro.zendesk.com/agent/tickets/13136)** · passwords?
+- **[#13136](https://tbpro.zendesk.com/agent/tickets/13136)** · passwords? — why: **blocked** · how: **explained**
   > I own 2 different accounts with thundermail. machinewhisperer@ and maki.ericj@. I can log into maki.ericj@, but not machinewhisperer@. Is it the same password? Different?..ugh, I…
 
 ## New tickets — last 24h
 
-- [13136](https://tbpro.zendesk.com/agent/tickets/13136) · [open] · 2026-12-21T21:23 · passwords?
-- [13138](https://tbpro.zendesk.com/agent/tickets/13138) · [new] · 2026-12-21T23:54 · login problem
+- [13136](https://tbpro.zendesk.com/agent/tickets/13136) · [pending] · 2026-12-21T21:23 · passwords?
+- [13138](https://tbpro.zendesk.com/agent/tickets/13138) · [open] · 2026-12-21T23:54 · login problem
 - [13139](https://tbpro.zendesk.com/agent/tickets/13139) · [open] · 2026-12-22T02:40 · SMTP tls
 - [13141](https://tbpro.zendesk.com/agent/tickets/13141) · [open] · 2026-12-22T03:03 · Custom Domain
 - [13142](https://tbpro.zendesk.com/agent/tickets/13142) · [new] · 2026-12-22T05:11 · Thunderbird Send Uploads Failing
 - [13159](https://tbpro.zendesk.com/agent/tickets/13159) · [new] · 2026-12-22T16:25 · Typo in email address
+- [13161](https://tbpro.zendesk.com/agent/tickets/13161) · [new] · 2026-12-22T17:56 · email aliases and [domain] domain
 
 ## Solved — last 24h
 
@@ -651,6 +657,9 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - · [12791](https://tbpro.zendesk.com/agent/tickets/12791) · 2026-12-22T17:02 · Invite friends and family?
 - · [12934](https://tbpro.zendesk.com/agent/tickets/12934) · 2026-12-22T17:02 · Money Back 
 - · [12922](https://tbpro.zendesk.com/agent/tickets/12922) · 2026-12-22T17:02 · Caldav Connection 
+- · [13029](https://tbpro.zendesk.com/agent/tickets/13029) · 2026-12-22T18:01 · Early Bird Feedback & Complete Engineering Report: Migrating a 25-Year / 10.3+ GB Thunderbird Archiv
+- · [12935](https://tbpro.zendesk.com/agent/tickets/12935) · 2026-12-22T18:01 · problemi su emais l tim ; in particolareì   [email]  non esegue linvio di messggi mentre riceve corr
+- · [12555](https://tbpro.zendesk.com/agent/tickets/12555) · 2026-12-22T18:01 · When, How much
 
 ---
 _**Legend:** 🔎 emerging pattern · 🔧 open GitHub issue · ✅ closed GitHub issue · 🔗 linked issue · 👍 positive CSAT · 👎 negative CSAT_
