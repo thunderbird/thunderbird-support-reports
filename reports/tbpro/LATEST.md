@@ -1,6 +1,6 @@
 # Thundermail — Flight 8 Live Report · 2026-12-22
 
-_Updated: **2026-12-22 17:14 ET** · refreshes hourly_  
+_Updated: **2026-12-22 18:13 ET** · refreshes hourly_  
 _24h window: 2026-12-21T16:00 → 2026-12-22T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
@@ -9,12 +9,12 @@ Flight 8 is **day 135** of rollout — **35,000 invitees**, **1807 tickets** so 
 
 ## At a glance
 
-- **10** new tickets in last 24h · **34** solved in last 24h
+- **10** new tickets in last 24h · **28** solved in last 24h
 - **1807** tickets total since launch · contact rate **5%** of 35000 invitees
 - **CSAT (24h)**: 88%  (7 good / 1 bad)
 - **CSAT (since launch)**: 93%  (311 good / 22 bad)
 - **New FeatureOS ideas (24h)**: 2 · **since launch**: 100
-- **Median AHT**: 166.7h · mean 211.7h (proxy: updated_at − created_at, 78 solved tickets)
+- **Median AHT**: 166.7h · mean 191.0h (proxy: updated_at − created_at, 82 solved tickets)
 
 ## Known problems — 27 problem(s), 255 incident(s)
 
@@ -256,7 +256,7 @@ Flight 8 is **day 135** of rollout — **35,000 invitees**, **1807 tickets** so 
   - [#9186](https://tbpro.zendesk.com/agent/tickets/9186) · [closed] · 2026-09-27 · _Unable to reset password_
   - [#9199](https://tbpro.zendesk.com/agent/tickets/9199) · [closed] · 2026-09-28 · _Thundermail_
 
-### [#9810](https://tbpro.zendesk.com/agent/tickets/9810) · [solved] · [stormbox/208] Thundermail Spam Filter Does Not Recognize Emails Forwarded Through Firefox Relay.
+### [#9810](https://tbpro.zendesk.com/agent/tickets/9810) · [closed] · [stormbox/208] Thundermail Spam Filter Does Not Recognize Emails Forwarded Through Firefox Relay.
 - 🔧 GitHub: [thunderbird/stormbox#208](https://github.com/thunderbird/stormbox/issues/208) · _Thundermail Spam Filter Does Not Recognize Emails Forwarded Through Firefox Rela_
 - 5 incident(s):
   - [#9638](https://tbpro.zendesk.com/agent/tickets/9638) · [closed] · 2026-10-11 · _Mails coming from Firefox Relax are always marked as Spam_
@@ -498,7 +498,7 @@ Do I need this?  Cost too high.  In nursing home.  0 income._
 
 ## Refund & cancellation tickets (last 24h) — 1
 
-- [13169](https://tbpro.zendesk.com/agent/tickets/13169) · [new] · _Subscription Cancellation and Refund Request_
+- [13169](https://tbpro.zendesk.com/agent/tickets/13169) · [open] · _Subscription Cancellation and Refund Request_
   > I would like to cancel my subscription and request a full refund. Thank you for your assistance.
 
 ## New ideas on FeatureOS
@@ -512,17 +512,17 @@ Do I need this?  Cost too high.  In nursing home.  0 income._
 
 ## Status breakdown (cumulative)
 
-- **closed**: 1621
-- **solved**: 78
-- **pending**: 57
+- **closed**: 1622
+- **solved**: 82
+- **pending**: 62
 - **hold**: 31
-- **open**: 15
-- **new**: 5
+- **open**: 9
+- **new**: 1
 
 ## Service (cumulative)
 
-- **Account Hub**: 1001
-- **Thundermail**: 665
+- **Account Hub**: 1003
+- **Thundermail**: 664
 - **Send**: 41
 - **Appointment**: 23
 
@@ -530,13 +530,13 @@ Do I need this?  Cost too high.  In nursing home.  0 income._
 
 _How the user arrived (why) and how we resolved it (how) — agent-assigned per ticket._
 
-- **curious** + **explained**: 342
+- **curious** + **explained**: 345
 - **change request** + **actioned**: 240
 - **blocked** + **explained**: 152
-- **confused** + **explained**: 151
+- **confused** + **explained**: 152
 - **confused** + **redirected**: 99
 - **curious** + **informed**: 96
-- **confused** + **informed**: 84
+- **confused** + **informed**: 85
 - **blocked** + **redirected**: 77
 - **blocked** + **investigated**: 76
 - **blocked** + **escalated**: 61
@@ -545,7 +545,7 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - **blocked** + **informed**: 37
 - **change request** + **explained**: 21
 - **confused** + **—**: 21
-- **concerned** + **investigated**: 17
+- **concerned** + **investigated**: 18
 - **blocked** + **—**: 15
 - **concerned** + **—**: 13
 - **request** + **explained**: 13
@@ -600,32 +600,30 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - **[#13159](https://tbpro.zendesk.com/agent/tickets/13159)** · Typo in email address
   > the email for my TB account has a typo in it and I cannot log in. The word "com" is incorrectly typed as "co,". I discovered this when I had to reinstall windows 11 and tried to…
 
-### Other / uncategorized — 2 tickets
-
-- **[#13166](https://tbpro.zendesk.com/agent/tickets/13166)** · Account
-  > need help paying
-- **[#13136](https://tbpro.zendesk.com/agent/tickets/13136)** · passwords? — why: **blocked** · how: **explained**
-  > I own 2 different accounts with thundermail. machinewhisperer@ and maki.ericj@. I can log into maki.ericj@, but not machinewhisperer@. Is it the same password? Different?..ugh, I…
-
 ### Subscription / billing / refund / cancel — 1 tickets
 
 - **[#13169](https://tbpro.zendesk.com/agent/tickets/13169)** · Subscription Cancellation and Refund Request
   > I would like to cancel my subscription and request a full refund. Thank you for your assistance.
 
+### Early bird signup — 1 tickets
+
+- **[#13166](https://tbpro.zendesk.com/agent/tickets/13166)** · Account — why: **curious** · how: **explained**
+  > need help paying
+
 ### Aliases — 1 tickets
 
-- **[#13161](https://tbpro.zendesk.com/agent/tickets/13161)** · email aliases and [domain] domain
+- **[#13161](https://tbpro.zendesk.com/agent/tickets/13161)** · email aliases and [domain] domain — why: **curious** · how: **explained**
   > I notice that my subscription email (above) has an alias of [email]. I tested the alias and it works, but only for the primary email. Should it be working for the other email…
-
-### Custom domain / DKIM / DNS — 1 tickets
-
-- **[#13141](https://tbpro.zendesk.com/agent/tickets/13141)** · Custom Domain
-  > How do I set up a custom domain again? I did it once, but now I can't find the option.
 
 ### Send (file sharing) — 1 tickets
 
 - **[#13142](https://tbpro.zendesk.com/agent/tickets/13142)** · Thunderbird Send Uploads Failing — why: **blocked** · how: **explained**
   > Hello, I am having trouble uploading files to Send. There appears to be a number of browser errors being thrown during the upload requests, causing them to fail immediately upon…
+
+### Custom domain / DKIM / DNS — 1 tickets
+
+- **[#13141](https://tbpro.zendesk.com/agent/tickets/13141)** · Custom Domain — why: **confused** · how: **informed**
+  > How do I set up a custom domain again? I did it once, but now I can't find the option.
 
 ### Email sending / receiving / SMTP / IMAP — 1 tickets
 
@@ -637,30 +635,29 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - **[#13138](https://tbpro.zendesk.com/agent/tickets/13138)** · login problem — why: **blocked** · how: **explained**
   > Unfortuenately i am not able to log in to my Thundemal account though all details are correct, it happened since i upgraded to window 11 Attached screenshots…
 
+### Other / uncategorized — 1 tickets
+
+- **[#13136](https://tbpro.zendesk.com/agent/tickets/13136)** · passwords? — why: **blocked** · how: **explained**
+  > I own 2 different accounts with thundermail. machinewhisperer@ and maki.ericj@. I can log into maki.ericj@, but not machinewhisperer@. Is it the same password? Different?..ugh, I…
+
 ## New tickets — last 24h
 
 - [13136](https://tbpro.zendesk.com/agent/tickets/13136) · [pending] · 2026-12-21T21:23 · passwords?
 - [13138](https://tbpro.zendesk.com/agent/tickets/13138) · [pending] · 2026-12-21T23:54 · login problem
 - [13139](https://tbpro.zendesk.com/agent/tickets/13139) · [pending] · 2026-12-22T02:40 · SMTP tls
-- [13141](https://tbpro.zendesk.com/agent/tickets/13141) · [open] · 2026-12-22T03:03 · Custom Domain
+- [13141](https://tbpro.zendesk.com/agent/tickets/13141) · [pending] · 2026-12-22T03:03 · Custom Domain
 - [13142](https://tbpro.zendesk.com/agent/tickets/13142) · [pending] · 2026-12-22T05:11 · Thunderbird Send Uploads Failing
 - [13159](https://tbpro.zendesk.com/agent/tickets/13159) · [new] · 2026-12-22T16:25 · Typo in email address
-- [13161](https://tbpro.zendesk.com/agent/tickets/13161) · [new] · 2026-12-22T17:56 · email aliases and [domain] domain
-- [13166](https://tbpro.zendesk.com/agent/tickets/13166) · [new] · 2026-12-22T19:22 · Account
-- [13168](https://tbpro.zendesk.com/agent/tickets/13168) · [new] · 2026-12-22T19:35 · Primary email and mobile app
-- [13169](https://tbpro.zendesk.com/agent/tickets/13169) · [new] · 2026-12-22T20:21 · Subscription Cancellation and Refund Request
+- [13161](https://tbpro.zendesk.com/agent/tickets/13161) · [pending] · 2026-12-22T17:56 · email aliases and [domain] domain
+- [13166](https://tbpro.zendesk.com/agent/tickets/13166) · [pending] · 2026-12-22T19:22 · Account
+- [13168](https://tbpro.zendesk.com/agent/tickets/13168) · [open] · 2026-12-22T19:35 · Primary email and mobile app
+- [13169](https://tbpro.zendesk.com/agent/tickets/13169) · [open] · 2026-12-22T20:21 · Subscription Cancellation and Refund Request
 
 ## Solved — last 24h
 
 - · [12635](https://tbpro.zendesk.com/agent/tickets/12635) · 2026-12-21T22:02 · Payment options
 - · [12586](https://tbpro.zendesk.com/agent/tickets/12586) · 2026-12-21T22:02 · Thunderbird no longer works
 - · [12570](https://tbpro.zendesk.com/agent/tickets/12570) · 2026-12-21T22:02 · Necesito poder ingresar de mi equipo móvil 
-- · [12874](https://tbpro.zendesk.com/agent/tickets/12874) · 2026-12-21T22:02 · What happens to my email address when I cancel?
-- · [12850](https://tbpro.zendesk.com/agent/tickets/12850) · 2026-12-21T22:02 · Thundermail invite 
-- · [12818](https://tbpro.zendesk.com/agent/tickets/12818) · 2026-12-21T22:02 · Thunderbird Account Questions
-- · [12777](https://tbpro.zendesk.com/agent/tickets/12777) · 2026-12-21T22:02 · your own mails are rendered hardly readable
-- · [12765](https://tbpro.zendesk.com/agent/tickets/12765) · 2026-12-21T22:02 · Refund
-- · [12599](https://tbpro.zendesk.com/agent/tickets/12599) · 2026-12-21T22:02 · Delete account
 - · [12775](https://tbpro.zendesk.com/agent/tickets/12775) · 2026-12-21T23:01 · [email]
 - · [12972](https://tbpro.zendesk.com/agent/tickets/12972) · 2026-12-21T23:59 · setting up my personal domain
 - · [12695](https://tbpro.zendesk.com/agent/tickets/12695) · 2026-12-22T00:01 · Payment options
