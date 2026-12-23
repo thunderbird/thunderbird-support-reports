@@ -1,6 +1,6 @@
 # Thundermail — Flight 8 Live Report · 2026-12-23
 
-_Updated: **2026-12-23 09:16 ET** · refreshes hourly_  
+_Updated: **2026-12-23 10:13 ET** · refreshes hourly_  
 _24h window: 2026-12-22T16:00 → 2026-12-23T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
@@ -16,7 +16,7 @@ Flight 8 is **day 136** of rollout — **35,000 invitees**, **1809 tickets** so 
 - **New FeatureOS ideas (24h)**: 1 · **since launch**: 100
 - **Median AHT**: 165.8h · mean 190.8h (proxy: updated_at − created_at, 80 solved tickets)
 
-## Known problems — 27 problem(s), 255 incident(s)
+## Known problems — 27 problem(s), 256 incident(s)
 
 ### [#6712](https://tbpro.zendesk.com/agent/tickets/6712) · [hold] · [Tracker] Who did we have to manually verify email for?
 - 🔧 GitHub: [thunderbird/mailstrom#255](https://github.com/thunderbird/mailstrom/issues/255) · _Reach out to Mailfence to delist our sending IPs_
@@ -36,7 +36,7 @@ Flight 8 is **day 136** of rollout — **35,000 invitees**, **1809 tickets** so 
   - [#7714](https://tbpro.zendesk.com/agent/tickets/7714) · [closed] · 2026-08-17 · _Unable to Send From Custom Domain in Thundermail Webmail_
 
 ### [#7053](https://tbpro.zendesk.com/agent/tickets/7053) · [hold] · [Tracker] Account refunded and canceled, purge queue
-- 179 incident(s):
+- 180 incident(s):
   - [#7558](https://tbpro.zendesk.com/agent/tickets/7558) · [closed] · 2026-08-10 · _Delete Account and Refund Request_
   - [#7572](https://tbpro.zendesk.com/agent/tickets/7572) · [closed] · 2026-08-10 · _Refund request_
   - [#7580](https://tbpro.zendesk.com/agent/tickets/7580) · [closed] · 2026-08-10 · _Refund and account deletion_
@@ -216,6 +216,7 @@ Flight 8 is **day 136** of rollout — **35,000 invitees**, **1809 tickets** so 
   - [#13108](https://tbpro.zendesk.com/agent/tickets/13108) · [pending] · 2026-12-21 · _Cancellation of Thunderbird Pro Services and Request for Full Refund (14-Day Withdrawal Period)_
   - [#13113](https://tbpro.zendesk.com/agent/tickets/13113) · [pending] · 2026-12-21 · _Cancel subscription_
   - [#13125](https://tbpro.zendesk.com/agent/tickets/13125) · [pending] · 2026-12-21 · _Cancellation_
+  - [#13169](https://tbpro.zendesk.com/agent/tickets/13169) · [pending] · 2026-12-22 · _Subscription Cancellation and Refund Request_
 
 ### [#8686](https://tbpro.zendesk.com/agent/tickets/8686) · [closed] · [stormbox/131] Aliases are not tied to JMAP identities
 - ✅ GitHub: [thunderbird/stormbox#131](https://github.com/thunderbird/stormbox/issues/131) · _Aliases are not tied to JMAP identities_
@@ -511,10 +512,10 @@ _(none in last 24h)_
 
 - **closed**: 1622
 - **solved**: 80
-- **pending**: 62
-- **hold**: 31
+- **pending**: 64
+- **hold**: 30
 - **open**: 12
-- **new**: 2
+- **new**: 1
 
 ## Service (cumulative)
 
@@ -536,7 +537,7 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - **confused** + **informed**: 85
 - **blocked** + **redirected**: 78
 - **blocked** + **investigated**: 76
-- **blocked** + **escalated**: 61
+- **blocked** + **escalated**: 62
 - **request** + **redirected**: 58
 - **concerned** + **explained**: 44
 - **blocked** + **informed**: 37
@@ -592,15 +593,15 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 
 ### Email Protocols (IMAP/SMTP/POP) — 2 tickets
 
-- **[#13176](https://tbpro.zendesk.com/agent/tickets/13176)** · Outgoing email rejected due to sending IP block – SMTP 571
-  > Hello [name], An email sent using my Thundermail email alias was rejected by the recipient's mail server. Email was sent from my own domains alias. Recipient: [email] Sending IP:…
 - **[#13172](https://tbpro.zendesk.com/agent/tickets/13172)** · App passwords fail when 4th app password configured
   > In setting up app passwords for the PI cluster that I run at home, I needed to confgure more than 3 apps passwords. When entering the 4th app password and carefully using that on…
+- **[#13176](https://tbpro.zendesk.com/agent/tickets/13176)** · Outgoing email rejected due to sending IP block – SMTP 571 — why: **blocked** · how: **escalated**
+  > Hello [name], An email sent using my Thundermail email alias was rejected by the recipient's mail server. Email was sent from my own domains alias. Recipient: [email] Sending IP:…
 
 ## New tickets — last 24h
 
 - [13172](https://tbpro.zendesk.com/agent/tickets/13172) · [new] · 2026-12-23T05:50 · App passwords fail when 4th app password configured
-- [13176](https://tbpro.zendesk.com/agent/tickets/13176) · [new] · 2026-12-23T07:25 · Outgoing email rejected due to sending IP block – SMTP 571
+- [13176](https://tbpro.zendesk.com/agent/tickets/13176) · [pending] · 2026-12-23T07:25 · Outgoing email rejected due to sending IP block – SMTP 571
 
 ## Solved — last 24h
 
