@@ -1,20 +1,20 @@
 # Thundermail — Flight 8 Live Report · 2026-12-23
 
-_Updated: **2026-12-23 11:16 ET** · refreshes hourly_  
+_Updated: **2026-12-23 12:14 ET** · refreshes hourly_  
 _24h window: 2026-12-22T16:00 → 2026-12-23T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
 
-Flight 8 is **day 136** of rollout — **35,000 invitees**, **1809 tickets** so far (5.2% contact rate). CSAT since launch: **93%**. Top theme: **Aliases**. **27 known problem(s)** being tracked.
+Flight 8 is **day 136** of rollout — **35,000 invitees**, **1811 tickets** so far (5.2% contact rate). CSAT since launch: **93%**. Top theme: **Aliases**. **27 known problem(s)** being tracked.
 
 ## At a glance
 
-- **2** new tickets in last 24h · **22** solved in last 24h
-- **1809** tickets total since launch · contact rate **5%** of 35000 invitees
-- **CSAT (24h)**: 40%  (2 good / 3 bad)
+- **4** new tickets in last 24h · **28** solved in last 24h
+- **1811** tickets total since launch · contact rate **5%** of 35000 invitees
+- **CSAT (24h)**: 50%  (3 good / 3 bad)
 - **CSAT (since launch)**: 93%  (312 good / 22 bad)
-- **New FeatureOS ideas (24h)**: 1 · **since launch**: 100
-- **Median AHT**: 165.8h · mean 192.2h (proxy: updated_at − created_at, 82 solved tickets)
+- **New FeatureOS ideas (24h)**: 2 · **since launch**: 100
+- **Median AHT**: 165.2h · mean 187.2h (proxy: updated_at − created_at, 85 solved tickets)
 
 ## Known problems — 27 problem(s), 256 incident(s)
 
@@ -313,7 +313,7 @@ Flight 8 is **day 136** of rollout — **35,000 invitees**, **1809 tickets** so 
   - [#11573](https://tbpro.zendesk.com/agent/tickets/11573) · [closed] · 2026-11-22 · _Cannot create [email] or a catch-all - "You cannot use this email address", while other aliases on the same domain work_
   - [#11678](https://tbpro.zendesk.com/agent/tickets/11678) · [closed] · 2026-11-24 · _After recent maintenance can't send emails from Thunderbird (desktop, Android)_
 
-### [#11632](https://tbpro.zendesk.com/agent/tickets/11632) · [solved] · [thunderbird-accounts/#1507] Cannot create a new catch-all account or see existing catch-all
+### [#11632](https://tbpro.zendesk.com/agent/tickets/11632) · [closed] · [thunderbird-accounts/#1507] Cannot create a new catch-all account or see existing catch-all
 - ✅ GitHub: [thunderbird/thunderbird-accounts#1507](https://github.com/thunderbird/thunderbird-accounts/issues/1507) · _Stalwart Upgrade: Adding catch-all fails_
 - 9 incident(s):
   - [#11521](https://tbpro.zendesk.com/agent/tickets/11521) · [closed] · 2026-11-20 · _can't add my main email address_
@@ -503,24 +503,26 @@ _(none in last 24h)_
 
 ## New ideas on FeatureOS
 
-**Last 24h** — 1 new:
+**Last 24h** — 2 new:
 
+- [Message Printing support needs to be a thing](https://ideas.tb.pro/p/message-printing-support-needs-to-be-a-thing) · 1 votes · _Thundermail, New Feature, Improvement, Webmail_
+  > What you’d like to see Ability to print messages / conversations using browser print needs to be a thing. This is a feature in Gmail and a must-have for a fully usable web email client, IMO. A print…
 - [Add other methods for 2FA.](https://ideas.tb.pro/p/add-other-methods-for-2fa) · 1 votes · _untagged_
   > How about adding option to text code to SMS or send code to alternate email address for 2FA. Otherwise I won't be using any 2FA with Thundermail. Why it matters I do not use Authenticator Apps and do…
 
 ## Status breakdown (cumulative)
 
-- **closed**: 1622
-- **solved**: 82
-- **pending**: 63
-- **hold**: 30
-- **open**: 11
+- **closed**: 1624
+- **solved**: 85
+- **pending**: 62
+- **hold**: 31
+- **open**: 8
 - **new**: 1
 
 ## Service (cumulative)
 
 - **Account Hub**: 1004
-- **Thundermail**: 665
+- **Thundermail**: 666
 - **Send**: 41
 - **Appointment**: 23
 
@@ -598,10 +600,22 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - **[#13176](https://tbpro.zendesk.com/agent/tickets/13176)** · Outgoing email rejected due to sending IP block – SMTP 571 — why: **blocked** · how: **escalated**
   > Hello [name], An email sent using my Thundermail email alias was rejected by the recipient's mail server. Email was sent from my own domains alias. Recipient: [email] Sending IP:…
 
+### Other / uncategorized — 1 tickets
+
+- **[#13197](https://tbpro.zendesk.com/agent/tickets/13197)** · sandra 
+  > Kann mein passwort bei E-Mail nicht mehr eingeben vergessen
+
+### App setup / configuration — 1 tickets
+
+- **[#13194](https://tbpro.zendesk.com/agent/tickets/13194)** · adding a new email address to Thundermail
+  > Hi.. Can you please tell me how I add a new, extra, "Thundermail" email address to my account. The info screen says I can have up to 15 email addresses.... Plus what is the…
+
 ## New tickets — last 24h
 
-- [13172](https://tbpro.zendesk.com/agent/tickets/13172) · [new] · 2026-12-23T05:50 · App passwords fail when 4th app password configured
+- [13172](https://tbpro.zendesk.com/agent/tickets/13172) · [open] · 2026-12-23T05:50 · App passwords fail when 4th app password configured
 - [13176](https://tbpro.zendesk.com/agent/tickets/13176) · [pending] · 2026-12-23T07:25 · Outgoing email rejected due to sending IP block – SMTP 571
+- [13194](https://tbpro.zendesk.com/agent/tickets/13194) · [open] · 2026-12-23T16:33 · adding a new email address to Thundermail
+- [13197](https://tbpro.zendesk.com/agent/tickets/13197) · [new] · 2026-12-23T17:05 · sandra 
 
 ## Solved — last 24h
 
@@ -627,6 +641,12 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - · [12904](https://tbpro.zendesk.com/agent/tickets/12904) · 2026-12-23T01:01 · Documentation and POP3
 - · [13161](https://tbpro.zendesk.com/agent/tickets/13161) · 2026-12-23T15:34 · email aliases and [domain] domain
 - 👎 [12157](https://tbpro.zendesk.com/agent/tickets/12157) · 2026-12-23T16:01 · Can not create an account (email or password)
+- 👍 [12618](https://tbpro.zendesk.com/agent/tickets/12618) · 2026-12-23T16:44 · OAUTH2 access howto details for using JMAP API to send emails.
+- · [12914](https://tbpro.zendesk.com/agent/tickets/12914) · 2026-12-23T17:02 · Change Billing Email to My Thundermail Address
+- · [13012](https://tbpro.zendesk.com/agent/tickets/13012) · 2026-12-23T17:02 · Migrating away from yahoo/turbify business email
+- · [12996](https://tbpro.zendesk.com/agent/tickets/12996) · 2026-12-23T17:02 · App Initialization Error
+- · [12762](https://tbpro.zendesk.com/agent/tickets/12762) · 2026-12-23T17:02 · Email password
+- · [12696](https://tbpro.zendesk.com/agent/tickets/12696) · 2026-12-23T17:02 · email boxes
 
 ---
 _**Legend:** 🔎 emerging pattern · 🔧 open GitHub issue · ✅ closed GitHub issue · 🔗 linked issue · 👍 positive CSAT · 👎 negative CSAT_
