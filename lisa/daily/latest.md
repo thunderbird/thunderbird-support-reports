@@ -1,20 +1,20 @@
 # Thundermail — Flight 8 Live Report · 2026-12-23
 
-_Updated: **2026-12-23 13:17 ET** · refreshes hourly_  
+_Updated: **2026-12-23 14:13 ET** · refreshes hourly_  
 _24h window: 2026-12-22T16:00 → 2026-12-23T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
 
-Flight 8 is **day 136** of rollout — **35,000 invitees**, **1813 tickets** so far (5.2% contact rate). CSAT since launch: **93%**. Top theme: **Aliases**. **27 known problem(s)** being tracked.
+Flight 8 is **day 136** of rollout — **35,000 invitees**, **1814 tickets** so far (5.2% contact rate). CSAT since launch: **93%**. Top theme: **Aliases**. **27 known problem(s)** being tracked.
 
 ## At a glance
 
-- **6** new tickets in last 24h · **31** solved in last 24h
-- **1813** tickets total since launch · contact rate **5%** of 35000 invitees
-- **CSAT (24h)**: 57%  (4 good / 3 bad)
+- **7** new tickets in last 24h · **34** solved in last 24h
+- **1814** tickets total since launch · contact rate **5%** of 35000 invitees
+- **CSAT (24h)**: 62%  (5 good / 3 bad)
 - **CSAT (since launch)**: 93%  (313 good / 22 bad)
 - **New FeatureOS ideas (24h)**: 2 · **since launch**: 100
-- **Median AHT**: 165.0h · mean 186.7h (proxy: updated_at − created_at, 86 solved tickets)
+- **Median AHT**: 165.2h · mean 187.8h (proxy: updated_at − created_at, 87 solved tickets)
 
 ## Known problems — 27 problem(s), 257 incident(s)
 
@@ -209,9 +209,9 @@ Flight 8 is **day 136** of rollout — **35,000 invitees**, **1813 tickets** so 
   - [#12765](https://tbpro.zendesk.com/agent/tickets/12765) · [solved] · 2026-12-15 · _Refund_
   - [#12934](https://tbpro.zendesk.com/agent/tickets/12934) · [solved] · 2026-12-17 · _Money Back _
   - [#12951](https://tbpro.zendesk.com/agent/tickets/12951) · [solved] · 2026-12-17 · _Account Deletion _
-  - [#12961](https://tbpro.zendesk.com/agent/tickets/12961) · [solved] · 2026-12-17 · _Account closure_
+  - [#12961](https://tbpro.zendesk.com/agent/tickets/12961) · [closed] · 2026-12-17 · _Account closure_
   - [#12974](https://tbpro.zendesk.com/agent/tickets/12974) · [pending] · 2026-12-17 · _Need to change root name due to recent discovery of extremely negative connotation_
-  - [#12983](https://tbpro.zendesk.com/agent/tickets/12983) · [pending] · 2026-12-18 · _Refund_
+  - [#12983](https://tbpro.zendesk.com/agent/tickets/12983) · [solved] · 2026-12-18 · _Refund_
   - [#13090](https://tbpro.zendesk.com/agent/tickets/13090) · [pending] · 2026-12-20 · _Refund request_
   - [#13096](https://tbpro.zendesk.com/agent/tickets/13096) · [pending] · 2026-12-20 · _Cancel and Refund Subscription_
   - [#13108](https://tbpro.zendesk.com/agent/tickets/13108) · [pending] · 2026-12-21 · _Cancellation of Thunderbird Pro Services and Request for Full Refund (14-Day Withdrawal Period)_
@@ -514,16 +514,17 @@ Do I need this?  Cost too high.  In nursing home.  0 income._
 
 ## Status breakdown (cumulative)
 
-- **closed**: 1624
-- **solved**: 86
-- **pending**: 64
+- **closed**: 1625
+- **solved**: 87
+- **pending**: 62
 - **hold**: 30
 - **open**: 9
+- **new**: 1
 
 ## Service (cumulative)
 
-- **Account Hub**: 1006
-- **Thundermail**: 666
+- **Account Hub**: 1007
+- **Thundermail**: 667
 - **Send**: 41
 - **Appointment**: 23
 
@@ -535,7 +536,7 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - **change request** + **actioned**: 243
 - **blocked** + **explained**: 152
 - **confused** + **explained**: 152
-- **confused** + **redirected**: 99
+- **confused** + **redirected**: 100
 - **curious** + **informed**: 96
 - **confused** + **informed**: 85
 - **blocked** + **redirected**: 78
@@ -601,15 +602,15 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - **[#13172](https://tbpro.zendesk.com/agent/tickets/13172)** · App passwords fail when 4th app password configured — why: **blocked** · how: **investigated**
   > In setting up app passwords for the PI cluster that I run at home, I needed to confgure more than 3 apps passwords. When entering the 4th app password and carefully using that on…
 
+### Other / uncategorized — 1 tickets
+
+- **[#13205](https://tbpro.zendesk.com/agent/tickets/13205)** · Duplicate Archives folder
+  > I have an empty duplicate Archives folder on my account that I cannot seem to get rid of. It doesn't cause any issues in Thunderbird, but in aerc it's preventing me from archiving…
+
 ### Account creation / signup confusion — 1 tickets
 
 - **[#13202](https://tbpro.zendesk.com/agent/tickets/13202)** · Intructions for set up in Thunderbird (desktop): clarify
   > It is a small point, but in the instructions for setting up Thundermail in Thunderbird (desktop) you say “Go to Account Settings —> New Account”. If one has not needed it for…
-
-### Other / uncategorized — 1 tickets
-
-- **[#13197](https://tbpro.zendesk.com/agent/tickets/13197)** · sandra 
-  > Kann mein passwort bei E-Mail nicht mehr eingeben vergessen
 
 ### App setup / configuration — 1 tickets
 
@@ -621,14 +622,20 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - **[#13200](https://tbpro.zendesk.com/agent/tickets/13200)** · Cancel and Refund — why: **change request** · how: **actioned**
   > Hello, I would like to cancel and request a refund.
 
+### Account access issues — Account Hub trouble — 1 tickets
+
+- **[#13197](https://tbpro.zendesk.com/agent/tickets/13197)** · sandra  — why: **confused** · how: **redirected**
+  > Kann mein passwort bei E-Mail nicht mehr eingeben vergessen
+
 ## New tickets — last 24h
 
 - [13172](https://tbpro.zendesk.com/agent/tickets/13172) · [pending] · 2026-12-23T05:50 · App passwords fail when 4th app password configured
 - [13176](https://tbpro.zendesk.com/agent/tickets/13176) · [pending] · 2026-12-23T07:25 · Outgoing email rejected due to sending IP block – SMTP 571
 - [13194](https://tbpro.zendesk.com/agent/tickets/13194) · [open] · 2026-12-23T16:33 · adding a new email address to Thundermail
-- [13197](https://tbpro.zendesk.com/agent/tickets/13197) · [open] · 2026-12-23T17:05 · sandra 
+- [13197](https://tbpro.zendesk.com/agent/tickets/13197) · [pending] · 2026-12-23T17:05 · sandra 
 - [13200](https://tbpro.zendesk.com/agent/tickets/13200) · [pending] · 2026-12-23T17:38 · Cancel and Refund
 - [13202](https://tbpro.zendesk.com/agent/tickets/13202) · [open] · 2026-12-23T17:50 · Intructions for set up in Thunderbird (desktop): clarify
+- [13205](https://tbpro.zendesk.com/agent/tickets/13205) · [new] · 2026-12-23T19:11 · Duplicate Archives folder
 
 ## Solved — last 24h
 
@@ -663,6 +670,9 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - 👍 [12914](https://tbpro.zendesk.com/agent/tickets/12914) · 2026-12-23T18:00 · Change Billing Email to My Thundermail Address
 - · [12934](https://tbpro.zendesk.com/agent/tickets/12934) · 2026-12-23T18:01 · Money Back 
 - · [12922](https://tbpro.zendesk.com/agent/tickets/12922) · 2026-12-23T18:01 · Caldav Connection 
+- · [12935](https://tbpro.zendesk.com/agent/tickets/12935) · 2026-12-23T19:01 · problemi su emais l tim ; in particolareì   [email]  non esegue linvio di messggi mentre riceve corr
+- · [12983](https://tbpro.zendesk.com/agent/tickets/12983) · 2026-12-23T19:01 · Refund
+- · [12909](https://tbpro.zendesk.com/agent/tickets/12909) · 2026-12-23T19:01 · File sharing, drop box
 
 ---
 _**Legend:** 🔎 emerging pattern · 🔧 open GitHub issue · ✅ closed GitHub issue · 🔗 linked issue · 👍 positive CSAT · 👎 negative CSAT_
