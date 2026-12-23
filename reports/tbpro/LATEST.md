@@ -1,20 +1,20 @@
 # Thundermail — Flight 8 Live Report · 2026-12-23
 
-_Updated: **2026-12-23 02:16 ET** · refreshes hourly_  
+_Updated: **2026-12-23 03:18 ET** · refreshes hourly_  
 _24h window: 2026-12-22T16:00 → 2026-12-23T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
 
-Flight 8 is **day 136** of rollout — **35,000 invitees**, **1808 tickets** so far (5.2% contact rate). CSAT since launch: **93%**. Top theme: **Aliases**. **27 known problem(s)** being tracked.
+Flight 8 is **day 136** of rollout — **35,000 invitees**, **1809 tickets** so far (5.2% contact rate). CSAT since launch: **93%**. Top theme: **Aliases**. **27 known problem(s)** being tracked.
 
 ## At a glance
 
-- **1** new tickets in last 24h · **21** solved in last 24h
-- **1808** tickets total since launch · contact rate **5%** of 35000 invitees
-- **CSAT (24h)**: 33%  (1 good / 2 bad)
-- **CSAT (since launch)**: 93%  (311 good / 22 bad)
+- **2** new tickets in last 24h · **20** solved in last 24h
+- **1809** tickets total since launch · contact rate **5%** of 35000 invitees
+- **CSAT (24h)**: 50%  (2 good / 2 bad)
+- **CSAT (since launch)**: 93%  (312 good / 22 bad)
 - **New FeatureOS ideas (24h)**: 1 · **since launch**: 100
-- **Median AHT**: 166.7h · mean 192.2h (proxy: updated_at − created_at, 82 solved tickets)
+- **Median AHT**: 166.3h · mean 191.8h (proxy: updated_at − created_at, 81 solved tickets)
 
 ## Known problems — 27 problem(s), 255 incident(s)
 
@@ -510,16 +510,16 @@ _(none in last 24h)_
 ## Status breakdown (cumulative)
 
 - **closed**: 1622
-- **solved**: 82
+- **solved**: 81
 - **pending**: 64
-- **hold**: 32
-- **open**: 7
-- **new**: 1
+- **hold**: 31
+- **open**: 9
+- **new**: 2
 
 ## Service (cumulative)
 
 - **Account Hub**: 1004
-- **Thundermail**: 664
+- **Thundermail**: 665
 - **Send**: 41
 - **Appointment**: 23
 
@@ -590,14 +590,17 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 
 ## Tickets in last 24h — by theme
 
-### Email Protocols (IMAP/SMTP/POP) — 1 tickets
+### Email Protocols (IMAP/SMTP/POP) — 2 tickets
 
+- **[#13176](https://tbpro.zendesk.com/agent/tickets/13176)** · Outgoing email rejected due to sending IP block – SMTP 571
+  > Hello [name], An email sent using my Thundermail email alias was rejected by the recipient's mail server. Email was sent from my own domains alias. Recipient: [email] Sending IP:…
 - **[#13172](https://tbpro.zendesk.com/agent/tickets/13172)** · App passwords fail when 4th app password configured
   > In setting up app passwords for the PI cluster that I run at home, I needed to confgure more than 3 apps passwords. When entering the 4th app password and carefully using that on…
 
 ## New tickets — last 24h
 
 - [13172](https://tbpro.zendesk.com/agent/tickets/13172) · [new] · 2026-12-23T05:50 · App passwords fail when 4th app password configured
+- [13176](https://tbpro.zendesk.com/agent/tickets/13176) · [new] · 2026-12-23T07:25 · Outgoing email rejected due to sending IP block – SMTP 571
 
 ## Solved — last 24h
 
@@ -621,7 +624,6 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - · [12972](https://tbpro.zendesk.com/agent/tickets/12972) · 2026-12-23T00:01 · setting up my personal domain
 - · [13055](https://tbpro.zendesk.com/agent/tickets/13055) · 2026-12-23T01:01 · Donate to Thunderbird
 - · [12904](https://tbpro.zendesk.com/agent/tickets/12904) · 2026-12-23T01:01 · Documentation and POP3
-- · [12618](https://tbpro.zendesk.com/agent/tickets/12618) · 2026-12-23T07:01 · OAUTH2 access howto details for using JMAP API to send emails.
 
 ---
 _**Legend:** 🔎 emerging pattern · 🔧 open GitHub issue · ✅ closed GitHub issue · 🔗 linked issue · 👍 positive CSAT · 👎 negative CSAT_
