@@ -5,7 +5,7 @@ Covers Mon 00:00 ET through Sun 23:59 ET of the completed week ending on
 the most recent Sunday on or before --week-end (default: today). Running on
 Friday covers Mon–Sun of the prior week, so weekend tickets are never lost.
 
-Core question: "Is anything blocking the next wave of TB Pro invites?"
+Friday support recap for Thundermail. Invites are no longer gated on this report.
 
 Output:
   reports/tbpro/weekly/YYYY-MM-DD.md    (filename = Sunday date)
@@ -607,8 +607,6 @@ def _trunc(s: str, n: int = 80) -> str:
 # ── Markdown renderer ─────────────────────────────────────────────────────────
 
 def render_weekly_md(d: dict, public: bool = False) -> str:
-    verdict     = d["verdict"]
-    icon        = {"CLEAR": "✅", "WATCH": "🟡", "BLOCK": "🔴"}[verdict]
     w_start     = d["week_start"]
     w_end       = d["week_end"]
     n_week      = len(d["week_tickets"])
@@ -631,11 +629,11 @@ def render_weekly_md(d: dict, public: bool = False) -> str:
     )
     o.append("")
 
-    # Verdict banner
-    o.append(f"## {icon} Wave invite status: **{verdict}**")
+    # Support recap signals — no invite verdict
+    o.append("## This week")
     o.append("")
     if d["blockers"]:
-        o.append("**Hard blockers:**")
+        o.append("**Needs attention:**")
         for b in d["blockers"]:
             o.append(f"- 🔴 {R(b)}")
         o.append("")
@@ -664,7 +662,7 @@ def render_weekly_md(d: dict, public: bool = False) -> str:
                 o.append(f"- 🟡 {disp}")
         o.append("")
     if not d["blockers"] and not d["cautions"]:
-        o.append("_No blockers or watch signals this week._")
+        o.append("_No watch signals this week._")
         o.append("")
 
     o.append("---")
@@ -797,11 +795,9 @@ def render_weekly_md(d: dict, public: bool = False) -> str:
         o.append("")
 
     o.append("---")
-    o.append("_**Legend:** ✅ CLEAR — no blockers, proceed · 🟡 WATCH — monitor before acting · 🔴 BLOCK — hold invites_")
-    o.append("")
     o.append(
         f"_Auto-generated · {daily.INVITEE_COUNT} TB Pro Wave 1 invitees"
-        f" · [Daily reports](../LATEST.md)_"
+        f" · [Launch overview](../../thundermail/daily/launch_overview.html)_"
     )
     return "\n".join(o)
 
@@ -811,11 +807,6 @@ def render_weekly_md(d: dict, public: bool = False) -> str:
 def render_weekly_html(d: dict, public: bool = False) -> str:
     from tbpro_daily import _BOLT_CSS, _h  # noqa: PLC0415
     R = daily.redact if public else (lambda s: s)
-
-    verdict      = d["verdict"]
-    v_color      = {"CLEAR": "var(--success)", "WATCH": "var(--warning)", "BLOCK": "var(--critical)"}[verdict]
-    v_bg         = {"CLEAR": "var(--success-bg)", "WATCH": "var(--warning-bg)", "BLOCK": "var(--critical-bg)"}[verdict]
-    v_icon       = {"CLEAR": "✅", "WATCH": "🟡", "BLOCK": "🔴"}[verdict]
 
     n_week        = len(d["week_tickets"])
     n_prior       = len(d["prior_tickets"])
@@ -842,14 +833,13 @@ def render_weekly_html(d: dict, public: bool = False) -> str:
 <title>Thundermail · Weekly Summary · {_h(d["week_start"])} → {_h(d["week_end"])}</title>
 <style>
 {_BOLT_CSS}
-/* ── Verdict banner ── */
-.verdict-banner{{border-radius:10px;overflow:hidden;margin-bottom:1.5rem;border:1px solid {v_color};}}
-.verdict-head{{background:{v_color};padding:.8rem 1.25rem;display:flex;align-items:center;gap:.9rem;}}
-.verdict-pill{{font-size:.75rem;font-weight:800;text-transform:uppercase;letter-spacing:.1em;color:#0d0c14;flex-shrink:0;}}
-.verdict-title{{font-size:.82rem;color:#0d0c14;opacity:.8;font-weight:500;}}
+/* ── This week signals ── */
+.verdict-banner{{border-radius:10px;overflow:hidden;margin-bottom:1.5rem;border:1px solid var(--border-ia);}}
+.verdict-head{{background:var(--primary-bg);padding:.8rem 1.25rem;display:flex;align-items:center;gap:.9rem;}}
+.verdict-title{{font-size:.82rem;color:var(--text);font-weight:600;}}
 .verdict-body{{background:var(--bg-card);padding:.65rem 1.25rem;}}
 .verdict-signal{{display:flex;align-items:baseline;gap:.5rem;font-size:.8rem;color:var(--text-2);padding:.2rem 0;}}
-.verdict-signal-arrow{{color:{v_color};font-weight:700;flex-shrink:0;font-size:.75rem;}}
+.verdict-signal-arrow{{color:var(--primary);font-weight:700;flex-shrink:0;font-size:.75rem;}}
 .verdict-clear{{font-size:.8rem;color:var(--text-3);font-style:italic;padding:.25rem 0;}}
 /* ── Theme drilldown ── */
 .theme-details{{border-bottom:1px solid var(--border);}}
@@ -884,13 +874,12 @@ def render_weekly_html(d: dict, public: bool = False) -> str:
 </div>
 """)
 
-    # Verdict banner — header row + subordinate signal list
+    # This week signals — no invite verdict
     p.append(
-        f'<div class="verdict-banner">'
-        f'<div class="verdict-head">'
-        f'<span class="verdict-pill">{_h(verdict)}</span>'
-        f'<span class="verdict-title">Wave invite status</span>'
-        f'</div>'
+        '<div class="verdict-banner">'
+        '<div class="verdict-head">'
+        '<span class="verdict-title">This week</span>'
+        '</div>'
     )
     if d["blockers"] or d["cautions"]:
         p.append('<div class="verdict-body">')
@@ -934,7 +923,7 @@ def render_weekly_html(d: dict, public: bool = False) -> str:
             )
         p.append('</div>')
     else:
-        p.append('<div class="verdict-body"><span class="verdict-clear">No blockers or watch signals this week.</span></div>')
+        p.append('<div class="verdict-body"><span class="verdict-clear">No watch signals this week.</span></div>')
     p.append('</div>\n')
 
     # Metrics grid
@@ -1143,17 +1132,8 @@ def render_weekly_html(d: dict, public: bool = False) -> str:
         p.append("</ul>\n")
 
     p.append(
-        '<div style="font-size:.72rem;color:var(--text-3);margin:1.5rem 0 .5rem;padding-top:.75rem;'
-        'border-top:1px solid var(--border)">'
-        '<strong>Legend:</strong> '
-        '✅ CLEAR — no blockers, proceed &nbsp;&middot;&nbsp; '
-        '🟡 WATCH — monitor before acting &nbsp;&middot;&nbsp; '
-        '🔴 BLOCK — hold invites'
-        '</div>\n'
-    )
-    p.append(
         f'<div class="footer">Auto-generated &nbsp;·&nbsp; {_h(str(daily.INVITEE_COUNT))} TB Pro Wave 1 invitees'
-        f' &nbsp;·&nbsp; <a href="LATEST.html">Latest daily &rarr;</a></div>'
+        f' &nbsp;·&nbsp; <a href="../../thundermail/daily/launch_overview.html">Launch overview &rarr;</a></div>'
     )
     p.append("</body>\n</html>")
     return "\n".join(p)
