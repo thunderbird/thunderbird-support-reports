@@ -1,6 +1,6 @@
 # Thundermail — Flight 8 Live Report · 2026-12-22
 
-_Updated: **2026-12-22 18:13 ET** · refreshes hourly_  
+_Updated: **2026-12-22 19:32 ET** · refreshes hourly_  
 _24h window: 2026-12-21T16:00 → 2026-12-22T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
@@ -9,12 +9,12 @@ Flight 8 is **day 135** of rollout — **35,000 invitees**, **1807 tickets** so 
 
 ## At a glance
 
-- **10** new tickets in last 24h · **28** solved in last 24h
+- **10** new tickets in last 24h · **27** solved in last 24h
 - **1807** tickets total since launch · contact rate **5%** of 35000 invitees
-- **CSAT (24h)**: 88%  (7 good / 1 bad)
+- **CSAT (24h)**: 100%  (7 good / 0 bad)
 - **CSAT (since launch)**: 93%  (311 good / 22 bad)
 - **New FeatureOS ideas (24h)**: 2 · **since launch**: 100
-- **Median AHT**: 166.7h · mean 191.0h (proxy: updated_at − created_at, 82 solved tickets)
+- **Median AHT**: 166.7h · mean 191.3h (proxy: updated_at − created_at, 82 solved tickets)
 
 ## Known problems — 27 problem(s), 255 incident(s)
 
@@ -498,7 +498,7 @@ Do I need this?  Cost too high.  In nursing home.  0 income._
 
 ## Refund & cancellation tickets (last 24h) — 1
 
-- [13169](https://tbpro.zendesk.com/agent/tickets/13169) · [open] · _Subscription Cancellation and Refund Request_
+- [13169](https://tbpro.zendesk.com/agent/tickets/13169) · [pending] · _Subscription Cancellation and Refund Request_
   > I would like to cancel my subscription and request a full refund. Thank you for your assistance.
 
 ## New ideas on FeatureOS
@@ -514,10 +514,9 @@ Do I need this?  Cost too high.  In nursing home.  0 income._
 
 - **closed**: 1622
 - **solved**: 82
-- **pending**: 62
+- **pending**: 65
 - **hold**: 31
-- **open**: 9
-- **new**: 1
+- **open**: 7
 
 ## Service (cumulative)
 
@@ -530,14 +529,14 @@ Do I need this?  Cost too high.  In nursing home.  0 income._
 
 _How the user arrived (why) and how we resolved it (how) — agent-assigned per ticket._
 
-- **curious** + **explained**: 345
-- **change request** + **actioned**: 240
+- **curious** + **explained**: 346
+- **change request** + **actioned**: 241
 - **blocked** + **explained**: 152
 - **confused** + **explained**: 152
-- **confused** + **redirected**: 99
+- **confused** + **redirected**: 98
 - **curious** + **informed**: 96
 - **confused** + **informed**: 85
-- **blocked** + **redirected**: 77
+- **blocked** + **redirected**: 78
 - **blocked** + **investigated**: 76
 - **blocked** + **escalated**: 61
 - **request** + **redirected**: 58
@@ -595,14 +594,14 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 
 ### Webmail — 2 tickets
 
-- **[#13168](https://tbpro.zendesk.com/agent/tickets/13168)** · Primary email and mobile app
-  > Hi, I set my primary email address to the domain so i can use it for work. It will not set on my mobile app for Thundermail. Also, I am using Caldavx5 to sync to Fossify calendar…
 - **[#13159](https://tbpro.zendesk.com/agent/tickets/13159)** · Typo in email address
   > the email for my TB account has a typo in it and I cannot log in. The word "com" is incorrectly typed as "co,". I discovered this when I had to reinstall windows 11 and tried to…
+- **[#13168](https://tbpro.zendesk.com/agent/tickets/13168)** · Primary email and mobile app — why: **curious** · how: **explained**
+  > Hi, I set my primary email address to the domain so i can use it for work. It will not set on my mobile app for Thundermail. Also, I am using Caldavx5 to sync to Fossify calendar…
 
 ### Subscription / billing / refund / cancel — 1 tickets
 
-- **[#13169](https://tbpro.zendesk.com/agent/tickets/13169)** · Subscription Cancellation and Refund Request
+- **[#13169](https://tbpro.zendesk.com/agent/tickets/13169)** · Subscription Cancellation and Refund Request — why: **change request** · how: **actioned**
   > I would like to cancel my subscription and request a full refund. Thank you for your assistance.
 
 ### Early bird signup — 1 tickets
@@ -647,11 +646,11 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - [13139](https://tbpro.zendesk.com/agent/tickets/13139) · [pending] · 2026-12-22T02:40 · SMTP tls
 - [13141](https://tbpro.zendesk.com/agent/tickets/13141) · [pending] · 2026-12-22T03:03 · Custom Domain
 - [13142](https://tbpro.zendesk.com/agent/tickets/13142) · [pending] · 2026-12-22T05:11 · Thunderbird Send Uploads Failing
-- [13159](https://tbpro.zendesk.com/agent/tickets/13159) · [new] · 2026-12-22T16:25 · Typo in email address
+- [13159](https://tbpro.zendesk.com/agent/tickets/13159) · [open] · 2026-12-22T16:25 · Typo in email address
 - [13161](https://tbpro.zendesk.com/agent/tickets/13161) · [pending] · 2026-12-22T17:56 · email aliases and [domain] domain
 - [13166](https://tbpro.zendesk.com/agent/tickets/13166) · [pending] · 2026-12-22T19:22 · Account
-- [13168](https://tbpro.zendesk.com/agent/tickets/13168) · [open] · 2026-12-22T19:35 · Primary email and mobile app
-- [13169](https://tbpro.zendesk.com/agent/tickets/13169) · [open] · 2026-12-22T20:21 · Subscription Cancellation and Refund Request
+- [13168](https://tbpro.zendesk.com/agent/tickets/13168) · [pending] · 2026-12-22T19:35 · Primary email and mobile app
+- [13169](https://tbpro.zendesk.com/agent/tickets/13169) · [pending] · 2026-12-22T20:21 · Subscription Cancellation and Refund Request
 
 ## Solved — last 24h
 
@@ -659,7 +658,6 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - · [12586](https://tbpro.zendesk.com/agent/tickets/12586) · 2026-12-21T22:02 · Thunderbird no longer works
 - · [12570](https://tbpro.zendesk.com/agent/tickets/12570) · 2026-12-21T22:02 · Necesito poder ingresar de mi equipo móvil 
 - · [12775](https://tbpro.zendesk.com/agent/tickets/12775) · 2026-12-21T23:01 · [email]
-- · [12972](https://tbpro.zendesk.com/agent/tickets/12972) · 2026-12-21T23:59 · setting up my personal domain
 - · [12695](https://tbpro.zendesk.com/agent/tickets/12695) · 2026-12-22T00:01 · Payment options
 - · [12904](https://tbpro.zendesk.com/agent/tickets/12904) · 2026-12-22T00:01 · Documentation and POP3
 - · [13055](https://tbpro.zendesk.com/agent/tickets/13055) · 2026-12-22T00:05 · Donate to Thunderbird
