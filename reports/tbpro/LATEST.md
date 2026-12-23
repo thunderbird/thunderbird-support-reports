@@ -1,6 +1,6 @@
 # Thundermail — Flight 8 Live Report · 2026-12-22
 
-_Updated: **2026-12-22 20:15 ET** · refreshes hourly_  
+_Updated: **2026-12-22 21:18 ET** · refreshes hourly_  
 _24h window: 2026-12-21T16:00 → 2026-12-22T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
@@ -498,7 +498,7 @@ Do I need this?  Cost too high.  In nursing home.  0 income._
 
 ## Refund & cancellation tickets (last 24h) — 1
 
-- [13169](https://tbpro.zendesk.com/agent/tickets/13169) · [pending] · _Subscription Cancellation and Refund Request_
+- [13169](https://tbpro.zendesk.com/agent/tickets/13169) · [open] · _Subscription Cancellation and Refund Request_
   > I would like to cancel my subscription and request a full refund. Thank you for your assistance.
 
 ## New ideas on FeatureOS
@@ -515,13 +515,13 @@ Do I need this?  Cost too high.  In nursing home.  0 income._
 - **closed**: 1622
 - **solved**: 82
 - **pending**: 65
-- **hold**: 31
-- **open**: 7
+- **hold**: 32
+- **open**: 6
 
 ## Service (cumulative)
 
-- **Account Hub**: 1003
-- **Thundermail**: 664
+- **Account Hub**: 1004
+- **Thundermail**: 663
 - **Send**: 41
 - **Appointment**: 23
 
@@ -533,7 +533,7 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - **change request** + **actioned**: 241
 - **blocked** + **explained**: 152
 - **confused** + **explained**: 152
-- **confused** + **redirected**: 98
+- **confused** + **redirected**: 99
 - **curious** + **informed**: 96
 - **confused** + **informed**: 85
 - **blocked** + **redirected**: 78
@@ -592,17 +592,22 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 
 ## Tickets in last 24h — by theme
 
-### Webmail — 2 tickets
+### Account access issues — Account Hub trouble — 2 tickets
 
-- **[#13159](https://tbpro.zendesk.com/agent/tickets/13159)** · Typo in email address
+- **[#13159](https://tbpro.zendesk.com/agent/tickets/13159)** · Typo in email address — why: **confused** · how: **redirected**
   > the email for my TB account has a typo in it and I cannot log in. The word "com" is incorrectly typed as "co,". I discovered this when I had to reinstall windows 11 and tried to…
-- **[#13168](https://tbpro.zendesk.com/agent/tickets/13168)** · Primary email and mobile app — why: **curious** · how: **explained**
-  > Hi, I set my primary email address to the domain so i can use it for work. It will not set on my mobile app for Thundermail. Also, I am using Caldavx5 to sync to Fossify calendar…
+- **[#13138](https://tbpro.zendesk.com/agent/tickets/13138)** · login problem — why: **blocked** · how: **explained**
+  > Unfortuenately i am not able to log in to my Thundemal account though all details are correct, it happened since i upgraded to window 11 Attached screenshots…
 
 ### Subscription / billing / refund / cancel — 1 tickets
 
 - **[#13169](https://tbpro.zendesk.com/agent/tickets/13169)** · Subscription Cancellation and Refund Request — why: **change request** · how: **actioned**
   > I would like to cancel my subscription and request a full refund. Thank you for your assistance.
+
+### Webmail — 1 tickets
+
+- **[#13168](https://tbpro.zendesk.com/agent/tickets/13168)** · Primary email and mobile app — why: **curious** · how: **explained**
+  > Hi, I set my primary email address to the domain so i can use it for work. It will not set on my mobile app for Thundermail. Also, I am using Caldavx5 to sync to Fossify calendar…
 
 ### Early bird signup — 1 tickets
 
@@ -629,11 +634,6 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - **[#13139](https://tbpro.zendesk.com/agent/tickets/13139)** · SMTP tls — why: **curious** · how: **explained**
   > Why am I getting an smtp-tls report from Google? Do I need it?
 
-### Account access issues — Account Hub trouble — 1 tickets
-
-- **[#13138](https://tbpro.zendesk.com/agent/tickets/13138)** · login problem — why: **blocked** · how: **explained**
-  > Unfortuenately i am not able to log in to my Thundemal account though all details are correct, it happened since i upgraded to window 11 Attached screenshots…
-
 ### Other / uncategorized — 1 tickets
 
 - **[#13136](https://tbpro.zendesk.com/agent/tickets/13136)** · passwords? — why: **blocked** · how: **explained**
@@ -646,11 +646,11 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - [13139](https://tbpro.zendesk.com/agent/tickets/13139) · [pending] · 2026-12-22T02:40 · SMTP tls
 - [13141](https://tbpro.zendesk.com/agent/tickets/13141) · [pending] · 2026-12-22T03:03 · Custom Domain
 - [13142](https://tbpro.zendesk.com/agent/tickets/13142) · [pending] · 2026-12-22T05:11 · Thunderbird Send Uploads Failing
-- [13159](https://tbpro.zendesk.com/agent/tickets/13159) · [open] · 2026-12-22T16:25 · Typo in email address
+- [13159](https://tbpro.zendesk.com/agent/tickets/13159) · [pending] · 2026-12-22T16:25 · Typo in email address
 - [13161](https://tbpro.zendesk.com/agent/tickets/13161) · [pending] · 2026-12-22T17:56 · email aliases and [domain] domain
 - [13166](https://tbpro.zendesk.com/agent/tickets/13166) · [pending] · 2026-12-22T19:22 · Account
 - [13168](https://tbpro.zendesk.com/agent/tickets/13168) · [pending] · 2026-12-22T19:35 · Primary email and mobile app
-- [13169](https://tbpro.zendesk.com/agent/tickets/13169) · [pending] · 2026-12-22T20:21 · Subscription Cancellation and Refund Request
+- [13169](https://tbpro.zendesk.com/agent/tickets/13169) · [open] · 2026-12-22T20:21 · Subscription Cancellation and Refund Request
 
 ## Solved — last 24h
 
