@@ -1,6 +1,6 @@
 # Thundermail — Flight 8 Live Report · 2026-12-23
 
-_Updated: **2026-12-23 14:13 ET** · refreshes hourly_  
+_Updated: **2026-12-23 15:15 ET** · refreshes hourly_  
 _24h window: 2026-12-22T16:00 → 2026-12-23T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
@@ -9,12 +9,12 @@ Flight 8 is **day 136** of rollout — **35,000 invitees**, **1814 tickets** so 
 
 ## At a glance
 
-- **7** new tickets in last 24h · **34** solved in last 24h
+- **7** new tickets in last 24h · **39** solved in last 24h
 - **1814** tickets total since launch · contact rate **5%** of 35000 invitees
 - **CSAT (24h)**: 62%  (5 good / 3 bad)
 - **CSAT (since launch)**: 93%  (313 good / 22 bad)
 - **New FeatureOS ideas (24h)**: 2 · **since launch**: 100
-- **Median AHT**: 165.2h · mean 187.8h (proxy: updated_at − created_at, 87 solved tickets)
+- **Median AHT**: 165.0h · mean 188.4h (proxy: updated_at − created_at, 88 solved tickets)
 
 ## Known problems — 27 problem(s), 257 incident(s)
 
@@ -515,11 +515,10 @@ Do I need this?  Cost too high.  In nursing home.  0 income._
 ## Status breakdown (cumulative)
 
 - **closed**: 1625
-- **solved**: 87
-- **pending**: 62
+- **solved**: 88
+- **pending**: 65
 - **hold**: 30
-- **open**: 9
-- **new**: 1
+- **open**: 6
 
 ## Service (cumulative)
 
@@ -635,7 +634,7 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - [13197](https://tbpro.zendesk.com/agent/tickets/13197) · [pending] · 2026-12-23T17:05 · sandra 
 - [13200](https://tbpro.zendesk.com/agent/tickets/13200) · [pending] · 2026-12-23T17:38 · Cancel and Refund
 - [13202](https://tbpro.zendesk.com/agent/tickets/13202) · [open] · 2026-12-23T17:50 · Intructions for set up in Thunderbird (desktop): clarify
-- [13205](https://tbpro.zendesk.com/agent/tickets/13205) · [new] · 2026-12-23T19:11 · Duplicate Archives folder
+- [13205](https://tbpro.zendesk.com/agent/tickets/13205) · [open] · 2026-12-23T19:11 · Duplicate Archives folder
 
 ## Solved — last 24h
 
@@ -673,6 +672,11 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - · [12935](https://tbpro.zendesk.com/agent/tickets/12935) · 2026-12-23T19:01 · problemi su emais l tim ; in particolareì   [email]  non esegue linvio di messggi mentre riceve corr
 - · [12983](https://tbpro.zendesk.com/agent/tickets/12983) · 2026-12-23T19:01 · Refund
 - · [12909](https://tbpro.zendesk.com/agent/tickets/12909) · 2026-12-23T19:01 · File sharing, drop box
+- · [13028](https://tbpro.zendesk.com/agent/tickets/13028) · 2026-12-23T20:02 · Thundermail signup
+- · [12929](https://tbpro.zendesk.com/agent/tickets/12929) · 2026-12-23T20:02 · How bout a 1 button, copy contacts from thunderbird?
+- · [12793](https://tbpro.zendesk.com/agent/tickets/12793) · 2026-12-23T20:02 · Thundermail account
+- · [12229](https://tbpro.zendesk.com/agent/tickets/12229) · 2026-12-23T20:02 · Trying to set up Thundermail account
+- · [12973](https://tbpro.zendesk.com/agent/tickets/12973) · 2026-12-23T20:02 · Backup
 
 ---
 _**Legend:** 🔎 emerging pattern · 🔧 open GitHub issue · ✅ closed GitHub issue · 🔗 linked issue · 👍 positive CSAT · 👎 negative CSAT_
