@@ -1,16 +1,16 @@
 # Thundermail — Flight 8 Live Report · 2026-12-23
 
-_Updated: **2026-12-23 00:15 ET** · refreshes hourly_  
+_Updated: **2026-12-23 01:23 ET** · refreshes hourly_  
 _24h window: 2026-12-22T16:00 → 2026-12-23T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
 
-Flight 8 is **day 136** of rollout — **35,000 invitees**, **1807 tickets** so far (5.2% contact rate). CSAT since launch: **93%**. Top theme: **Aliases**. **27 known problem(s)** being tracked.
+Flight 8 is **day 136** of rollout — **35,000 invitees**, **1808 tickets** so far (5.2% contact rate). CSAT since launch: **93%**. Top theme: **Aliases**. **27 known problem(s)** being tracked.
 
 ## At a glance
 
-- **0** new tickets in last 24h · **20** solved in last 24h
-- **1807** tickets total since launch · contact rate **5%** of 35000 invitees
+- **1** new tickets in last 24h · **20** solved in last 24h
+- **1808** tickets total since launch · contact rate **5%** of 35000 invitees
 - **CSAT (24h)**: 33%  (1 good / 2 bad)
 - **CSAT (since launch)**: 93%  (311 good / 22 bad)
 - **New FeatureOS ideas (24h)**: 1 · **since launch**: 100
@@ -514,11 +514,12 @@ _(none in last 24h)_
 - **pending**: 64
 - **hold**: 32
 - **open**: 7
+- **new**: 1
 
 ## Service (cumulative)
 
 - **Account Hub**: 1004
-- **Thundermail**: 663
+- **Thundermail**: 664
 - **Send**: 41
 - **Appointment**: 23
 
@@ -589,11 +590,14 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 
 ## Tickets in last 24h — by theme
 
-_(no new tickets)_
+### Email Protocols (IMAP/SMTP/POP) — 1 tickets
+
+- **[#13172](https://tbpro.zendesk.com/agent/tickets/13172)** · App passwords fail when 4th app password configured
+  > In setting up app passwords for the PI cluster that I run at home, I needed to confgure more than 3 apps passwords. When entering the 4th app password and carefully using that on…
 
 ## New tickets — last 24h
 
-_(none)_
+- [13172](https://tbpro.zendesk.com/agent/tickets/13172) · [new] · 2026-12-23T05:50 · App passwords fail when 4th app password configured
 
 ## Solved — last 24h
 
