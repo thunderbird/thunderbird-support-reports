@@ -1,6 +1,6 @@
 # Thundermail — Flight 8 Live Report · 2026-12-23
 
-_Updated: **2026-12-23 17:14 ET** · refreshes hourly_  
+_Updated: **2026-12-23 18:16 ET** · refreshes hourly_  
 _24h window: 2026-12-22T16:00 → 2026-12-23T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
@@ -9,12 +9,12 @@ Flight 8 is **day 136** of rollout — **35,000 invitees**, **1816 tickets** so 
 
 ## At a glance
 
-- **7** new tickets in last 24h · **37** solved in last 24h
+- **7** new tickets in last 24h · **33** solved in last 24h
 - **1816** tickets total since launch · contact rate **5%** of 35000 invitees
 - **CSAT (24h)**: 62%  (5 good / 3 bad)
 - **CSAT (since launch)**: 93%  (313 good / 22 bad)
 - **New FeatureOS ideas (24h)**: 2 · **since launch**: 100
-- **Median AHT**: 164.6h · mean 188.1h (proxy: updated_at − created_at, 90 solved tickets)
+- **Median AHT**: 165.0h · mean 189.2h (proxy: updated_at − created_at, 90 solved tickets)
 
 ## Known problems — 27 problem(s), 257 incident(s)
 
@@ -517,8 +517,8 @@ Do I need this?  Cost too high.  In nursing home.  0 income._
 - **closed**: 1626
 - **solved**: 90
 - **pending**: 64
-- **hold**: 30
-- **open**: 6
+- **hold**: 29
+- **open**: 7
 
 ## Service (cumulative)
 
@@ -640,11 +640,7 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 
 - · [12893](https://tbpro.zendesk.com/agent/tickets/12893) · 2026-12-22T22:02 · Delete account
 - · [12750](https://tbpro.zendesk.com/agent/tickets/12750) · 2026-12-22T22:02 · Need to migrate emails
-- · [12965](https://tbpro.zendesk.com/agent/tickets/12965) · 2026-12-22T22:02 · forgot thunderbird email, may need to create new account 
-- · [12870](https://tbpro.zendesk.com/agent/tickets/12870) · 2026-12-22T22:02 · Can not add email to phone or log in
 - 👍 [12889](https://tbpro.zendesk.com/agent/tickets/12889) · 2026-12-22T22:22 · Can i pay month not year ?
-- · [13032](https://tbpro.zendesk.com/agent/tickets/13032) · 2026-12-22T22:44 · Send doesn't work
-- · [13120](https://tbpro.zendesk.com/agent/tickets/13120) · 2026-12-22T22:48 · Migration from Proton
 - · [12874](https://tbpro.zendesk.com/agent/tickets/12874) · 2026-12-22T23:01 · What happens to my email address when I cancel?
 - · [12850](https://tbpro.zendesk.com/agent/tickets/12850) · 2026-12-22T23:01 · Thundermail invite 
 - · [12818](https://tbpro.zendesk.com/agent/tickets/12818) · 2026-12-22T23:01 · Thunderbird Account Questions
