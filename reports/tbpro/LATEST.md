@@ -1,22 +1,22 @@
 # Thundermail — Flight 8 Live Report · 2026-12-23
 
-_Updated: **2026-12-23 12:14 ET** · refreshes hourly_  
+_Updated: **2026-12-23 13:17 ET** · refreshes hourly_  
 _24h window: 2026-12-22T16:00 → 2026-12-23T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
 
-Flight 8 is **day 136** of rollout — **35,000 invitees**, **1811 tickets** so far (5.2% contact rate). CSAT since launch: **93%**. Top theme: **Aliases**. **27 known problem(s)** being tracked.
+Flight 8 is **day 136** of rollout — **35,000 invitees**, **1813 tickets** so far (5.2% contact rate). CSAT since launch: **93%**. Top theme: **Aliases**. **27 known problem(s)** being tracked.
 
 ## At a glance
 
-- **4** new tickets in last 24h · **28** solved in last 24h
-- **1811** tickets total since launch · contact rate **5%** of 35000 invitees
-- **CSAT (24h)**: 50%  (3 good / 3 bad)
-- **CSAT (since launch)**: 93%  (312 good / 22 bad)
+- **6** new tickets in last 24h · **31** solved in last 24h
+- **1813** tickets total since launch · contact rate **5%** of 35000 invitees
+- **CSAT (24h)**: 57%  (4 good / 3 bad)
+- **CSAT (since launch)**: 93%  (313 good / 22 bad)
 - **New FeatureOS ideas (24h)**: 2 · **since launch**: 100
-- **Median AHT**: 165.2h · mean 187.2h (proxy: updated_at − created_at, 85 solved tickets)
+- **Median AHT**: 165.0h · mean 186.7h (proxy: updated_at − created_at, 86 solved tickets)
 
-## Known problems — 27 problem(s), 256 incident(s)
+## Known problems — 27 problem(s), 257 incident(s)
 
 ### [#6712](https://tbpro.zendesk.com/agent/tickets/6712) · [hold] · [Tracker] Who did we have to manually verify email for?
 - 🔧 GitHub: [thunderbird/mailstrom#255](https://github.com/thunderbird/mailstrom/issues/255) · _Reach out to Mailfence to delist our sending IPs_
@@ -36,7 +36,7 @@ Flight 8 is **day 136** of rollout — **35,000 invitees**, **1811 tickets** so 
   - [#7714](https://tbpro.zendesk.com/agent/tickets/7714) · [closed] · 2026-08-17 · _Unable to Send From Custom Domain in Thundermail Webmail_
 
 ### [#7053](https://tbpro.zendesk.com/agent/tickets/7053) · [hold] · [Tracker] Account refunded and canceled, purge queue
-- 180 incident(s):
+- 181 incident(s):
   - [#7558](https://tbpro.zendesk.com/agent/tickets/7558) · [closed] · 2026-08-10 · _Delete Account and Refund Request_
   - [#7572](https://tbpro.zendesk.com/agent/tickets/7572) · [closed] · 2026-08-10 · _Refund request_
   - [#7580](https://tbpro.zendesk.com/agent/tickets/7580) · [closed] · 2026-08-10 · _Refund and account deletion_
@@ -192,6 +192,7 @@ Flight 8 is **day 136** of rollout — **35,000 invitees**, **1811 tickets** so 
   - [#12312](https://tbpro.zendesk.com/agent/tickets/12312) · [closed] · 2026-12-07 · _account_
   - [#12365](https://tbpro.zendesk.com/agent/tickets/12365) · [closed] · 2026-12-08 · _Refund for Subscription for thunderbird beta_
   - [#12383](https://tbpro.zendesk.com/agent/tickets/12383) · [closed] · 2026-12-09 · _Please delete Account Subscription_
+  - [#12391](https://tbpro.zendesk.com/agent/tickets/12391) · [pending] · 2026-12-09 · _I have installed in my long-standing Thunderbird & via webmail send/receive not happening_
   - [#12393](https://tbpro.zendesk.com/agent/tickets/12393) · [closed] · 2026-12-09 · _manage identies ?_
   - [#12419](https://tbpro.zendesk.com/agent/tickets/12419) · [closed] · 2026-12-09 · _I have cancelled my account and require a full refund under your 14 day refund condition._
   - [#12448](https://tbpro.zendesk.com/agent/tickets/12448) · [closed] · 2026-12-09 · _want to cancel_
@@ -497,9 +498,10 @@ It is distracting and not a value add to a product for which I have just recentl
   - Reason: **I'm still waiting for a response** · Comment: _Hi,
 Do I need this?  Cost too high.  In nursing home.  0 income._
 
-## Refund & cancellation tickets (last 24h) — 0
+## Refund & cancellation tickets (last 24h) — 1
 
-_(none in last 24h)_
+- [13200](https://tbpro.zendesk.com/agent/tickets/13200) · [pending] · _Cancel and Refund_
+  > Hello, I would like to cancel and request a refund.
 
 ## New ideas on FeatureOS
 
@@ -513,15 +515,14 @@ _(none in last 24h)_
 ## Status breakdown (cumulative)
 
 - **closed**: 1624
-- **solved**: 85
-- **pending**: 62
-- **hold**: 31
-- **open**: 8
-- **new**: 1
+- **solved**: 86
+- **pending**: 64
+- **hold**: 30
+- **open**: 9
 
 ## Service (cumulative)
 
-- **Account Hub**: 1004
+- **Account Hub**: 1006
 - **Thundermail**: 666
 - **Send**: 41
 - **Appointment**: 23
@@ -531,18 +532,18 @@ _(none in last 24h)_
 _How the user arrived (why) and how we resolved it (how) — agent-assigned per ticket._
 
 - **curious** + **explained**: 346
-- **change request** + **actioned**: 241
+- **change request** + **actioned**: 243
 - **blocked** + **explained**: 152
 - **confused** + **explained**: 152
 - **confused** + **redirected**: 99
 - **curious** + **informed**: 96
 - **confused** + **informed**: 85
 - **blocked** + **redirected**: 78
-- **blocked** + **investigated**: 76
+- **blocked** + **investigated**: 77
 - **blocked** + **escalated**: 62
 - **request** + **redirected**: 58
 - **concerned** + **explained**: 44
-- **blocked** + **informed**: 37
+- **blocked** + **informed**: 36
 - **change request** + **explained**: 21
 - **confused** + **—**: 21
 - **concerned** + **investigated**: 18
@@ -595,10 +596,15 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 
 ### Email Protocols (IMAP/SMTP/POP) — 2 tickets
 
-- **[#13172](https://tbpro.zendesk.com/agent/tickets/13172)** · App passwords fail when 4th app password configured
-  > In setting up app passwords for the PI cluster that I run at home, I needed to confgure more than 3 apps passwords. When entering the 4th app password and carefully using that on…
 - **[#13176](https://tbpro.zendesk.com/agent/tickets/13176)** · Outgoing email rejected due to sending IP block – SMTP 571 — why: **blocked** · how: **escalated**
   > Hello [name], An email sent using my Thundermail email alias was rejected by the recipient's mail server. Email was sent from my own domains alias. Recipient: [email] Sending IP:…
+- **[#13172](https://tbpro.zendesk.com/agent/tickets/13172)** · App passwords fail when 4th app password configured — why: **blocked** · how: **investigated**
+  > In setting up app passwords for the PI cluster that I run at home, I needed to confgure more than 3 apps passwords. When entering the 4th app password and carefully using that on…
+
+### Account creation / signup confusion — 1 tickets
+
+- **[#13202](https://tbpro.zendesk.com/agent/tickets/13202)** · Intructions for set up in Thunderbird (desktop): clarify
+  > It is a small point, but in the instructions for setting up Thundermail in Thunderbird (desktop) you say “Go to Account Settings —> New Account”. If one has not needed it for…
 
 ### Other / uncategorized — 1 tickets
 
@@ -610,12 +616,19 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - **[#13194](https://tbpro.zendesk.com/agent/tickets/13194)** · adding a new email address to Thundermail
   > Hi.. Can you please tell me how I add a new, extra, "Thundermail" email address to my account. The info screen says I can have up to 15 email addresses.... Plus what is the…
 
+### Subscription / billing / refund / cancel — 1 tickets
+
+- **[#13200](https://tbpro.zendesk.com/agent/tickets/13200)** · Cancel and Refund — why: **change request** · how: **actioned**
+  > Hello, I would like to cancel and request a refund.
+
 ## New tickets — last 24h
 
-- [13172](https://tbpro.zendesk.com/agent/tickets/13172) · [open] · 2026-12-23T05:50 · App passwords fail when 4th app password configured
+- [13172](https://tbpro.zendesk.com/agent/tickets/13172) · [pending] · 2026-12-23T05:50 · App passwords fail when 4th app password configured
 - [13176](https://tbpro.zendesk.com/agent/tickets/13176) · [pending] · 2026-12-23T07:25 · Outgoing email rejected due to sending IP block – SMTP 571
 - [13194](https://tbpro.zendesk.com/agent/tickets/13194) · [open] · 2026-12-23T16:33 · adding a new email address to Thundermail
-- [13197](https://tbpro.zendesk.com/agent/tickets/13197) · [new] · 2026-12-23T17:05 · sandra 
+- [13197](https://tbpro.zendesk.com/agent/tickets/13197) · [open] · 2026-12-23T17:05 · sandra 
+- [13200](https://tbpro.zendesk.com/agent/tickets/13200) · [pending] · 2026-12-23T17:38 · Cancel and Refund
+- [13202](https://tbpro.zendesk.com/agent/tickets/13202) · [open] · 2026-12-23T17:50 · Intructions for set up in Thunderbird (desktop): clarify
 
 ## Solved — last 24h
 
@@ -642,11 +655,14 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - · [13161](https://tbpro.zendesk.com/agent/tickets/13161) · 2026-12-23T15:34 · email aliases and [domain] domain
 - 👎 [12157](https://tbpro.zendesk.com/agent/tickets/12157) · 2026-12-23T16:01 · Can not create an account (email or password)
 - 👍 [12618](https://tbpro.zendesk.com/agent/tickets/12618) · 2026-12-23T16:44 · OAUTH2 access howto details for using JMAP API to send emails.
-- · [12914](https://tbpro.zendesk.com/agent/tickets/12914) · 2026-12-23T17:02 · Change Billing Email to My Thundermail Address
 - · [13012](https://tbpro.zendesk.com/agent/tickets/13012) · 2026-12-23T17:02 · Migrating away from yahoo/turbify business email
 - · [12996](https://tbpro.zendesk.com/agent/tickets/12996) · 2026-12-23T17:02 · App Initialization Error
 - · [12762](https://tbpro.zendesk.com/agent/tickets/12762) · 2026-12-23T17:02 · Email password
 - · [12696](https://tbpro.zendesk.com/agent/tickets/12696) · 2026-12-23T17:02 · email boxes
+- · [13058](https://tbpro.zendesk.com/agent/tickets/13058) · 2026-12-23T17:43 · Thundermail ONLY Forwarding Generated Email Mask
+- 👍 [12914](https://tbpro.zendesk.com/agent/tickets/12914) · 2026-12-23T18:00 · Change Billing Email to My Thundermail Address
+- · [12934](https://tbpro.zendesk.com/agent/tickets/12934) · 2026-12-23T18:01 · Money Back 
+- · [12922](https://tbpro.zendesk.com/agent/tickets/12922) · 2026-12-23T18:01 · Caldav Connection 
 
 ---
 _**Legend:** 🔎 emerging pattern · 🔧 open GitHub issue · ✅ closed GitHub issue · 🔗 linked issue · 👍 positive CSAT · 👎 negative CSAT_
