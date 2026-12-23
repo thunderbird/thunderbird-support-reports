@@ -1,6 +1,6 @@
 # Thundermail — Flight 8 Live Report · 2026-12-22
 
-_Updated: **2026-12-22 21:18 ET** · refreshes hourly_  
+_Updated: **2026-12-22 22:16 ET** · refreshes hourly_  
 _24h window: 2026-12-21T16:00 → 2026-12-22T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
@@ -514,9 +514,9 @@ Do I need this?  Cost too high.  In nursing home.  0 income._
 
 - **closed**: 1622
 - **solved**: 82
-- **pending**: 65
+- **pending**: 64
 - **hold**: 32
-- **open**: 6
+- **open**: 7
 
 ## Service (cumulative)
 
@@ -604,6 +604,11 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - **[#13169](https://tbpro.zendesk.com/agent/tickets/13169)** · Subscription Cancellation and Refund Request — why: **change request** · how: **actioned**
   > I would like to cancel my subscription and request a full refund. Thank you for your assistance.
 
+### Aliases — 1 tickets
+
+- **[#13161](https://tbpro.zendesk.com/agent/tickets/13161)** · email aliases and [domain] domain — why: **curious** · how: **explained**
+  > I notice that my subscription email (above) has an alias of [email]. I tested the alias and it works, but only for the primary email. Should it be working for the other email…
+
 ### Webmail — 1 tickets
 
 - **[#13168](https://tbpro.zendesk.com/agent/tickets/13168)** · Primary email and mobile app — why: **curious** · how: **explained**
@@ -613,11 +618,6 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 
 - **[#13166](https://tbpro.zendesk.com/agent/tickets/13166)** · Account — why: **curious** · how: **explained**
   > need help paying
-
-### Aliases — 1 tickets
-
-- **[#13161](https://tbpro.zendesk.com/agent/tickets/13161)** · email aliases and [domain] domain — why: **curious** · how: **explained**
-  > I notice that my subscription email (above) has an alias of [email]. I tested the alias and it works, but only for the primary email. Should it be working for the other email…
 
 ### Send (file sharing) — 1 tickets
 
@@ -647,7 +647,7 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - [13141](https://tbpro.zendesk.com/agent/tickets/13141) · [pending] · 2026-12-22T03:03 · Custom Domain
 - [13142](https://tbpro.zendesk.com/agent/tickets/13142) · [pending] · 2026-12-22T05:11 · Thunderbird Send Uploads Failing
 - [13159](https://tbpro.zendesk.com/agent/tickets/13159) · [pending] · 2026-12-22T16:25 · Typo in email address
-- [13161](https://tbpro.zendesk.com/agent/tickets/13161) · [pending] · 2026-12-22T17:56 · email aliases and [domain] domain
+- [13161](https://tbpro.zendesk.com/agent/tickets/13161) · [open] · 2026-12-22T17:56 · email aliases and [domain] domain
 - [13166](https://tbpro.zendesk.com/agent/tickets/13166) · [pending] · 2026-12-22T19:22 · Account
 - [13168](https://tbpro.zendesk.com/agent/tickets/13168) · [pending] · 2026-12-22T19:35 · Primary email and mobile app
 - [13169](https://tbpro.zendesk.com/agent/tickets/13169) · [open] · 2026-12-22T20:21 · Subscription Cancellation and Refund Request
