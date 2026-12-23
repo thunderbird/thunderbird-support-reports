@@ -1,6 +1,6 @@
 # Thundermail — Flight 8 Live Report · 2026-12-22
 
-_Updated: **2026-12-22 19:32 ET** · refreshes hourly_  
+_Updated: **2026-12-22 20:15 ET** · refreshes hourly_  
 _24h window: 2026-12-21T16:00 → 2026-12-22T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
@@ -9,12 +9,12 @@ Flight 8 is **day 135** of rollout — **35,000 invitees**, **1807 tickets** so 
 
 ## At a glance
 
-- **10** new tickets in last 24h · **27** solved in last 24h
+- **10** new tickets in last 24h · **25** solved in last 24h
 - **1807** tickets total since launch · contact rate **5%** of 35000 invitees
 - **CSAT (24h)**: 100%  (7 good / 0 bad)
 - **CSAT (since launch)**: 93%  (311 good / 22 bad)
 - **New FeatureOS ideas (24h)**: 2 · **since launch**: 100
-- **Median AHT**: 166.7h · mean 191.3h (proxy: updated_at − created_at, 82 solved tickets)
+- **Median AHT**: 166.7h · mean 191.9h (proxy: updated_at − created_at, 82 solved tickets)
 
 ## Known problems — 27 problem(s), 255 incident(s)
 
@@ -659,8 +659,6 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - · [12570](https://tbpro.zendesk.com/agent/tickets/12570) · 2026-12-21T22:02 · Necesito poder ingresar de mi equipo móvil 
 - · [12775](https://tbpro.zendesk.com/agent/tickets/12775) · 2026-12-21T23:01 · [email]
 - · [12695](https://tbpro.zendesk.com/agent/tickets/12695) · 2026-12-22T00:01 · Payment options
-- · [12904](https://tbpro.zendesk.com/agent/tickets/12904) · 2026-12-22T00:01 · Documentation and POP3
-- · [13055](https://tbpro.zendesk.com/agent/tickets/13055) · 2026-12-22T00:05 · Donate to Thunderbird
 - · [12584](https://tbpro.zendesk.com/agent/tickets/12584) · 2026-12-22T06:01 · Archiving Calendar Events
 - · [12618](https://tbpro.zendesk.com/agent/tickets/12618) · 2026-12-22T06:01 · OAUTH2 access howto details for using JMAP API to send emails.
 - · [12914](https://tbpro.zendesk.com/agent/tickets/12914) · 2026-12-22T16:02 · Change Billing Email to My Thundermail Address
