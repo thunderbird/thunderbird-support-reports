@@ -1,16 +1,16 @@
 # Thundermail — Flight 8 Live Report · 2026-12-24
 
-_Updated: **2026-12-24 09:15 ET** · refreshes hourly_  
+_Updated: **2026-12-24 10:15 ET** · refreshes hourly_  
 _24h window: 2026-12-23T16:00 → 2026-12-24T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
 
-Flight 8 is **day 137** of rollout — **35,000 invitees**, **1823 tickets** so far (5.2% contact rate). CSAT since launch: **93%**. Top theme: **Aliases**. **27 known problem(s)** being tracked.
+Flight 8 is **day 137** of rollout — **35,000 invitees**, **1825 tickets** so far (5.2% contact rate). CSAT since launch: **93%**. Top theme: **Aliases**. **27 known problem(s)** being tracked.
 
 ## At a glance
 
-- **9** new tickets in last 24h · **16** solved in last 24h
-- **1823** tickets total since launch · contact rate **5%** of 35000 invitees
+- **11** new tickets in last 24h · **16** solved in last 24h
+- **1825** tickets total since launch · contact rate **5%** of 35000 invitees
 - **CSAT (24h)**: 100%  (2 good / 0 bad)
 - **CSAT (since launch)**: 93%  (313 good / 22 bad)
 - **New FeatureOS ideas (24h)**: 0 · **since launch**: 100
@@ -515,12 +515,12 @@ _(none in last 24h)_
 - **pending**: 59
 - **hold**: 29
 - **open**: 11
-- **new**: 6
+- **new**: 8
 
 ## Service (cumulative)
 
-- **Account Hub**: 1009
-- **Thundermail**: 672
+- **Account Hub**: 1010
+- **Thundermail**: 673
 - **Send**: 42
 - **Appointment**: 24
 
@@ -591,12 +591,19 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 
 ## Tickets in last 24h — by theme
 
-### Other / uncategorized — 2 tickets
+### Other / uncategorized — 3 tickets
 
+- **[#13240](https://tbpro.zendesk.com/agent/tickets/13240)** · Thundermail-Adresse
+  > I don't know my address and my password
 - **[#13227](https://tbpro.zendesk.com/agent/tickets/13227)** · Request to Update Email Address – Manage Subscription
   > Good day, Under the “Manage Subscription” section, please remove my iCloud email address from the relevant field, as I am unable to do so myself. If necessary, please replace it…
 - **[#13218](https://tbpro.zendesk.com/agent/tickets/13218)** · Bird can come and check on maił
   > Issues see me cry
+
+### Aliases — 1 tickets
+
+- **[#13239](https://tbpro.zendesk.com/agent/tickets/13239)** · Alias email accounts connected to my domain [domain]
+  > 1. It appears some of my alias email accounts cannot RX or SEND mail...all were set up at the same time. Some ARE recieving mail. Desktop use. A few got through on 12/ 2. Not…
 
 ### Webmail — 1 tickets
 
@@ -644,6 +651,8 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - [13229](https://tbpro.zendesk.com/agent/tickets/13229) · [new] · 2026-12-24T10:26 · Question
 - [13234](https://tbpro.zendesk.com/agent/tickets/13234) · [open] · 2026-12-24T11:52 · Re: [Thundermail] Re: Having copies of sent messages
 - [13238](https://tbpro.zendesk.com/agent/tickets/13238) · [new] · 2026-12-24T13:28 · Mail filtering rules
+- [13239](https://tbpro.zendesk.com/agent/tickets/13239) · [new] · 2026-12-24T14:27 · Alias email accounts connected to my domain [domain]
+- [13240](https://tbpro.zendesk.com/agent/tickets/13240) · [new] · 2026-12-24T14:44 · Thundermail-Adresse
 
 ## Solved — last 24h
 
