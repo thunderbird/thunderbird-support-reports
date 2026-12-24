@@ -1,16 +1,16 @@
 # Thundermail — Flight 8 Live Report · 2026-12-23
 
-_Updated: **2026-12-23 21:19 ET** · refreshes hourly_  
+_Updated: **2026-12-23 22:17 ET** · refreshes hourly_  
 _24h window: 2026-12-22T16:00 → 2026-12-23T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
 
-Flight 8 is **day 136** of rollout — **35,000 invitees**, **1816 tickets** so far (5.2% contact rate). CSAT since launch: **93%**. Top theme: **Aliases**. **27 known problem(s)** being tracked.
+Flight 8 is **day 136** of rollout — **35,000 invitees**, **1817 tickets** so far (5.2% contact rate). CSAT since launch: **93%**. Top theme: **Aliases**. **27 known problem(s)** being tracked.
 
 ## At a glance
 
 - **7** new tickets in last 24h · **31** solved in last 24h
-- **1816** tickets total since launch · contact rate **5%** of 35000 invitees
+- **1817** tickets total since launch · contact rate **5%** of 35000 invitees
 - **CSAT (24h)**: 62%  (5 good / 3 bad)
 - **CSAT (since launch)**: 93%  (313 good / 22 bad)
 - **New FeatureOS ideas (24h)**: 2 · **since launch**: 100
@@ -519,11 +519,12 @@ Do I need this?  Cost too high.  In nursing home.  0 income._
 - **pending**: 61
 - **hold**: 29
 - **open**: 8
+- **new**: 1
 
 ## Service (cumulative)
 
 - **Account Hub**: 1007
-- **Thundermail**: 668
+- **Thundermail**: 669
 - **Send**: 42
 - **Appointment**: 23
 
@@ -596,10 +597,10 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 
 ### Email Protocols (IMAP/SMTP/POP) — 2 tickets
 
-- **[#13176](https://tbpro.zendesk.com/agent/tickets/13176)** · Outgoing email rejected due to sending IP block – SMTP 571 — why: **blocked** · how: **escalated**
-  > Hello [name], An email sent using my Thundermail email alias was rejected by the recipient's mail server. Email was sent from my own domains alias. Recipient: [email] Sending IP:…
 - **[#13172](https://tbpro.zendesk.com/agent/tickets/13172)** · App passwords fail when 4th app password configured — why: **blocked** · how: **investigated**
   > In setting up app passwords for the PI cluster that I run at home, I needed to confgure more than 3 apps passwords. When entering the 4th app password and carefully using that on…
+- **[#13176](https://tbpro.zendesk.com/agent/tickets/13176)** · Outgoing email rejected due to sending IP block – SMTP 571 — why: **blocked** · how: **escalated**
+  > Hello [name], An email sent using my Thundermail email alias was rejected by the recipient's mail server. Email was sent from my own domains alias. Recipient: [email] Sending IP:…
 
 ### Webmail — 1 tickets
 
@@ -628,7 +629,7 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 
 ## New tickets — last 24h
 
-- [13172](https://tbpro.zendesk.com/agent/tickets/13172) · [pending] · 2026-12-23T05:50 · App passwords fail when 4th app password configured
+- [13172](https://tbpro.zendesk.com/agent/tickets/13172) · [open] · 2026-12-23T05:50 · App passwords fail when 4th app password configured
 - [13176](https://tbpro.zendesk.com/agent/tickets/13176) · [pending] · 2026-12-23T07:25 · Outgoing email rejected due to sending IP block – SMTP 571
 - [13194](https://tbpro.zendesk.com/agent/tickets/13194) · [open] · 2026-12-23T16:33 · adding a new email address to Thundermail
 - [13197](https://tbpro.zendesk.com/agent/tickets/13197) · [pending] · 2026-12-23T17:05 · sandra 
