@@ -1,20 +1,20 @@
 # Thundermail — Flight 8 Live Report · 2026-12-24
 
-_Updated: **2026-12-24 08:14 ET** · refreshes hourly_  
+_Updated: **2026-12-24 09:15 ET** · refreshes hourly_  
 _24h window: 2026-12-23T16:00 → 2026-12-24T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
 
-Flight 8 is **day 137** of rollout — **35,000 invitees**, **1822 tickets** so far (5.2% contact rate). CSAT since launch: **93%**. Top theme: **Aliases**. **27 known problem(s)** being tracked.
+Flight 8 is **day 137** of rollout — **35,000 invitees**, **1823 tickets** so far (5.2% contact rate). CSAT since launch: **93%**. Top theme: **Aliases**. **27 known problem(s)** being tracked.
 
 ## At a glance
 
-- **8** new tickets in last 24h · **16** solved in last 24h
-- **1822** tickets total since launch · contact rate **5%** of 35000 invitees
-- **CSAT (24h)**: 100%  (1 good / 0 bad)
+- **9** new tickets in last 24h · **16** solved in last 24h
+- **1823** tickets total since launch · contact rate **5%** of 35000 invitees
+- **CSAT (24h)**: 100%  (2 good / 0 bad)
 - **CSAT (since launch)**: 93%  (313 good / 22 bad)
 - **New FeatureOS ideas (24h)**: 0 · **since launch**: 100
-- **Median AHT**: 165.0h · mean 189.2h (proxy: updated_at − created_at, 92 solved tickets)
+- **Median AHT**: 164.7h · mean 184.2h (proxy: updated_at − created_at, 91 solved tickets)
 
 ## Known problems — 27 problem(s), 257 incident(s)
 
@@ -263,7 +263,7 @@ Flight 8 is **day 137** of rollout — **35,000 invitees**, **1822 tickets** so 
 - 5 incident(s):
   - [#9638](https://tbpro.zendesk.com/agent/tickets/9638) · [closed] · 2026-10-11 · _Mails coming from Firefox Relax are always marked as Spam_
   - [#10076](https://tbpro.zendesk.com/agent/tickets/10076) · [closed] · 2026-10-15 · _Thundermail Spam Filter Not Recognizing Firefox Relay Addresses _
-  - [#11584](https://tbpro.zendesk.com/agent/tickets/11584) · [solved] · 2026-11-22 · _Firefox Relay emails to spam_
+  - [#11584](https://tbpro.zendesk.com/agent/tickets/11584) · [closed] · 2026-11-22 · _Firefox Relay emails to spam_
   - [#11649](https://tbpro.zendesk.com/agent/tickets/11649) · [closed] · 2026-11-23 · _my relay forwarded emails keep going to junk._
   - [#11855](https://tbpro.zendesk.com/agent/tickets/11855) · [closed] · 2026-11-27 · _Firefox Relay_
 
@@ -510,17 +510,17 @@ _(none in last 24h)_
 
 ## Status breakdown (cumulative)
 
-- **closed**: 1626
-- **solved**: 92
+- **closed**: 1627
+- **solved**: 91
 - **pending**: 59
 - **hold**: 29
 - **open**: 11
-- **new**: 5
+- **new**: 6
 
 ## Service (cumulative)
 
 - **Account Hub**: 1009
-- **Thundermail**: 671
+- **Thundermail**: 672
 - **Send**: 42
 - **Appointment**: 24
 
@@ -598,6 +598,11 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - **[#13218](https://tbpro.zendesk.com/agent/tickets/13218)** · Bird can come and check on maił
   > Issues see me cry
 
+### Webmail — 1 tickets
+
+- **[#13238](https://tbpro.zendesk.com/agent/tickets/13238)** · Mail filtering rules
+  > How do I set rules in webmail to move messages when they arrive?
+
 ### Email Protocols (IMAP/SMTP/POP) — 1 tickets
 
 - **[#13234](https://tbpro.zendesk.com/agent/tickets/13234)** · Re: [Thundermail] Re: Having copies of sent messages — why: **concerned** · how: **investigated**
@@ -638,6 +643,7 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - [13228](https://tbpro.zendesk.com/agent/tickets/13228) · [new] · 2026-12-24T10:22 · Two-Factor Authentication via SMS
 - [13229](https://tbpro.zendesk.com/agent/tickets/13229) · [new] · 2026-12-24T10:26 · Question
 - [13234](https://tbpro.zendesk.com/agent/tickets/13234) · [open] · 2026-12-24T11:52 · Re: [Thundermail] Re: Having copies of sent messages
+- [13238](https://tbpro.zendesk.com/agent/tickets/13238) · [new] · 2026-12-24T13:28 · Mail filtering rules
 
 ## Solved — last 24h
 
