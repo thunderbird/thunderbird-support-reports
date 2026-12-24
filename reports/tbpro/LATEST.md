@@ -1,6 +1,6 @@
 # Thundermail — Flight 8 Live Report · 2026-12-24
 
-_Updated: **2026-12-24 16:13 ET** · refreshes hourly_  
+_Updated: **2026-12-24 17:13 ET** · refreshes hourly_  
 _24h window: 2026-12-23T16:00 → 2026-12-24T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
@@ -9,12 +9,12 @@ Flight 8 is **day 137** of rollout — **35,000 invitees**, **1826 tickets** so 
 
 ## At a glance
 
-- **12** new tickets in last 24h · **23** solved in last 24h
+- **12** new tickets in last 24h · **21** solved in last 24h
 - **1826** tickets total since launch · contact rate **5%** of 35000 invitees
 - **CSAT (24h)**: 100%  (4 good / 0 bad)
 - **CSAT (since launch)**: 93%  (314 good / 22 bad)
 - **New FeatureOS ideas (24h)**: 0 · **since launch**: 100
-- **Median AHT**: 164.5h · mean 187.9h (proxy: updated_at − created_at, 75 solved tickets)
+- **Median AHT**: 164.6h · mean 186.4h (proxy: updated_at − created_at, 74 solved tickets)
 
 ## Known problems — 27 problem(s), 257 incident(s)
 
@@ -510,8 +510,8 @@ _(none in last 24h)_
 
 ## Status breakdown (cumulative)
 
-- **closed**: 1642
-- **solved**: 75
+- **closed**: 1643
+- **solved**: 74
 - **pending**: 59
 - **hold**: 28
 - **open**: 13
@@ -665,8 +665,6 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - · [12951](https://tbpro.zendesk.com/agent/tickets/12951) · 2026-12-23T21:01 · Account Deletion 
 - · [12876](https://tbpro.zendesk.com/agent/tickets/12876) · 2026-12-23T21:01 · Subscribe 
 - · [12571](https://tbpro.zendesk.com/agent/tickets/12571) · 2026-12-23T21:01 · Re: [Thundermail] Re: User-configurable Filters
-- · [12985](https://tbpro.zendesk.com/agent/tickets/12985) · 2026-12-23T21:01 · Thundermail Waitlist Invitation
-- · [12977](https://tbpro.zendesk.com/agent/tickets/12977) · 2026-12-23T21:01 · Cant attach images to send
 - · [12966](https://tbpro.zendesk.com/agent/tickets/12966) · 2026-12-23T22:01 · DNS not verifying
 - · [12998](https://tbpro.zendesk.com/agent/tickets/12998) · 2026-12-23T22:01 · Sent as spam
 - · [12425](https://tbpro.zendesk.com/agent/tickets/12425) · 2026-12-23T22:01 · Changing my email
