@@ -1,20 +1,20 @@
 # Thundermail — Flight 8 Live Report · 2026-12-24
 
-_Updated: **2026-12-24 15:15 ET** · refreshes hourly_  
+_Updated: **2026-12-24 16:13 ET** · refreshes hourly_  
 _24h window: 2026-12-23T16:00 → 2026-12-24T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
 
-Flight 8 is **day 137** of rollout — **35,000 invitees**, **1827 tickets** so far (5.2% contact rate). CSAT since launch: **93%**. Top theme: **Aliases**. **27 known problem(s)** being tracked.
+Flight 8 is **day 137** of rollout — **35,000 invitees**, **1826 tickets** so far (5.2% contact rate). CSAT since launch: **93%**. Top theme: **Aliases**. **27 known problem(s)** being tracked.
 
 ## At a glance
 
-- **13** new tickets in last 24h · **23** solved in last 24h
-- **1827** tickets total since launch · contact rate **5%** of 35000 invitees
+- **12** new tickets in last 24h · **23** solved in last 24h
+- **1826** tickets total since launch · contact rate **5%** of 35000 invitees
 - **CSAT (24h)**: 100%  (4 good / 0 bad)
 - **CSAT (since launch)**: 93%  (314 good / 22 bad)
 - **New FeatureOS ideas (24h)**: 0 · **since launch**: 100
-- **Median AHT**: 163.9h · mean 186.5h (proxy: updated_at − created_at, 82 solved tickets)
+- **Median AHT**: 164.5h · mean 187.9h (proxy: updated_at − created_at, 75 solved tickets)
 
 ## Known problems — 27 problem(s), 257 incident(s)
 
@@ -202,9 +202,9 @@ Flight 8 is **day 137** of rollout — **35,000 invitees**, **1827 tickets** so 
   - [#12528](https://tbpro.zendesk.com/agent/tickets/12528) · [closed] · 2026-12-11 · _Account Deletion_
   - [#12541](https://tbpro.zendesk.com/agent/tickets/12541) · [closed] · 2026-12-11 · _Account Deletion_
   - [#12578](https://tbpro.zendesk.com/agent/tickets/12578) · [closed] · 2026-12-12 · _Please delete my account_
-  - [#12582](https://tbpro.zendesk.com/agent/tickets/12582) · [solved] · 2026-12-12 · _Account Cancellation and Refund_
+  - [#12582](https://tbpro.zendesk.com/agent/tickets/12582) · [closed] · 2026-12-12 · _Account Cancellation and Refund_
   - [#12585](https://tbpro.zendesk.com/agent/tickets/12585) · [solved] · 2026-12-13 · _Cancel refund _
-  - [#12597](https://tbpro.zendesk.com/agent/tickets/12597) · [solved] · 2026-12-13 · _Refund of Thundermail_
+  - [#12597](https://tbpro.zendesk.com/agent/tickets/12597) · [closed] · 2026-12-13 · _Refund of Thundermail_
   - [#12724](https://tbpro.zendesk.com/agent/tickets/12724) · [solved] · 2026-12-14 · _refund subscription_
   - [#12765](https://tbpro.zendesk.com/agent/tickets/12765) · [solved] · 2026-12-15 · _Refund_
   - [#12934](https://tbpro.zendesk.com/agent/tickets/12934) · [solved] · 2026-12-17 · _Money Back _
@@ -510,12 +510,12 @@ _(none in last 24h)_
 
 ## Status breakdown (cumulative)
 
-- **closed**: 1635
-- **solved**: 82
+- **closed**: 1642
+- **solved**: 75
 - **pending**: 59
 - **hold**: 28
 - **open**: 13
-- **new**: 10
+- **new**: 9
 
 ## Service (cumulative)
 
@@ -605,11 +605,6 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - **[#13247](https://tbpro.zendesk.com/agent/tickets/13247)** · How to add non-thunderbird email accounts to the new paid thunderbirdmail account
   > How do I add my other emails so I can manage all my emails in one place
 
-### Account access issues — 1 tickets
-
-- **[#13246](https://tbpro.zendesk.com/agent/tickets/13246)** · Re: From the Thunderbird team, thank you!!
-  > When does my Thundermail start? ------------------------------- From: [sender] To: "rgag @[domain]" <[email]> Sent: Tuesday, December 22, 2026 3:30:31 PM Subject: From the…
-
 ### Aliases — 1 tickets
 
 - **[#13239](https://tbpro.zendesk.com/agent/tickets/13239)** · Alias email accounts connected to my domain [domain]
@@ -663,7 +658,6 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - [13238](https://tbpro.zendesk.com/agent/tickets/13238) · [new] · 2026-12-24T13:28 · Mail filtering rules
 - [13239](https://tbpro.zendesk.com/agent/tickets/13239) · [new] · 2026-12-24T14:27 · Alias email accounts connected to my domain [domain]
 - [13240](https://tbpro.zendesk.com/agent/tickets/13240) · [new] · 2026-12-24T14:44 · Thundermail-Adresse
-- [13246](https://tbpro.zendesk.com/agent/tickets/13246) · [new] · 2026-12-24T17:01 · Re: From the Thunderbird team, thank you!!
 - [13247](https://tbpro.zendesk.com/agent/tickets/13247) · [new] · 2026-12-24T17:27 · How to add non-thunderbird email accounts to the new paid thunderbirdmail account
 
 ## Solved — last 24h
