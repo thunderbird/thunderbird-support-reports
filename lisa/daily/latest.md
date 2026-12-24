@@ -1,6 +1,6 @@
 # Thundermail — Flight 8 Live Report · 2026-12-24
 
-_Updated: **2026-12-24 03:19 ET** · refreshes hourly_  
+_Updated: **2026-12-24 04:15 ET** · refreshes hourly_  
 _24h window: 2026-12-23T16:00 → 2026-12-24T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
@@ -512,9 +512,9 @@ _(none in last 24h)_
 
 - **closed**: 1626
 - **solved**: 92
-- **pending**: 62
+- **pending**: 61
 - **hold**: 29
-- **open**: 7
+- **open**: 8
 - **new**: 2
 
 ## Service (cumulative)
