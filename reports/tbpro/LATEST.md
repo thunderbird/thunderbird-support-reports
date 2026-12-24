@@ -1,16 +1,16 @@
 # Thundermail — Flight 8 Live Report · 2026-12-24
 
-_Updated: **2026-12-24 06:13 ET** · refreshes hourly_  
+_Updated: **2026-12-24 07:19 ET** · refreshes hourly_  
 _24h window: 2026-12-23T16:00 → 2026-12-24T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
 
-Flight 8 is **day 137** of rollout — **35,000 invitees**, **1821 tickets** so far (5.2% contact rate). CSAT since launch: **93%**. Top theme: **Aliases**. **27 known problem(s)** being tracked.
+Flight 8 is **day 137** of rollout — **35,000 invitees**, **1822 tickets** so far (5.2% contact rate). CSAT since launch: **93%**. Top theme: **Aliases**. **27 known problem(s)** being tracked.
 
 ## At a glance
 
-- **7** new tickets in last 24h · **16** solved in last 24h
-- **1821** tickets total since launch · contact rate **5%** of 35000 invitees
+- **8** new tickets in last 24h · **16** solved in last 24h
+- **1822** tickets total since launch · contact rate **5%** of 35000 invitees
 - **CSAT (24h)**: 100%  (1 good / 0 bad)
 - **CSAT (since launch)**: 93%  (313 good / 22 bad)
 - **New FeatureOS ideas (24h)**: 0 · **since launch**: 100
@@ -514,13 +514,13 @@ _(none in last 24h)_
 - **solved**: 92
 - **pending**: 60
 - **hold**: 29
-- **open**: 9
+- **open**: 10
 - **new**: 5
 
 ## Service (cumulative)
 
 - **Account Hub**: 1009
-- **Thundermail**: 670
+- **Thundermail**: 671
 - **Send**: 42
 - **Appointment**: 24
 
@@ -543,7 +543,7 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - **blocked** + **informed**: 36
 - **change request** + **explained**: 21
 - **confused** + **—**: 21
-- **concerned** + **investigated**: 18
+- **concerned** + **investigated**: 19
 - **blocked** + **—**: 15
 - **concerned** + **—**: 13
 - **request** + **explained**: 13
@@ -598,6 +598,11 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - **[#13218](https://tbpro.zendesk.com/agent/tickets/13218)** · Bird can come and check on maił
   > Issues see me cry
 
+### Email Protocols (IMAP/SMTP/POP) — 1 tickets
+
+- **[#13234](https://tbpro.zendesk.com/agent/tickets/13234)** · Re: [Thundermail] Re: Having copies of sent messages — why: **concerned** · how: **investigated**
+  > This is a follow-up to your previous request #11919 "Having copies of sent messages" Many thanks, [name] for all your help with this over the last few weeks. It's now been sorted.…
+
 ### Pricing / monthly plan / free tier — 1 tickets
 
 - **[#13229](https://tbpro.zendesk.com/agent/tickets/13229)** · Question
@@ -632,6 +637,7 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - [13227](https://tbpro.zendesk.com/agent/tickets/13227) · [new] · 2026-12-24T10:21 · Request to Update Email Address – Manage Subscription
 - [13228](https://tbpro.zendesk.com/agent/tickets/13228) · [new] · 2026-12-24T10:22 · Two-Factor Authentication via SMS
 - [13229](https://tbpro.zendesk.com/agent/tickets/13229) · [new] · 2026-12-24T10:26 · Question
+- [13234](https://tbpro.zendesk.com/agent/tickets/13234) · [open] · 2026-12-24T11:52 · Re: [Thundermail] Re: Having copies of sent messages
 
 ## Solved — last 24h
 
