@@ -1,6 +1,6 @@
 # Thundermail — Flight 8 Live Report · 2026-12-23
 
-_Updated: **2026-12-23 22:17 ET** · refreshes hourly_  
+_Updated: **2026-12-23 23:17 ET** · refreshes hourly_  
 _24h window: 2026-12-22T16:00 → 2026-12-23T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
@@ -516,9 +516,9 @@ Do I need this?  Cost too high.  In nursing home.  0 income._
 
 - **closed**: 1626
 - **solved**: 92
-- **pending**: 61
+- **pending**: 62
 - **hold**: 29
-- **open**: 8
+- **open**: 7
 - **new**: 1
 
 ## Service (cumulative)
@@ -532,7 +532,7 @@ Do I need this?  Cost too high.  In nursing home.  0 income._
 
 _How the user arrived (why) and how we resolved it (how) — agent-assigned per ticket._
 
-- **curious** + **explained**: 346
+- **curious** + **explained**: 347
 - **change request** + **actioned**: 243
 - **confused** + **explained**: 153
 - **blocked** + **explained**: 152
@@ -612,11 +612,6 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - **[#13202](https://tbpro.zendesk.com/agent/tickets/13202)** · Intructions for set up in Thunderbird (desktop): clarify
   > It is a small point, but in the instructions for setting up Thundermail in Thunderbird (desktop) you say “Go to Account Settings —> New Account”. If one has not needed it for…
 
-### App setup / configuration — 1 tickets
-
-- **[#13194](https://tbpro.zendesk.com/agent/tickets/13194)** · adding a new email address to Thundermail
-  > Hi.. Can you please tell me how I add a new, extra, "Thundermail" email address to my account. The info screen says I can have up to 15 email addresses.... Plus what is the…
-
 ### Subscription / billing / refund / cancel — 1 tickets
 
 - **[#13200](https://tbpro.zendesk.com/agent/tickets/13200)** · Cancel and Refund — why: **change request** · how: **actioned**
@@ -627,11 +622,16 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - **[#13197](https://tbpro.zendesk.com/agent/tickets/13197)** · sandra  — why: **confused** · how: **redirected**
   > Kann mein passwort bei E-Mail nicht mehr eingeben vergessen
 
+### Aliases — 1 tickets
+
+- **[#13194](https://tbpro.zendesk.com/agent/tickets/13194)** · adding a new email address to Thundermail — why: **curious** · how: **explained**
+  > Hi.. Can you please tell me how I add a new, extra, "Thundermail" email address to my account. The info screen says I can have up to 15 email addresses.... Plus what is the…
+
 ## New tickets — last 24h
 
 - [13172](https://tbpro.zendesk.com/agent/tickets/13172) · [open] · 2026-12-23T05:50 · App passwords fail when 4th app password configured
 - [13176](https://tbpro.zendesk.com/agent/tickets/13176) · [pending] · 2026-12-23T07:25 · Outgoing email rejected due to sending IP block – SMTP 571
-- [13194](https://tbpro.zendesk.com/agent/tickets/13194) · [open] · 2026-12-23T16:33 · adding a new email address to Thundermail
+- [13194](https://tbpro.zendesk.com/agent/tickets/13194) · [pending] · 2026-12-23T16:33 · adding a new email address to Thundermail
 - [13197](https://tbpro.zendesk.com/agent/tickets/13197) · [pending] · 2026-12-23T17:05 · sandra 
 - [13200](https://tbpro.zendesk.com/agent/tickets/13200) · [pending] · 2026-12-23T17:38 · Cancel and Refund
 - [13202](https://tbpro.zendesk.com/agent/tickets/13202) · [open] · 2026-12-23T17:50 · Intructions for set up in Thunderbird (desktop): clarify
