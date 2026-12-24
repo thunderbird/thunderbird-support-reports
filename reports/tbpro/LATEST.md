@@ -1,16 +1,16 @@
 # Thundermail — Flight 8 Live Report · 2026-12-24
 
-_Updated: **2026-12-24 05:14 ET** · refreshes hourly_  
+_Updated: **2026-12-24 06:13 ET** · refreshes hourly_  
 _24h window: 2026-12-23T16:00 → 2026-12-24T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
 
-Flight 8 is **day 137** of rollout — **35,000 invitees**, **1818 tickets** so far (5.2% contact rate). CSAT since launch: **93%**. Top theme: **Aliases**. **27 known problem(s)** being tracked.
+Flight 8 is **day 137** of rollout — **35,000 invitees**, **1821 tickets** so far (5.2% contact rate). CSAT since launch: **93%**. Top theme: **Aliases**. **27 known problem(s)** being tracked.
 
 ## At a glance
 
-- **4** new tickets in last 24h · **16** solved in last 24h
-- **1818** tickets total since launch · contact rate **5%** of 35000 invitees
+- **7** new tickets in last 24h · **16** solved in last 24h
+- **1821** tickets total since launch · contact rate **5%** of 35000 invitees
 - **CSAT (24h)**: 100%  (1 good / 0 bad)
 - **CSAT (since launch)**: 93%  (313 good / 22 bad)
 - **New FeatureOS ideas (24h)**: 0 · **since launch**: 100
@@ -512,15 +512,15 @@ _(none in last 24h)_
 
 - **closed**: 1626
 - **solved**: 92
-- **pending**: 61
+- **pending**: 60
 - **hold**: 29
-- **open**: 8
-- **new**: 2
+- **open**: 9
+- **new**: 5
 
 ## Service (cumulative)
 
-- **Account Hub**: 1007
-- **Thundermail**: 669
+- **Account Hub**: 1009
+- **Thundermail**: 670
 - **Send**: 42
 - **Appointment**: 24
 
@@ -591,6 +591,23 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 
 ## Tickets in last 24h — by theme
 
+### Other / uncategorized — 2 tickets
+
+- **[#13227](https://tbpro.zendesk.com/agent/tickets/13227)** · Request to Update Email Address – Manage Subscription
+  > Good day, Under the “Manage Subscription” section, please remove my iCloud email address from the relevant field, as I am unable to do so myself. If necessary, please replace it…
+- **[#13218](https://tbpro.zendesk.com/agent/tickets/13218)** · Bird can come and check on maił
+  > Issues see me cry
+
+### Pricing / monthly plan / free tier — 1 tickets
+
+- **[#13229](https://tbpro.zendesk.com/agent/tickets/13229)** · Question
+  > Good day, I have cancelled my subscription, but I would still like to use my Thundermail email address as my primary email address. Could you please clarify what happens to my…
+
+### MFA / two-factor — 1 tickets
+
+- **[#13228](https://tbpro.zendesk.com/agent/tickets/13228)** · Two-Factor Authentication via SMS
+  > Good day, I would like to enable two-factor authentication (2FA), preferably via SMS (or RCS) rather than using an authentication app. Do you offer SMS-based two-factor…
+
 ### Appointment / calendar — 1 tickets
 
 - **[#13221](https://tbpro.zendesk.com/agent/tickets/13221)** · Calendar 
@@ -600,11 +617,6 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 
 - **[#13220](https://tbpro.zendesk.com/agent/tickets/13220)** · Address Book
   > How do I import my thunderbird address book into my thundermail account?
-
-### Other / uncategorized — 1 tickets
-
-- **[#13218](https://tbpro.zendesk.com/agent/tickets/13218)** · Bird can come and check on maił
-  > Issues see me cry
 
 ### Custom domain / DKIM / DNS — 1 tickets
 
@@ -617,6 +629,9 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - [13218](https://tbpro.zendesk.com/agent/tickets/13218) · [open] · 2026-12-23T22:09 · Bird can come and check on maił
 - [13220](https://tbpro.zendesk.com/agent/tickets/13220) · [new] · 2026-12-24T03:01 · Address Book
 - [13221](https://tbpro.zendesk.com/agent/tickets/13221) · [new] · 2026-12-24T04:40 · Calendar 
+- [13227](https://tbpro.zendesk.com/agent/tickets/13227) · [new] · 2026-12-24T10:21 · Request to Update Email Address – Manage Subscription
+- [13228](https://tbpro.zendesk.com/agent/tickets/13228) · [new] · 2026-12-24T10:22 · Two-Factor Authentication via SMS
+- [13229](https://tbpro.zendesk.com/agent/tickets/13229) · [new] · 2026-12-24T10:26 · Question
 
 ## Solved — last 24h
 
