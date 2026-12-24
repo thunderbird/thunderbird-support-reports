@@ -1,6 +1,6 @@
 # Thundermail — Flight 8 Live Report · 2026-12-23
 
-_Updated: **2026-12-23 18:16 ET** · refreshes hourly_  
+_Updated: **2026-12-23 19:32 ET** · refreshes hourly_  
 _24h window: 2026-12-22T16:00 → 2026-12-23T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
@@ -9,12 +9,12 @@ Flight 8 is **day 136** of rollout — **35,000 invitees**, **1816 tickets** so 
 
 ## At a glance
 
-- **7** new tickets in last 24h · **33** solved in last 24h
+- **7** new tickets in last 24h · **31** solved in last 24h
 - **1816** tickets total since launch · contact rate **5%** of 35000 invitees
 - **CSAT (24h)**: 62%  (5 good / 3 bad)
 - **CSAT (since launch)**: 93%  (313 good / 22 bad)
 - **New FeatureOS ideas (24h)**: 2 · **since launch**: 100
-- **Median AHT**: 165.0h · mean 189.2h (proxy: updated_at − created_at, 90 solved tickets)
+- **Median AHT**: 165.0h · mean 189.8h (proxy: updated_at − created_at, 90 solved tickets)
 
 ## Known problems — 27 problem(s), 257 incident(s)
 
@@ -601,6 +601,11 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - **[#13172](https://tbpro.zendesk.com/agent/tickets/13172)** · App passwords fail when 4th app password configured — why: **blocked** · how: **investigated**
   > In setting up app passwords for the PI cluster that I run at home, I needed to confgure more than 3 apps passwords. When entering the 4th app password and carefully using that on…
 
+### Webmail — 1 tickets
+
+- **[#13205](https://tbpro.zendesk.com/agent/tickets/13205)** · Duplicate Archives folder — why: **confused** · how: **explained**
+  > I have an empty duplicate Archives folder on my account that I cannot seem to get rid of. It doesn't cause any issues in Thunderbird, but in aerc it's preventing me from archiving…
+
 ### Account creation / signup confusion — 1 tickets
 
 - **[#13202](https://tbpro.zendesk.com/agent/tickets/13202)** · Intructions for set up in Thunderbird (desktop): clarify
@@ -610,11 +615,6 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 
 - **[#13194](https://tbpro.zendesk.com/agent/tickets/13194)** · adding a new email address to Thundermail
   > Hi.. Can you please tell me how I add a new, extra, "Thundermail" email address to my account. The info screen says I can have up to 15 email addresses.... Plus what is the…
-
-### Webmail — 1 tickets
-
-- **[#13205](https://tbpro.zendesk.com/agent/tickets/13205)** · Duplicate Archives folder — why: **confused** · how: **explained**
-  > I have an empty duplicate Archives folder on my account that I cannot seem to get rid of. It doesn't cause any issues in Thunderbird, but in aerc it's preventing me from archiving…
 
 ### Subscription / billing / refund / cancel — 1 tickets
 
@@ -634,7 +634,7 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - [13197](https://tbpro.zendesk.com/agent/tickets/13197) · [pending] · 2026-12-23T17:05 · sandra 
 - [13200](https://tbpro.zendesk.com/agent/tickets/13200) · [pending] · 2026-12-23T17:38 · Cancel and Refund
 - [13202](https://tbpro.zendesk.com/agent/tickets/13202) · [open] · 2026-12-23T17:50 · Intructions for set up in Thunderbird (desktop): clarify
-- [13205](https://tbpro.zendesk.com/agent/tickets/13205) · [pending] · 2026-12-23T19:11 · Duplicate Archives folder
+- [13205](https://tbpro.zendesk.com/agent/tickets/13205) · [open] · 2026-12-23T19:11 · Duplicate Archives folder
 
 ## Solved — last 24h
 
@@ -647,8 +647,6 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - · [12777](https://tbpro.zendesk.com/agent/tickets/12777) · 2026-12-22T23:01 · your own mails are rendered hardly readable
 - · [12765](https://tbpro.zendesk.com/agent/tickets/12765) · 2026-12-22T23:01 · Refund
 - · [12599](https://tbpro.zendesk.com/agent/tickets/12599) · 2026-12-22T23:01 · Delete account
-- · [12975](https://tbpro.zendesk.com/agent/tickets/12975) · 2026-12-22T23:01 · Anmeldung
-- · [12752](https://tbpro.zendesk.com/agent/tickets/12752) · 2026-12-22T23:01 · Lost my 2FA and Recovery Code
 - · [12972](https://tbpro.zendesk.com/agent/tickets/12972) · 2026-12-23T00:01 · setting up my personal domain
 - · [13055](https://tbpro.zendesk.com/agent/tickets/13055) · 2026-12-23T01:01 · Donate to Thunderbird
 - · [12904](https://tbpro.zendesk.com/agent/tickets/12904) · 2026-12-23T01:01 · Documentation and POP3
