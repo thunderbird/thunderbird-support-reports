@@ -1,6 +1,6 @@
 # Thundermail — Flight 8 Live Report · 2026-12-23
 
-_Updated: **2026-12-23 19:32 ET** · refreshes hourly_  
+_Updated: **2026-12-23 20:16 ET** · refreshes hourly_  
 _24h window: 2026-12-22T16:00 → 2026-12-23T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
@@ -14,7 +14,7 @@ Flight 8 is **day 136** of rollout — **35,000 invitees**, **1816 tickets** so 
 - **CSAT (24h)**: 62%  (5 good / 3 bad)
 - **CSAT (since launch)**: 93%  (313 good / 22 bad)
 - **New FeatureOS ideas (24h)**: 2 · **since launch**: 100
-- **Median AHT**: 165.0h · mean 189.8h (proxy: updated_at − created_at, 90 solved tickets)
+- **Median AHT**: 165.0h · mean 189.2h (proxy: updated_at − created_at, 92 solved tickets)
 
 ## Known problems — 27 problem(s), 257 incident(s)
 
@@ -210,7 +210,7 @@ Flight 8 is **day 136** of rollout — **35,000 invitees**, **1816 tickets** so 
   - [#12934](https://tbpro.zendesk.com/agent/tickets/12934) · [solved] · 2026-12-17 · _Money Back _
   - [#12951](https://tbpro.zendesk.com/agent/tickets/12951) · [solved] · 2026-12-17 · _Account Deletion _
   - [#12961](https://tbpro.zendesk.com/agent/tickets/12961) · [closed] · 2026-12-17 · _Account closure_
-  - [#12974](https://tbpro.zendesk.com/agent/tickets/12974) · [pending] · 2026-12-17 · _Need to change root name due to recent discovery of extremely negative connotation_
+  - [#12974](https://tbpro.zendesk.com/agent/tickets/12974) · [solved] · 2026-12-17 · _Need to change root name due to recent discovery of extremely negative connotation_
   - [#12983](https://tbpro.zendesk.com/agent/tickets/12983) · [solved] · 2026-12-18 · _Refund_
   - [#13090](https://tbpro.zendesk.com/agent/tickets/13090) · [pending] · 2026-12-20 · _Refund request_
   - [#13096](https://tbpro.zendesk.com/agent/tickets/13096) · [pending] · 2026-12-20 · _Cancel and Refund Subscription_
@@ -515,8 +515,8 @@ Do I need this?  Cost too high.  In nursing home.  0 income._
 ## Status breakdown (cumulative)
 
 - **closed**: 1626
-- **solved**: 90
-- **pending**: 64
+- **solved**: 92
+- **pending**: 62
 - **hold**: 29
 - **open**: 7
 
