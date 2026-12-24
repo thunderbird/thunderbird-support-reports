@@ -1,20 +1,20 @@
 # Thundermail — Flight 8 Live Report · 2026-12-24
 
-_Updated: **2026-12-24 12:13 ET** · refreshes hourly_  
+_Updated: **2026-12-24 13:16 ET** · refreshes hourly_  
 _24h window: 2026-12-23T16:00 → 2026-12-24T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
 
-Flight 8 is **day 137** of rollout — **35,000 invitees**, **1826 tickets** so far (5.2% contact rate). CSAT since launch: **93%**. Top theme: **Aliases**. **27 known problem(s)** being tracked.
+Flight 8 is **day 137** of rollout — **35,000 invitees**, **1827 tickets** so far (5.2% contact rate). CSAT since launch: **93%**. Top theme: **Aliases**. **27 known problem(s)** being tracked.
 
 ## At a glance
 
-- **12** new tickets in last 24h · **16** solved in last 24h
-- **1826** tickets total since launch · contact rate **5%** of 35000 invitees
+- **13** new tickets in last 24h · **21** solved in last 24h
+- **1827** tickets total since launch · contact rate **5%** of 35000 invitees
 - **CSAT (24h)**: 100%  (3 good / 0 bad)
 - **CSAT (since launch)**: 93%  (314 good / 22 bad)
 - **New FeatureOS ideas (24h)**: 0 · **since launch**: 100
-- **Median AHT**: 164.7h · mean 185.5h (proxy: updated_at − created_at, 89 solved tickets)
+- **Median AHT**: 164.6h · mean 186.8h (proxy: updated_at − created_at, 88 solved tickets)
 
 ## Known problems — 27 problem(s), 257 incident(s)
 
@@ -201,7 +201,7 @@ Flight 8 is **day 137** of rollout — **35,000 invitees**, **1826 tickets** so 
   - [#12493](https://tbpro.zendesk.com/agent/tickets/12493) · [closed] · 2026-12-10 · _Failing to received emails - never fixed_
   - [#12528](https://tbpro.zendesk.com/agent/tickets/12528) · [closed] · 2026-12-11 · _Account Deletion_
   - [#12541](https://tbpro.zendesk.com/agent/tickets/12541) · [closed] · 2026-12-11 · _Account Deletion_
-  - [#12578](https://tbpro.zendesk.com/agent/tickets/12578) · [solved] · 2026-12-12 · _Please delete my account_
+  - [#12578](https://tbpro.zendesk.com/agent/tickets/12578) · [closed] · 2026-12-12 · _Please delete my account_
   - [#12582](https://tbpro.zendesk.com/agent/tickets/12582) · [solved] · 2026-12-12 · _Account Cancellation and Refund_
   - [#12585](https://tbpro.zendesk.com/agent/tickets/12585) · [solved] · 2026-12-13 · _Cancel refund _
   - [#12597](https://tbpro.zendesk.com/agent/tickets/12597) · [solved] · 2026-12-13 · _Refund of Thundermail_
@@ -510,17 +510,17 @@ _(none in last 24h)_
 
 ## Status breakdown (cumulative)
 
-- **closed**: 1628
-- **solved**: 89
+- **closed**: 1629
+- **solved**: 88
 - **pending**: 59
 - **hold**: 28
 - **open**: 13
-- **new**: 9
+- **new**: 10
 
 ## Service (cumulative)
 
 - **Account Hub**: 1010
-- **Thundermail**: 673
+- **Thundermail**: 674
 - **Send**: 42
 - **Appointment**: 24
 
@@ -600,6 +600,11 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - **[#13218](https://tbpro.zendesk.com/agent/tickets/13218)** · Bird can come and check on maił
   > Issues see me cry
 
+### Subscription / billing / refund / cancel — 1 tickets
+
+- **[#13247](https://tbpro.zendesk.com/agent/tickets/13247)** · How to add non-thunderbird email accounts to the new paid thunderbirdmail account
+  > How do I add my other emails so I can manage all my emails in one place
+
 ### Account access issues — 1 tickets
 
 - **[#13246](https://tbpro.zendesk.com/agent/tickets/13246)** · Re: From the Thunderbird team, thank you!!
@@ -659,6 +664,7 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - [13239](https://tbpro.zendesk.com/agent/tickets/13239) · [new] · 2026-12-24T14:27 · Alias email accounts connected to my domain [domain]
 - [13240](https://tbpro.zendesk.com/agent/tickets/13240) · [new] · 2026-12-24T14:44 · Thundermail-Adresse
 - [13246](https://tbpro.zendesk.com/agent/tickets/13246) · [new] · 2026-12-24T17:01 · Re: From the Thunderbird team, thank you!!
+- [13247](https://tbpro.zendesk.com/agent/tickets/13247) · [new] · 2026-12-24T17:27 · How to add non-thunderbird email accounts to the new paid thunderbirdmail account
 
 ## Solved — last 24h
 
@@ -678,6 +684,11 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - · [12752](https://tbpro.zendesk.com/agent/tickets/12752) · 2026-12-24T00:01 · Lost my 2FA and Recovery Code
 - · [12974](https://tbpro.zendesk.com/agent/tickets/12974) · 2026-12-24T01:01 · Need to change root name due to recent discovery of extremely negative connotation
 - · [12866](https://tbpro.zendesk.com/agent/tickets/12866) · 2026-12-24T01:01 · Address book
+- · [13058](https://tbpro.zendesk.com/agent/tickets/13058) · 2026-12-24T18:01 · Thundermail ONLY Forwarding Generated Email Mask
+- · [13012](https://tbpro.zendesk.com/agent/tickets/13012) · 2026-12-24T18:01 · Migrating away from yahoo/turbify business email
+- · [12996](https://tbpro.zendesk.com/agent/tickets/12996) · 2026-12-24T18:01 · App Initialization Error
+- · [12762](https://tbpro.zendesk.com/agent/tickets/12762) · 2026-12-24T18:01 · Email password
+- · [12696](https://tbpro.zendesk.com/agent/tickets/12696) · 2026-12-24T18:01 · email boxes
 
 ---
 _**Legend:** 🔎 emerging pattern · 🔧 open GitHub issue · ✅ closed GitHub issue · 🔗 linked issue · 👍 positive CSAT · 👎 negative CSAT_
