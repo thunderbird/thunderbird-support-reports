@@ -1,6 +1,6 @@
 # Thundermail — Flight 8 Live Report · 2026-12-25
 
-_Updated: **2026-12-25 10:14 ET** · refreshes hourly_  
+_Updated: **2026-12-25 11:15 ET** · refreshes hourly_  
 _24h window: 2026-12-24T16:00 → 2026-12-25T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
@@ -14,7 +14,7 @@ Flight 8 is **day 138** of rollout — **35,000 invitees**, **1829 tickets** so 
 - **CSAT (24h)**: 0%  (0 good / 1 bad)
 - **CSAT (since launch)**: 93%  (314 good / 22 bad)
 - **New FeatureOS ideas (24h)**: 1 · **since launch**: 100
-- **Median AHT**: 165.0h · mean 185.7h (proxy: updated_at − created_at, 66 solved tickets)
+- **Median AHT**: 165.0h · mean 184.6h (proxy: updated_at − created_at, 64 solved tickets)
 
 ## Known problems — 27 problem(s), 257 incident(s)
 
@@ -511,12 +511,12 @@ _(none in last 24h)_
 
 ## Status breakdown (cumulative)
 
-- **closed**: 1651
-- **solved**: 66
+- **closed**: 1653
+- **solved**: 64
 - **pending**: 55
 - **hold**: 28
-- **open**: 17
-- **new**: 12
+- **open**: 19
+- **new**: 10
 
 ## Service (cumulative)
 
@@ -610,7 +610,7 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 ## New tickets — last 24h
 
 - [13252](https://tbpro.zendesk.com/agent/tickets/13252) · [new] · 2026-12-24T23:37 · Changing recovery email
-- [13256](https://tbpro.zendesk.com/agent/tickets/13256) · [new] · 2026-12-25T03:48 · MORE issues...
+- [13256](https://tbpro.zendesk.com/agent/tickets/13256) · [open] · 2026-12-25T03:48 · MORE issues...
 - [13262](https://tbpro.zendesk.com/agent/tickets/13262) · [new] · 2026-12-25T10:14 · I forgot login data
 
 ## Solved — last 24h
