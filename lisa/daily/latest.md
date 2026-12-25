@@ -1,20 +1,20 @@
 # Thundermail — Flight 8 Live Report · 2026-12-24
 
-_Updated: **2026-12-24 18:13 ET** · refreshes hourly_  
+_Updated: **2026-12-24 19:32 ET** · refreshes hourly_  
 _24h window: 2026-12-23T16:00 → 2026-12-24T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
 
-Flight 8 is **day 137** of rollout — **35,000 invitees**, **1826 tickets** so far (5.2% contact rate). CSAT since launch: **93%**. Top theme: **Aliases**. **27 known problem(s)** being tracked.
+Flight 8 is **day 137** of rollout — **35,000 invitees**, **1827 tickets** so far (5.2% contact rate). CSAT since launch: **93%**. Top theme: **Aliases**. **27 known problem(s)** being tracked.
 
 ## At a glance
 
 - **12** new tickets in last 24h · **20** solved in last 24h
-- **1826** tickets total since launch · contact rate **5%** of 35000 invitees
+- **1827** tickets total since launch · contact rate **5%** of 35000 invitees
 - **CSAT (24h)**: 100%  (4 good / 0 bad)
 - **CSAT (since launch)**: 93%  (314 good / 22 bad)
 - **New FeatureOS ideas (24h)**: 0 · **since launch**: 100
-- **Median AHT**: 165.0h · mean 187.6h (proxy: updated_at − created_at, 70 solved tickets)
+- **Median AHT**: 164.7h · mean 185.0h (proxy: updated_at − created_at, 67 solved tickets)
 
 ## Known problems — 27 problem(s), 257 incident(s)
 
@@ -205,7 +205,7 @@ Flight 8 is **day 137** of rollout — **35,000 invitees**, **1826 tickets** so 
   - [#12582](https://tbpro.zendesk.com/agent/tickets/12582) · [closed] · 2026-12-12 · _Account Cancellation and Refund_
   - [#12585](https://tbpro.zendesk.com/agent/tickets/12585) · [solved] · 2026-12-13 · _Cancel refund _
   - [#12597](https://tbpro.zendesk.com/agent/tickets/12597) · [closed] · 2026-12-13 · _Refund of Thundermail_
-  - [#12724](https://tbpro.zendesk.com/agent/tickets/12724) · [solved] · 2026-12-14 · _refund subscription_
+  - [#12724](https://tbpro.zendesk.com/agent/tickets/12724) · [closed] · 2026-12-14 · _refund subscription_
   - [#12765](https://tbpro.zendesk.com/agent/tickets/12765) · [solved] · 2026-12-15 · _Refund_
   - [#12934](https://tbpro.zendesk.com/agent/tickets/12934) · [solved] · 2026-12-17 · _Money Back _
   - [#12951](https://tbpro.zendesk.com/agent/tickets/12951) · [solved] · 2026-12-17 · _Account Deletion _
@@ -492,11 +492,11 @@ It is distracting and not a value add to a product for which I have just recentl
   - Reason: **Other (please share more)** · Comment: _I think I lacked the technical expertise to set this up under my current privacy settings. Your help was very useful and I have no complaints there at all. I will speak again with my friend who knows it things and get back on the wait list._
 - 👎 [12157](https://tbpro.zendesk.com/agent/tickets/12157) · _Can not create an account (email or password)_  
   - Reason: **Other (please share more)** · Comment: _I just haven't done this yet. I do plan of getting to it._
-- 👎 [12068](https://tbpro.zendesk.com/agent/tickets/12068) · _With out check _  
-  - Reason: **I'm still waiting for a response** · Comment: _We clearly ourself ,we have so many requirment,so what I got._
 - 👎 [12152](https://tbpro.zendesk.com/agent/tickets/12152) · _Can't afford $6/Mo_  
   - Reason: **I'm still waiting for a response** · Comment: _Hi,
 Do I need this?  Cost too high.  In nursing home.  0 income._
+- 👎 [12068](https://tbpro.zendesk.com/agent/tickets/12068) · _With out check _  
+  - Reason: **I'm still waiting for a response** · Comment: _We clearly ourself ,we have so many requirment,so what I got._
 
 ## Refund & cancellation tickets (last 24h) — 0
 
@@ -510,17 +510,17 @@ _(none in last 24h)_
 
 ## Status breakdown (cumulative)
 
-- **closed**: 1647
-- **solved**: 70
-- **pending**: 59
+- **closed**: 1650
+- **solved**: 67
+- **pending**: 57
 - **hold**: 29
-- **open**: 12
-- **new**: 9
+- **open**: 14
+- **new**: 10
 
 ## Service (cumulative)
 
 - **Account Hub**: 1010
-- **Thundermail**: 674
+- **Thundermail**: 675
 - **Send**: 42
 - **Appointment**: 24
 
