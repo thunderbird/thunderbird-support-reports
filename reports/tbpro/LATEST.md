@@ -1,6 +1,6 @@
 # Thundermail — Flight 8 Live Report · 2026-12-25
 
-_Updated: **2026-12-25 16:13 ET** · refreshes hourly_  
+_Updated: **2026-12-25 17:14 ET** · refreshes hourly_  
 _24h window: 2026-12-24T16:00 → 2026-12-25T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
@@ -14,7 +14,7 @@ Flight 8 is **day 138** of rollout — **35,000 invitees**, **1829 tickets** so 
 - **CSAT (24h)**: 33%  (1 good / 2 bad)
 - **CSAT (since launch)**: 93%  (314 good / 22 bad)
 - **New FeatureOS ideas (24h)**: 1 · **since launch**: 100
-- **Median AHT**: 163.9h · mean 184.2h (proxy: updated_at − created_at, 60 solved tickets)
+- **Median AHT**: 161.1h · mean 179.7h (proxy: updated_at − created_at, 56 solved tickets)
 
 ## Known problems — 27 problem(s), 257 incident(s)
 
@@ -488,10 +488,10 @@ Herb Lippe
 It is distracting and not a value add to a product for which I have just recently paid (upfront) a $72/yr subscription and now do not want to use because of this annoyance._
 - 👎 [12337](https://tbpro.zendesk.com/agent/tickets/12337) · _NON riesco ad inviare mail a tutti, perche'???_  
   - Reason: **My issue wasn't resolved** · Comment: _non trovo una persona a cui rivolgermi per collegarsi sul mio PC e perfezionare mail in uscita , non so il motivo di questo blonna vostro mail..._
-- 👎 [12212](https://tbpro.zendesk.com/agent/tickets/12212) · _Thundermail sign up_  
-  - Reason: **Other (please share more)** · Comment: _I think I lacked the technical expertise to set this up under my current privacy settings. Your help was very useful and I have no complaints there at all. I will speak again with my friend who knows it things and get back on the wait list._
 - 👎 [12157](https://tbpro.zendesk.com/agent/tickets/12157) · _Can not create an account (email or password)_  
   - Reason: **Other (please share more)** · Comment: _I just haven't done this yet. I do plan of getting to it._
+- 👎 [12212](https://tbpro.zendesk.com/agent/tickets/12212) · _Thundermail sign up_  
+  - Reason: **Other (please share more)** · Comment: _I think I lacked the technical expertise to set this up under my current privacy settings. Your help was very useful and I have no complaints there at all. I will speak again with my friend who knows it things and get back on the wait list._
 - 👎 [12152](https://tbpro.zendesk.com/agent/tickets/12152) · _Can't afford $6/Mo_  
   - Reason: **I'm still waiting for a response** · Comment: _Hi,
 Do I need this?  Cost too high.  In nursing home.  0 income._
@@ -511,8 +511,8 @@ _(none in last 24h)_
 
 ## Status breakdown (cumulative)
 
-- **closed**: 1657
-- **solved**: 60
+- **closed**: 1661
+- **solved**: 56
 - **pending**: 54
 - **hold**: 27
 - **open**: 21
