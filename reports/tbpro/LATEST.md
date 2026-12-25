@@ -1,19 +1,19 @@
-# Thundermail — Flight 8 Live Report · 2026-12-24
+# Thundermail — Flight 8 Live Report · 2026-12-25
 
-_Updated: **2026-12-24 23:17 ET** · refreshes hourly_  
-_24h window: 2026-12-23T16:00 → 2026-12-24T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
+_Updated: **2026-12-25 00:15 ET** · refreshes hourly_  
+_24h window: 2026-12-24T16:00 → 2026-12-25T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
 
-Flight 8 is **day 137** of rollout — **35,000 invitees**, **1828 tickets** so far (5.2% contact rate). CSAT since launch: **93%**. Top theme: **Aliases**. **27 known problem(s)** being tracked.
+Flight 8 is **day 138** of rollout — **35,000 invitees**, **1828 tickets** so far (5.2% contact rate). CSAT since launch: **93%**. Top theme: **Aliases**. **27 known problem(s)** being tracked.
 
 ## At a glance
 
-- **12** new tickets in last 24h · **18** solved in last 24h
+- **2** new tickets in last 24h · **6** solved in last 24h
 - **1828** tickets total since launch · contact rate **5%** of 35000 invitees
-- **CSAT (24h)**: 100%  (4 good / 0 bad)
+- **CSAT (24h)**: 0%  (0 good / 1 bad)
 - **CSAT (since launch)**: 93%  (314 good / 22 bad)
-- **New FeatureOS ideas (24h)**: 0 · **since launch**: 100
+- **New FeatureOS ideas (24h)**: 1 · **since launch**: 100
 - **Median AHT**: 165.0h · mean 185.7h (proxy: updated_at − created_at, 66 solved tickets)
 
 ## Known problems — 27 problem(s), 257 incident(s)
@@ -504,9 +504,10 @@ _(none in last 24h)_
 
 ## New ideas on FeatureOS
 
-**Last 24h** — 0 new:
+**Last 24h** — 1 new:
 
-- _(none)_
+- [Mail notification sound and banner when using webmail](https://ideas.tb.pro/p/mail-notification-sound-and-banner-when-using-webmail) · 1 votes · _untagged_
+  > What you’d like to see Briefly describe the feature or improvement. I would like to see some kind of functionality for a mail notification sound and/or banner when using the webmail. Currently,…
 
 ## Status breakdown (cumulative)
 
@@ -591,95 +592,29 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 
 ## Tickets in last 24h — by theme
 
-### Other / uncategorized — 3 tickets
-
-- **[#13240](https://tbpro.zendesk.com/agent/tickets/13240)** · Thundermail-Adresse
-  > I don't know my address and my password
-- **[#13227](https://tbpro.zendesk.com/agent/tickets/13227)** · Request to Update Email Address – Manage Subscription
-  > Good day, Under the “Manage Subscription” section, please remove my iCloud email address from the relevant field, as I am unable to do so myself. If necessary, please replace it…
-- **[#13218](https://tbpro.zendesk.com/agent/tickets/13218)** · Bird can come and check on maił
-  > Issues see me cry
-
-### Subscription / billing / refund / cancel — 1 tickets
-
-- **[#13247](https://tbpro.zendesk.com/agent/tickets/13247)** · How to add non-thunderbird email accounts to the new paid thunderbirdmail account
-  > How do I add my other emails so I can manage all my emails in one place
-
 ### Aliases — 1 tickets
 
-- **[#13239](https://tbpro.zendesk.com/agent/tickets/13239)** · Alias email accounts connected to my domain [domain]
-  > 1. It appears some of my alias email accounts cannot RX or SEND mail...all were set up at the same time. Some ARE recieving mail. Desktop use. A few got through on 12/ 2. Not…
-
-### Webmail — 1 tickets
-
-- **[#13238](https://tbpro.zendesk.com/agent/tickets/13238)** · Mail filtering rules
-  > How do I set rules in webmail to move messages when they arrive?
-
-### Email Protocols (IMAP/SMTP/POP) — 1 tickets
-
-- **[#13234](https://tbpro.zendesk.com/agent/tickets/13234)** · Re: [Thundermail] Re: Having copies of sent messages — why: **concerned** · how: **investigated**
-  > This is a follow-up to your previous request #11919 "Having copies of sent messages" Many thanks, [name] for all your help with this over the last few weeks. It's now been sorted.…
-
-### Pricing / monthly plan / free tier — 1 tickets
-
-- **[#13229](https://tbpro.zendesk.com/agent/tickets/13229)** · Question
-  > Good day, I have cancelled my subscription, but I would still like to use my Thundermail email address as my primary email address. Could you please clarify what happens to my…
-
-### MFA / two-factor — 1 tickets
-
-- **[#13228](https://tbpro.zendesk.com/agent/tickets/13228)** · Two-Factor Authentication via SMS
-  > Good day, I would like to enable two-factor authentication (2FA), preferably via SMS (or RCS) rather than using an authentication app. Do you offer SMS-based two-factor…
-
-### Appointment / calendar — 1 tickets
-
-- **[#13221](https://tbpro.zendesk.com/agent/tickets/13221)** · Calendar 
-  > How can I view and add items to my calendar from webview?
+- **[#13256](https://tbpro.zendesk.com/agent/tickets/13256)** · MORE issues...
+  > DN Watts <[email]> 10:45 PM (1 minute ago) to Thundermailsupport My last help request has not seen a respose yet. 3 numbered items... At the moment, Thunderbird (is up to date)…
 
 ### App setup / configuration — 1 tickets
 
-- **[#13220](https://tbpro.zendesk.com/agent/tickets/13220)** · Address Book
-  > How do I import my thunderbird address book into my thundermail account?
-
-### Custom domain / DKIM / DNS — 1 tickets
-
-- **[#13212](https://tbpro.zendesk.com/agent/tickets/13212)** · Custom domain question - instructions unclear
-  > Hi, I was looking into adding a custom domain for my Thundermail account, but the instruction page has an image for the DNS records that seems to be cut off at the bottom. I'll…
+- **[#13252](https://tbpro.zendesk.com/agent/tickets/13252)** · Changing recovery email
+  > Hello, I'd like to change my recovery email to [email] (if it's not set to it already).
 
 ## New tickets — last 24h
 
-- [13212](https://tbpro.zendesk.com/agent/tickets/13212) · [open] · 2026-12-23T21:42 · Custom domain question - instructions unclear
-- [13218](https://tbpro.zendesk.com/agent/tickets/13218) · [open] · 2026-12-23T22:09 · Bird can come and check on maił
-- [13220](https://tbpro.zendesk.com/agent/tickets/13220) · [new] · 2026-12-24T03:01 · Address Book
-- [13221](https://tbpro.zendesk.com/agent/tickets/13221) · [new] · 2026-12-24T04:40 · Calendar 
-- [13227](https://tbpro.zendesk.com/agent/tickets/13227) · [new] · 2026-12-24T10:21 · Request to Update Email Address – Manage Subscription
-- [13228](https://tbpro.zendesk.com/agent/tickets/13228) · [new] · 2026-12-24T10:22 · Two-Factor Authentication via SMS
-- [13229](https://tbpro.zendesk.com/agent/tickets/13229) · [new] · 2026-12-24T10:26 · Question
-- [13234](https://tbpro.zendesk.com/agent/tickets/13234) · [open] · 2026-12-24T11:52 · Re: [Thundermail] Re: Having copies of sent messages
-- [13238](https://tbpro.zendesk.com/agent/tickets/13238) · [new] · 2026-12-24T13:28 · Mail filtering rules
-- [13239](https://tbpro.zendesk.com/agent/tickets/13239) · [new] · 2026-12-24T14:27 · Alias email accounts connected to my domain [domain]
-- [13240](https://tbpro.zendesk.com/agent/tickets/13240) · [new] · 2026-12-24T14:44 · Thundermail-Adresse
-- [13247](https://tbpro.zendesk.com/agent/tickets/13247) · [new] · 2026-12-24T17:27 · How to add non-thunderbird email accounts to the new paid thunderbirdmail account
+- [13252](https://tbpro.zendesk.com/agent/tickets/13252) · [new] · 2026-12-24T23:37 · Changing recovery email
+- [13256](https://tbpro.zendesk.com/agent/tickets/13256) · [new] · 2026-12-25T03:48 · MORE issues...
 
 ## Solved — last 24h
 
-- · [12951](https://tbpro.zendesk.com/agent/tickets/12951) · 2026-12-23T21:01 · Account Deletion 
-- · [12876](https://tbpro.zendesk.com/agent/tickets/12876) · 2026-12-23T21:01 · Subscribe 
-- · [12571](https://tbpro.zendesk.com/agent/tickets/12571) · 2026-12-23T21:01 · Re: [Thundermail] Re: User-configurable Filters
-- · [12966](https://tbpro.zendesk.com/agent/tickets/12966) · 2026-12-23T22:01 · DNS not verifying
-- · [12425](https://tbpro.zendesk.com/agent/tickets/12425) · 2026-12-23T22:01 · Changing my email
-- · [13120](https://tbpro.zendesk.com/agent/tickets/13120) · 2026-12-23T23:01 · Migration from Proton
-- · [13032](https://tbpro.zendesk.com/agent/tickets/13032) · 2026-12-23T23:01 · Send doesn't work
-- · [12965](https://tbpro.zendesk.com/agent/tickets/12965) · 2026-12-23T23:01 · forgot thunderbird email, may need to create new account 
-- · [12870](https://tbpro.zendesk.com/agent/tickets/12870) · 2026-12-23T23:01 · Can not add email to phone or log in
-- · [12975](https://tbpro.zendesk.com/agent/tickets/12975) · 2026-12-24T00:01 · Anmeldung
-- · [12752](https://tbpro.zendesk.com/agent/tickets/12752) · 2026-12-24T00:01 · Lost my 2FA and Recovery Code
-- · [13058](https://tbpro.zendesk.com/agent/tickets/13058) · 2026-12-24T18:01 · Thundermail ONLY Forwarding Generated Email Mask
-- · [13012](https://tbpro.zendesk.com/agent/tickets/13012) · 2026-12-24T18:01 · Migrating away from yahoo/turbify business email
-- · [12996](https://tbpro.zendesk.com/agent/tickets/12996) · 2026-12-24T18:01 · App Initialization Error
-- · [12762](https://tbpro.zendesk.com/agent/tickets/12762) · 2026-12-24T18:01 · Email password
-- · [12696](https://tbpro.zendesk.com/agent/tickets/12696) · 2026-12-24T18:01 · email boxes
-- · [12983](https://tbpro.zendesk.com/agent/tickets/12983) · 2026-12-24T20:01 · Refund
-- · [12909](https://tbpro.zendesk.com/agent/tickets/12909) · 2026-12-24T20:01 · File sharing, drop box
+- · [12973](https://tbpro.zendesk.com/agent/tickets/12973) · 2026-12-24T21:01 · Backup
+- · [12985](https://tbpro.zendesk.com/agent/tickets/12985) · 2026-12-24T22:01 · Thundermail Waitlist Invitation
+- · [12977](https://tbpro.zendesk.com/agent/tickets/12977) · 2026-12-24T22:01 · Cant attach images to send
+- · [12998](https://tbpro.zendesk.com/agent/tickets/12998) · 2026-12-24T23:01 · Sent as spam
+- · [12974](https://tbpro.zendesk.com/agent/tickets/12974) · 2026-12-25T02:01 · Need to change root name due to recent discovery of extremely negative connotation
+- · [12866](https://tbpro.zendesk.com/agent/tickets/12866) · 2026-12-25T02:01 · Address book
 
 ---
 _**Legend:** 🔎 emerging pattern · 🔧 open GitHub issue · ✅ closed GitHub issue · 🔗 linked issue · 👍 positive CSAT · 👎 negative CSAT_
