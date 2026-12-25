@@ -1,6 +1,6 @@
 # Thundermail — Flight 8 Live Report · 2026-12-24
 
-_Updated: **2026-12-24 20:15 ET** · refreshes hourly_  
+_Updated: **2026-12-24 21:19 ET** · refreshes hourly_  
 _24h window: 2026-12-23T16:00 → 2026-12-24T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
@@ -9,12 +9,12 @@ Flight 8 is **day 137** of rollout — **35,000 invitees**, **1827 tickets** so 
 
 ## At a glance
 
-- **12** new tickets in last 24h · **20** solved in last 24h
+- **12** new tickets in last 24h · **18** solved in last 24h
 - **1827** tickets total since launch · contact rate **5%** of 35000 invitees
 - **CSAT (24h)**: 100%  (4 good / 0 bad)
 - **CSAT (since launch)**: 93%  (314 good / 22 bad)
 - **New FeatureOS ideas (24h)**: 0 · **since launch**: 100
-- **Median AHT**: 164.6h · mean 184.9h (proxy: updated_at − created_at, 66 solved tickets)
+- **Median AHT**: 165.0h · mean 185.7h (proxy: updated_at − created_at, 66 solved tickets)
 
 ## Known problems — 27 problem(s), 257 incident(s)
 
@@ -673,8 +673,6 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - · [12870](https://tbpro.zendesk.com/agent/tickets/12870) · 2026-12-23T23:01 · Can not add email to phone or log in
 - · [12975](https://tbpro.zendesk.com/agent/tickets/12975) · 2026-12-24T00:01 · Anmeldung
 - · [12752](https://tbpro.zendesk.com/agent/tickets/12752) · 2026-12-24T00:01 · Lost my 2FA and Recovery Code
-- · [12974](https://tbpro.zendesk.com/agent/tickets/12974) · 2026-12-24T01:01 · Need to change root name due to recent discovery of extremely negative connotation
-- · [12866](https://tbpro.zendesk.com/agent/tickets/12866) · 2026-12-24T01:01 · Address book
 - · [13058](https://tbpro.zendesk.com/agent/tickets/13058) · 2026-12-24T18:01 · Thundermail ONLY Forwarding Generated Email Mask
 - · [13012](https://tbpro.zendesk.com/agent/tickets/13012) · 2026-12-24T18:01 · Migrating away from yahoo/turbify business email
 - · [12996](https://tbpro.zendesk.com/agent/tickets/12996) · 2026-12-24T18:01 · App Initialization Error
