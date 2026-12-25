@@ -1,16 +1,16 @@
 # Thundermail — Flight 8 Live Report · 2026-12-24
 
-_Updated: **2026-12-24 22:16 ET** · refreshes hourly_  
+_Updated: **2026-12-24 23:17 ET** · refreshes hourly_  
 _24h window: 2026-12-23T16:00 → 2026-12-24T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
 
-Flight 8 is **day 137** of rollout — **35,000 invitees**, **1827 tickets** so far (5.2% contact rate). CSAT since launch: **93%**. Top theme: **Aliases**. **27 known problem(s)** being tracked.
+Flight 8 is **day 137** of rollout — **35,000 invitees**, **1828 tickets** so far (5.2% contact rate). CSAT since launch: **93%**. Top theme: **Aliases**. **27 known problem(s)** being tracked.
 
 ## At a glance
 
 - **12** new tickets in last 24h · **18** solved in last 24h
-- **1827** tickets total since launch · contact rate **5%** of 35000 invitees
+- **1828** tickets total since launch · contact rate **5%** of 35000 invitees
 - **CSAT (24h)**: 100%  (4 good / 0 bad)
 - **CSAT (since launch)**: 93%  (314 good / 22 bad)
 - **New FeatureOS ideas (24h)**: 0 · **since launch**: 100
@@ -515,7 +515,7 @@ _(none in last 24h)_
 - **pending**: 57
 - **hold**: 29
 - **open**: 14
-- **new**: 10
+- **new**: 11
 
 ## Service (cumulative)
 
