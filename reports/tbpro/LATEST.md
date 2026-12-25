@@ -1,18 +1,18 @@
 # Thundermail — Flight 8 Live Report · 2026-12-25
 
-_Updated: **2026-12-25 05:14 ET** · refreshes hourly_  
+_Updated: **2026-12-25 06:13 ET** · refreshes hourly_  
 _24h window: 2026-12-24T16:00 → 2026-12-25T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
 
-Flight 8 is **day 138** of rollout — **35,000 invitees**, **1828 tickets** so far (5.2% contact rate). CSAT since launch: **93%**. Top theme: **Aliases**. **27 known problem(s)** being tracked.
+Flight 8 is **day 138** of rollout — **35,000 invitees**, **1829 tickets** so far (5.2% contact rate). CSAT since launch: **93%**. Top theme: **Aliases**. **27 known problem(s)** being tracked.
 
 ## At a glance
 
-- **2** new tickets in last 24h · **6** solved in last 24h
-- **1828** tickets total since launch · contact rate **5%** of 35000 invitees
+- **3** new tickets in last 24h · **6** solved in last 24h
+- **1829** tickets total since launch · contact rate **5%** of 35000 invitees
 - **CSAT (24h)**: 0%  (0 good / 1 bad)
-- **CSAT (since launch)**: 93%  (313 good / 22 bad)
+- **CSAT (since launch)**: 93%  (314 good / 22 bad)
 - **New FeatureOS ideas (24h)**: 1 · **since launch**: 100
 - **Median AHT**: 165.0h · mean 185.7h (proxy: updated_at − created_at, 66 solved tickets)
 
@@ -513,15 +513,15 @@ _(none in last 24h)_
 
 - **closed**: 1651
 - **solved**: 66
-- **pending**: 56
+- **pending**: 55
 - **hold**: 29
-- **open**: 15
-- **new**: 11
+- **open**: 16
+- **new**: 12
 
 ## Service (cumulative)
 
 - **Account Hub**: 1010
-- **Thundermail**: 675
+- **Thundermail**: 676
 - **Send**: 42
 - **Appointment**: 24
 
@@ -592,6 +592,11 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 
 ## Tickets in last 24h — by theme
 
+### Account access issues — 1 tickets
+
+- **[#13262](https://tbpro.zendesk.com/agent/tickets/13262)** · I forgot login data
+  > I subscribed after invitation for thundermail. unfortunatly something went wrong, maybe I forgot my login data but I cannot login with my remenbered llogin data. Please send me a…
+
 ### Aliases — 1 tickets
 
 - **[#13256](https://tbpro.zendesk.com/agent/tickets/13256)** · MORE issues...
@@ -606,6 +611,7 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 
 - [13252](https://tbpro.zendesk.com/agent/tickets/13252) · [new] · 2026-12-24T23:37 · Changing recovery email
 - [13256](https://tbpro.zendesk.com/agent/tickets/13256) · [new] · 2026-12-25T03:48 · MORE issues...
+- [13262](https://tbpro.zendesk.com/agent/tickets/13262) · [new] · 2026-12-25T10:14 · I forgot login data
 
 ## Solved — last 24h
 
