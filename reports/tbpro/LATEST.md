@@ -1,6 +1,6 @@
 # Thundermail — Flight 8 Live Report · 2026-12-26
 
-_Updated: **2026-12-26 11:13 ET** · refreshes hourly_  
+_Updated: **2026-12-26 12:13 ET** · refreshes hourly_  
 _24h window: 2026-12-25T16:00 → 2026-12-26T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
@@ -9,12 +9,12 @@ Flight 8 is **day 139** of rollout — **35,000 invitees**, **1831 tickets** so 
 
 ## At a glance
 
-- **2** new tickets in last 24h · **1** solved in last 24h
+- **2** new tickets in last 24h · **4** solved in last 24h
 - **1831** tickets total since launch · contact rate **5%** of 35000 invitees
 - **CSAT (24h)**: 0%  (0 good / 1 bad)
 - **CSAT (since launch)**: 93%  (314 good / 22 bad)
 - **New FeatureOS ideas (24h)**: 0 · **since launch**: 100
-- **Median AHT**: 161.1h · mean 181.8h (proxy: updated_at − created_at, 54 solved tickets)
+- **Median AHT**: 161.1h · mean 186.9h (proxy: updated_at − created_at, 56 solved tickets)
 
 ## Known problems — 27 problem(s), 257 incident(s)
 
@@ -214,7 +214,7 @@ Flight 8 is **day 139** of rollout — **35,000 invitees**, **1831 tickets** so 
   - [#12983](https://tbpro.zendesk.com/agent/tickets/12983) · [solved] · 2026-12-18 · _Refund_
   - [#13090](https://tbpro.zendesk.com/agent/tickets/13090) · [pending] · 2026-12-20 · _Refund request_
   - [#13096](https://tbpro.zendesk.com/agent/tickets/13096) · [pending] · 2026-12-20 · _Cancel and Refund Subscription_
-  - [#13108](https://tbpro.zendesk.com/agent/tickets/13108) · [pending] · 2026-12-21 · _Cancellation of Thunderbird Pro Services and Request for Full Refund (14-Day Withdrawal Period)_
+  - [#13108](https://tbpro.zendesk.com/agent/tickets/13108) · [solved] · 2026-12-21 · _Cancellation of Thunderbird Pro Services and Request for Full Refund (14-Day Withdrawal Period)_
   - [#13113](https://tbpro.zendesk.com/agent/tickets/13113) · [pending] · 2026-12-21 · _Cancel subscription_
   - [#13125](https://tbpro.zendesk.com/agent/tickets/13125) · [pending] · 2026-12-21 · _Cancellation_
   - [#13169](https://tbpro.zendesk.com/agent/tickets/13169) · [pending] · 2026-12-22 · _Subscription Cancellation and Refund Request_
@@ -510,11 +510,11 @@ _(none in last 24h)_
 
 ## Status breakdown (cumulative)
 
-- **closed**: 1664
-- **solved**: 54
-- **pending**: 53
-- **hold**: 27
-- **open**: 21
+- **closed**: 1665
+- **solved**: 56
+- **pending**: 50
+- **hold**: 26
+- **open**: 22
 - **new**: 12
 
 ## Service (cumulative)
@@ -609,6 +609,9 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 ## Solved — last 24h
 
 - · [12609](https://tbpro.zendesk.com/agent/tickets/12609) · 2026-12-26T15:01 · Custom Domain Issue
+- · [13108](https://tbpro.zendesk.com/agent/tickets/13108) · 2026-12-26T17:01 · Cancellation of Thunderbird Pro Services and Request for Full Refund (14-Day Withdrawal Period)
+- · [13021](https://tbpro.zendesk.com/agent/tickets/13021) · 2026-12-26T17:01 · Reset Password Failed
+- · [12228](https://tbpro.zendesk.com/agent/tickets/12228) · 2026-12-26T17:01 · Account cancellation
 
 ---
 _**Legend:** 🔎 emerging pattern · 🔧 open GitHub issue · ✅ closed GitHub issue · 🔗 linked issue · 👍 positive CSAT · 👎 negative CSAT_
