@@ -1,6 +1,6 @@
 # Thundermail — Flight 8 Live Report · 2026-12-26
 
-_Updated: **2026-12-26 13:15 ET** · refreshes hourly_  
+_Updated: **2026-12-26 14:11 ET** · refreshes hourly_  
 _24h window: 2026-12-25T16:00 → 2026-12-26T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
@@ -9,12 +9,12 @@ Flight 8 is **day 139** of rollout — **35,000 invitees**, **1832 tickets** so 
 
 ## At a glance
 
-- **3** new tickets in last 24h · **5** solved in last 24h
+- **3** new tickets in last 24h · **6** solved in last 24h
 - **1832** tickets total since launch · contact rate **5%** of 35000 invitees
 - **CSAT (24h)**: 0%  (0 good / 1 bad)
 - **CSAT (since launch)**: 93%  (314 good / 22 bad)
 - **New FeatureOS ideas (24h)**: 0 · **since launch**: 100
-- **Median AHT**: 161.2h · mean 187.9h (proxy: updated_at − created_at, 57 solved tickets)
+- **Median AHT**: 163.3h · mean 190.4h (proxy: updated_at − created_at, 55 solved tickets)
 
 ## Known problems — 27 problem(s), 257 incident(s)
 
@@ -231,7 +231,7 @@ Flight 8 is **day 139** of rollout — **35,000 invitees**, **1832 tickets** so 
 
 ### [#8807](https://tbpro.zendesk.com/agent/tickets/8807) · [hold] · [routing/8] [domain] needs to be A record not CNAME
 - 1 incident(s):
-  - [#8704](https://tbpro.zendesk.com/agent/tickets/8704) · [pending] · 2026-09-15 · _Configuration custom domains_
+  - [#8704](https://tbpro.zendesk.com/agent/tickets/8704) · [solved] · 2026-09-15 · _Configuration custom domains_
 
 ### [#8949](https://tbpro.zendesk.com/agent/tickets/8949) · [hold] · [thunderbird-accounts/1335] CORS error on contact form submission
 - 🔧 GitHub: [thunderbird/thunderbird-accounts#1335](https://github.com/thunderbird/thunderbird-accounts/issues/1335) · _[thunderbird-accounts/CORS error on contact form submission]_
@@ -510,9 +510,9 @@ _(none in last 24h)_
 
 ## Status breakdown (cumulative)
 
-- **closed**: 1665
-- **solved**: 57
-- **pending**: 49
+- **closed**: 1667
+- **solved**: 56
+- **pending**: 48
 - **hold**: 26
 - **open**: 22
 - **new**: 13
@@ -616,6 +616,7 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - · [13021](https://tbpro.zendesk.com/agent/tickets/13021) · 2026-12-26T17:01 · Reset Password Failed
 - · [12228](https://tbpro.zendesk.com/agent/tickets/12228) · 2026-12-26T17:01 · Account cancellation
 - · [12902](https://tbpro.zendesk.com/agent/tickets/12902) · 2026-12-26T18:01 · Transfering existing email addresses from a 3rd party (@[domain])
+- · [8704](https://tbpro.zendesk.com/agent/tickets/8704) · 2026-12-26T19:01 · Configuration custom domains
 
 ---
 _**Legend:** 🔎 emerging pattern · 🔧 open GitHub issue · ✅ closed GitHub issue · 🔗 linked issue · 👍 positive CSAT · 👎 negative CSAT_
