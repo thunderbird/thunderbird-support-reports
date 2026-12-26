@@ -1,19 +1,19 @@
-# Thundermail — Flight 8 Live Report · 2026-12-25
+# Thundermail — Flight 8 Live Report · 2026-12-26
 
-_Updated: **2026-12-25 23:16 ET** · refreshes hourly_  
-_24h window: 2026-12-24T16:00 → 2026-12-25T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
+_Updated: **2026-12-26 00:14 ET** · refreshes hourly_  
+_24h window: 2026-12-25T16:00 → 2026-12-26T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
 
-Flight 8 is **day 138** of rollout — **35,000 invitees**, **1830 tickets** so far (5.2% contact rate). CSAT since launch: **93%**. Top theme: **Aliases**. **27 known problem(s)** being tracked.
+Flight 8 is **day 139** of rollout — **35,000 invitees**, **1830 tickets** so far (5.2% contact rate). CSAT since launch: **93%**. Top theme: **Aliases**. **27 known problem(s)** being tracked.
 
 ## At a glance
 
-- **3** new tickets in last 24h · **6** solved in last 24h
+- **1** new tickets in last 24h · **0** solved in last 24h
 - **1830** tickets total since launch · contact rate **5%** of 35000 invitees
-- **CSAT (24h)**: 33%  (1 good / 2 bad)
+- **CSAT (24h)**: 0%  (0 good / 1 bad)
 - **CSAT (since launch)**: 93%  (314 good / 22 bad)
-- **New FeatureOS ideas (24h)**: 1 · **since launch**: 100
+- **New FeatureOS ideas (24h)**: 0 · **since launch**: 100
 - **Median AHT**: 161.1h · mean 180.3h (proxy: updated_at − created_at, 54 solved tickets)
 
 ## Known problems — 27 problem(s), 257 incident(s)
@@ -504,10 +504,9 @@ _(none in last 24h)_
 
 ## New ideas on FeatureOS
 
-**Last 24h** — 1 new:
+**Last 24h** — 0 new:
 
-- [Mail notification sound and banner when using webmail](https://ideas.tb.pro/p/mail-notification-sound-and-banner-when-using-webmail) · 1 votes · _untagged_
-  > What you’d like to see Briefly describe the feature or improvement. I would like to see some kind of functionality for a mail notification sound and/or banner when using the webmail. Currently,…
+- _(none)_
 
 ## Status breakdown (cumulative)
 
@@ -592,35 +591,18 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 
 ## Tickets in last 24h — by theme
 
-### Account access issues — 1 tickets
+### Other / uncategorized — 1 tickets
 
-- **[#13262](https://tbpro.zendesk.com/agent/tickets/13262)** · I forgot login data
-  > I subscribed after invitation for thundermail. unfortunatly something went wrong, maybe I forgot my login data but I cannot login with my remenbered llogin data. Please send me a…
-
-### Aliases — 1 tickets
-
-- **[#13256](https://tbpro.zendesk.com/agent/tickets/13256)** · MORE issues...
-  > DN Watts <[email]> 10:45 PM (1 minute ago) to Thundermailsupport My last help request has not seen a respose yet. 3 numbered items... At the moment, Thunderbird (is up to date)…
-
-### App setup / configuration — 1 tickets
-
-- **[#13252](https://tbpro.zendesk.com/agent/tickets/13252)** · Changing recovery email
-  > Hello, I'd like to change my recovery email to [email] (if it's not set to it already).
+- **[#13274](https://tbpro.zendesk.com/agent/tickets/13274)** · Frustrations w/TB
+  > Hello, Why is Thunderbird messed up now? -I have to double click on an email to open it (a pain) -I can only delete an email to automatically see the next email in line (a pain) I…
 
 ## New tickets — last 24h
 
-- [13252](https://tbpro.zendesk.com/agent/tickets/13252) · [new] · 2026-12-24T23:37 · Changing recovery email
-- [13256](https://tbpro.zendesk.com/agent/tickets/13256) · [open] · 2026-12-25T03:48 · MORE issues...
-- [13262](https://tbpro.zendesk.com/agent/tickets/13262) · [new] · 2026-12-25T10:14 · I forgot login data
+- [13274](https://tbpro.zendesk.com/agent/tickets/13274) · [new] · 2026-12-26T00:17 · Frustrations w/TB
 
 ## Solved — last 24h
 
-- · [12973](https://tbpro.zendesk.com/agent/tickets/12973) · 2026-12-24T21:01 · Backup
-- · [12985](https://tbpro.zendesk.com/agent/tickets/12985) · 2026-12-24T22:01 · Thundermail Waitlist Invitation
-- · [12977](https://tbpro.zendesk.com/agent/tickets/12977) · 2026-12-24T22:01 · Cant attach images to send
-- · [12998](https://tbpro.zendesk.com/agent/tickets/12998) · 2026-12-24T23:01 · Sent as spam
-- · [12974](https://tbpro.zendesk.com/agent/tickets/12974) · 2026-12-25T02:01 · Need to change root name due to recent discovery of extremely negative connotation
-- · [12866](https://tbpro.zendesk.com/agent/tickets/12866) · 2026-12-25T02:01 · Address book
+_(none)_
 
 ---
 _**Legend:** 🔎 emerging pattern · 🔧 open GitHub issue · ✅ closed GitHub issue · 🔗 linked issue · 👍 positive CSAT · 👎 negative CSAT_
