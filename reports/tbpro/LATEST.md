@@ -1,6 +1,6 @@
 # Thundermail — Flight 8 Live Report · 2026-12-26
 
-_Updated: **2026-12-26 17:12 ET** · refreshes hourly_  
+_Updated: **2026-12-26 18:12 ET** · refreshes hourly_  
 _24h window: 2026-12-25T16:00 → 2026-12-26T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
@@ -14,7 +14,7 @@ Flight 8 is **day 139** of rollout — **35,000 invitees**, **1834 tickets** so 
 - **CSAT (24h)**: 0%  (0 good / 1 bad)
 - **CSAT (since launch)**: 93%  (314 good / 22 bad)
 - **New FeatureOS ideas (24h)**: 0 · **since launch**: 100
-- **Median AHT**: 162.2h · mean 189.0h (proxy: updated_at − created_at, 56 solved tickets)
+- **Median AHT**: 162.2h · mean 189.9h (proxy: updated_at − created_at, 52 solved tickets)
 
 ## Known problems — 27 problem(s), 257 incident(s)
 
@@ -206,7 +206,7 @@ Flight 8 is **day 139** of rollout — **35,000 invitees**, **1834 tickets** so 
   - [#12585](https://tbpro.zendesk.com/agent/tickets/12585) · [closed] · 2026-12-13 · _Cancel refund _
   - [#12597](https://tbpro.zendesk.com/agent/tickets/12597) · [closed] · 2026-12-13 · _Refund of Thundermail_
   - [#12724](https://tbpro.zendesk.com/agent/tickets/12724) · [closed] · 2026-12-14 · _refund subscription_
-  - [#12765](https://tbpro.zendesk.com/agent/tickets/12765) · [solved] · 2026-12-15 · _Refund_
+  - [#12765](https://tbpro.zendesk.com/agent/tickets/12765) · [closed] · 2026-12-15 · _Refund_
   - [#12934](https://tbpro.zendesk.com/agent/tickets/12934) · [solved] · 2026-12-17 · _Money Back _
   - [#12951](https://tbpro.zendesk.com/agent/tickets/12951) · [solved] · 2026-12-17 · _Account Deletion _
   - [#12961](https://tbpro.zendesk.com/agent/tickets/12961) · [closed] · 2026-12-17 · _Account closure_
@@ -510,11 +510,11 @@ _(none in last 24h)_
 
 ## Status breakdown (cumulative)
 
-- **closed**: 1670
-- **solved**: 57
-- **pending**: 43
-- **hold**: 26
-- **open**: 23
+- **closed**: 1676
+- **solved**: 53
+- **pending**: 41
+- **hold**: 25
+- **open**: 24
 - **new**: 15
 
 ## Service (cumulative)
