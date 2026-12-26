@@ -1,20 +1,20 @@
 # Thundermail — Flight 8 Live Report · 2026-12-26
 
-_Updated: **2026-12-26 14:11 ET** · refreshes hourly_  
+_Updated: **2026-12-26 15:13 ET** · refreshes hourly_  
 _24h window: 2026-12-25T16:00 → 2026-12-26T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
 
-Flight 8 is **day 139** of rollout — **35,000 invitees**, **1832 tickets** so far (5.2% contact rate). CSAT since launch: **93%**. Top theme: **Aliases**. **27 known problem(s)** being tracked.
+Flight 8 is **day 139** of rollout — **35,000 invitees**, **1834 tickets** so far (5.2% contact rate). CSAT since launch: **93%**. Top theme: **Aliases**. **27 known problem(s)** being tracked.
 
 ## At a glance
 
-- **3** new tickets in last 24h · **6** solved in last 24h
-- **1832** tickets total since launch · contact rate **5%** of 35000 invitees
+- **5** new tickets in last 24h · **6** solved in last 24h
+- **1834** tickets total since launch · contact rate **5%** of 35000 invitees
 - **CSAT (24h)**: 0%  (0 good / 1 bad)
 - **CSAT (since launch)**: 93%  (314 good / 22 bad)
 - **New FeatureOS ideas (24h)**: 0 · **since launch**: 100
-- **Median AHT**: 163.3h · mean 190.4h (proxy: updated_at − created_at, 55 solved tickets)
+- **Median AHT**: 163.9h · mean 191.0h (proxy: updated_at − created_at, 54 solved tickets)
 
 ## Known problems — 27 problem(s), 257 incident(s)
 
@@ -510,17 +510,17 @@ _(none in last 24h)_
 
 ## Status breakdown (cumulative)
 
-- **closed**: 1667
-- **solved**: 56
-- **pending**: 48
+- **closed**: 1668
+- **solved**: 55
+- **pending**: 47
 - **hold**: 26
-- **open**: 22
-- **new**: 13
+- **open**: 23
+- **new**: 15
 
 ## Service (cumulative)
 
 - **Account Hub**: 1010
-- **Thundermail**: 677
+- **Thundermail**: 679
 - **Send**: 42
 - **Appointment**: 24
 
@@ -591,12 +591,19 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 
 ## Tickets in last 24h — by theme
 
-### Other / uncategorized — 2 tickets
+### Other / uncategorized — 3 tickets
 
+- **[#13293](https://tbpro.zendesk.com/agent/tickets/13293)** · need to reauthorize
+  > I am not getting a passcoce to finish
 - **[#13289](https://tbpro.zendesk.com/agent/tickets/13289)** · men
   > Problém s připojením
 - **[#13274](https://tbpro.zendesk.com/agent/tickets/13274)** · Frustrations w/TB
   > Hello, Why is Thunderbird messed up now? -I have to double click on an email to open it (a pain) -I can only delete an email to automatically see the next email in line (a pain) I…
+
+### Account access issues — 1 tickets
+
+- **[#13296](https://tbpro.zendesk.com/agent/tickets/13296)** · Login
+  > I don't appear to have a login, despite having used TB for many years. At the moment, my feed is stopped on my laptop copy and only old messages are being displayed. I thought…
 
 ### App setup / configuration — 1 tickets
 
@@ -608,6 +615,8 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - [13274](https://tbpro.zendesk.com/agent/tickets/13274) · [new] · 2026-12-26T00:17 · Frustrations w/TB
 - [13285](https://tbpro.zendesk.com/agent/tickets/13285) · [new] · 2026-12-26T13:02 · Several email accounts
 - [13289](https://tbpro.zendesk.com/agent/tickets/13289) · [new] · 2026-12-26T17:17 · men
+- [13293](https://tbpro.zendesk.com/agent/tickets/13293) · [new] · 2026-12-26T19:50 · need to reauthorize
+- [13296](https://tbpro.zendesk.com/agent/tickets/13296) · [new] · 2026-12-26T20:08 · Login
 
 ## Solved — last 24h
 
