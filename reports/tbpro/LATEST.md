@@ -1,6 +1,6 @@
 # Thundermail — Flight 8 Live Report · 2026-12-26
 
-_Updated: **2026-12-26 09:13 ET** · refreshes hourly_  
+_Updated: **2026-12-26 10:12 ET** · refreshes hourly_  
 _24h window: 2026-12-25T16:00 → 2026-12-26T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
@@ -9,12 +9,12 @@ Flight 8 is **day 139** of rollout — **35,000 invitees**, **1831 tickets** so 
 
 ## At a glance
 
-- **2** new tickets in last 24h · **0** solved in last 24h
+- **2** new tickets in last 24h · **1** solved in last 24h
 - **1831** tickets total since launch · contact rate **5%** of 35000 invitees
 - **CSAT (24h)**: 0%  (0 good / 1 bad)
 - **CSAT (since launch)**: 93%  (314 good / 22 bad)
 - **New FeatureOS ideas (24h)**: 0 · **since launch**: 100
-- **Median AHT**: 161.1h · mean 179.5h (proxy: updated_at − created_at, 53 solved tickets)
+- **Median AHT**: 161.1h · mean 181.8h (proxy: updated_at − created_at, 54 solved tickets)
 
 ## Known problems — 27 problem(s), 257 incident(s)
 
@@ -511,8 +511,8 @@ _(none in last 24h)_
 ## Status breakdown (cumulative)
 
 - **closed**: 1664
-- **pending**: 54
-- **solved**: 53
+- **solved**: 54
+- **pending**: 53
 - **hold**: 27
 - **open**: 21
 - **new**: 12
@@ -608,7 +608,7 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 
 ## Solved — last 24h
 
-_(none)_
+- · [12609](https://tbpro.zendesk.com/agent/tickets/12609) · 2026-12-26T15:01 · Custom Domain Issue
 
 ---
 _**Legend:** 🔎 emerging pattern · 🔧 open GitHub issue · ✅ closed GitHub issue · 🔗 linked issue · 👍 positive CSAT · 👎 negative CSAT_
