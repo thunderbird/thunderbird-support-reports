@@ -1,6 +1,6 @@
 # Thundermail — Flight 8 Live Report · 2026-12-27
 
-_Updated: **2026-12-27 10:12 ET** · refreshes hourly_  
+_Updated: **2026-12-27 11:14 ET** · refreshes hourly_  
 _24h window: 2026-12-26T16:00 → 2026-12-27T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
@@ -9,12 +9,12 @@ Flight 8 is **day 140** of rollout — **35,000 invitees**, **1838 tickets** so 
 
 ## At a glance
 
-- **4** new tickets in last 24h · **14** solved in last 24h
+- **4** new tickets in last 24h · **15** solved in last 24h
 - **1838** tickets total since launch · contact rate **5%** of 35000 invitees
-- **CSAT (24h)**: —  (0 good / 0 bad)
+- **CSAT (24h)**: 100%  (1 good / 0 bad)
 - **CSAT (since launch)**: 93%  (314 good / 22 bad)
 - **New FeatureOS ideas (24h)**: 1 · **since launch**: 100
-- **Median AHT**: 163.3h · mean 190.0h (proxy: updated_at − created_at, 57 solved tickets)
+- **Median AHT**: 162.2h · mean 190.9h (proxy: updated_at − created_at, 56 solved tickets)
 
 ## Known problems — 27 problem(s), 257 incident(s)
 
@@ -512,8 +512,8 @@ Do I need this?  Cost too high.  In nursing home.  0 income._
 
 ## Status breakdown (cumulative)
 
-- **closed**: 1679
-- **solved**: 58
+- **closed**: 1680
+- **solved**: 57
 - **pending**: 32
 - **hold**: 25
 - **open**: 25
@@ -636,6 +636,7 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - · [13104](https://tbpro.zendesk.com/agent/tickets/13104) · 2026-12-27T01:01 · app passwords
 - · [13127](https://tbpro.zendesk.com/agent/tickets/13127) · 2026-12-27T14:01 · Cannot find the 'down arrow' to attach via 'send' 
 - · [13131](https://tbpro.zendesk.com/agent/tickets/13131) · 2026-12-27T15:01 · Delete Account
+- · [12609](https://tbpro.zendesk.com/agent/tickets/12609) · 2026-12-27T16:01 · Custom Domain Issue
 
 ---
 _**Legend:** 🔎 emerging pattern · 🔧 open GitHub issue · ✅ closed GitHub issue · 🔗 linked issue · 👍 positive CSAT · 👎 negative CSAT_
