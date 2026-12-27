@@ -1,6 +1,6 @@
 # Thundermail — Flight 8 Live Report · 2026-12-27
 
-_Updated: **2026-12-27 06:15 ET** · refreshes hourly_  
+_Updated: **2026-12-27 07:18 ET** · refreshes hourly_  
 _24h window: 2026-12-26T16:00 → 2026-12-27T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
@@ -514,9 +514,9 @@ Do I need this?  Cost too high.  In nursing home.  0 income._
 
 - **closed**: 1679
 - **solved**: 56
-- **pending**: 35
+- **pending**: 34
 - **hold**: 25
-- **open**: 24
+- **open**: 25
 - **new**: 17
 
 ## Service (cumulative)
