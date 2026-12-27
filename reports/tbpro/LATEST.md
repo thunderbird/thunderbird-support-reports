@@ -1,16 +1,16 @@
 # Thundermail — Flight 8 Live Report · 2026-12-27
 
-_Updated: **2026-12-27 01:21 ET** · refreshes hourly_  
+_Updated: **2026-12-27 02:14 ET** · refreshes hourly_  
 _24h window: 2026-12-26T16:00 → 2026-12-27T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
 
-Flight 8 is **day 140** of rollout — **35,000 invitees**, **1834 tickets** so far (5.2% contact rate). CSAT since launch: **93%**. Top theme: **Aliases**. **27 known problem(s)** being tracked.
+Flight 8 is **day 140** of rollout — **35,000 invitees**, **1835 tickets** so far (5.2% contact rate). CSAT since launch: **93%**. Top theme: **Aliases**. **27 known problem(s)** being tracked.
 
 ## At a glance
 
-- **0** new tickets in last 24h · **12** solved in last 24h
-- **1834** tickets total since launch · contact rate **5%** of 35000 invitees
+- **1** new tickets in last 24h · **12** solved in last 24h
+- **1835** tickets total since launch · contact rate **5%** of 35000 invitees
 - **CSAT (24h)**: —  (0 good / 0 bad)
 - **CSAT (since launch)**: 93%  (314 good / 22 bad)
 - **New FeatureOS ideas (24h)**: 1 · **since launch**: 100
@@ -517,12 +517,12 @@ Do I need this?  Cost too high.  In nursing home.  0 income._
 - **pending**: 35
 - **hold**: 25
 - **open**: 24
-- **new**: 15
+- **new**: 16
 
 ## Service (cumulative)
 
 - **Account Hub**: 1010
-- **Thundermail**: 679
+- **Thundermail**: 680
 - **Send**: 42
 - **Appointment**: 24
 
@@ -593,11 +593,14 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 
 ## Tickets in last 24h — by theme
 
-_(no new tickets)_
+### Subscription / billing / refund / cancel — 1 tickets
+
+- **[#13300](https://tbpro.zendesk.com/agent/tickets/13300)** · Cancel Sub
+  > Hi team I wish to cancel, the service is not currently for me. Please provide a refund.
 
 ## New tickets — last 24h
 
-_(none)_
+- [13300](https://tbpro.zendesk.com/agent/tickets/13300) · [new] · 2026-12-27T06:20 · Cancel Sub
 
 ## Solved — last 24h
 
