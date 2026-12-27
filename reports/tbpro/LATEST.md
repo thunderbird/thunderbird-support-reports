@@ -1,20 +1,20 @@
 # Thundermail — Flight 8 Live Report · 2026-12-27
 
-_Updated: **2026-12-27 14:11 ET** · refreshes hourly_  
+_Updated: **2026-12-27 15:14 ET** · refreshes hourly_  
 _24h window: 2026-12-26T16:00 → 2026-12-27T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
 
-Flight 8 is **day 140** of rollout — **35,000 invitees**, **1838 tickets** so far (5.3% contact rate). CSAT since launch: **93%**. Top theme: **Aliases**. **27 known problem(s)** being tracked.
+Flight 8 is **day 140** of rollout — **35,000 invitees**, **1840 tickets** so far (5.3% contact rate). CSAT since launch: **93%**. Top theme: **Aliases**. **27 known problem(s)** being tracked.
 
 ## At a glance
 
-- **4** new tickets in last 24h · **26** solved in last 24h
-- **1838** tickets total since launch · contact rate **5%** of 35000 invitees
-- **CSAT (24h)**: 100%  (1 good / 0 bad)
+- **6** new tickets in last 24h · **31** solved in last 24h
+- **1840** tickets total since launch · contact rate **5%** of 35000 invitees
+- **CSAT (24h)**: 100%  (4 good / 0 bad)
 - **CSAT (since launch)**: 93%  (314 good / 22 bad)
 - **New FeatureOS ideas (24h)**: 1 · **since launch**: 100
-- **Median AHT**: 170.0h · mean 197.3h (proxy: updated_at − created_at, 60 solved tickets)
+- **Median AHT**: 170.0h · mean 194.2h (proxy: updated_at − created_at, 54 solved tickets)
 
 ## Known problems — 27 problem(s), 257 incident(s)
 
@@ -208,7 +208,7 @@ Flight 8 is **day 140** of rollout — **35,000 invitees**, **1838 tickets** so 
   - [#12724](https://tbpro.zendesk.com/agent/tickets/12724) · [closed] · 2026-12-14 · _refund subscription_
   - [#12765](https://tbpro.zendesk.com/agent/tickets/12765) · [closed] · 2026-12-15 · _Refund_
   - [#12934](https://tbpro.zendesk.com/agent/tickets/12934) · [closed] · 2026-12-17 · _Money Back _
-  - [#12951](https://tbpro.zendesk.com/agent/tickets/12951) · [solved] · 2026-12-17 · _Account Deletion _
+  - [#12951](https://tbpro.zendesk.com/agent/tickets/12951) · [closed] · 2026-12-17 · _Account Deletion _
   - [#12961](https://tbpro.zendesk.com/agent/tickets/12961) · [closed] · 2026-12-17 · _Account closure_
   - [#12974](https://tbpro.zendesk.com/agent/tickets/12974) · [solved] · 2026-12-17 · _Need to change root name due to recent discovery of extremely negative connotation_
   - [#12983](https://tbpro.zendesk.com/agent/tickets/12983) · [solved] · 2026-12-18 · _Refund_
@@ -512,17 +512,17 @@ Do I need this?  Cost too high.  In nursing home.  0 income._
 
 ## Status breakdown (cumulative)
 
-- **closed**: 1683
-- **solved**: 61
+- **closed**: 1693
+- **solved**: 55
 - **hold**: 25
-- **pending**: 25
 - **open**: 25
-- **new**: 19
+- **pending**: 21
+- **new**: 21
 
 ## Service (cumulative)
 
 - **Account Hub**: 1011
-- **Thundermail**: 680
+- **Thundermail**: 681
 - **Send**: 43
 - **Appointment**: 24
 
@@ -593,25 +593,29 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 
 ## Tickets in last 24h — by theme
 
+### Aliases — 2 tickets
+
+- **[#13317](https://tbpro.zendesk.com/agent/tickets/13317)** · Username change
+  > I changed my mind soon after making my account and would like to change my username to what is currently one of my aliases? I've read that to do this the account will need to be…
+- **[#13307](https://tbpro.zendesk.com/agent/tickets/13307)** · Change Primary Address
+  > Hello, Is it possible to change primary address of account to [email]. I have it as an alias now. Best, David
+
+### Subscription / billing / refund / cancel — 2 tickets
+
+- **[#13316](https://tbpro.zendesk.com/agent/tickets/13316)** · Storage expansion or combined storage allocation
+  > Hello [name] team, I would like to ask whether you are considering increasing the storage allocation included with Thundermail Pro. In particular, would it be possible to offer…
+- **[#13300](https://tbpro.zendesk.com/agent/tickets/13300)** · Cancel Sub
+  > Hi team I wish to cancel, the service is not currently for me. Please provide a refund.
+
 ### Other / uncategorized — 1 tickets
 
 - **[#13309](https://tbpro.zendesk.com/agent/tickets/13309)** · what are send limits, especially for link sharing.
   > I am an amateur photographer and sometimes I will send a large (ish) zip say 1Gb to everyone involved. Thundermail Send looked great, but I found that a link was disabled/blocked…
 
-### Aliases — 1 tickets
-
-- **[#13307](https://tbpro.zendesk.com/agent/tickets/13307)** · Change Primary Address
-  > Hello, Is it possible to change primary address of account to [email]. I have it as an alias now. Best, David
-
 ### Account access issues — 1 tickets
 
 - **[#13303](https://tbpro.zendesk.com/agent/tickets/13303)** · Unable to download my gmail emails since Dec 14, 2026
   > I have tried to sign in, but forgot my password. I DO NOT have a Thundermail email address which you require to reset my password.
-
-### Subscription / billing / refund / cancel — 1 tickets
-
-- **[#13300](https://tbpro.zendesk.com/agent/tickets/13300)** · Cancel Sub
-  > Hi team I wish to cancel, the service is not currently for me. Please provide a refund.
 
 ## New tickets — last 24h
 
@@ -619,6 +623,8 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - [13303](https://tbpro.zendesk.com/agent/tickets/13303) · [new] · 2026-12-27T09:28 · Unable to download my gmail emails since Dec 14, 2026
 - [13307](https://tbpro.zendesk.com/agent/tickets/13307) · [new] · 2026-12-27T13:53 · Change Primary Address
 - [13309](https://tbpro.zendesk.com/agent/tickets/13309) · [new] · 2026-12-27T14:50 · what are send limits, especially for link sharing.
+- [13316](https://tbpro.zendesk.com/agent/tickets/13316) · [new] · 2026-12-27T19:31 · Storage expansion or combined storage allocation
+- [13317](https://tbpro.zendesk.com/agent/tickets/13317) · [new] · 2026-12-27T19:50 · Username change
 
 ## Solved — last 24h
 
@@ -648,6 +654,11 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - · [13024](https://tbpro.zendesk.com/agent/tickets/13024) · 2026-12-27T19:01 · Multiple accounts
 - · [12800](https://tbpro.zendesk.com/agent/tickets/12800) · 2026-12-27T19:01 · refuz beta
 - · [12590](https://tbpro.zendesk.com/agent/tickets/12590) · 2026-12-27T19:01 · Free Account 
+- · [8704](https://tbpro.zendesk.com/agent/tickets/8704) · 2026-12-27T20:01 · Configuration custom domains
+- · [13138](https://tbpro.zendesk.com/agent/tickets/13138) · 2026-12-27T20:01 · login problem
+- · [13070](https://tbpro.zendesk.com/agent/tickets/13070) · 2026-12-27T20:01 · adding thunderbird to my laptop
+- · [13047](https://tbpro.zendesk.com/agent/tickets/13047) · 2026-12-27T20:01 · Thunderbird Pro activation
+- · [13020](https://tbpro.zendesk.com/agent/tickets/13020) · 2026-12-27T20:01 · Wife's Addresss
 
 ---
 _**Legend:** 🔎 emerging pattern · 🔧 open GitHub issue · ✅ closed GitHub issue · 🔗 linked issue · 👍 positive CSAT · 👎 negative CSAT_
