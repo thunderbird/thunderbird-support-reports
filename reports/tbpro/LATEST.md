@@ -1,20 +1,20 @@
 # Thundermail — Flight 8 Live Report · 2026-12-27
 
-_Updated: **2026-12-27 08:12 ET** · refreshes hourly_  
+_Updated: **2026-12-27 09:13 ET** · refreshes hourly_  
 _24h window: 2026-12-26T16:00 → 2026-12-27T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
 
-Flight 8 is **day 140** of rollout — **35,000 invitees**, **1836 tickets** so far (5.2% contact rate). CSAT since launch: **93%**. Top theme: **Aliases**. **27 known problem(s)** being tracked.
+Flight 8 is **day 140** of rollout — **35,000 invitees**, **1837 tickets** so far (5.2% contact rate). CSAT since launch: **93%**. Top theme: **Aliases**. **27 known problem(s)** being tracked.
 
 ## At a glance
 
-- **2** new tickets in last 24h · **12** solved in last 24h
-- **1836** tickets total since launch · contact rate **5%** of 35000 invitees
+- **3** new tickets in last 24h · **13** solved in last 24h
+- **1837** tickets total since launch · contact rate **5%** of 35000 invitees
 - **CSAT (24h)**: —  (0 good / 0 bad)
 - **CSAT (since launch)**: 93%  (314 good / 22 bad)
 - **New FeatureOS ideas (24h)**: 1 · **since launch**: 100
-- **Median AHT**: 164.5h · mean 191.8h (proxy: updated_at − created_at, 55 solved tickets)
+- **Median AHT**: 163.9h · mean 190.9h (proxy: updated_at − created_at, 56 solved tickets)
 
 ## Known problems — 27 problem(s), 257 incident(s)
 
@@ -513,11 +513,11 @@ Do I need this?  Cost too high.  In nursing home.  0 income._
 ## Status breakdown (cumulative)
 
 - **closed**: 1679
-- **solved**: 56
-- **pending**: 34
+- **solved**: 57
+- **pending**: 33
 - **hold**: 25
 - **open**: 25
-- **new**: 17
+- **new**: 18
 
 ## Service (cumulative)
 
@@ -593,6 +593,11 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 
 ## Tickets in last 24h — by theme
 
+### Aliases — 1 tickets
+
+- **[#13307](https://tbpro.zendesk.com/agent/tickets/13307)** · Change Primary Address
+  > Hello, Is it possible to change primary address of account to [email]. I have it as an alias now. Best, David
+
 ### Account access issues — 1 tickets
 
 - **[#13303](https://tbpro.zendesk.com/agent/tickets/13303)** · Unable to download my gmail emails since Dec 14, 2026
@@ -607,6 +612,7 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 
 - [13300](https://tbpro.zendesk.com/agent/tickets/13300) · [new] · 2026-12-27T06:20 · Cancel Sub
 - [13303](https://tbpro.zendesk.com/agent/tickets/13303) · [new] · 2026-12-27T09:28 · Unable to download my gmail emails since Dec 14, 2026
+- [13307](https://tbpro.zendesk.com/agent/tickets/13307) · [new] · 2026-12-27T13:53 · Change Primary Address
 
 ## Solved — last 24h
 
@@ -622,6 +628,7 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - · [12968](https://tbpro.zendesk.com/agent/tickets/12968) · 2026-12-27T00:01 · i change recovery mail adress
 - · [13125](https://tbpro.zendesk.com/agent/tickets/13125) · 2026-12-27T01:01 · Cancellation
 - · [13104](https://tbpro.zendesk.com/agent/tickets/13104) · 2026-12-27T01:01 · app passwords
+- · [13127](https://tbpro.zendesk.com/agent/tickets/13127) · 2026-12-27T14:01 · Cannot find the 'down arrow' to attach via 'send' 
 
 ---
 _**Legend:** 🔎 emerging pattern · 🔧 open GitHub issue · ✅ closed GitHub issue · 🔗 linked issue · 👍 positive CSAT · 👎 negative CSAT_
