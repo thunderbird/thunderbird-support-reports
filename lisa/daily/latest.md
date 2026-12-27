@@ -1,6 +1,6 @@
 # Thundermail — Flight 8 Live Report · 2026-12-27
 
-_Updated: **2026-12-27 11:14 ET** · refreshes hourly_  
+_Updated: **2026-12-27 12:12 ET** · refreshes hourly_  
 _24h window: 2026-12-26T16:00 → 2026-12-27T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
@@ -9,12 +9,12 @@ Flight 8 is **day 140** of rollout — **35,000 invitees**, **1838 tickets** so 
 
 ## At a glance
 
-- **4** new tickets in last 24h · **15** solved in last 24h
+- **4** new tickets in last 24h · **17** solved in last 24h
 - **1838** tickets total since launch · contact rate **5%** of 35000 invitees
 - **CSAT (24h)**: 100%  (1 good / 0 bad)
 - **CSAT (since launch)**: 93%  (314 good / 22 bad)
 - **New FeatureOS ideas (24h)**: 1 · **since launch**: 100
-- **Median AHT**: 162.2h · mean 190.9h (proxy: updated_at − created_at, 56 solved tickets)
+- **Median AHT**: 163.6h · mean 191.2h (proxy: updated_at − created_at, 56 solved tickets)
 
 ## Known problems — 27 problem(s), 257 incident(s)
 
@@ -207,7 +207,7 @@ Flight 8 is **day 140** of rollout — **35,000 invitees**, **1838 tickets** so 
   - [#12597](https://tbpro.zendesk.com/agent/tickets/12597) · [closed] · 2026-12-13 · _Refund of Thundermail_
   - [#12724](https://tbpro.zendesk.com/agent/tickets/12724) · [closed] · 2026-12-14 · _refund subscription_
   - [#12765](https://tbpro.zendesk.com/agent/tickets/12765) · [closed] · 2026-12-15 · _Refund_
-  - [#12934](https://tbpro.zendesk.com/agent/tickets/12934) · [solved] · 2026-12-17 · _Money Back _
+  - [#12934](https://tbpro.zendesk.com/agent/tickets/12934) · [closed] · 2026-12-17 · _Money Back _
   - [#12951](https://tbpro.zendesk.com/agent/tickets/12951) · [solved] · 2026-12-17 · _Account Deletion _
   - [#12961](https://tbpro.zendesk.com/agent/tickets/12961) · [closed] · 2026-12-17 · _Account closure_
   - [#12974](https://tbpro.zendesk.com/agent/tickets/12974) · [solved] · 2026-12-17 · _Need to change root name due to recent discovery of extremely negative connotation_
@@ -512,9 +512,9 @@ Do I need this?  Cost too high.  In nursing home.  0 income._
 
 ## Status breakdown (cumulative)
 
-- **closed**: 1680
+- **closed**: 1682
 - **solved**: 57
-- **pending**: 32
+- **pending**: 30
 - **hold**: 25
 - **open**: 25
 - **new**: 19
@@ -637,6 +637,8 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - · [13127](https://tbpro.zendesk.com/agent/tickets/13127) · 2026-12-27T14:01 · Cannot find the 'down arrow' to attach via 'send' 
 - · [13131](https://tbpro.zendesk.com/agent/tickets/13131) · 2026-12-27T15:01 · Delete Account
 - · [12609](https://tbpro.zendesk.com/agent/tickets/12609) · 2026-12-27T16:01 · Custom Domain Issue
+- · [13133](https://tbpro.zendesk.com/agent/tickets/13133) · 2026-12-27T17:01 · carddav and caldav services
+- · [13066](https://tbpro.zendesk.com/agent/tickets/13066) · 2026-12-27T17:01 · Help creating DNS records for custom domain
 
 ---
 _**Legend:** 🔎 emerging pattern · 🔧 open GitHub issue · ✅ closed GitHub issue · 🔗 linked issue · 👍 positive CSAT · 👎 negative CSAT_
