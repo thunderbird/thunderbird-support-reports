@@ -1,20 +1,20 @@
 # Thundermail — Flight 8 Live Report · 2026-12-27
 
-_Updated: **2026-12-27 09:13 ET** · refreshes hourly_  
+_Updated: **2026-12-27 10:12 ET** · refreshes hourly_  
 _24h window: 2026-12-26T16:00 → 2026-12-27T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
 
-Flight 8 is **day 140** of rollout — **35,000 invitees**, **1837 tickets** so far (5.2% contact rate). CSAT since launch: **93%**. Top theme: **Aliases**. **27 known problem(s)** being tracked.
+Flight 8 is **day 140** of rollout — **35,000 invitees**, **1838 tickets** so far (5.3% contact rate). CSAT since launch: **93%**. Top theme: **Aliases**. **27 known problem(s)** being tracked.
 
 ## At a glance
 
-- **3** new tickets in last 24h · **13** solved in last 24h
-- **1837** tickets total since launch · contact rate **5%** of 35000 invitees
+- **4** new tickets in last 24h · **14** solved in last 24h
+- **1838** tickets total since launch · contact rate **5%** of 35000 invitees
 - **CSAT (24h)**: —  (0 good / 0 bad)
 - **CSAT (since launch)**: 93%  (314 good / 22 bad)
 - **New FeatureOS ideas (24h)**: 1 · **since launch**: 100
-- **Median AHT**: 163.9h · mean 190.9h (proxy: updated_at − created_at, 56 solved tickets)
+- **Median AHT**: 163.3h · mean 190.0h (proxy: updated_at − created_at, 57 solved tickets)
 
 ## Known problems — 27 problem(s), 257 incident(s)
 
@@ -513,17 +513,17 @@ Do I need this?  Cost too high.  In nursing home.  0 income._
 ## Status breakdown (cumulative)
 
 - **closed**: 1679
-- **solved**: 57
-- **pending**: 33
+- **solved**: 58
+- **pending**: 32
 - **hold**: 25
 - **open**: 25
-- **new**: 18
+- **new**: 19
 
 ## Service (cumulative)
 
 - **Account Hub**: 1011
 - **Thundermail**: 680
-- **Send**: 42
+- **Send**: 43
 - **Appointment**: 24
 
 ## Why × How (cumulative)
@@ -593,6 +593,11 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 
 ## Tickets in last 24h — by theme
 
+### Other / uncategorized — 1 tickets
+
+- **[#13309](https://tbpro.zendesk.com/agent/tickets/13309)** · what are send limits, especially for link sharing.
+  > I am an amateur photographer and sometimes I will send a large (ish) zip say 1Gb to everyone involved. Thundermail Send looked great, but I found that a link was disabled/blocked…
+
 ### Aliases — 1 tickets
 
 - **[#13307](https://tbpro.zendesk.com/agent/tickets/13307)** · Change Primary Address
@@ -613,6 +618,7 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - [13300](https://tbpro.zendesk.com/agent/tickets/13300) · [new] · 2026-12-27T06:20 · Cancel Sub
 - [13303](https://tbpro.zendesk.com/agent/tickets/13303) · [new] · 2026-12-27T09:28 · Unable to download my gmail emails since Dec 14, 2026
 - [13307](https://tbpro.zendesk.com/agent/tickets/13307) · [new] · 2026-12-27T13:53 · Change Primary Address
+- [13309](https://tbpro.zendesk.com/agent/tickets/13309) · [new] · 2026-12-27T14:50 · what are send limits, especially for link sharing.
 
 ## Solved — last 24h
 
@@ -629,6 +635,7 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - · [13125](https://tbpro.zendesk.com/agent/tickets/13125) · 2026-12-27T01:01 · Cancellation
 - · [13104](https://tbpro.zendesk.com/agent/tickets/13104) · 2026-12-27T01:01 · app passwords
 - · [13127](https://tbpro.zendesk.com/agent/tickets/13127) · 2026-12-27T14:01 · Cannot find the 'down arrow' to attach via 'send' 
+- · [13131](https://tbpro.zendesk.com/agent/tickets/13131) · 2026-12-27T15:01 · Delete Account
 
 ---
 _**Legend:** 🔎 emerging pattern · 🔧 open GitHub issue · ✅ closed GitHub issue · 🔗 linked issue · 👍 positive CSAT · 👎 negative CSAT_
