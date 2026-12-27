@@ -1,19 +1,19 @@
-# Thundermail — Flight 8 Live Report · 2026-12-26
+# Thundermail — Flight 8 Live Report · 2026-12-27
 
-_Updated: **2026-12-26 23:16 ET** · refreshes hourly_  
-_24h window: 2026-12-25T16:00 → 2026-12-26T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
+_Updated: **2026-12-27 00:14 ET** · refreshes hourly_  
+_24h window: 2026-12-26T16:00 → 2026-12-27T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
 
-Flight 8 is **day 139** of rollout — **35,000 invitees**, **1834 tickets** so far (5.2% contact rate). CSAT since launch: **93%**. Top theme: **Aliases**. **27 known problem(s)** being tracked.
+Flight 8 is **day 140** of rollout — **35,000 invitees**, **1834 tickets** so far (5.2% contact rate). CSAT since launch: **93%**. Top theme: **Aliases**. **27 known problem(s)** being tracked.
 
 ## At a glance
 
-- **5** new tickets in last 24h · **6** solved in last 24h
+- **0** new tickets in last 24h · **12** solved in last 24h
 - **1834** tickets total since launch · contact rate **5%** of 35000 invitees
-- **CSAT (24h)**: 0%  (0 good / 1 bad)
+- **CSAT (24h)**: —  (0 good / 0 bad)
 - **CSAT (since launch)**: 93%  (314 good / 22 bad)
-- **New FeatureOS ideas (24h)**: 0 · **since launch**: 100
+- **New FeatureOS ideas (24h)**: 1 · **since launch**: 100
 - **Median AHT**: 164.5h · mean 191.8h (proxy: updated_at − created_at, 55 solved tickets)
 
 ## Known problems — 27 problem(s), 257 incident(s)
@@ -504,9 +504,10 @@ _(none in last 24h)_
 
 ## New ideas on FeatureOS
 
-**Last 24h** — 0 new:
+**Last 24h** — 1 new:
 
-- _(none)_
+- [profile pics](https://ideas.tb.pro/p/profile-pics) · 1 votes · _untagged_
+  > What you’d like to see Briefly describe the feature or improvement. Why it matters What problem does this solve, or what benefit does it bring? Your use case Share an example of how you’d use this…
 
 ## Status breakdown (cumulative)
 
@@ -591,41 +592,26 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 
 ## Tickets in last 24h — by theme
 
-### Other / uncategorized — 3 tickets
-
-- **[#13293](https://tbpro.zendesk.com/agent/tickets/13293)** · need to reauthorize
-  > I am not getting a passcoce to finish
-- **[#13289](https://tbpro.zendesk.com/agent/tickets/13289)** · men
-  > Problém s připojením
-- **[#13274](https://tbpro.zendesk.com/agent/tickets/13274)** · Frustrations w/TB
-  > Hello, Why is Thunderbird messed up now? -I have to double click on an email to open it (a pain) -I can only delete an email to automatically see the next email in line (a pain) I…
-
-### Account access issues — 1 tickets
-
-- **[#13296](https://tbpro.zendesk.com/agent/tickets/13296)** · Login
-  > I don't appear to have a login, despite having used TB for many years. At the moment, my feed is stopped on my laptop copy and only old messages are being displayed. I thought…
-
-### App setup / configuration — 1 tickets
-
-- **[#13285](https://tbpro.zendesk.com/agent/tickets/13285)** · Several email accounts
-  > I have several accounts that I have been using with Thunderbird for decades. My primary accounts are [email], [email] and [email]. There is no way to set up these accounts on…
+_(no new tickets)_
 
 ## New tickets — last 24h
 
-- [13274](https://tbpro.zendesk.com/agent/tickets/13274) · [new] · 2026-12-26T00:17 · Frustrations w/TB
-- [13285](https://tbpro.zendesk.com/agent/tickets/13285) · [new] · 2026-12-26T13:02 · Several email accounts
-- [13289](https://tbpro.zendesk.com/agent/tickets/13289) · [new] · 2026-12-26T17:17 · men
-- [13293](https://tbpro.zendesk.com/agent/tickets/13293) · [new] · 2026-12-26T19:50 · need to reauthorize
-- [13296](https://tbpro.zendesk.com/agent/tickets/13296) · [new] · 2026-12-26T20:08 · Login
+_(none)_
 
 ## Solved — last 24h
 
-- · [12609](https://tbpro.zendesk.com/agent/tickets/12609) · 2026-12-26T15:01 · Custom Domain Issue
-- · [13108](https://tbpro.zendesk.com/agent/tickets/13108) · 2026-12-26T17:01 · Cancellation of Thunderbird Pro Services and Request for Full Refund (14-Day Withdrawal Period)
-- · [13021](https://tbpro.zendesk.com/agent/tickets/13021) · 2026-12-26T17:01 · Reset Password Failed
-- · [12228](https://tbpro.zendesk.com/agent/tickets/12228) · 2026-12-26T17:01 · Account cancellation
-- · [12902](https://tbpro.zendesk.com/agent/tickets/12902) · 2026-12-26T18:01 · Transfering existing email addresses from a 3rd party (@[domain])
-- · [8704](https://tbpro.zendesk.com/agent/tickets/8704) · 2026-12-26T19:01 · Configuration custom domains
+- · [13090](https://tbpro.zendesk.com/agent/tickets/13090) · 2026-12-26T21:01 · Refund request
+- · [13039](https://tbpro.zendesk.com/agent/tickets/13039) · 2026-12-26T21:01 · Re: [Thundermail] Re: login credentials please
+- · [13113](https://tbpro.zendesk.com/agent/tickets/13113) · 2026-12-26T22:01 · Cancel subscription
+- · [13096](https://tbpro.zendesk.com/agent/tickets/13096) · 2026-12-26T22:01 · Cancel and Refund Subscription
+- · [13115](https://tbpro.zendesk.com/agent/tickets/13115) · 2026-12-26T23:01 · recording of payement information
+- · [12980](https://tbpro.zendesk.com/agent/tickets/12980) · 2026-12-26T23:01 · I am trying to subscribe
+- · [13076](https://tbpro.zendesk.com/agent/tickets/13076) · 2026-12-27T00:01 · Invitation email sent November 4 not working. I did not start sign up
+- · [13065](https://tbpro.zendesk.com/agent/tickets/13065) · 2026-12-27T00:01 · LINK APPOINTMENT to my CALENDAR
+- · [13013](https://tbpro.zendesk.com/agent/tickets/13013) · 2026-12-27T00:01 · domain
+- · [12968](https://tbpro.zendesk.com/agent/tickets/12968) · 2026-12-27T00:01 · i change recovery mail adress
+- · [13125](https://tbpro.zendesk.com/agent/tickets/13125) · 2026-12-27T01:01 · Cancellation
+- · [13104](https://tbpro.zendesk.com/agent/tickets/13104) · 2026-12-27T01:01 · app passwords
 
 ---
 _**Legend:** 🔎 emerging pattern · 🔧 open GitHub issue · ✅ closed GitHub issue · 🔗 linked issue · 👍 positive CSAT · 👎 negative CSAT_
