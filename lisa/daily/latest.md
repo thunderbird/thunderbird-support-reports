@@ -1,6 +1,6 @@
 # Thundermail — Flight 8 Live Report · 2026-12-27
 
-_Updated: **2026-12-27 16:12 ET** · refreshes hourly_  
+_Updated: **2026-12-27 17:13 ET** · refreshes hourly_  
 _24h window: 2026-12-26T16:00 → 2026-12-27T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
@@ -9,12 +9,12 @@ Flight 8 is **day 140** of rollout — **35,000 invitees**, **1840 tickets** so 
 
 ## At a glance
 
-- **6** new tickets in last 24h · **31** solved in last 24h
+- **6** new tickets in last 24h · **29** solved in last 24h
 - **1840** tickets total since launch · contact rate **5%** of 35000 invitees
 - **CSAT (24h)**: 100%  (4 good / 0 bad)
 - **CSAT (since launch)**: 93%  (314 good / 22 bad)
 - **New FeatureOS ideas (24h)**: 1 · **since launch**: 100
-- **Median AHT**: 172.3h · mean 193.2h (proxy: updated_at − created_at, 57 solved tickets)
+- **Median AHT**: 172.3h · mean 192.2h (proxy: updated_at − created_at, 55 solved tickets)
 
 ## Known problems — 27 problem(s), 257 incident(s)
 
@@ -512,8 +512,8 @@ Do I need this?  Cost too high.  In nursing home.  0 income._
 
 ## Status breakdown (cumulative)
 
-- **closed**: 1693
-- **solved**: 58
+- **closed**: 1695
+- **solved**: 56
 - **hold**: 25
 - **open**: 25
 - **new**: 21
@@ -628,8 +628,6 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 
 ## Solved — last 24h
 
-- · [13090](https://tbpro.zendesk.com/agent/tickets/13090) · 2026-12-26T21:01 · Refund request
-- · [13039](https://tbpro.zendesk.com/agent/tickets/13039) · 2026-12-26T21:01 · Re: [Thundermail] Re: login credentials please
 - · [13113](https://tbpro.zendesk.com/agent/tickets/13113) · 2026-12-26T22:01 · Cancel subscription
 - · [13096](https://tbpro.zendesk.com/agent/tickets/13096) · 2026-12-26T22:01 · Cancel and Refund Subscription
 - · [13115](https://tbpro.zendesk.com/agent/tickets/13115) · 2026-12-26T23:01 · recording of payement information
