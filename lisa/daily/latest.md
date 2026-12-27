@@ -1,6 +1,6 @@
 # Thundermail — Flight 8 Live Report · 2026-12-27
 
-_Updated: **2026-12-27 13:15 ET** · refreshes hourly_  
+_Updated: **2026-12-27 14:11 ET** · refreshes hourly_  
 _24h window: 2026-12-26T16:00 → 2026-12-27T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
@@ -9,12 +9,12 @@ Flight 8 is **day 140** of rollout — **35,000 invitees**, **1838 tickets** so 
 
 ## At a glance
 
-- **4** new tickets in last 24h · **21** solved in last 24h
+- **4** new tickets in last 24h · **26** solved in last 24h
 - **1838** tickets total since launch · contact rate **5%** of 35000 invitees
 - **CSAT (24h)**: 100%  (1 good / 0 bad)
 - **CSAT (since launch)**: 93%  (314 good / 22 bad)
 - **New FeatureOS ideas (24h)**: 1 · **since launch**: 100
-- **Median AHT**: 167.0h · mean 193.5h (proxy: updated_at − created_at, 56 solved tickets)
+- **Median AHT**: 170.0h · mean 197.3h (proxy: updated_at − created_at, 60 solved tickets)
 
 ## Known problems — 27 problem(s), 257 incident(s)
 
@@ -513,9 +513,9 @@ Do I need this?  Cost too high.  In nursing home.  0 income._
 ## Status breakdown (cumulative)
 
 - **closed**: 1683
-- **solved**: 57
-- **pending**: 29
+- **solved**: 61
 - **hold**: 25
+- **pending**: 25
 - **open**: 25
 - **new**: 19
 
@@ -643,6 +643,11 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - · [13021](https://tbpro.zendesk.com/agent/tickets/13021) · 2026-12-27T18:01 · Reset Password Failed
 - · [12228](https://tbpro.zendesk.com/agent/tickets/12228) · 2026-12-27T18:01 · Account cancellation
 - · [13027](https://tbpro.zendesk.com/agent/tickets/13027) · 2026-12-27T18:01 · Thundermail can't see my dns records
+- · [12902](https://tbpro.zendesk.com/agent/tickets/12902) · 2026-12-27T19:01 · Transfering existing email addresses from a 3rd party (@[domain])
+- · [13139](https://tbpro.zendesk.com/agent/tickets/13139) · 2026-12-27T19:01 · SMTP tls
+- · [13024](https://tbpro.zendesk.com/agent/tickets/13024) · 2026-12-27T19:01 · Multiple accounts
+- · [12800](https://tbpro.zendesk.com/agent/tickets/12800) · 2026-12-27T19:01 · refuz beta
+- · [12590](https://tbpro.zendesk.com/agent/tickets/12590) · 2026-12-27T19:01 · Free Account 
 
 ---
 _**Legend:** 🔎 emerging pattern · 🔧 open GitHub issue · ✅ closed GitHub issue · 🔗 linked issue · 👍 positive CSAT · 👎 negative CSAT_
