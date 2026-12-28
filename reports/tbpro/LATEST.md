@@ -1,6 +1,6 @@
 # Thundermail — Flight 8 Live Report · 2026-12-28
 
-_Updated: **2026-12-28 09:16 ET** · refreshes hourly_  
+_Updated: **2026-12-28 10:15 ET** · refreshes hourly_  
 _24h window: 2026-12-27T16:00 → 2026-12-28T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
@@ -9,12 +9,12 @@ Flight 8 is **day 141** of rollout — **35,000 invitees**, **1846 tickets** so 
 
 ## At a glance
 
-- **6** new tickets in last 24h · **19** solved in last 24h
+- **6** new tickets in last 24h · **22** solved in last 24h
 - **1846** tickets total since launch · contact rate **5%** of 35000 invitees
 - **CSAT (24h)**: 50%  (2 good / 2 bad)
 - **CSAT (since launch)**: 93%  (315 good / 23 bad)
 - **New FeatureOS ideas (24h)**: 1 · **since launch**: 100
-- **Median AHT**: 175.3h · mean 204.9h (proxy: updated_at − created_at, 52 solved tickets)
+- **Median AHT**: 172.4h · mean 202.2h (proxy: updated_at − created_at, 54 solved tickets)
 
 ## Known problems — 27 problem(s), 257 incident(s)
 
@@ -217,7 +217,7 @@ Flight 8 is **day 141** of rollout — **35,000 invitees**, **1846 tickets** so 
   - [#13108](https://tbpro.zendesk.com/agent/tickets/13108) · [solved] · 2026-12-21 · _Cancellation of Thunderbird Pro Services and Request for Full Refund (14-Day Withdrawal Period)_
   - [#13113](https://tbpro.zendesk.com/agent/tickets/13113) · [solved] · 2026-12-21 · _Cancel subscription_
   - [#13125](https://tbpro.zendesk.com/agent/tickets/13125) · [solved] · 2026-12-21 · _Cancellation_
-  - [#13169](https://tbpro.zendesk.com/agent/tickets/13169) · [pending] · 2026-12-22 · _Subscription Cancellation and Refund Request_
+  - [#13169](https://tbpro.zendesk.com/agent/tickets/13169) · [solved] · 2026-12-22 · _Subscription Cancellation and Refund Request_
 
 ### [#8686](https://tbpro.zendesk.com/agent/tickets/8686) · [closed] · [stormbox/131] Aliases are not tied to JMAP identities
 - ✅ GitHub: [thunderbird/stormbox#131](https://github.com/thunderbird/stormbox/issues/131) · _Aliases are not tied to JMAP identities_
@@ -514,11 +514,11 @@ _(none in last 24h)_
 ## Status breakdown (cumulative)
 
 - **closed**: 1702
-- **solved**: 52
-- **open**: 36
+- **solved**: 54
+- **open**: 35
 - **hold**: 25
-- **new**: 19
-- **pending**: 12
+- **new**: 16
+- **pending**: 14
 
 ## Service (cumulative)
 
@@ -532,7 +532,7 @@ _(none in last 24h)_
 _How the user arrived (why) and how we resolved it (how) — agent-assigned per ticket._
 
 - **curious** + **explained**: 347
-- **change request** + **actioned**: 243
+- **change request** + **actioned**: 244
 - **confused** + **explained**: 153
 - **blocked** + **explained**: 152
 - **confused** + **redirected**: 100
@@ -541,7 +541,7 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - **blocked** + **redirected**: 78
 - **blocked** + **investigated**: 77
 - **blocked** + **escalated**: 62
-- **request** + **redirected**: 58
+- **request** + **redirected**: 60
 - **concerned** + **explained**: 44
 - **blocked** + **informed**: 36
 - **change request** + **explained**: 21
@@ -642,6 +642,9 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - · [13125](https://tbpro.zendesk.com/agent/tickets/13125) · 2026-12-28T02:01 · Cancellation
 - · [13104](https://tbpro.zendesk.com/agent/tickets/13104) · 2026-12-28T02:01 · app passwords
 - · [13159](https://tbpro.zendesk.com/agent/tickets/13159) · 2026-12-28T03:01 · Typo in email address
+- · [13234](https://tbpro.zendesk.com/agent/tickets/13234) · 2026-12-28T14:39 · Re: [Thundermail] Re: Having copies of sent messages
+- · [13127](https://tbpro.zendesk.com/agent/tickets/13127) · 2026-12-28T15:01 · Cannot find the 'down arrow' to attach via 'send' 
+- · [13169](https://tbpro.zendesk.com/agent/tickets/13169) · 2026-12-28T15:01 · Subscription Cancellation and Refund Request
 
 ---
 _**Legend:** 🔎 emerging pattern · 🔧 open GitHub issue · ✅ closed GitHub issue · 🔗 linked issue · 👍 positive CSAT · 👎 negative CSAT_
