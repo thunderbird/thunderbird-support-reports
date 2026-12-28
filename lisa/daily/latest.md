@@ -1,6 +1,6 @@
 # Thundermail — Flight 8 Live Report · 2026-12-27
 
-_Updated: **2026-12-27 21:20 ET** · refreshes hourly_  
+_Updated: **2026-12-27 22:19 ET** · refreshes hourly_  
 _24h window: 2026-12-26T16:00 → 2026-12-27T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
@@ -14,7 +14,7 @@ Flight 8 is **day 140** of rollout — **35,000 invitees**, **1841 tickets** so 
 - **CSAT (24h)**: 100%  (4 good / 0 bad)
 - **CSAT (since launch)**: 93%  (315 good / 22 bad)
 - **New FeatureOS ideas (24h)**: 1 · **since launch**: 100
-- **Median AHT**: 178.7h · mean 206.4h (proxy: updated_at − created_at, 52 solved tickets)
+- **Median AHT**: 178.0h · mean 204.9h (proxy: updated_at − created_at, 53 solved tickets)
 
 ## Known problems — 27 problem(s), 257 incident(s)
 
@@ -500,7 +500,7 @@ Do I need this?  Cost too high.  In nursing home.  0 income._
 
 ## Refund & cancellation tickets (last 24h) — 1
 
-- [13300](https://tbpro.zendesk.com/agent/tickets/13300) · [new] · _Cancel Sub_
+- [13300](https://tbpro.zendesk.com/agent/tickets/13300) · [open] · _Cancel Sub_
   > Hi team I wish to cancel, the service is not currently for me. Please provide a refund.
 
 ## New ideas on FeatureOS
@@ -513,11 +513,11 @@ Do I need this?  Cost too high.  In nursing home.  0 income._
 ## Status breakdown (cumulative)
 
 - **closed**: 1702
-- **solved**: 53
-- **open**: 26
+- **solved**: 54
+- **open**: 29
 - **hold**: 25
-- **new**: 22
-- **pending**: 13
+- **new**: 19
+- **pending**: 12
 
 ## Service (cumulative)
 
@@ -619,9 +619,9 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 
 ## New tickets — last 24h
 
-- [13300](https://tbpro.zendesk.com/agent/tickets/13300) · [new] · 2026-12-27T06:20 · Cancel Sub
+- [13300](https://tbpro.zendesk.com/agent/tickets/13300) · [open] · 2026-12-27T06:20 · Cancel Sub
 - [13303](https://tbpro.zendesk.com/agent/tickets/13303) · [new] · 2026-12-27T09:28 · Unable to download my gmail emails since Dec 14, 2026
-- [13307](https://tbpro.zendesk.com/agent/tickets/13307) · [new] · 2026-12-27T13:53 · Change Primary Address
+- [13307](https://tbpro.zendesk.com/agent/tickets/13307) · [open] · 2026-12-27T13:53 · Change Primary Address
 - [13309](https://tbpro.zendesk.com/agent/tickets/13309) · [new] · 2026-12-27T14:50 · what are send limits, especially for link sharing.
 - [13316](https://tbpro.zendesk.com/agent/tickets/13316) · [new] · 2026-12-27T19:31 · Storage expansion or combined storage allocation
 - [13317](https://tbpro.zendesk.com/agent/tickets/13317) · [new] · 2026-12-27T19:50 · Username change
