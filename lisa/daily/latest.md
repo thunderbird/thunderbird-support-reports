@@ -1,20 +1,20 @@
 # Thundermail — Flight 8 Live Report · 2026-12-28
 
-_Updated: **2026-12-28 12:34 ET** · refreshes hourly_  
+_Updated: **2026-12-28 13:18 ET** · refreshes hourly_  
 _24h window: 2026-12-27T16:00 → 2026-12-28T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
 
-Flight 8 is **day 141** of rollout — **35,000 invitees**, **1843 tickets** so far (5.3% contact rate). CSAT since launch: **93%**. Top theme: **Aliases**. **27 known problem(s)** being tracked.
+Flight 8 is **day 141** of rollout — **35,000 invitees**, **1842 tickets** so far (5.3% contact rate). CSAT since launch: **93%**. Top theme: **Aliases**. **27 known problem(s)** being tracked.
 
 ## At a glance
 
-- **5** new tickets in last 24h · **26** solved in last 24h
-- **1843** tickets total since launch · contact rate **5%** of 35000 invitees
-- **CSAT (24h)**: 57%  (4 good / 3 bad)
+- **5** new tickets in last 24h · **30** solved in last 24h
+- **1842** tickets total since launch · contact rate **5%** of 35000 invitees
+- **CSAT (24h)**: 62%  (5 good / 3 bad)
 - **CSAT (since launch)**: 93%  (316 good / 23 bad)
 - **New FeatureOS ideas (24h)**: 1 · **since launch**: 100
-- **Median AHT**: 172.3h · mean 195.5h (proxy: updated_at − created_at, 56 solved tickets)
+- **Median AHT**: 172.3h · mean 207.3h (proxy: updated_at − created_at, 53 solved tickets)
 
 ## Known problems — 27 problem(s), 257 incident(s)
 
@@ -513,17 +513,17 @@ _(none in last 24h)_
 
 ## Status breakdown (cumulative)
 
-- **closed**: 1703
-- **solved**: 56
-- **open**: 28
+- **closed**: 1708
+- **solved**: 53
 - **hold**: 25
-- **pending**: 21
-- **new**: 10
+- **pending**: 25
+- **open**: 23
+- **new**: 8
 
 ## Service (cumulative)
 
 - **Account Hub**: 1013
-- **Thundermail**: 681
+- **Thundermail**: 680
 - **Send**: 44
 - **Appointment**: 24
 
@@ -535,18 +535,18 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - **change request** + **actioned**: 244
 - **blocked** + **explained**: 154
 - **confused** + **explained**: 153
-- **confused** + **redirected**: 100
+- **confused** + **redirected**: 101
 - **curious** + **informed**: 96
 - **confused** + **informed**: 85
 - **blocked** + **redirected**: 79
-- **blocked** + **investigated**: 77
+- **blocked** + **investigated**: 78
 - **request** + **redirected**: 63
 - **blocked** + **escalated**: 62
 - **concerned** + **explained**: 44
 - **blocked** + **informed**: 36
 - **change request** + **explained**: 21
 - **confused** + **—**: 21
-- **concerned** + **investigated**: 19
+- **concerned** + **investigated**: 18
 - **blocked** + **—**: 15
 - **concerned** + **—**: 13
 - **request** + **explained**: 13
@@ -594,12 +594,10 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 
 ## Tickets in last 24h — by theme
 
-### Other / uncategorized — 4 tickets
+### Other / uncategorized — 3 tickets
 
 - **[#13362](https://tbpro.zendesk.com/agent/tickets/13362)** · DANIEL CAMPOS LONGARELA
   > Buenos días. Hace unas semanas me mandaron un invitación para thundermail, pero la borré sin darme cuenta, agradezco me la vuelvan a enviar. Muchas gracias
-- **[#13360](https://tbpro.zendesk.com/agent/tickets/13360)** · Trying to configure canary email app for thundermail on ipad
-  > Hi I’ve been trying to configure the above. Have put the info for incoming and outgoing servers and created an app specific password but keep getting error saying authentication…
 - **[#13319](https://tbpro.zendesk.com/agent/tickets/13319)** · passwort vergessen 
   > Sehr geehrte Damen und Herren, leider kann ich meine Email nicht öffnen, passwort vergessen
 - **[#13338](https://tbpro.zendesk.com/agent/tickets/13338)** · Chiusura abbonamento e account  — why: **curious** · how: **explained**
@@ -610,13 +608,18 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - **[#13376](https://tbpro.zendesk.com/agent/tickets/13376)** · JMAP Software Implementations
   > FYI, I added Thundermail to "JMAP Software Implementations" on [domain]: https://[domain]/software/ PR here: https://github.com/jmapio/[domain]/pull/98
 
+### Account access issues — Account Hub trouble — 1 tickets
+
+- **[#13360](https://tbpro.zendesk.com/agent/tickets/13360)** · Trying to configure canary email app for thundermail on ipad — why: **blocked** · how: **investigated**
+  > Hi I’ve been trying to configure the above. Have put the info for incoming and outgoing servers and created an app specific password but keep getting error saying authentication…
+
 ## New tickets — last 24h
 
 - [13319](https://tbpro.zendesk.com/agent/tickets/13319) · [new] · 2026-12-27T23:26 · passwort vergessen 
 - [13338](https://tbpro.zendesk.com/agent/tickets/13338) · [pending] · 2026-12-28T09:01 · Chiusura abbonamento e account 
-- [13360](https://tbpro.zendesk.com/agent/tickets/13360) · [open] · 2026-12-28T12:27 · Trying to configure canary email app for thundermail on ipad
+- [13360](https://tbpro.zendesk.com/agent/tickets/13360) · [pending] · 2026-12-28T12:27 · Trying to configure canary email app for thundermail on ipad
 - [13362](https://tbpro.zendesk.com/agent/tickets/13362) · [new] · 2026-12-28T12:49 · DANIEL CAMPOS LONGARELA
-- [13376](https://tbpro.zendesk.com/agent/tickets/13376) · [new] · 2026-12-28T15:46 · JMAP Software Implementations
+- [13376](https://tbpro.zendesk.com/agent/tickets/13376) · [open] · 2026-12-28T15:46 · JMAP Software Implementations
 
 ## Solved — last 24h
 
@@ -646,6 +649,10 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - 👍 [13161](https://tbpro.zendesk.com/agent/tickets/13161) · 2026-12-28T16:23 · email aliases and [domain] domain
 - 👍 [13065](https://tbpro.zendesk.com/agent/tickets/13065) · 2026-12-28T17:00 · LINK APPOINTMENT to my CALENDAR
 - · [13094](https://tbpro.zendesk.com/agent/tickets/13094) · 2026-12-28T17:01 · Test emails from [email] land in spam at Gmail and iCloud
+- · [13141](https://tbpro.zendesk.com/agent/tickets/13141) · 2026-12-28T17:42 · Custom Domain
+- · [13133](https://tbpro.zendesk.com/agent/tickets/13133) · 2026-12-28T18:01 · carddav and caldav services
+- · [13066](https://tbpro.zendesk.com/agent/tickets/13066) · 2026-12-28T18:01 · Help creating DNS records for custom domain
+- · [11662](https://tbpro.zendesk.com/agent/tickets/11662) · 2026-12-28T18:02 · Delivered-To headers are inconsistent for custom domain
 
 ---
 _**Legend:** 🔎 emerging pattern · 🔧 open GitHub issue · ✅ closed GitHub issue · 🔗 linked issue · 👍 positive CSAT · 👎 negative CSAT_
