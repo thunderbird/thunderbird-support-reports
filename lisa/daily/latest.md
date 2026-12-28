@@ -1,16 +1,16 @@
 # Thundermail — Flight 8 Live Report · 2026-12-28
 
-_Updated: **2026-12-28 04:19 ET** · refreshes hourly_  
+_Updated: **2026-12-28 05:15 ET** · refreshes hourly_  
 _24h window: 2026-12-27T16:00 → 2026-12-28T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
 
-Flight 8 is **day 141** of rollout — **35,000 invitees**, **1842 tickets** so far (5.3% contact rate). CSAT since launch: **93%**. Top theme: **Aliases**. **27 known problem(s)** being tracked.
+Flight 8 is **day 141** of rollout — **35,000 invitees**, **1843 tickets** so far (5.3% contact rate). CSAT since launch: **93%**. Top theme: **Aliases**. **27 known problem(s)** being tracked.
 
 ## At a glance
 
-- **2** new tickets in last 24h · **19** solved in last 24h
-- **1842** tickets total since launch · contact rate **5%** of 35000 invitees
+- **3** new tickets in last 24h · **19** solved in last 24h
+- **1843** tickets total since launch · contact rate **5%** of 35000 invitees
 - **CSAT (24h)**: 50%  (2 good / 2 bad)
 - **CSAT (since launch)**: 93%  (315 good / 23 bad)
 - **New FeatureOS ideas (24h)**: 1 · **since launch**: 100
@@ -517,13 +517,13 @@ _(none in last 24h)_
 - **solved**: 52
 - **open**: 31
 - **hold**: 25
-- **new**: 20
+- **new**: 21
 - **pending**: 12
 
 ## Service (cumulative)
 
 - **Account Hub**: 1012
-- **Thundermail**: 682
+- **Thundermail**: 683
 - **Send**: 43
 - **Appointment**: 24
 
@@ -594,8 +594,10 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 
 ## Tickets in last 24h — by theme
 
-### Other / uncategorized — 2 tickets
+### Other / uncategorized — 3 tickets
 
+- **[#13343](https://tbpro.zendesk.com/agent/tickets/13343)** · password: Merwede1944!
+  > You used my emailadress and password already. I sent several donations. Why should I change these? I do not want that.
 - **[#13338](https://tbpro.zendesk.com/agent/tickets/13338)** · Chiusura abbonamento e account 
   > Vorrei sapere la procedura per la chiusura dell'account e dell'abbonamento Si può anche avere un rimborso? Grazie mille
 - **[#13319](https://tbpro.zendesk.com/agent/tickets/13319)** · passwort vergessen 
@@ -605,6 +607,7 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 
 - [13319](https://tbpro.zendesk.com/agent/tickets/13319) · [new] · 2026-12-27T23:26 · passwort vergessen 
 - [13338](https://tbpro.zendesk.com/agent/tickets/13338) · [new] · 2026-12-28T09:01 · Chiusura abbonamento e account 
+- [13343](https://tbpro.zendesk.com/agent/tickets/13343) · [new] · 2026-12-28T09:50 · password: Merwede1944!
 
 ## Solved — last 24h
 
