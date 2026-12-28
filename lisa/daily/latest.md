@@ -1,6 +1,6 @@
 # Thundermail — Flight 8 Live Report · 2026-12-28
 
-_Updated: **2026-12-28 00:17 ET** · refreshes hourly_  
+_Updated: **2026-12-28 01:31 ET** · refreshes hourly_  
 _24h window: 2026-12-27T16:00 → 2026-12-28T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
@@ -9,12 +9,12 @@ Flight 8 is **day 141** of rollout — **35,000 invitees**, **1841 tickets** so 
 
 ## At a glance
 
-- **1** new tickets in last 24h · **20** solved in last 24h
+- **1** new tickets in last 24h · **19** solved in last 24h
 - **1841** tickets total since launch · contact rate **5%** of 35000 invitees
-- **CSAT (24h)**: 67%  (2 good / 1 bad)
-- **CSAT (since launch)**: 93%  (315 good / 22 bad)
+- **CSAT (24h)**: 50%  (2 good / 2 bad)
+- **CSAT (since launch)**: 93%  (315 good / 23 bad)
 - **New FeatureOS ideas (24h)**: 1 · **since launch**: 100
-- **Median AHT**: 178.0h · mean 204.9h (proxy: updated_at − created_at, 53 solved tickets)
+- **Median AHT**: 175.3h · mean 204.9h (proxy: updated_at − created_at, 52 solved tickets)
 
 ## Known problems — 27 problem(s), 257 incident(s)
 
@@ -482,6 +482,8 @@ Finally, I have been using FireFox for years because I love the browser.
 
 Herb Lippe
  still need help? …_
+- 👎 [13039](https://tbpro.zendesk.com/agent/tickets/13039) · _Re: [Thundermail] Re: login credentials please_  
+  - Reason: **The answer I got was unclear or unhelpful** · Comment: _my currently used device has thundermail app and need to migrate to my other devices is that possible_
 - 👎 [12354](https://tbpro.zendesk.com/agent/tickets/12354) · _new user experience_  
   - Reason: **My issue wasn't resolved** · Comment: _I am told that my "initials" in the mailbox's bubble at the top right of the screen is based on the first two letter of my first name, not my first and last name initials...
 
@@ -512,8 +514,8 @@ _(none in last 24h)_
 ## Status breakdown (cumulative)
 
 - **closed**: 1702
-- **solved**: 54
-- **open**: 29
+- **solved**: 53
+- **open**: 30
 - **hold**: 25
 - **new**: 19
 - **pending**: 12
@@ -607,7 +609,6 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - · [13081](https://tbpro.zendesk.com/agent/tickets/13081) · 2026-12-27T21:01 · mail 
 - · [13079](https://tbpro.zendesk.com/agent/tickets/13079) · 2026-12-27T21:01 · forgotten password
 - · [13090](https://tbpro.zendesk.com/agent/tickets/13090) · 2026-12-27T22:01 · Refund request
-- · [13039](https://tbpro.zendesk.com/agent/tickets/13039) · 2026-12-27T22:01 · Re: [Thundermail] Re: login credentials please
 - · [13113](https://tbpro.zendesk.com/agent/tickets/13113) · 2026-12-27T23:01 · Cancel subscription
 - · [13119](https://tbpro.zendesk.com/agent/tickets/13119) · 2026-12-27T23:01 · Price for additional domains
 - · [13096](https://tbpro.zendesk.com/agent/tickets/13096) · 2026-12-27T23:01 · Cancel and Refund Subscription
