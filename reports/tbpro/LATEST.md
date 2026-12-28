@@ -1,6 +1,6 @@
 # Thundermail — Flight 8 Live Report · 2026-12-28
 
-_Updated: **2026-12-28 14:16 ET** · refreshes hourly_  
+_Updated: **2026-12-28 15:14 ET** · refreshes hourly_  
 _24h window: 2026-12-27T16:00 → 2026-12-28T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
@@ -9,12 +9,12 @@ Flight 8 is **day 141** of rollout — **35,000 invitees**, **1843 tickets** so 
 
 ## At a glance
 
-- **6** new tickets in last 24h · **34** solved in last 24h
+- **6** new tickets in last 24h · **41** solved in last 24h
 - **1843** tickets total since launch · contact rate **5%** of 35000 invitees
-- **CSAT (24h)**: 62%  (5 good / 3 bad)
+- **CSAT (24h)**: 56%  (5 good / 4 bad)
 - **CSAT (since launch)**: 93%  (316 good / 23 bad)
 - **New FeatureOS ideas (24h)**: 1 · **since launch**: 100
-- **Median AHT**: 172.3h · mean 212.9h (proxy: updated_at − created_at, 55 solved tickets)
+- **Median AHT**: 172.6h · mean 220.5h (proxy: updated_at − created_at, 55 solved tickets)
 
 ## Known problems — 27 problem(s), 257 incident(s)
 
@@ -211,7 +211,7 @@ Flight 8 is **day 141** of rollout — **35,000 invitees**, **1843 tickets** so 
   - [#12951](https://tbpro.zendesk.com/agent/tickets/12951) · [closed] · 2026-12-17 · _Account Deletion _
   - [#12961](https://tbpro.zendesk.com/agent/tickets/12961) · [closed] · 2026-12-17 · _Account closure_
   - [#12974](https://tbpro.zendesk.com/agent/tickets/12974) · [solved] · 2026-12-17 · _Need to change root name due to recent discovery of extremely negative connotation_
-  - [#12983](https://tbpro.zendesk.com/agent/tickets/12983) · [solved] · 2026-12-18 · _Refund_
+  - [#12983](https://tbpro.zendesk.com/agent/tickets/12983) · [closed] · 2026-12-18 · _Refund_
   - [#13090](https://tbpro.zendesk.com/agent/tickets/13090) · [solved] · 2026-12-20 · _Refund request_
   - [#13096](https://tbpro.zendesk.com/agent/tickets/13096) · [solved] · 2026-12-20 · _Cancel and Refund Subscription_
   - [#13108](https://tbpro.zendesk.com/agent/tickets/13108) · [solved] · 2026-12-21 · _Cancellation of Thunderbird Pro Services and Request for Full Refund (14-Day Withdrawal Period)_
@@ -229,9 +229,9 @@ Flight 8 is **day 141** of rollout — **35,000 invitees**, **1843 tickets** so 
   - [#8622](https://tbpro.zendesk.com/agent/tickets/8622) · [closed] · 2026-09-12 · _Failed to load subscription information_
   - [#8632](https://tbpro.zendesk.com/agent/tickets/8632) · [closed] · 2026-09-12 · _Questions about Thundermail features_
 
-### [#8807](https://tbpro.zendesk.com/agent/tickets/8807) · [hold] · [routing/8] [domain] needs to be A record not CNAME
+### [#8807](https://tbpro.zendesk.com/agent/tickets/8807) · [solved] · [routing/8] [domain] needs to be A record not CNAME
 - 1 incident(s):
-  - [#8704](https://tbpro.zendesk.com/agent/tickets/8704) · [open] · 2026-09-15 · _Configuration custom domains_
+  - [#8704](https://tbpro.zendesk.com/agent/tickets/8704) · [solved] · 2026-09-15 · _Configuration custom domains_
 
 ### [#8949](https://tbpro.zendesk.com/agent/tickets/8949) · [hold] · [thunderbird-accounts/1335] CORS error on contact form submission
 - 🔧 GitHub: [thunderbird/thunderbird-accounts#1335](https://github.com/thunderbird/thunderbird-accounts/issues/1335) · _[thunderbird-accounts/CORS error on contact form submission]_
@@ -513,19 +513,18 @@ _(none in last 24h)_
 
 ## Status breakdown (cumulative)
 
-- **closed**: 1709
-- **solved**: 55
-- **pending**: 35
-- **hold**: 26
-- **open**: 17
-- **new**: 1
+- **closed**: 1711
+- **solved**: 57
+- **pending**: 37
+- **hold**: 24
+- **open**: 14
 
 ## Service (cumulative)
 
-- **Account Hub**: 1022
-- **Thundermail**: 676
+- **Account Hub**: 1023
+- **Thundermail**: 677
 - **Send**: 43
-- **Appointment**: 24
+- **Appointment**: 23
 
 ## Why × How (cumulative)
 
@@ -534,13 +533,13 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - **curious** + **explained**: 354
 - **change request** + **actioned**: 245
 - **blocked** + **explained**: 154
-- **confused** + **explained**: 153
-- **confused** + **redirected**: 102
+- **confused** + **explained**: 154
+- **confused** + **redirected**: 104
 - **curious** + **informed**: 97
 - **confused** + **informed**: 85
 - **blocked** + **redirected**: 79
 - **blocked** + **investigated**: 78
-- **request** + **redirected**: 63
+- **request** + **redirected**: 64
 - **blocked** + **escalated**: 62
 - **concerned** + **explained**: 45
 - **blocked** + **informed**: 36
@@ -594,14 +593,14 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 
 ## Tickets in last 24h — by theme
 
-### Other / uncategorized — 3 tickets
+### Account access issues — Account Hub trouble — 3 tickets
 
-- **[#13362](https://tbpro.zendesk.com/agent/tickets/13362)** · DANIEL CAMPOS LONGARELA
+- **[#13360](https://tbpro.zendesk.com/agent/tickets/13360)** · Trying to configure canary email app for thundermail on ipad — why: **blocked** · how: **investigated**
+  > Hi I’ve been trying to configure the above. Have put the info for incoming and outgoing servers and created an app specific password but keep getting error saying authentication…
+- **[#13362](https://tbpro.zendesk.com/agent/tickets/13362)** · DANIEL CAMPOS LONGARELA — why: **confused** · how: **redirected**
   > Buenos días. Hace unas semanas me mandaron un invitación para thundermail, pero la borré sin darme cuenta, agradezco me la vuelvan a enviar. Muchas gracias
-- **[#13319](https://tbpro.zendesk.com/agent/tickets/13319)** · passwort vergessen 
+- **[#13319](https://tbpro.zendesk.com/agent/tickets/13319)** · passwort vergessen  — why: **confused** · how: **redirected**
   > Sehr geehrte Damen und Herren, leider kann ich meine Email nicht öffnen, passwort vergessen
-- **[#13338](https://tbpro.zendesk.com/agent/tickets/13338)** · Chiusura abbonamento e account  — why: **curious** · how: **explained**
-  > Vorrei sapere la procedura per la chiusura dell'account e dell'abbonamento Si può anche avere un rimborso? Grazie mille
 
 ### Email Protocols (IMAP/SMTP/POP) — 1 tickets
 
@@ -613,17 +612,17 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - **[#13386](https://tbpro.zendesk.com/agent/tickets/13386)** · messages flagged as spam by Google — why: **concerned** · how: **explained**
   > It seems that Google is marking at least some of my messages as spam. I tested sending from [domain] and a custom domain with normal email content. I understand that this is…
 
-### Account access issues — Account Hub trouble — 1 tickets
+### Other / uncategorized — 1 tickets
 
-- **[#13360](https://tbpro.zendesk.com/agent/tickets/13360)** · Trying to configure canary email app for thundermail on ipad — why: **blocked** · how: **investigated**
-  > Hi I’ve been trying to configure the above. Have put the info for incoming and outgoing servers and created an app specific password but keep getting error saying authentication…
+- **[#13338](https://tbpro.zendesk.com/agent/tickets/13338)** · Chiusura abbonamento e account  — why: **curious** · how: **explained**
+  > Vorrei sapere la procedura per la chiusura dell'account e dell'abbonamento Si può anche avere un rimborso? Grazie mille
 
 ## New tickets — last 24h
 
-- [13319](https://tbpro.zendesk.com/agent/tickets/13319) · [open] · 2026-12-27T23:26 · passwort vergessen 
+- [13319](https://tbpro.zendesk.com/agent/tickets/13319) · [pending] · 2026-12-27T23:26 · passwort vergessen 
 - [13338](https://tbpro.zendesk.com/agent/tickets/13338) · [pending] · 2026-12-28T09:01 · Chiusura abbonamento e account 
-- [13360](https://tbpro.zendesk.com/agent/tickets/13360) · [pending] · 2026-12-28T12:27 · Trying to configure canary email app for thundermail on ipad
-- [13362](https://tbpro.zendesk.com/agent/tickets/13362) · [new] · 2026-12-28T12:49 · DANIEL CAMPOS LONGARELA
+- [13360](https://tbpro.zendesk.com/agent/tickets/13360) · [open] · 2026-12-28T12:27 · Trying to configure canary email app for thundermail on ipad
+- [13362](https://tbpro.zendesk.com/agent/tickets/13362) · [pending] · 2026-12-28T12:49 · DANIEL CAMPOS LONGARELA
 - [13376](https://tbpro.zendesk.com/agent/tickets/13376) · [open] · 2026-12-28T15:46 · JMAP Software Implementations
 - [13386](https://tbpro.zendesk.com/agent/tickets/13386) · [pending] · 2026-12-28T18:32 · messages flagged as spam by Google
 
@@ -663,6 +662,13 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - · [13200](https://tbpro.zendesk.com/agent/tickets/13200) · 2026-12-28T19:02 · Cancel and Refund
 - · [13033](https://tbpro.zendesk.com/agent/tickets/13033) · 2026-12-28T19:02 · Thundermail inbound delivery failure — [email] (SMTP accepts, mail never reaches the mailbox)
 - · [12391](https://tbpro.zendesk.com/agent/tickets/12391) · 2026-12-28T19:02 · I have installed in my long-standing Thunderbird & via webmail send/receive not happening
+- · [8704](https://tbpro.zendesk.com/agent/tickets/8704) · 2026-12-28T19:30 · Configuration custom domains
+- · [8807](https://tbpro.zendesk.com/agent/tickets/8807) · 2026-12-28T19:30 · [routing/8] [domain] needs to be A record not CNAME
+- · [13139](https://tbpro.zendesk.com/agent/tickets/13139) · 2026-12-28T20:02 · SMTP tls
+- · [13024](https://tbpro.zendesk.com/agent/tickets/13024) · 2026-12-28T20:02 · Multiple accounts
+- · [12590](https://tbpro.zendesk.com/agent/tickets/12590) · 2026-12-28T20:02 · Free Account 
+- · [13069](https://tbpro.zendesk.com/agent/tickets/13069) · 2026-12-28T20:02 · Alias question
+- 👎 [12354](https://tbpro.zendesk.com/agent/tickets/12354) · 2026-12-28T20:02 · new user experience
 
 ---
 _**Legend:** 🔎 emerging pattern · 🔧 open GitHub issue · ✅ closed GitHub issue · 🔗 linked issue · 👍 positive CSAT · 👎 negative CSAT_
