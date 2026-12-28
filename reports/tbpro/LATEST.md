@@ -1,20 +1,20 @@
 # Thundermail — Flight 8 Live Report · 2026-12-28
 
-_Updated: **2026-12-28 17:14 ET** · refreshes hourly_  
+_Updated: **2026-12-28 18:15 ET** · refreshes hourly_  
 _24h window: 2026-12-27T16:00 → 2026-12-28T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
 
-Flight 8 is **day 141** of rollout — **35,000 invitees**, **1843 tickets** so far (5.3% contact rate). CSAT since launch: **93%**. Top theme: **Aliases**. **27 known problem(s)** being tracked.
+Flight 8 is **day 141** of rollout — **35,000 invitees**, **1844 tickets** so far (5.3% contact rate). CSAT since launch: **93%**. Top theme: **Aliases**. **27 known problem(s)** being tracked.
 
 ## At a glance
 
 - **6** new tickets in last 24h · **37** solved in last 24h
-- **1843** tickets total since launch · contact rate **5%** of 35000 invitees
+- **1844** tickets total since launch · contact rate **5%** of 35000 invitees
 - **CSAT (24h)**: 56%  (5 good / 4 bad)
 - **CSAT (since launch)**: 93%  (317 good / 23 bad)
 - **New FeatureOS ideas (24h)**: 1 · **since launch**: 100
-- **Median AHT**: 197.3h · mean 229.2h (proxy: updated_at − created_at, 51 solved tickets)
+- **Median AHT**: 193.8h · mean 222.4h (proxy: updated_at − created_at, 52 solved tickets)
 
 ## Known problems — 27 problem(s), 257 incident(s)
 
@@ -513,15 +513,16 @@ _(none in last 24h)_
 
 ## Status breakdown (cumulative)
 
-- **closed**: 1714
-- **solved**: 53
+- **closed**: 1715
+- **solved**: 54
 - **pending**: 43
-- **hold**: 25
-- **open**: 8
+- **hold**: 24
+- **open**: 7
+- **new**: 1
 
 ## Service (cumulative)
 
-- **Account Hub**: 1024
+- **Account Hub**: 1025
 - **Thundermail**: 676
 - **Send**: 43
 - **Appointment**: 23
@@ -602,15 +603,15 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - **[#13319](https://tbpro.zendesk.com/agent/tickets/13319)** · passwort vergessen  — why: **confused** · how: **redirected**
   > Sehr geehrte Damen und Herren, leider kann ich meine Email nicht öffnen, passwort vergessen
 
-### Email Protocols (IMAP/SMTP/POP) — 1 tickets
-
-- **[#13376](https://tbpro.zendesk.com/agent/tickets/13376)** · JMAP Software Implementations — why: **telling us**
-  > FYI, I added Thundermail to "JMAP Software Implementations" on [domain]: https://[domain]/software/ PR here: https://github.com/jmapio/[domain]/pull/98
-
 ### Pricing — annual-only inquiry — 1 tickets
 
 - **[#13386](https://tbpro.zendesk.com/agent/tickets/13386)** · messages flagged as spam by Google — why: **curious** · how: **explained**
   > It seems that Google is marking at least some of my messages as spam. I tested sending from [domain] and a custom domain with normal email content. I understand that this is…
+
+### Email Protocols (IMAP/SMTP/POP) — 1 tickets
+
+- **[#13376](https://tbpro.zendesk.com/agent/tickets/13376)** · JMAP Software Implementations — why: **telling us**
+  > FYI, I added Thundermail to "JMAP Software Implementations" on [domain]: https://[domain]/software/ PR here: https://github.com/jmapio/[domain]/pull/98
 
 ### Other / uncategorized — 1 tickets
 
@@ -623,8 +624,8 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - [13338](https://tbpro.zendesk.com/agent/tickets/13338) · [pending] · 2026-12-28T09:01 · Chiusura abbonamento e account 
 - [13360](https://tbpro.zendesk.com/agent/tickets/13360) · [pending] · 2026-12-28T12:27 · Trying to configure canary email app for thundermail on ipad
 - [13362](https://tbpro.zendesk.com/agent/tickets/13362) · [pending] · 2026-12-28T12:49 · DANIEL CAMPOS LONGARELA
-- [13376](https://tbpro.zendesk.com/agent/tickets/13376) · [open] · 2026-12-28T15:46 · JMAP Software Implementations
-- [13386](https://tbpro.zendesk.com/agent/tickets/13386) · [pending] · 2026-12-28T18:32 · messages flagged as spam by Google
+- [13376](https://tbpro.zendesk.com/agent/tickets/13376) · [solved] · 2026-12-28T15:46 · JMAP Software Implementations
+- [13386](https://tbpro.zendesk.com/agent/tickets/13386) · [open] · 2026-12-28T18:32 · messages flagged as spam by Google
 
 ## Solved — last 24h
 
