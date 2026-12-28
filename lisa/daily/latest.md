@@ -1,6 +1,6 @@
 # Thundermail — Flight 8 Live Report · 2026-12-28
 
-_Updated: **2026-12-28 15:14 ET** · refreshes hourly_  
+_Updated: **2026-12-28 16:13 ET** · refreshes hourly_  
 _24h window: 2026-12-27T16:00 → 2026-12-28T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
@@ -14,7 +14,7 @@ Flight 8 is **day 141** of rollout — **35,000 invitees**, **1843 tickets** so 
 - **CSAT (24h)**: 56%  (5 good / 4 bad)
 - **CSAT (since launch)**: 93%  (316 good / 23 bad)
 - **New FeatureOS ideas (24h)**: 1 · **since launch**: 100
-- **Median AHT**: 172.6h · mean 220.5h (proxy: updated_at − created_at, 55 solved tickets)
+- **Median AHT**: 175.3h · mean 223.4h (proxy: updated_at − created_at, 54 solved tickets)
 
 ## Known problems — 27 problem(s), 257 incident(s)
 
@@ -513,11 +513,11 @@ _(none in last 24h)_
 
 ## Status breakdown (cumulative)
 
-- **closed**: 1711
-- **solved**: 57
-- **pending**: 37
-- **hold**: 24
-- **open**: 14
+- **closed**: 1712
+- **solved**: 56
+- **pending**: 41
+- **hold**: 25
+- **open**: 9
 
 ## Service (cumulative)
 
@@ -559,12 +559,12 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - **request** + **actioned**: 7
 - **curious** + **actioned**: 6
 - **request** + **informed**: 6
+- **telling us** + **—**: 6
 - **curious** + **escalated**: 5
 - **curious** + **n/a**: 5
 - **change request** + **investigated**: 5
 - **change request** + **escalated**: 5
 - **telling us** + **n/a**: 5
-- **telling us** + **—**: 5
 - **change request** + **informed**: 5
 - **confused** + **n/a**: 5
 - **other** + **n/a**: 4
@@ -595,22 +595,22 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 
 ### Account access issues — Account Hub trouble — 3 tickets
 
-- **[#13360](https://tbpro.zendesk.com/agent/tickets/13360)** · Trying to configure canary email app for thundermail on ipad — why: **blocked** · how: **investigated**
-  > Hi I’ve been trying to configure the above. Have put the info for incoming and outgoing servers and created an app specific password but keep getting error saying authentication…
 - **[#13362](https://tbpro.zendesk.com/agent/tickets/13362)** · DANIEL CAMPOS LONGARELA — why: **confused** · how: **redirected**
   > Buenos días. Hace unas semanas me mandaron un invitación para thundermail, pero la borré sin darme cuenta, agradezco me la vuelvan a enviar. Muchas gracias
+- **[#13360](https://tbpro.zendesk.com/agent/tickets/13360)** · Trying to configure canary email app for thundermail on ipad — why: **blocked** · how: **investigated**
+  > Hi I’ve been trying to configure the above. Have put the info for incoming and outgoing servers and created an app specific password but keep getting error saying authentication…
 - **[#13319](https://tbpro.zendesk.com/agent/tickets/13319)** · passwort vergessen  — why: **confused** · how: **redirected**
   > Sehr geehrte Damen und Herren, leider kann ich meine Email nicht öffnen, passwort vergessen
 
-### Email Protocols (IMAP/SMTP/POP) — 1 tickets
-
-- **[#13376](https://tbpro.zendesk.com/agent/tickets/13376)** · JMAP Software Implementations
-  > FYI, I added Thundermail to "JMAP Software Implementations" on [domain]: https://[domain]/software/ PR here: https://github.com/jmapio/[domain]/pull/98
-
-### Spam / Junk Filtering — 1 tickets
+### Custom domain / DKIM / DNS — 1 tickets
 
 - **[#13386](https://tbpro.zendesk.com/agent/tickets/13386)** · messages flagged as spam by Google — why: **concerned** · how: **explained**
   > It seems that Google is marking at least some of my messages as spam. I tested sending from [domain] and a custom domain with normal email content. I understand that this is…
+
+### Email Protocols (IMAP/SMTP/POP) — 1 tickets
+
+- **[#13376](https://tbpro.zendesk.com/agent/tickets/13376)** · JMAP Software Implementations — why: **telling us**
+  > FYI, I added Thundermail to "JMAP Software Implementations" on [domain]: https://[domain]/software/ PR here: https://github.com/jmapio/[domain]/pull/98
 
 ### Other / uncategorized — 1 tickets
 
@@ -621,10 +621,10 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 
 - [13319](https://tbpro.zendesk.com/agent/tickets/13319) · [pending] · 2026-12-27T23:26 · passwort vergessen 
 - [13338](https://tbpro.zendesk.com/agent/tickets/13338) · [pending] · 2026-12-28T09:01 · Chiusura abbonamento e account 
-- [13360](https://tbpro.zendesk.com/agent/tickets/13360) · [open] · 2026-12-28T12:27 · Trying to configure canary email app for thundermail on ipad
+- [13360](https://tbpro.zendesk.com/agent/tickets/13360) · [pending] · 2026-12-28T12:27 · Trying to configure canary email app for thundermail on ipad
 - [13362](https://tbpro.zendesk.com/agent/tickets/13362) · [pending] · 2026-12-28T12:49 · DANIEL CAMPOS LONGARELA
 - [13376](https://tbpro.zendesk.com/agent/tickets/13376) · [open] · 2026-12-28T15:46 · JMAP Software Implementations
-- [13386](https://tbpro.zendesk.com/agent/tickets/13386) · [pending] · 2026-12-28T18:32 · messages flagged as spam by Google
+- [13386](https://tbpro.zendesk.com/agent/tickets/13386) · [open] · 2026-12-28T18:32 · messages flagged as spam by Google
 
 ## Solved — last 24h
 
