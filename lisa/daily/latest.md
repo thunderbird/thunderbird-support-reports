@@ -1,16 +1,16 @@
 # Thundermail — Flight 8 Live Report · 2026-12-28
 
-_Updated: **2026-12-28 06:14 ET** · refreshes hourly_  
+_Updated: **2026-12-28 07:20 ET** · refreshes hourly_  
 _24h window: 2026-12-27T16:00 → 2026-12-28T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
 
-Flight 8 is **day 141** of rollout — **35,000 invitees**, **1843 tickets** so far (5.3% contact rate). CSAT since launch: **93%**. Top theme: **Aliases**. **27 known problem(s)** being tracked.
+Flight 8 is **day 141** of rollout — **35,000 invitees**, **1844 tickets** so far (5.3% contact rate). CSAT since launch: **93%**. Top theme: **Aliases**. **27 known problem(s)** being tracked.
 
 ## At a glance
 
-- **3** new tickets in last 24h · **19** solved in last 24h
-- **1843** tickets total since launch · contact rate **5%** of 35000 invitees
+- **4** new tickets in last 24h · **19** solved in last 24h
+- **1844** tickets total since launch · contact rate **5%** of 35000 invitees
 - **CSAT (24h)**: 50%  (2 good / 2 bad)
 - **CSAT (since launch)**: 93%  (315 good / 23 bad)
 - **New FeatureOS ideas (24h)**: 1 · **since launch**: 100
@@ -517,7 +517,7 @@ _(none in last 24h)_
 - **solved**: 52
 - **open**: 31
 - **hold**: 25
-- **new**: 21
+- **new**: 22
 - **pending**: 12
 
 ## Service (cumulative)
@@ -603,11 +603,17 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - **[#13319](https://tbpro.zendesk.com/agent/tickets/13319)** · passwort vergessen 
   > Sehr geehrte Damen und Herren, leider kann ich meine Email nicht öffnen, passwort vergessen
 
+### Early bird / invite / waitlist — 1 tickets
+
+- **[#13358](https://tbpro.zendesk.com/agent/tickets/13358)** · Re: Thunderbird is funded by people like you.
+  > Good day Thunderbird Team I hope you had a good Christmas. I was a bit disappointed to receive the email below. I gave on 1 December, so just three weeks previously. Did I not…
+
 ## New tickets — last 24h
 
 - [13319](https://tbpro.zendesk.com/agent/tickets/13319) · [new] · 2026-12-27T23:26 · passwort vergessen 
 - [13338](https://tbpro.zendesk.com/agent/tickets/13338) · [new] · 2026-12-28T09:01 · Chiusura abbonamento e account 
 - [13343](https://tbpro.zendesk.com/agent/tickets/13343) · [new] · 2026-12-28T09:50 · password: Merwede1944!
+- [13358](https://tbpro.zendesk.com/agent/tickets/13358) · [new] · 2026-12-28T12:01 · Re: Thunderbird is funded by people like you.
 
 ## Solved — last 24h
 
