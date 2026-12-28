@@ -1,16 +1,16 @@
 # Thundermail — Flight 8 Live Report · 2026-12-28
 
-_Updated: **2026-12-28 03:20 ET** · refreshes hourly_  
+_Updated: **2026-12-28 04:19 ET** · refreshes hourly_  
 _24h window: 2026-12-27T16:00 → 2026-12-28T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
 
-Flight 8 is **day 141** of rollout — **35,000 invitees**, **1841 tickets** so far (5.3% contact rate). CSAT since launch: **93%**. Top theme: **Aliases**. **27 known problem(s)** being tracked.
+Flight 8 is **day 141** of rollout — **35,000 invitees**, **1842 tickets** so far (5.3% contact rate). CSAT since launch: **93%**. Top theme: **Aliases**. **27 known problem(s)** being tracked.
 
 ## At a glance
 
-- **1** new tickets in last 24h · **19** solved in last 24h
-- **1841** tickets total since launch · contact rate **5%** of 35000 invitees
+- **2** new tickets in last 24h · **19** solved in last 24h
+- **1842** tickets total since launch · contact rate **5%** of 35000 invitees
 - **CSAT (24h)**: 50%  (2 good / 2 bad)
 - **CSAT (since launch)**: 93%  (315 good / 23 bad)
 - **New FeatureOS ideas (24h)**: 1 · **since launch**: 100
@@ -231,7 +231,7 @@ Flight 8 is **day 141** of rollout — **35,000 invitees**, **1841 tickets** so 
 
 ### [#8807](https://tbpro.zendesk.com/agent/tickets/8807) · [hold] · [routing/8] [domain] needs to be A record not CNAME
 - 1 incident(s):
-  - [#8704](https://tbpro.zendesk.com/agent/tickets/8704) · [solved] · 2026-09-15 · _Configuration custom domains_
+  - [#8704](https://tbpro.zendesk.com/agent/tickets/8704) · [open] · 2026-09-15 · _Configuration custom domains_
 
 ### [#8949](https://tbpro.zendesk.com/agent/tickets/8949) · [hold] · [thunderbird-accounts/1335] CORS error on contact form submission
 - 🔧 GitHub: [thunderbird/thunderbird-accounts#1335](https://github.com/thunderbird/thunderbird-accounts/issues/1335) · _[thunderbird-accounts/CORS error on contact form submission]_
@@ -514,16 +514,16 @@ _(none in last 24h)_
 ## Status breakdown (cumulative)
 
 - **closed**: 1702
-- **solved**: 53
-- **open**: 30
+- **solved**: 52
+- **open**: 31
 - **hold**: 25
-- **new**: 19
+- **new**: 20
 - **pending**: 12
 
 ## Service (cumulative)
 
 - **Account Hub**: 1012
-- **Thundermail**: 681
+- **Thundermail**: 682
 - **Send**: 43
 - **Appointment**: 24
 
@@ -594,14 +594,17 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 
 ## Tickets in last 24h — by theme
 
-### Other / uncategorized — 1 tickets
+### Other / uncategorized — 2 tickets
 
+- **[#13338](https://tbpro.zendesk.com/agent/tickets/13338)** · Chiusura abbonamento e account 
+  > Vorrei sapere la procedura per la chiusura dell'account e dell'abbonamento Si può anche avere un rimborso? Grazie mille
 - **[#13319](https://tbpro.zendesk.com/agent/tickets/13319)** · passwort vergessen 
   > Sehr geehrte Damen und Herren, leider kann ich meine Email nicht öffnen, passwort vergessen
 
 ## New tickets — last 24h
 
 - [13319](https://tbpro.zendesk.com/agent/tickets/13319) · [new] · 2026-12-27T23:26 · passwort vergessen 
+- [13338](https://tbpro.zendesk.com/agent/tickets/13338) · [new] · 2026-12-28T09:01 · Chiusura abbonamento e account 
 
 ## Solved — last 24h
 
