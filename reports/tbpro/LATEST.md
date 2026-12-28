@@ -1,6 +1,6 @@
 # Thundermail — Flight 8 Live Report · 2026-12-28
 
-_Updated: **2026-12-28 11:16 ET** · refreshes hourly_  
+_Updated: **2026-12-28 12:34 ET** · refreshes hourly_  
 _24h window: 2026-12-27T16:00 → 2026-12-28T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
@@ -9,12 +9,12 @@ Flight 8 is **day 141** of rollout — **35,000 invitees**, **1843 tickets** so 
 
 ## At a glance
 
-- **5** new tickets in last 24h · **24** solved in last 24h
+- **5** new tickets in last 24h · **26** solved in last 24h
 - **1843** tickets total since launch · contact rate **5%** of 35000 invitees
-- **CSAT (24h)**: 50%  (2 good / 2 bad)
-- **CSAT (since launch)**: 93%  (315 good / 23 bad)
+- **CSAT (24h)**: 57%  (4 good / 3 bad)
+- **CSAT (since launch)**: 93%  (316 good / 23 bad)
 - **New FeatureOS ideas (24h)**: 1 · **since launch**: 100
-- **Median AHT**: 172.3h · mean 201.3h (proxy: updated_at − created_at, 55 solved tickets)
+- **Median AHT**: 172.3h · mean 195.5h (proxy: updated_at − created_at, 56 solved tickets)
 
 ## Known problems — 27 problem(s), 257 incident(s)
 
@@ -490,10 +490,10 @@ Herb Lippe
 It is distracting and not a value add to a product for which I have just recently paid (upfront) a $72/yr subscription and now do not want to use because of this annoyance._
 - 👎 [12337](https://tbpro.zendesk.com/agent/tickets/12337) · _NON riesco ad inviare mail a tutti, perche'???_  
   - Reason: **My issue wasn't resolved** · Comment: _non trovo una persona a cui rivolgermi per collegarsi sul mio PC e perfezionare mail in uscita , non so il motivo di questo blonna vostro mail..._
-- 👎 [12157](https://tbpro.zendesk.com/agent/tickets/12157) · _Can not create an account (email or password)_  
-  - Reason: **Other (please share more)** · Comment: _I just haven't done this yet. I do plan of getting to it._
 - 👎 [12212](https://tbpro.zendesk.com/agent/tickets/12212) · _Thundermail sign up_  
   - Reason: **Other (please share more)** · Comment: _I think I lacked the technical expertise to set this up under my current privacy settings. Your help was very useful and I have no complaints there at all. I will speak again with my friend who knows it things and get back on the wait list._
+- 👎 [12157](https://tbpro.zendesk.com/agent/tickets/12157) · _Can not create an account (email or password)_  
+  - Reason: **Other (please share more)** · Comment: _I just haven't done this yet. I do plan of getting to it._
 - 👎 [12152](https://tbpro.zendesk.com/agent/tickets/12152) · _Can't afford $6/Mo_  
   - Reason: **I'm still waiting for a response** · Comment: _Hi,
 Do I need this?  Cost too high.  In nursing home.  0 income._
@@ -513,12 +513,12 @@ _(none in last 24h)_
 
 ## Status breakdown (cumulative)
 
-- **closed**: 1702
-- **solved**: 55
-- **open**: 34
+- **closed**: 1703
+- **solved**: 56
+- **open**: 28
 - **hold**: 25
-- **pending**: 16
-- **new**: 11
+- **pending**: 21
+- **new**: 10
 
 ## Service (cumulative)
 
@@ -538,10 +538,10 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - **confused** + **redirected**: 100
 - **curious** + **informed**: 96
 - **confused** + **informed**: 85
-- **blocked** + **redirected**: 78
+- **blocked** + **redirected**: 79
 - **blocked** + **investigated**: 77
+- **request** + **redirected**: 63
 - **blocked** + **escalated**: 62
-- **request** + **redirected**: 61
 - **concerned** + **explained**: 44
 - **blocked** + **informed**: 36
 - **change request** + **explained**: 21
@@ -614,7 +614,7 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 
 - [13319](https://tbpro.zendesk.com/agent/tickets/13319) · [new] · 2026-12-27T23:26 · passwort vergessen 
 - [13338](https://tbpro.zendesk.com/agent/tickets/13338) · [pending] · 2026-12-28T09:01 · Chiusura abbonamento e account 
-- [13360](https://tbpro.zendesk.com/agent/tickets/13360) · [new] · 2026-12-28T12:27 · Trying to configure canary email app for thundermail on ipad
+- [13360](https://tbpro.zendesk.com/agent/tickets/13360) · [open] · 2026-12-28T12:27 · Trying to configure canary email app for thundermail on ipad
 - [13362](https://tbpro.zendesk.com/agent/tickets/13362) · [new] · 2026-12-28T12:49 · DANIEL CAMPOS LONGARELA
 - [13376](https://tbpro.zendesk.com/agent/tickets/13376) · [new] · 2026-12-28T15:46 · JMAP Software Implementations
 
@@ -631,7 +631,6 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - · [13115](https://tbpro.zendesk.com/agent/tickets/13115) · 2026-12-28T00:01 · recording of payement information
 - · [12980](https://tbpro.zendesk.com/agent/tickets/12980) · 2026-12-28T00:01 · I am trying to subscribe
 - · [13166](https://tbpro.zendesk.com/agent/tickets/13166) · 2026-12-28T00:01 · Account
-- · [13065](https://tbpro.zendesk.com/agent/tickets/13065) · 2026-12-28T01:01 · LINK APPOINTMENT to my CALENDAR
 - · [13013](https://tbpro.zendesk.com/agent/tickets/13013) · 2026-12-28T01:01 · domain
 - · [12968](https://tbpro.zendesk.com/agent/tickets/12968) · 2026-12-28T01:01 · i change recovery mail adress
 - 👎 [12337](https://tbpro.zendesk.com/agent/tickets/12337) · 2026-12-28T01:01 · NON riesco ad inviare mail a tutti, perche'???
@@ -644,6 +643,9 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - · [13169](https://tbpro.zendesk.com/agent/tickets/13169) · 2026-12-28T15:01 · Subscription Cancellation and Refund Request
 - · [13131](https://tbpro.zendesk.com/agent/tickets/13131) · 2026-12-28T16:01 · Delete Account
 - · [13176](https://tbpro.zendesk.com/agent/tickets/13176) · 2026-12-28T16:01 · Outgoing email rejected due to sending IP block – SMTP 571
+- 👍 [13161](https://tbpro.zendesk.com/agent/tickets/13161) · 2026-12-28T16:23 · email aliases and [domain] domain
+- 👍 [13065](https://tbpro.zendesk.com/agent/tickets/13065) · 2026-12-28T17:00 · LINK APPOINTMENT to my CALENDAR
+- · [13094](https://tbpro.zendesk.com/agent/tickets/13094) · 2026-12-28T17:01 · Test emails from [email] land in spam at Gmail and iCloud
 
 ---
 _**Legend:** 🔎 emerging pattern · 🔧 open GitHub issue · ✅ closed GitHub issue · 🔗 linked issue · 👍 positive CSAT · 👎 negative CSAT_
