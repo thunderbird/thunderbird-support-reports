@@ -1,20 +1,20 @@
 # Thundermail — Flight 8 Live Report · 2026-12-28
 
-_Updated: **2026-12-28 18:15 ET** · refreshes hourly_  
+_Updated: **2026-12-28 19:38 ET** · refreshes hourly_  
 _24h window: 2026-12-27T16:00 → 2026-12-28T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
 
-Flight 8 is **day 141** of rollout — **35,000 invitees**, **1844 tickets** so far (5.3% contact rate). CSAT since launch: **93%**. Top theme: **Aliases**. **27 known problem(s)** being tracked.
+Flight 8 is **day 141** of rollout — **35,000 invitees**, **1845 tickets** so far (5.3% contact rate). CSAT since launch: **93%**. Top theme: **Aliases**. **27 known problem(s)** being tracked.
 
 ## At a glance
 
-- **6** new tickets in last 24h · **37** solved in last 24h
-- **1844** tickets total since launch · contact rate **5%** of 35000 invitees
+- **6** new tickets in last 24h · **35** solved in last 24h
+- **1845** tickets total since launch · contact rate **5%** of 35000 invitees
 - **CSAT (24h)**: 56%  (5 good / 4 bad)
-- **CSAT (since launch)**: 93%  (317 good / 23 bad)
+- **CSAT (since launch)**: 93%  (317 good / 24 bad)
 - **New FeatureOS ideas (24h)**: 1 · **since launch**: 100
-- **Median AHT**: 193.8h · mean 222.4h (proxy: updated_at − created_at, 52 solved tickets)
+- **Median AHT**: 194.8h · mean 223.7h (proxy: updated_at − created_at, 53 solved tickets)
 
 ## Known problems — 27 problem(s), 257 incident(s)
 
@@ -358,7 +358,7 @@ Flight 8 is **day 141** of rollout — **35,000 invitees**, **1844 tickets** so 
   - [#12126](https://tbpro.zendesk.com/agent/tickets/12126) · [closed] · 2026-12-03 · _Custom domain DKIM authentication failure. Public keys unavailable ([domain])_
   - [#12160](https://tbpro.zendesk.com/agent/tickets/12160) · [closed] · 2026-12-04 · _tm2 No DKIM key_
   - [#12602](https://tbpro.zendesk.com/agent/tickets/12602) · [closed] · 2026-12-13 · _Custom domain, DKIM Keys missing while CNAME is correct_
-  - [#12976](https://tbpro.zendesk.com/agent/tickets/12976) · [hold] · 2026-12-17 · _Re: [Thundermail] IP unban request + custom domain verified but refusing mail [ZLPRR5-XE45P]_
+  - [#12976](https://tbpro.zendesk.com/agent/tickets/12976) · [open] · 2026-12-17 · _Re: [Thundermail] IP unban request + custom domain verified but refusing mail [ZLPRR5-XE45P]_
 
 ### [#12450](https://tbpro.zendesk.com/agent/tickets/12450) · [hold] · [thunderbird-accounts 1141] /tos-privacy shows "Failed to load legal documents" and won't record acceptance until reload
 - 🔧 GitHub: [thunderbird/thunderbird-accounts#1141](https://github.com/thunderbird/thunderbird-accounts/issues/1141) · _`/tos-privacy` returned “Failed to load legal documents. Please try again later”_
@@ -482,6 +482,8 @@ Finally, I have been using FireFox for years because I love the browser.
 
 Herb Lippe
  still need help? …_
+- 👎 [13081](https://tbpro.zendesk.com/agent/tickets/13081) · _mail _  
+  - Reason: **My issue wasn't resolved** · Comment: _thuderbird mail werkt niet  ,is steeds verkeerd_
 - 👎 [13039](https://tbpro.zendesk.com/agent/tickets/13039) · _Re: [Thundermail] Re: login credentials please_  
   - Reason: **The answer I got was unclear or unhelpful** · Comment: _my currently used device has thundermail app and need to migrate to my other devices is that possible_
 - 👎 [12354](https://tbpro.zendesk.com/agent/tickets/12354) · _new user experience_  
@@ -514,15 +516,14 @@ _(none in last 24h)_
 ## Status breakdown (cumulative)
 
 - **closed**: 1715
-- **solved**: 54
-- **pending**: 43
+- **solved**: 55
+- **pending**: 44
 - **hold**: 24
 - **open**: 7
-- **new**: 1
 
 ## Service (cumulative)
 
-- **Account Hub**: 1025
+- **Account Hub**: 1026
 - **Thundermail**: 676
 - **Send**: 43
 - **Appointment**: 23
@@ -531,11 +532,11 @@ _(none in last 24h)_
 
 _How the user arrived (why) and how we resolved it (how) — agent-assigned per ticket._
 
-- **curious** + **explained**: 355
+- **curious** + **explained**: 356
 - **change request** + **actioned**: 246
 - **blocked** + **explained**: 154
 - **confused** + **explained**: 154
-- **confused** + **redirected**: 104
+- **confused** + **redirected**: 105
 - **curious** + **informed**: 96
 - **confused** + **informed**: 85
 - **blocked** + **redirected**: 79
@@ -625,15 +626,13 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - [13360](https://tbpro.zendesk.com/agent/tickets/13360) · [pending] · 2026-12-28T12:27 · Trying to configure canary email app for thundermail on ipad
 - [13362](https://tbpro.zendesk.com/agent/tickets/13362) · [pending] · 2026-12-28T12:49 · DANIEL CAMPOS LONGARELA
 - [13376](https://tbpro.zendesk.com/agent/tickets/13376) · [solved] · 2026-12-28T15:46 · JMAP Software Implementations
-- [13386](https://tbpro.zendesk.com/agent/tickets/13386) · [open] · 2026-12-28T18:32 · messages flagged as spam by Google
+- [13386](https://tbpro.zendesk.com/agent/tickets/13386) · [pending] · 2026-12-28T18:32 · messages flagged as spam by Google
 
 ## Solved — last 24h
 
 - · [13090](https://tbpro.zendesk.com/agent/tickets/13090) · 2026-12-27T22:01 · Refund request
 - · [13113](https://tbpro.zendesk.com/agent/tickets/13113) · 2026-12-27T23:01 · Cancel subscription
-- · [13119](https://tbpro.zendesk.com/agent/tickets/13119) · 2026-12-27T23:01 · Price for additional domains
 - · [13096](https://tbpro.zendesk.com/agent/tickets/13096) · 2026-12-27T23:01 · Cancel and Refund Subscription
-- · [13097](https://tbpro.zendesk.com/agent/tickets/13097) · 2026-12-27T23:01 · Thundermail login
 - · [13115](https://tbpro.zendesk.com/agent/tickets/13115) · 2026-12-28T00:01 · recording of payement information
 - · [12980](https://tbpro.zendesk.com/agent/tickets/12980) · 2026-12-28T00:01 · I am trying to subscribe
 - · [13166](https://tbpro.zendesk.com/agent/tickets/13166) · 2026-12-28T00:01 · Account
