@@ -1,20 +1,20 @@
 # Thundermail — Flight 8 Live Report · 2026-12-29
 
-_Updated: **2026-12-29 05:15 ET** · refreshes hourly_  
+_Updated: **2026-12-29 06:14 ET** · refreshes hourly_  
 _24h window: 2026-12-28T16:00 → 2026-12-29T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
 
-Flight 8 is **day 142** of rollout — **35,000 invitees**, **1847 tickets** so far (5.3% contact rate). CSAT since launch: **93%**. Top theme: **Aliases**. **27 known problem(s)** being tracked.
+Flight 8 is **day 142** of rollout — **35,000 invitees**, **1847 tickets** so far (5.3% contact rate). CSAT since launch: **92%**. Top theme: **Aliases**. **27 known problem(s)** being tracked.
 
 ## At a glance
 
 - **4** new tickets in last 24h · **13** solved in last 24h
 - **1847** tickets total since launch · contact rate **5%** of 35000 invitees
-- **CSAT (24h)**: 50%  (2 good / 2 bad)
-- **CSAT (since launch)**: 93%  (318 good / 25 bad)
+- **CSAT (24h)**: 40%  (2 good / 3 bad)
+- **CSAT (since launch)**: 92%  (318 good / 26 bad)
 - **New FeatureOS ideas (24h)**: 0 · **since launch**: 100
-- **Median AHT**: 187.9h · mean 225.1h (proxy: updated_at − created_at, 50 solved tickets)
+- **Median AHT**: 190.3h · mean 226.5h (proxy: updated_at − created_at, 49 solved tickets)
 
 ## 🔎 Emerging patterns to investigate
 
@@ -488,6 +488,8 @@ Finally, I have been using FireFox for years because I love the browser.
 
 Herb Lippe
  still need help? …_
+- 👎 [13115](https://tbpro.zendesk.com/agent/tickets/13115) · _recording of payement information_  
+  - Reason: **My issue wasn't resolved** · Comment: _The fact that thundermail refuse to follow privacy law and bank regulation is something unacceptable. One of the main reason to switch to anew mail is to hope that it would be a respectfull one in the line of mozilla firefow and mozilla thunderbird. if thundermail has no intention to honor this tradition I am not even understanding what it is you do !_
 - 👎 [13089](https://tbpro.zendesk.com/agent/tickets/13089) · _Je n'ai plus accès à mes boites mail_  
   - Reason: **My issue wasn't resolved** · Comment: _La fenêtre de don bloque l'accès alors que je suis donateur mais avec une autre adresse._
 - 👎 [13081](https://tbpro.zendesk.com/agent/tickets/13081) · _mail _  
@@ -523,10 +525,10 @@ _(none in last 24h)_
 ## Status breakdown (cumulative)
 
 - **closed**: 1717
-- **solved**: 52
+- **solved**: 51
 - **pending**: 39
 - **hold**: 24
-- **open**: 13
+- **open**: 14
 - **new**: 2
 
 ## Service (cumulative)
