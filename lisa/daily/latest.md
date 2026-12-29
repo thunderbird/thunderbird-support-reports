@@ -1,20 +1,20 @@
 # Thundermail — Flight 8 Live Report · 2026-12-28
 
-_Updated: **2026-12-28 20:22 ET** · refreshes hourly_  
+_Updated: **2026-12-28 21:30 ET** · refreshes hourly_  
 _24h window: 2026-12-27T16:00 → 2026-12-28T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
 
-Flight 8 is **day 141** of rollout — **35,000 invitees**, **1845 tickets** so far (5.3% contact rate). CSAT since launch: **93%**. Top theme: **Aliases**. **27 known problem(s)** being tracked.
+Flight 8 is **day 141** of rollout — **35,000 invitees**, **1846 tickets** so far (5.3% contact rate). CSAT since launch: **93%**. Top theme: **Aliases**. **27 known problem(s)** being tracked.
 
 ## At a glance
 
 - **6** new tickets in last 24h · **34** solved in last 24h
-- **1845** tickets total since launch · contact rate **5%** of 35000 invitees
+- **1846** tickets total since launch · contact rate **5%** of 35000 invitees
 - **CSAT (24h)**: 56%  (5 good / 4 bad)
 - **CSAT (since launch)**: 93%  (317 good / 24 bad)
 - **New FeatureOS ideas (24h)**: 1 · **since launch**: 100
-- **Median AHT**: 194.8h · mean 224.1h (proxy: updated_at − created_at, 53 solved tickets)
+- **Median AHT**: 194.8h · mean 225.5h (proxy: updated_at − created_at, 51 solved tickets)
 
 ## Known problems — 27 problem(s), 257 incident(s)
 
@@ -210,7 +210,7 @@ Flight 8 is **day 141** of rollout — **35,000 invitees**, **1845 tickets** so 
   - [#12934](https://tbpro.zendesk.com/agent/tickets/12934) · [closed] · 2026-12-17 · _Money Back _
   - [#12951](https://tbpro.zendesk.com/agent/tickets/12951) · [closed] · 2026-12-17 · _Account Deletion _
   - [#12961](https://tbpro.zendesk.com/agent/tickets/12961) · [closed] · 2026-12-17 · _Account closure_
-  - [#12974](https://tbpro.zendesk.com/agent/tickets/12974) · [solved] · 2026-12-17 · _Need to change root name due to recent discovery of extremely negative connotation_
+  - [#12974](https://tbpro.zendesk.com/agent/tickets/12974) · [closed] · 2026-12-17 · _Need to change root name due to recent discovery of extremely negative connotation_
   - [#12983](https://tbpro.zendesk.com/agent/tickets/12983) · [closed] · 2026-12-18 · _Refund_
   - [#13090](https://tbpro.zendesk.com/agent/tickets/13090) · [solved] · 2026-12-20 · _Refund request_
   - [#13096](https://tbpro.zendesk.com/agent/tickets/13096) · [solved] · 2026-12-20 · _Cancel and Refund Subscription_
@@ -515,15 +515,16 @@ _(none in last 24h)_
 
 ## Status breakdown (cumulative)
 
-- **closed**: 1715
-- **solved**: 55
+- **closed**: 1717
+- **solved**: 53
 - **pending**: 44
 - **hold**: 24
 - **open**: 7
+- **new**: 1
 
 ## Service (cumulative)
 
-- **Account Hub**: 1026
+- **Account Hub**: 1027
 - **Thundermail**: 676
 - **Send**: 43
 - **Appointment**: 23
