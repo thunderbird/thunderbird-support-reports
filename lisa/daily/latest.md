@@ -1,16 +1,16 @@
 # Thundermail — Flight 8 Live Report · 2026-12-29
 
-_Updated: **2026-12-29 07:19 ET** · refreshes hourly_  
+_Updated: **2026-12-29 08:15 ET** · refreshes hourly_  
 _24h window: 2026-12-28T16:00 → 2026-12-29T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
 
-Flight 8 is **day 142** of rollout — **35,000 invitees**, **1848 tickets** so far (5.3% contact rate). CSAT since launch: **92%**. Top theme: **Aliases**. **27 known problem(s)** being tracked.
+Flight 8 is **day 142** of rollout — **35,000 invitees**, **1850 tickets** so far (5.3% contact rate). CSAT since launch: **92%**. Top theme: **Aliases**. **27 known problem(s)** being tracked.
 
 ## At a glance
 
-- **5** new tickets in last 24h · **13** solved in last 24h
-- **1848** tickets total since launch · contact rate **5%** of 35000 invitees
+- **7** new tickets in last 24h · **13** solved in last 24h
+- **1850** tickets total since launch · contact rate **5%** of 35000 invitees
 - **CSAT (24h)**: 40%  (2 good / 3 bad)
 - **CSAT (since launch)**: 92%  (318 good / 26 bad)
 - **New FeatureOS ideas (24h)**: 0 · **since launch**: 100
@@ -20,6 +20,7 @@ Flight 8 is **day 142** of rollout — **35,000 invitees**, **1848 tickets** so 
 
 _Phrases appearing in 24h tickets at significantly above-baseline rates. If a row points at multiple new tickets and the phrase doesn't match an existing known problem, it's a candidate for a new one._
 
+- **"didn option"** — 2 tickets in 24h (282.0× baseline; baseline 1 cum) — [#13403](https://tbpro.zendesk.com/agent/tickets/13403), [#13418](https://tbpro.zendesk.com/agent/tickets/13418)
 - **"change primary"** — 2 tickets in 24h (15.7× baseline; baseline 18 cum) — [#13402](https://tbpro.zendesk.com/agent/tickets/13402), [#13403](https://tbpro.zendesk.com/agent/tickets/13403)
 
 ## Known problems — 27 problem(s), 257 incident(s)
@@ -528,13 +529,13 @@ _(none in last 24h)_
 - **solved**: 51
 - **pending**: 39
 - **hold**: 24
-- **open**: 14
-- **new**: 3
+- **open**: 15
+- **new**: 4
 
 ## Service (cumulative)
 
-- **Account Hub**: 1029
-- **Thundermail**: 676
+- **Account Hub**: 1030
+- **Thundermail**: 677
 - **Send**: 43
 - **Appointment**: 23
 
@@ -544,7 +545,7 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 
 - **curious** + **explained**: 356
 - **change request** + **actioned**: 246
-- **blocked** + **explained**: 154
+- **blocked** + **explained**: 155
 - **confused** + **explained**: 154
 - **confused** + **redirected**: 105
 - **curious** + **informed**: 96
@@ -605,10 +606,17 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 
 ## Tickets in last 24h — by theme
 
-### Other / uncategorized — 1 tickets
+### Other / uncategorized — 2 tickets
 
+- **[#13417](https://tbpro.zendesk.com/agent/tickets/13417)** · Konto
+  > Ich habe Thunderbird free auf dem Mac aktiviert,habe auch ein Konto eingerichtet.referenz email : [email] .Ich habe online keinen Zugriff auf mein Konto. Desweiteren würde ich…
 - **[#13416](https://tbpro.zendesk.com/agent/tickets/13416)** · Passwort
   > Passwort Widerherstellung
+
+### Email Protocols (IMAP/SMTP/POP) — 1 tickets
+
+- **[#13418](https://tbpro.zendesk.com/agent/tickets/13418)** · Re: [Thundermail] Re: Unable to add Thundermail account to Thunderbird — why: **blocked** · how: **explained**
+  > This is a follow-up to your previous request #12714 "Unable to add Thundermail a..." Hi, sorry, been away. I've tried to follow your suggestions - still no joy. I could only…
 
 ### Subscription / billing / refund / cancel — 1 tickets
 
@@ -637,6 +645,8 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - [13402](https://tbpro.zendesk.com/agent/tickets/13402) · [new] · 2026-12-29T01:55 · can I change my primary login email to [email]
 - [13403](https://tbpro.zendesk.com/agent/tickets/13403) · [new] · 2026-12-29T03:17 · Request to change the primary address and admin address
 - [13416](https://tbpro.zendesk.com/agent/tickets/13416) · [new] · 2026-12-29T12:18 · Passwort
+- [13417](https://tbpro.zendesk.com/agent/tickets/13417) · [new] · 2026-12-29T12:29 · Konto
+- [13418](https://tbpro.zendesk.com/agent/tickets/13418) · [open] · 2026-12-29T12:34 · Re: [Thundermail] Re: Unable to add Thundermail account to Thunderbird
 
 ## Solved — last 24h
 
