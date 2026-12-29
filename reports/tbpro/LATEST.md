@@ -1,6 +1,6 @@
 # Thundermail — Flight 8 Live Report · 2026-12-29
 
-_Updated: **2026-12-29 02:16 ET** · refreshes hourly_  
+_Updated: **2026-12-29 03:19 ET** · refreshes hourly_  
 _24h window: 2026-12-28T16:00 → 2026-12-29T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
@@ -9,12 +9,12 @@ Flight 8 is **day 142** of rollout — **35,000 invitees**, **1847 tickets** so 
 
 ## At a glance
 
-- **4** new tickets in last 24h · **15** solved in last 24h
+- **4** new tickets in last 24h · **14** solved in last 24h
 - **1847** tickets total since launch · contact rate **5%** of 35000 invitees
-- **CSAT (24h)**: 50%  (1 good / 1 bad)
-- **CSAT (since launch)**: 93%  (317 good / 24 bad)
+- **CSAT (24h)**: 33%  (1 good / 2 bad)
+- **CSAT (since launch)**: 93%  (317 good / 25 bad)
 - **New FeatureOS ideas (24h)**: 0 · **since launch**: 100
-- **Median AHT**: 192.6h · mean 224.2h (proxy: updated_at − created_at, 52 solved tickets)
+- **Median AHT**: 190.3h · mean 224.7h (proxy: updated_at − created_at, 51 solved tickets)
 
 ## 🔎 Emerging patterns to investigate
 
@@ -488,6 +488,8 @@ Finally, I have been using FireFox for years because I love the browser.
 
 Herb Lippe
  still need help? …_
+- 👎 [13089](https://tbpro.zendesk.com/agent/tickets/13089) · _Je n'ai plus accès à mes boites mail_  
+  - Reason: **My issue wasn't resolved** · Comment: _La fenêtre de don bloque l'accès alors que je suis donateur mais avec une autre adresse._
 - 👎 [13081](https://tbpro.zendesk.com/agent/tickets/13081) · _mail _  
   - Reason: **My issue wasn't resolved** · Comment: _thuderbird mail werkt niet  ,is steeds verkeerd_
 - 👎 [13039](https://tbpro.zendesk.com/agent/tickets/13039) · _Re: [Thundermail] Re: login credentials please_  
@@ -521,10 +523,10 @@ _(none in last 24h)_
 ## Status breakdown (cumulative)
 
 - **closed**: 1717
-- **solved**: 54
-- **pending**: 41
+- **solved**: 53
+- **pending**: 40
 - **hold**: 24
-- **open**: 9
+- **open**: 11
 - **new**: 2
 
 ## Service (cumulative)
@@ -633,7 +635,6 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - · [13138](https://tbpro.zendesk.com/agent/tickets/13138) · 2026-12-28T21:01 · login problem
 - · [13070](https://tbpro.zendesk.com/agent/tickets/13070) · 2026-12-28T21:01 · adding thunderbird to my laptop
 - · [13047](https://tbpro.zendesk.com/agent/tickets/13047) · 2026-12-28T21:01 · Thunderbird Pro activation
-- · [13089](https://tbpro.zendesk.com/agent/tickets/13089) · 2026-12-28T22:01 · Je n'ai plus accès à mes boites mail
 - · [13079](https://tbpro.zendesk.com/agent/tickets/13079) · 2026-12-28T22:01 · forgotten password
 - 👍 [13020](https://tbpro.zendesk.com/agent/tickets/13020) · 2026-12-28T22:06 · Wife's Addresss
 - · [13376](https://tbpro.zendesk.com/agent/tickets/13376) · 2026-12-28T22:17 · JMAP Software Implementations
