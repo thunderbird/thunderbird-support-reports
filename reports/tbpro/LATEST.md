@@ -1,16 +1,16 @@
 # Thundermail — Flight 8 Live Report · 2026-12-29
 
-_Updated: **2026-12-29 06:14 ET** · refreshes hourly_  
+_Updated: **2026-12-29 07:19 ET** · refreshes hourly_  
 _24h window: 2026-12-28T16:00 → 2026-12-29T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
 
-Flight 8 is **day 142** of rollout — **35,000 invitees**, **1847 tickets** so far (5.3% contact rate). CSAT since launch: **92%**. Top theme: **Aliases**. **27 known problem(s)** being tracked.
+Flight 8 is **day 142** of rollout — **35,000 invitees**, **1848 tickets** so far (5.3% contact rate). CSAT since launch: **92%**. Top theme: **Aliases**. **27 known problem(s)** being tracked.
 
 ## At a glance
 
-- **4** new tickets in last 24h · **13** solved in last 24h
-- **1847** tickets total since launch · contact rate **5%** of 35000 invitees
+- **5** new tickets in last 24h · **13** solved in last 24h
+- **1848** tickets total since launch · contact rate **5%** of 35000 invitees
 - **CSAT (24h)**: 40%  (2 good / 3 bad)
 - **CSAT (since launch)**: 92%  (318 good / 26 bad)
 - **New FeatureOS ideas (24h)**: 0 · **since launch**: 100
@@ -529,11 +529,11 @@ _(none in last 24h)_
 - **pending**: 39
 - **hold**: 24
 - **open**: 14
-- **new**: 2
+- **new**: 3
 
 ## Service (cumulative)
 
-- **Account Hub**: 1028
+- **Account Hub**: 1029
 - **Thundermail**: 676
 - **Send**: 43
 - **Appointment**: 23
@@ -605,6 +605,11 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 
 ## Tickets in last 24h — by theme
 
+### Other / uncategorized — 1 tickets
+
+- **[#13416](https://tbpro.zendesk.com/agent/tickets/13416)** · Passwort
+  > Passwort Widerherstellung
+
 ### Subscription / billing / refund / cancel — 1 tickets
 
 - **[#13403](https://tbpro.zendesk.com/agent/tickets/13403)** · Request to change the primary address and admin address
@@ -631,6 +636,7 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - [13399](https://tbpro.zendesk.com/agent/tickets/13399) · [pending] · 2026-12-28T23:16 · don't receive email to confirm Thunderbird account 
 - [13402](https://tbpro.zendesk.com/agent/tickets/13402) · [new] · 2026-12-29T01:55 · can I change my primary login email to [email]
 - [13403](https://tbpro.zendesk.com/agent/tickets/13403) · [new] · 2026-12-29T03:17 · Request to change the primary address and admin address
+- [13416](https://tbpro.zendesk.com/agent/tickets/13416) · [new] · 2026-12-29T12:18 · Passwort
 
 ## Solved — last 24h
 
