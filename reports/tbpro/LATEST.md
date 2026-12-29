@@ -1,6 +1,6 @@
 # Thundermail — Flight 8 Live Report · 2026-12-29
 
-_Updated: **2026-12-29 14:13 ET** · refreshes hourly_  
+_Updated: **2026-12-29 15:16 ET** · refreshes hourly_  
 _24h window: 2026-12-28T16:00 → 2026-12-29T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
@@ -9,12 +9,12 @@ Flight 8 is **day 142** of rollout — **35,000 invitees**, **1853 tickets** so 
 
 ## At a glance
 
-- **11** new tickets in last 24h · **21** solved in last 24h
+- **11** new tickets in last 24h · **22** solved in last 24h
 - **1853** tickets total since launch · contact rate **5%** of 35000 invitees
 - **CSAT (24h)**: 60%  (3 good / 2 bad)
 - **CSAT (since launch)**: 93%  (319 good / 25 bad)
 - **New FeatureOS ideas (24h)**: 0 · **since launch**: 100
-- **Median AHT**: 185.5h · mean 214.8h (proxy: updated_at − created_at, 51 solved tickets)
+- **Median AHT**: 185.5h · mean 215.3h (proxy: updated_at − created_at, 51 solved tickets)
 
 ## 🔎 Emerging patterns to investigate
 
@@ -367,7 +367,7 @@ _Phrases appearing in 24h tickets at significantly above-baseline rates. If a ro
   - [#12126](https://tbpro.zendesk.com/agent/tickets/12126) · [closed] · 2026-12-03 · _Custom domain DKIM authentication failure. Public keys unavailable ([domain])_
   - [#12160](https://tbpro.zendesk.com/agent/tickets/12160) · [closed] · 2026-12-04 · _tm2 No DKIM key_
   - [#12602](https://tbpro.zendesk.com/agent/tickets/12602) · [closed] · 2026-12-13 · _Custom domain, DKIM Keys missing while CNAME is correct_
-  - [#12976](https://tbpro.zendesk.com/agent/tickets/12976) · [open] · 2026-12-17 · _Re: [Thundermail] IP unban request + custom domain verified but refusing mail [ZLPRR5-XE45P]_
+  - [#12976](https://tbpro.zendesk.com/agent/tickets/12976) · [hold] · 2026-12-17 · _Re: [Thundermail] IP unban request + custom domain verified but refusing mail [ZLPRR5-XE45P]_
 
 ### [#12450](https://tbpro.zendesk.com/agent/tickets/12450) · [hold] · [thunderbird-accounts 1141] /tos-privacy shows "Failed to load legal documents" and won't record acceptance until reload
 - 🔧 GitHub: [thunderbird/thunderbird-accounts#1141](https://github.com/thunderbird/thunderbird-accounts/issues/1141) · _`/tos-privacy` returned “Failed to load legal documents. Please try again later”_
@@ -527,14 +527,14 @@ _(none in last 24h)_
 
 - **closed**: 1717
 - **solved**: 53
-- **pending**: 51
-- **hold**: 25
-- **open**: 7
+- **pending**: 53
+- **hold**: 26
+- **open**: 4
 
 ## Service (cumulative)
 
-- **Account Hub**: 1030
-- **Thundermail**: 678
+- **Account Hub**: 1032
+- **Thundermail**: 677
 - **Send**: 44
 - **Appointment**: 23
 
@@ -546,12 +546,12 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - **change request** + **actioned**: 246
 - **blocked** + **explained**: 156
 - **confused** + **explained**: 154
-- **confused** + **redirected**: 108
+- **confused** + **redirected**: 109
 - **curious** + **informed**: 96
 - **confused** + **informed**: 84
 - **blocked** + **redirected**: 79
 - **blocked** + **investigated**: 78
-- **request** + **redirected**: 64
+- **request** + **redirected**: 65
 - **blocked** + **escalated**: 62
 - **concerned** + **explained**: 44
 - **blocked** + **informed**: 36
@@ -605,8 +605,10 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 
 ## Tickets in last 24h — by theme
 
-### Account access issues — Account Hub trouble — 4 tickets
+### Account access issues — Account Hub trouble — 5 tickets
 
+- **[#13451](https://tbpro.zendesk.com/agent/tickets/13451)** · Petr — why: **confused** · how: **redirected**
+  > Přihlášení
 - **[#13439](https://tbpro.zendesk.com/agent/tickets/13439)** · Grimm  — why: **confused** · how: **redirected**
   > Passwort zurücksetzen
 - **[#13417](https://tbpro.zendesk.com/agent/tickets/13417)** · Konto — why: **confused** · how: **redirected**
@@ -615,11 +617,6 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
   > Passwort Widerherstellung
 - **[#13398](https://tbpro.zendesk.com/agent/tickets/13398)** · 이메일 오류 — why: **confused** · how: **redirected**
   > 지난주까지만 해도 잘 사용했는데 오늘 접속하니, 첫번째로 주말에 와 있던 메일을 가져오지 못하고 있으며, 두번째로 예전 메일을 한번 더 가져와서 중복이 되었습니다. 어떤 문제인지 알 수 없어, 확인 해주세요.
-
-### Other / uncategorized — 1 tickets
-
-- **[#13451](https://tbpro.zendesk.com/agent/tickets/13451)** · Petr
-  > Přihlášení
 
 ### Subscription / billing / refund / cancel — 1 tickets
 
@@ -663,7 +660,7 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - [13434](https://tbpro.zendesk.com/agent/tickets/13434) · [pending] · 2026-12-29T15:05 · 0B of Mail Storage
 - [13437](https://tbpro.zendesk.com/agent/tickets/13437) · [pending] · 2026-12-29T16:06 · Send not working
 - [13439](https://tbpro.zendesk.com/agent/tickets/13439) · [pending] · 2026-12-29T16:21 · Grimm 
-- [13451](https://tbpro.zendesk.com/agent/tickets/13451) · [open] · 2026-12-29T18:49 · Petr
+- [13451](https://tbpro.zendesk.com/agent/tickets/13451) · [pending] · 2026-12-29T18:49 · Petr
 
 ## Solved — last 24h
 
@@ -688,6 +685,7 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - · [13141](https://tbpro.zendesk.com/agent/tickets/13141) · 2026-12-29T18:01 · Custom Domain
 - · [13094](https://tbpro.zendesk.com/agent/tickets/13094) · 2026-12-29T18:01 · Test emails from [email] land in spam at Gmail and iCloud
 - 👍 [13176](https://tbpro.zendesk.com/agent/tickets/13176) · 2026-12-29T18:17 · Outgoing email rejected due to sending IP block – SMTP 571
+- · [13033](https://tbpro.zendesk.com/agent/tickets/13033) · 2026-12-29T20:02 · Thundermail inbound delivery failure — [email] (SMTP accepts, mail never reaches the mailbox)
 
 ---
 _**Legend:** 🔎 emerging pattern · 🔧 open GitHub issue · ✅ closed GitHub issue · 🔗 linked issue · 👍 positive CSAT · 👎 negative CSAT_
