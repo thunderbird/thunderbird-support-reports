@@ -1,6 +1,6 @@
 # Thundermail — Flight 8 Live Report · 2026-12-28
 
-_Updated: **2026-12-28 22:25 ET** · refreshes hourly_  
+_Updated: **2026-12-28 23:26 ET** · refreshes hourly_  
 _24h window: 2026-12-27T16:00 → 2026-12-28T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
@@ -9,12 +9,12 @@ Flight 8 is **day 141** of rollout — **35,000 invitees**, **1847 tickets** so 
 
 ## At a glance
 
-- **6** new tickets in last 24h · **34** solved in last 24h
+- **6** new tickets in last 24h · **33** solved in last 24h
 - **1847** tickets total since launch · contact rate **5%** of 35000 invitees
 - **CSAT (24h)**: 56%  (5 good / 4 bad)
 - **CSAT (since launch)**: 93%  (317 good / 24 bad)
 - **New FeatureOS ideas (24h)**: 1 · **since launch**: 100
-- **Median AHT**: 194.8h · mean 225.5h (proxy: updated_at − created_at, 51 solved tickets)
+- **Median AHT**: 192.6h · mean 224.2h (proxy: updated_at − created_at, 52 solved tickets)
 
 ## Known problems — 27 problem(s), 257 incident(s)
 
@@ -516,8 +516,8 @@ _(none in last 24h)_
 ## Status breakdown (cumulative)
 
 - **closed**: 1717
-- **solved**: 53
-- **pending**: 43
+- **solved**: 54
+- **pending**: 42
 - **hold**: 24
 - **open**: 8
 - **new**: 2
@@ -642,7 +642,6 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - 👍 [13076](https://tbpro.zendesk.com/agent/tickets/13076) · 2026-12-28T01:02 · Invitation email sent November 4 not working. I did not start sign up
 - · [13125](https://tbpro.zendesk.com/agent/tickets/13125) · 2026-12-28T02:01 · Cancellation
 - · [13104](https://tbpro.zendesk.com/agent/tickets/13104) · 2026-12-28T02:01 · app passwords
-- · [13159](https://tbpro.zendesk.com/agent/tickets/13159) · 2026-12-28T03:01 · Typo in email address
 - · [13234](https://tbpro.zendesk.com/agent/tickets/13234) · 2026-12-28T14:39 · Re: [Thundermail] Re: Having copies of sent messages
 - · [13127](https://tbpro.zendesk.com/agent/tickets/13127) · 2026-12-28T15:01 · Cannot find the 'down arrow' to attach via 'send' 
 - · [13169](https://tbpro.zendesk.com/agent/tickets/13169) · 2026-12-28T15:01 · Subscription Cancellation and Refund Request
