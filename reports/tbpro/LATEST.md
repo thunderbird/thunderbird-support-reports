@@ -1,20 +1,20 @@
 # Thundermail — Flight 8 Live Report · 2026-12-29
 
-_Updated: **2026-12-29 17:13 ET** · refreshes hourly_  
+_Updated: **2026-12-29 18:14 ET** · refreshes hourly_  
 _24h window: 2026-12-28T16:00 → 2026-12-29T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
 
-Flight 8 is **day 142** of rollout — **35,000 invitees**, **1855 tickets** so far (5.3% contact rate). CSAT since launch: **93%**. Top theme: **Aliases**. **27 known problem(s)** being tracked.
+Flight 8 is **day 142** of rollout — **35,000 invitees**, **1856 tickets** so far (5.3% contact rate). CSAT since launch: **93%**. Top theme: **Aliases**. **27 known problem(s)** being tracked.
 
 ## At a glance
 
-- **11** new tickets in last 24h · **22** solved in last 24h
-- **1855** tickets total since launch · contact rate **5%** of 35000 invitees
+- **11** new tickets in last 24h · **20** solved in last 24h
+- **1856** tickets total since launch · contact rate **5%** of 35000 invitees
 - **CSAT (24h)**: 60%  (3 good / 2 bad)
-- **CSAT (since launch)**: 93%  (320 good / 25 bad)
+- **CSAT (since launch)**: 93%  (321 good / 25 bad)
 - **New FeatureOS ideas (24h)**: 0 · **since launch**: 100
-- **Median AHT**: 185.5h · mean 214.3h (proxy: updated_at − created_at, 52 solved tickets)
+- **Median AHT**: 185.5h · mean 215.3h (proxy: updated_at − created_at, 52 solved tickets)
 
 ## 🔎 Emerging patterns to investigate
 
@@ -527,7 +527,7 @@ _(none in last 24h)_
 
 - **closed**: 1717
 - **solved**: 54
-- **pending**: 53
+- **pending**: 54
 - **hold**: 27
 - **open**: 4
 
@@ -536,7 +536,7 @@ _(none in last 24h)_
 - **Account Hub**: 1032
 - **Thundermail**: 677
 - **Send**: 45
-- **Appointment**: 24
+- **Appointment**: 25
 
 ## Why × How (cumulative)
 
@@ -545,7 +545,7 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - **curious** + **explained**: 356
 - **change request** + **actioned**: 246
 - **blocked** + **explained**: 156
-- **confused** + **explained**: 154
+- **confused** + **explained**: 155
 - **confused** + **redirected**: 109
 - **curious** + **informed**: 96
 - **confused** + **informed**: 84
@@ -668,8 +668,6 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - · [13070](https://tbpro.zendesk.com/agent/tickets/13070) · 2026-12-28T21:01 · adding thunderbird to my laptop
 - · [13047](https://tbpro.zendesk.com/agent/tickets/13047) · 2026-12-28T21:01 · Thunderbird Pro activation
 - 👍 [13020](https://tbpro.zendesk.com/agent/tickets/13020) · 2026-12-28T22:06 · Wife's Addresss
-- · [13376](https://tbpro.zendesk.com/agent/tickets/13376) · 2026-12-28T22:17 · JMAP Software Implementations
-- · [13316](https://tbpro.zendesk.com/agent/tickets/13316) · 2026-12-28T22:41 · Storage expansion or combined storage allocation
 - · [13119](https://tbpro.zendesk.com/agent/tickets/13119) · 2026-12-29T00:01 · Price for additional domains
 - · [13107](https://tbpro.zendesk.com/agent/tickets/13107) · 2026-12-29T00:01 · thundermail not accessible
 - · [13097](https://tbpro.zendesk.com/agent/tickets/13097) · 2026-12-29T00:01 · Thundermail login
