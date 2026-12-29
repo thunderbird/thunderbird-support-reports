@@ -1,20 +1,20 @@
 # Thundermail — Flight 8 Live Report · 2026-12-29
 
-_Updated: **2026-12-29 10:24 ET** · refreshes hourly_  
+_Updated: **2026-12-29 11:16 ET** · refreshes hourly_  
 _24h window: 2026-12-28T16:00 → 2026-12-29T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
 
-Flight 8 is **day 142** of rollout — **35,000 invitees**, **1850 tickets** so far (5.3% contact rate). CSAT since launch: **93%**. Top theme: **Aliases**. **27 known problem(s)** being tracked.
+Flight 8 is **day 142** of rollout — **35,000 invitees**, **1851 tickets** so far (5.3% contact rate). CSAT since launch: **93%**. Top theme: **Aliases**. **27 known problem(s)** being tracked.
 
 ## At a glance
 
-- **8** new tickets in last 24h · **14** solved in last 24h
-- **1850** tickets total since launch · contact rate **5%** of 35000 invitees
+- **9** new tickets in last 24h · **16** solved in last 24h
+- **1851** tickets total since launch · contact rate **5%** of 35000 invitees
 - **CSAT (24h)**: 50%  (2 good / 2 bad)
 - **CSAT (since launch)**: 93%  (318 good / 25 bad)
 - **New FeatureOS ideas (24h)**: 0 · **since launch**: 100
-- **Median AHT**: 190.3h · mean 227.0h (proxy: updated_at − created_at, 49 solved tickets)
+- **Median AHT**: 187.9h · mean 226.0h (proxy: updated_at − created_at, 50 solved tickets)
 
 ## 🔎 Emerging patterns to investigate
 
@@ -23,7 +23,7 @@ _Phrases appearing in 24h tickets at significantly above-baseline rates. If a ro
 - **"didn option"** — 2 tickets in 24h (282.0× baseline; baseline 1 cum) — [#13403](https://tbpro.zendesk.com/agent/tickets/13403), [#13418](https://tbpro.zendesk.com/agent/tickets/13418)
 - **"change primary"** — 2 tickets in 24h (15.7× baseline; baseline 18 cum) — [#13402](https://tbpro.zendesk.com/agent/tickets/13402), [#13403](https://tbpro.zendesk.com/agent/tickets/13403)
 
-## Known problems — 27 problem(s), 257 incident(s)
+## Known problems — 27 problem(s), 258 incident(s)
 
 ### [#6712](https://tbpro.zendesk.com/agent/tickets/6712) · [hold] · [Tracker] Who did we have to manually verify email for?
 - 🔧 GitHub: [thunderbird/mailstrom#255](https://github.com/thunderbird/mailstrom/issues/255) · _Reach out to Mailfence to delist our sending IPs_
@@ -43,7 +43,7 @@ _Phrases appearing in 24h tickets at significantly above-baseline rates. If a ro
   - [#7714](https://tbpro.zendesk.com/agent/tickets/7714) · [closed] · 2026-08-17 · _Unable to Send From Custom Domain in Thundermail Webmail_
 
 ### [#7053](https://tbpro.zendesk.com/agent/tickets/7053) · [hold] · [Tracker] Account refunded and canceled, purge queue
-- 181 incident(s):
+- 182 incident(s):
   - [#7558](https://tbpro.zendesk.com/agent/tickets/7558) · [closed] · 2026-08-10 · _Delete Account and Refund Request_
   - [#7572](https://tbpro.zendesk.com/agent/tickets/7572) · [closed] · 2026-08-10 · _Refund request_
   - [#7580](https://tbpro.zendesk.com/agent/tickets/7580) · [closed] · 2026-08-10 · _Refund and account deletion_
@@ -225,6 +225,7 @@ _Phrases appearing in 24h tickets at significantly above-baseline rates. If a ro
   - [#13113](https://tbpro.zendesk.com/agent/tickets/13113) · [solved] · 2026-12-21 · _Cancel subscription_
   - [#13125](https://tbpro.zendesk.com/agent/tickets/13125) · [solved] · 2026-12-21 · _Cancellation_
   - [#13169](https://tbpro.zendesk.com/agent/tickets/13169) · [solved] · 2026-12-22 · _Subscription Cancellation and Refund Request_
+  - [#13338](https://tbpro.zendesk.com/agent/tickets/13338) · [open] · 2026-12-28 · _Chiusura abbonamento e account _
 
 ### [#8686](https://tbpro.zendesk.com/agent/tickets/8686) · [closed] · [stormbox/131] Aliases are not tied to JMAP identities
 - ✅ GitHub: [thunderbird/stormbox#131](https://github.com/thunderbird/stormbox/issues/131) · _Aliases are not tied to JMAP identities_
@@ -524,17 +525,17 @@ _(none in last 24h)_
 ## Status breakdown (cumulative)
 
 - **closed**: 1717
-- **solved**: 51
+- **solved**: 52
 - **pending**: 41
-- **hold**: 24
-- **open**: 16
+- **hold**: 25
+- **open**: 15
 - **new**: 1
 
 ## Service (cumulative)
 
 - **Account Hub**: 1029
 - **Thundermail**: 678
-- **Send**: 43
+- **Send**: 44
 - **Appointment**: 23
 
 ## Why × How (cumulative)
@@ -545,7 +546,7 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - **change request** + **actioned**: 246
 - **blocked** + **explained**: 155
 - **confused** + **explained**: 154
-- **confused** + **redirected**: 106
+- **confused** + **redirected**: 107
 - **curious** + **informed**: 96
 - **confused** + **informed**: 85
 - **blocked** + **redirected**: 79
@@ -562,7 +563,7 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - **request** + **explained**: 13
 - **telling us** + **explained**: 12
 - **blocked** + **actioned**: 12
-- **concerned** + **escalated**: 11
+- **concerned** + **escalated**: 12
 - **confused** + **investigated**: 11
 - **concerned** + **informed**: 10
 - **curious** + **investigated**: 8
@@ -604,27 +605,24 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 
 ## Tickets in last 24h — by theme
 
-### Account access issues — Account Hub trouble — 2 tickets
+### Account access issues — Account Hub trouble — 3 tickets
 
+- **[#13417](https://tbpro.zendesk.com/agent/tickets/13417)** · Konto — why: **confused** · how: **redirected**
+  > Ich habe Thunderbird free auf dem Mac aktiviert,habe auch ein Konto eingerichtet.referenz email : [email] .Ich habe online keinen Zugriff auf mein Konto. Desweiteren würde ich…
 - **[#13416](https://tbpro.zendesk.com/agent/tickets/13416)** · Passwort — why: **confused** · how: **redirected**
   > Passwort Widerherstellung
 - **[#13398](https://tbpro.zendesk.com/agent/tickets/13398)** · 이메일 오류 — why: **confused** · how: **redirected**
   > 지난주까지만 해도 잘 사용했는데 오늘 접속하니, 첫번째로 주말에 와 있던 메일을 가져오지 못하고 있으며, 두번째로 예전 메일을 한번 더 가져와서 중복이 되었습니다. 어떤 문제인지 알 수 없어, 확인 해주세요.
 
-### Bug report / app crash / not working — 1 tickets
+### Webmail — 1 tickets
 
-- **[#13434](https://tbpro.zendesk.com/agent/tickets/13434)** · 0B of Mail Storage
-  > Good Afternoon, I am sorry, I am just checking, but apparently I have 0B of Mail Storage in my account. Is this just a bug in the display? Thanks, [name]
+- **[#13437](https://tbpro.zendesk.com/agent/tickets/13437)** · Send not working
+  > Hello, I simply cannot upload files to Send - either via Thunderbird Desktop App (openSUSE Slowroll, from zypper repo), or via the web interface. The files simply refuse to…
 
 ### Email Protocols (IMAP/SMTP/POP) — 1 tickets
 
 - **[#13418](https://tbpro.zendesk.com/agent/tickets/13418)** · Re: [Thundermail] Re: Unable to add Thundermail account to Thunderbird — why: **blocked** · how: **explained**
   > This is a follow-up to your previous request #12714 "Unable to add Thundermail a..." Hi, sorry, been away. I've tried to follow your suggestions - still no joy. I could only…
-
-### Other / uncategorized — 1 tickets
-
-- **[#13417](https://tbpro.zendesk.com/agent/tickets/13417)** · Konto
-  > Ich habe Thunderbird free auf dem Mac aktiviert,habe auch ein Konto eingerichtet.referenz email : [email] .Ich habe online keinen Zugriff auf mein Konto. Desweiteren würde ich…
 
 ### Subscription / billing / refund / cancel — 1 tickets
 
@@ -635,6 +633,11 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 
 - **[#13402](https://tbpro.zendesk.com/agent/tickets/13402)** · can I change my primary login email to [email]
   > can I change my primary login email to [email]
+
+### Bug report / app crash / not working — 1 tickets
+
+- **[#13434](https://tbpro.zendesk.com/agent/tickets/13434)** · 0B of Mail Storage — why: **concerned** · how: **escalated**
+  > Good Afternoon, I am sorry, I am just checking, but apparently I have 0B of Mail Storage in my account. Is this just a bug in the display? Thanks, [name]
 
 ### Early bird signup — 1 tickets
 
@@ -648,9 +651,10 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - [13402](https://tbpro.zendesk.com/agent/tickets/13402) · [open] · 2026-12-29T01:55 · can I change my primary login email to [email]
 - [13403](https://tbpro.zendesk.com/agent/tickets/13403) · [open] · 2026-12-29T03:17 · Request to change the primary address and admin address
 - [13416](https://tbpro.zendesk.com/agent/tickets/13416) · [pending] · 2026-12-29T12:18 · Passwort
-- [13417](https://tbpro.zendesk.com/agent/tickets/13417) · [new] · 2026-12-29T12:29 · Konto
+- [13417](https://tbpro.zendesk.com/agent/tickets/13417) · [pending] · 2026-12-29T12:29 · Konto
 - [13418](https://tbpro.zendesk.com/agent/tickets/13418) · [open] · 2026-12-29T12:34 · Re: [Thundermail] Re: Unable to add Thundermail account to Thunderbird
-- [13434](https://tbpro.zendesk.com/agent/tickets/13434) · [open] · 2026-12-29T15:05 · 0B of Mail Storage
+- [13434](https://tbpro.zendesk.com/agent/tickets/13434) · [hold] · 2026-12-29T15:05 · 0B of Mail Storage
+- [13437](https://tbpro.zendesk.com/agent/tickets/13437) · [new] · 2026-12-29T16:06 · Send not working
 
 ## Solved — last 24h
 
@@ -668,6 +672,8 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - · [13194](https://tbpro.zendesk.com/agent/tickets/13194) · 2026-12-29T04:01 · adding a new email address to Thundermail
 - · [13159](https://tbpro.zendesk.com/agent/tickets/13159) · 2026-12-29T04:01 · Typo in email address
 - · [13234](https://tbpro.zendesk.com/agent/tickets/13234) · 2026-12-29T15:01 · Re: [Thundermail] Re: Having copies of sent messages
+- · [13172](https://tbpro.zendesk.com/agent/tickets/13172) · 2026-12-29T15:31 · App passwords fail when 4th app password configured
+- · [13169](https://tbpro.zendesk.com/agent/tickets/13169) · 2026-12-29T16:02 · Subscription Cancellation and Refund Request
 
 ---
 _**Legend:** 🔎 emerging pattern · 🔧 open GitHub issue · ✅ closed GitHub issue · 🔗 linked issue · 👍 positive CSAT · 👎 negative CSAT_
