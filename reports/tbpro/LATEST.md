@@ -1,6 +1,6 @@
 # Thundermail — Flight 8 Live Report · 2026-12-28
 
-_Updated: **2026-12-28 19:38 ET** · refreshes hourly_  
+_Updated: **2026-12-28 20:22 ET** · refreshes hourly_  
 _24h window: 2026-12-27T16:00 → 2026-12-28T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
@@ -9,12 +9,12 @@ Flight 8 is **day 141** of rollout — **35,000 invitees**, **1845 tickets** so 
 
 ## At a glance
 
-- **6** new tickets in last 24h · **35** solved in last 24h
+- **6** new tickets in last 24h · **34** solved in last 24h
 - **1845** tickets total since launch · contact rate **5%** of 35000 invitees
 - **CSAT (24h)**: 56%  (5 good / 4 bad)
 - **CSAT (since launch)**: 93%  (317 good / 24 bad)
 - **New FeatureOS ideas (24h)**: 1 · **since launch**: 100
-- **Median AHT**: 194.8h · mean 223.7h (proxy: updated_at − created_at, 53 solved tickets)
+- **Median AHT**: 194.8h · mean 224.1h (proxy: updated_at − created_at, 53 solved tickets)
 
 ## Known problems — 27 problem(s), 257 incident(s)
 
@@ -635,7 +635,6 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - · [13096](https://tbpro.zendesk.com/agent/tickets/13096) · 2026-12-27T23:01 · Cancel and Refund Subscription
 - · [13115](https://tbpro.zendesk.com/agent/tickets/13115) · 2026-12-28T00:01 · recording of payement information
 - · [12980](https://tbpro.zendesk.com/agent/tickets/12980) · 2026-12-28T00:01 · I am trying to subscribe
-- · [13166](https://tbpro.zendesk.com/agent/tickets/13166) · 2026-12-28T00:01 · Account
 - · [13013](https://tbpro.zendesk.com/agent/tickets/13013) · 2026-12-28T01:01 · domain
 - · [12968](https://tbpro.zendesk.com/agent/tickets/12968) · 2026-12-28T01:01 · i change recovery mail adress
 - 👎 [12337](https://tbpro.zendesk.com/agent/tickets/12337) · 2026-12-28T01:01 · NON riesco ad inviare mail a tutti, perche'???
