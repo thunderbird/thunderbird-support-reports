@@ -1,20 +1,20 @@
 # Thundermail — Flight 8 Live Report · 2026-12-29
 
-_Updated: **2026-12-29 09:15 ET** · refreshes hourly_  
+_Updated: **2026-12-29 10:24 ET** · refreshes hourly_  
 _24h window: 2026-12-28T16:00 → 2026-12-29T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
 
-Flight 8 is **day 142** of rollout — **35,000 invitees**, **1850 tickets** so far (5.3% contact rate). CSAT since launch: **92%**. Top theme: **Aliases**. **27 known problem(s)** being tracked.
+Flight 8 is **day 142** of rollout — **35,000 invitees**, **1850 tickets** so far (5.3% contact rate). CSAT since launch: **93%**. Top theme: **Aliases**. **27 known problem(s)** being tracked.
 
 ## At a glance
 
-- **7** new tickets in last 24h · **13** solved in last 24h
+- **8** new tickets in last 24h · **14** solved in last 24h
 - **1850** tickets total since launch · contact rate **5%** of 35000 invitees
-- **CSAT (24h)**: 40%  (2 good / 3 bad)
-- **CSAT (since launch)**: 92%  (318 good / 26 bad)
+- **CSAT (24h)**: 50%  (2 good / 2 bad)
+- **CSAT (since launch)**: 93%  (318 good / 25 bad)
 - **New FeatureOS ideas (24h)**: 0 · **since launch**: 100
-- **Median AHT**: 190.3h · mean 226.5h (proxy: updated_at − created_at, 49 solved tickets)
+- **Median AHT**: 190.3h · mean 227.0h (proxy: updated_at − created_at, 49 solved tickets)
 
 ## 🔎 Emerging patterns to investigate
 
@@ -491,8 +491,6 @@ Herb Lippe
  still need help? …_
 - 👎 [13115](https://tbpro.zendesk.com/agent/tickets/13115) · _recording of payement information_  
   - Reason: **My issue wasn't resolved** · Comment: _The fact that thundermail refuse to follow privacy law and bank regulation is something unacceptable. One of the main reason to switch to anew mail is to hope that it would be a respectfull one in the line of mozilla firefow and mozilla thunderbird. if thundermail has no intention to honor this tradition I am not even understanding what it is you do !_
-- 👎 [13089](https://tbpro.zendesk.com/agent/tickets/13089) · _Je n'ai plus accès à mes boites mail_  
-  - Reason: **My issue wasn't resolved** · Comment: _La fenêtre de don bloque l'accès alors que je suis donateur mais avec une autre adresse._
 - 👎 [13081](https://tbpro.zendesk.com/agent/tickets/13081) · _mail _  
   - Reason: **My issue wasn't resolved** · Comment: _thuderbird mail werkt niet  ,is steeds verkeerd_
 - 👎 [13039](https://tbpro.zendesk.com/agent/tickets/13039) · _Re: [Thundermail] Re: login credentials please_  
@@ -527,15 +525,15 @@ _(none in last 24h)_
 
 - **closed**: 1717
 - **solved**: 51
-- **pending**: 39
+- **pending**: 41
 - **hold**: 24
-- **open**: 15
-- **new**: 4
+- **open**: 16
+- **new**: 1
 
 ## Service (cumulative)
 
-- **Account Hub**: 1030
-- **Thundermail**: 677
+- **Account Hub**: 1029
+- **Thundermail**: 678
 - **Send**: 43
 - **Appointment**: 23
 
@@ -543,11 +541,11 @@ _(none in last 24h)_
 
 _How the user arrived (why) and how we resolved it (how) — agent-assigned per ticket._
 
-- **curious** + **explained**: 356
+- **curious** + **explained**: 355
 - **change request** + **actioned**: 246
 - **blocked** + **explained**: 155
 - **confused** + **explained**: 154
-- **confused** + **redirected**: 105
+- **confused** + **redirected**: 106
 - **curious** + **informed**: 96
 - **confused** + **informed**: 85
 - **blocked** + **redirected**: 79
@@ -606,17 +604,27 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 
 ## Tickets in last 24h — by theme
 
-### Other / uncategorized — 2 tickets
+### Account access issues — Account Hub trouble — 2 tickets
 
-- **[#13417](https://tbpro.zendesk.com/agent/tickets/13417)** · Konto
-  > Ich habe Thunderbird free auf dem Mac aktiviert,habe auch ein Konto eingerichtet.referenz email : [email] .Ich habe online keinen Zugriff auf mein Konto. Desweiteren würde ich…
-- **[#13416](https://tbpro.zendesk.com/agent/tickets/13416)** · Passwort
+- **[#13416](https://tbpro.zendesk.com/agent/tickets/13416)** · Passwort — why: **confused** · how: **redirected**
   > Passwort Widerherstellung
+- **[#13398](https://tbpro.zendesk.com/agent/tickets/13398)** · 이메일 오류 — why: **confused** · how: **redirected**
+  > 지난주까지만 해도 잘 사용했는데 오늘 접속하니, 첫번째로 주말에 와 있던 메일을 가져오지 못하고 있으며, 두번째로 예전 메일을 한번 더 가져와서 중복이 되었습니다. 어떤 문제인지 알 수 없어, 확인 해주세요.
+
+### Bug report / app crash / not working — 1 tickets
+
+- **[#13434](https://tbpro.zendesk.com/agent/tickets/13434)** · 0B of Mail Storage
+  > Good Afternoon, I am sorry, I am just checking, but apparently I have 0B of Mail Storage in my account. Is this just a bug in the display? Thanks, [name]
 
 ### Email Protocols (IMAP/SMTP/POP) — 1 tickets
 
 - **[#13418](https://tbpro.zendesk.com/agent/tickets/13418)** · Re: [Thundermail] Re: Unable to add Thundermail account to Thunderbird — why: **blocked** · how: **explained**
   > This is a follow-up to your previous request #12714 "Unable to add Thundermail a..." Hi, sorry, been away. I've tried to follow your suggestions - still no joy. I could only…
+
+### Other / uncategorized — 1 tickets
+
+- **[#13417](https://tbpro.zendesk.com/agent/tickets/13417)** · Konto
+  > Ich habe Thunderbird free auf dem Mac aktiviert,habe auch ein Konto eingerichtet.referenz email : [email] .Ich habe online keinen Zugriff auf mein Konto. Desweiteren würde ich…
 
 ### Subscription / billing / refund / cancel — 1 tickets
 
@@ -633,20 +641,16 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - **[#13399](https://tbpro.zendesk.com/agent/tickets/13399)** · don't receive email to confirm Thunderbird account  — why: **curious** · how: **explained**
   > I got an email that my request for a Thunderbird account was accepted and I created an account but I never received the email instructions to confirm my account. I cannot use…
 
-### Account access issues — Account Hub trouble — 1 tickets
-
-- **[#13398](https://tbpro.zendesk.com/agent/tickets/13398)** · 이메일 오류 — why: **confused** · how: **redirected**
-  > 지난주까지만 해도 잘 사용했는데 오늘 접속하니, 첫번째로 주말에 와 있던 메일을 가져오지 못하고 있으며, 두번째로 예전 메일을 한번 더 가져와서 중복이 되었습니다. 어떤 문제인지 알 수 없어, 확인 해주세요.
-
 ## New tickets — last 24h
 
 - [13398](https://tbpro.zendesk.com/agent/tickets/13398) · [pending] · 2026-12-28T23:13 · 이메일 오류
 - [13399](https://tbpro.zendesk.com/agent/tickets/13399) · [pending] · 2026-12-28T23:16 · don't receive email to confirm Thunderbird account 
-- [13402](https://tbpro.zendesk.com/agent/tickets/13402) · [new] · 2026-12-29T01:55 · can I change my primary login email to [email]
-- [13403](https://tbpro.zendesk.com/agent/tickets/13403) · [new] · 2026-12-29T03:17 · Request to change the primary address and admin address
-- [13416](https://tbpro.zendesk.com/agent/tickets/13416) · [new] · 2026-12-29T12:18 · Passwort
+- [13402](https://tbpro.zendesk.com/agent/tickets/13402) · [open] · 2026-12-29T01:55 · can I change my primary login email to [email]
+- [13403](https://tbpro.zendesk.com/agent/tickets/13403) · [open] · 2026-12-29T03:17 · Request to change the primary address and admin address
+- [13416](https://tbpro.zendesk.com/agent/tickets/13416) · [pending] · 2026-12-29T12:18 · Passwort
 - [13417](https://tbpro.zendesk.com/agent/tickets/13417) · [new] · 2026-12-29T12:29 · Konto
 - [13418](https://tbpro.zendesk.com/agent/tickets/13418) · [open] · 2026-12-29T12:34 · Re: [Thundermail] Re: Unable to add Thundermail account to Thunderbird
+- [13434](https://tbpro.zendesk.com/agent/tickets/13434) · [open] · 2026-12-29T15:05 · 0B of Mail Storage
 
 ## Solved — last 24h
 
@@ -663,6 +667,7 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - · [13166](https://tbpro.zendesk.com/agent/tickets/13166) · 2026-12-29T01:01 · Account
 - · [13194](https://tbpro.zendesk.com/agent/tickets/13194) · 2026-12-29T04:01 · adding a new email address to Thundermail
 - · [13159](https://tbpro.zendesk.com/agent/tickets/13159) · 2026-12-29T04:01 · Typo in email address
+- · [13234](https://tbpro.zendesk.com/agent/tickets/13234) · 2026-12-29T15:01 · Re: [Thundermail] Re: Having copies of sent messages
 
 ---
 _**Legend:** 🔎 emerging pattern · 🔧 open GitHub issue · ✅ closed GitHub issue · 🔗 linked issue · 👍 positive CSAT · 👎 negative CSAT_
