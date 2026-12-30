@@ -1,6 +1,6 @@
 # Thundermail — Flight 8 Live Report · 2026-12-30
 
-_Updated: **2026-12-30 14:14 ET** · refreshes hourly_  
+_Updated: **2026-12-30 15:16 ET** · refreshes hourly_  
 _24h window: 2026-12-29T16:00 → 2026-12-30T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
@@ -229,7 +229,7 @@ _Phrases appearing in 24h tickets at significantly above-baseline rates. If a ro
   - [#13125](https://tbpro.zendesk.com/agent/tickets/13125) · [solved] · 2026-12-21 · _Cancellation_
   - [#13169](https://tbpro.zendesk.com/agent/tickets/13169) · [solved] · 2026-12-22 · _Subscription Cancellation and Refund Request_
   - [#13338](https://tbpro.zendesk.com/agent/tickets/13338) · [pending] · 2026-12-28 · _Chiusura abbonamento e account _
-  - [#13486](https://tbpro.zendesk.com/agent/tickets/13486) · [pending] · 2026-12-30 · _Canceling account_
+  - [#13486](https://tbpro.zendesk.com/agent/tickets/13486) · [open] · 2026-12-30 · _Canceling account_
 
 ### [#8686](https://tbpro.zendesk.com/agent/tickets/8686) · [closed] · [stormbox/131] Aliases are not tied to JMAP identities
 - ✅ GitHub: [thunderbird/stormbox#131](https://github.com/thunderbird/stormbox/issues/131) · _Aliases are not tied to JMAP identities_
@@ -529,10 +529,10 @@ _(none in last 24h)_
 ## Status breakdown (cumulative)
 
 - **closed**: 1717
-- **pending**: 58
 - **solved**: 55
+- **pending**: 55
 - **hold**: 28
-- **open**: 5
+- **open**: 8
 
 ## Service (cumulative)
 
@@ -608,19 +608,19 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 
 ## Tickets in last 24h — by theme
 
+### Account access issues — Account Hub trouble — 2 tickets
+
+- **[#13465](https://tbpro.zendesk.com/agent/tickets/13465)** · Can’t access email — why: **blocked** · how: **explained**
+  > Hello good evening, i am having trouble accessing my email, i am not sure if the password i am entering is the old and forgot to save the new one, also i don’t think i put a…
+- **[#13469](https://tbpro.zendesk.com/agent/tickets/13469)** · forgot password — why: **confused** · how: **redirected**
+  > I can't remember my password for Thunderbird and need help resetting it. I have been using gmail for sometime but would really like to get back to Thunderbird.
+
 ### Appointment / calendar — 2 tickets
 
 - **[#13459](https://tbpro.zendesk.com/agent/tickets/13459)** · Appointment "connect calendar" enhancements
   > Hi, just new here and looking at the Appointment feature. Seems very ambitious and nice. The instructions about connecting a calendar were a bit confusing to me. It seemed like I…
 - **[#13458](https://tbpro.zendesk.com/agent/tickets/13458)** · APPOINTMENTS — why: **confused** · how: **explained**
   > Good evening - The Appointments function is a GREAT idea- Thank you, [name] i open my appointment link on the web at the end of the day, say at 18h00, then only the appointment…
-
-### Account access issues — Account Hub trouble — 2 tickets
-
-- **[#13469](https://tbpro.zendesk.com/agent/tickets/13469)** · forgot password — why: **confused** · how: **redirected**
-  > I can't remember my password for Thunderbird and need help resetting it. I have been using gmail for sometime but would really like to get back to Thunderbird.
-- **[#13465](https://tbpro.zendesk.com/agent/tickets/13465)** · Can’t access email — why: **blocked** · how: **explained**
-  > Hello good evening, i am having trouble accessing my email, i am not sure if the password i am entering is the old and forgot to save the new one, also i don’t think i put a…
 
 ### Email migration / import — 1 tickets
 
@@ -658,10 +658,10 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - [13458](https://tbpro.zendesk.com/agent/tickets/13458) · [open] · 2026-12-29T21:55 · APPOINTMENTS
 - [13459](https://tbpro.zendesk.com/agent/tickets/13459) · [open] · 2026-12-29T22:21 · Appointment "connect calendar" enhancements
 - [13463](https://tbpro.zendesk.com/agent/tickets/13463) · [pending] · 2026-12-30T02:04 · Password 
-- [13465](https://tbpro.zendesk.com/agent/tickets/13465) · [pending] · 2026-12-30T03:42 · Can’t access email
+- [13465](https://tbpro.zendesk.com/agent/tickets/13465) · [open] · 2026-12-30T03:42 · Can’t access email
 - [13466](https://tbpro.zendesk.com/agent/tickets/13466) · [pending] · 2026-12-30T07:41 · Schedule emails/send later feature
 - [13469](https://tbpro.zendesk.com/agent/tickets/13469) · [pending] · 2026-12-30T10:43 · forgot password
-- [13486](https://tbpro.zendesk.com/agent/tickets/13486) · [pending] · 2026-12-30T17:21 · Canceling account
+- [13486](https://tbpro.zendesk.com/agent/tickets/13486) · [open] · 2026-12-30T17:21 · Canceling account
 - [13497](https://tbpro.zendesk.com/agent/tickets/13497) · [open] · 2026-12-30T18:42 · importing contacts
 - [13498](https://tbpro.zendesk.com/agent/tickets/13498) · [open] · 2026-12-30T19:13 · Access or Migrate email archive from Gmail to Thundermail
 
