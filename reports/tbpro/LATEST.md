@@ -1,6 +1,6 @@
 # Thundermail — Flight 8 Live Report · 2026-12-29
 
-_Updated: **2026-12-29 18:14 ET** · refreshes hourly_  
+_Updated: **2026-12-29 19:32 ET** · refreshes hourly_  
 _24h window: 2026-12-28T16:00 → 2026-12-29T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
@@ -527,9 +527,9 @@ _(none in last 24h)_
 
 - **closed**: 1717
 - **solved**: 54
-- **pending**: 54
-- **hold**: 27
-- **open**: 4
+- **pending**: 53
+- **hold**: 26
+- **open**: 6
 
 ## Service (cumulative)
 
@@ -618,6 +618,11 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - **[#13398](https://tbpro.zendesk.com/agent/tickets/13398)** · 이메일 오류 — why: **confused** · how: **redirected**
   > 지난주까지만 해도 잘 사용했는데 오늘 접속하니, 첫번째로 주말에 와 있던 메일을 가져오지 못하고 있으며, 두번째로 예전 메일을 한번 더 가져와서 중복이 되었습니다. 어떤 문제인지 알 수 없어, 확인 해주세요.
 
+### Subscription / billing / refund / cancel — 1 tickets
+
+- **[#13403](https://tbpro.zendesk.com/agent/tickets/13403)** · Request to change the primary address and admin address — why: **request** · how: **explained**
+  > Hello, I'm rearranging my online identities. Therefore I wish to change my primary thundermail address and the non-thundermail address associated with the this account. I didn't…
+
 ### Webmail — 1 tickets
 
 - **[#13437](https://tbpro.zendesk.com/agent/tickets/13437)** · Send not working — why: **blocked** · how: **explained**
@@ -632,11 +637,6 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 
 - **[#13418](https://tbpro.zendesk.com/agent/tickets/13418)** · Re: [Thundermail] Re: Unable to add Thundermail account to Thunderbird — why: **blocked** · how: **explained**
   > This is a follow-up to your previous request #12714 "Unable to add Thundermail a..." Hi, sorry, been away. I've tried to follow your suggestions - still no joy. I could only…
-
-### Subscription / billing / refund / cancel — 1 tickets
-
-- **[#13403](https://tbpro.zendesk.com/agent/tickets/13403)** · Request to change the primary address and admin address — why: **request** · how: **explained**
-  > Hello, I'm rearranging my online identities. Therefore I wish to change my primary thundermail address and the non-thundermail address associated with the this account. I didn't…
 
 ### Aliases — 1 tickets
 
@@ -653,7 +653,7 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - [13398](https://tbpro.zendesk.com/agent/tickets/13398) · [pending] · 2026-12-28T23:13 · 이메일 오류
 - [13399](https://tbpro.zendesk.com/agent/tickets/13399) · [pending] · 2026-12-28T23:16 · don't receive email to confirm Thunderbird account 
 - [13402](https://tbpro.zendesk.com/agent/tickets/13402) · [pending] · 2026-12-29T01:55 · can I change my primary login email to [email]
-- [13403](https://tbpro.zendesk.com/agent/tickets/13403) · [pending] · 2026-12-29T03:17 · Request to change the primary address and admin address
+- [13403](https://tbpro.zendesk.com/agent/tickets/13403) · [open] · 2026-12-29T03:17 · Request to change the primary address and admin address
 - [13416](https://tbpro.zendesk.com/agent/tickets/13416) · [pending] · 2026-12-29T12:18 · Passwort
 - [13417](https://tbpro.zendesk.com/agent/tickets/13417) · [pending] · 2026-12-29T12:29 · Konto
 - [13418](https://tbpro.zendesk.com/agent/tickets/13418) · [pending] · 2026-12-29T12:34 · Re: [Thundermail] Re: Unable to add Thundermail account to Thunderbird
