@@ -1,30 +1,31 @@
 # Thundermail — Flight 8 Live Report · 2026-12-30
 
-_Updated: **2026-12-30 12:13 ET** · refreshes hourly_  
+_Updated: **2026-12-30 13:17 ET** · refreshes hourly_  
 _24h window: 2026-12-29T16:00 → 2026-12-30T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
 
-Flight 8 is **day 143** of rollout — **35,000 invitees**, **1860 tickets** so far (5.3% contact rate). CSAT since launch: **93%**. Top theme: **Aliases**. **27 known problem(s)** being tracked.
+Flight 8 is **day 143** of rollout — **35,000 invitees**, **1861 tickets** so far (5.3% contact rate). CSAT since launch: **93%**. Top theme: **Aliases**. **27 known problem(s)** being tracked.
 
 ## At a glance
 
-- **7** new tickets in last 24h · **8** solved in last 24h
-- **1860** tickets total since launch · contact rate **5%** of 35000 invitees
-- **CSAT (24h)**: 67%  (2 good / 1 bad)
-- **CSAT (since launch)**: 93%  (321 good / 25 bad)
+- **8** new tickets in last 24h · **10** solved in last 24h
+- **1861** tickets total since launch · contact rate **5%** of 35000 invitees
+- **CSAT (24h)**: 75%  (3 good / 1 bad)
+- **CSAT (since launch)**: 93%  (322 good / 25 bad)
 - **New FeatureOS ideas (24h)**: 0 · **since launch**: 100
-- **Median AHT**: 190.1h · mean 217.2h (proxy: updated_at − created_at, 52 solved tickets)
+- **Median AHT**: 194.8h · mean 216.4h (proxy: updated_at − created_at, 53 solved tickets)
 
 ## 🔎 Emerging patterns to investigate
 
 _Phrases appearing in 24h tickets at significantly above-baseline rates. If a row points at multiple new tickets and the phrase doesn't match an existing known problem, it's a candidate for a new one._
 
+- **"seems very"** — 2 tickets in 24h (new; baseline 0 cum) — [#13459](https://tbpro.zendesk.com/agent/tickets/13459), [#13486](https://tbpro.zendesk.com/agent/tickets/13486)
 - **"someone access"** — 2 tickets in 24h (new; baseline 0 cum) — [#13457](https://tbpro.zendesk.com/agent/tickets/13457), [#13458](https://tbpro.zendesk.com/agent/tickets/13458)
-- **"using gmail"** — 2 tickets in 24h (94.7× baseline; baseline 3 cum) — [#13466](https://tbpro.zendesk.com/agent/tickets/13466), [#13469](https://tbpro.zendesk.com/agent/tickets/13469)
 - **"good evening"** — 2 tickets in 24h (94.7× baseline; baseline 3 cum) — [#13458](https://tbpro.zendesk.com/agent/tickets/13458), [#13465](https://tbpro.zendesk.com/agent/tickets/13465)
+- **"using gmail"** — 2 tickets in 24h (94.7× baseline; baseline 3 cum) — [#13466](https://tbpro.zendesk.com/agent/tickets/13466), [#13469](https://tbpro.zendesk.com/agent/tickets/13469)
 
-## Known problems — 27 problem(s), 259 incident(s)
+## Known problems — 27 problem(s), 260 incident(s)
 
 ### [#6712](https://tbpro.zendesk.com/agent/tickets/6712) · [hold] · [Tracker] Who did we have to manually verify email for?
 - 🔧 GitHub: [thunderbird/mailstrom#255](https://github.com/thunderbird/mailstrom/issues/255) · _Reach out to Mailfence to delist our sending IPs_
@@ -44,7 +45,7 @@ _Phrases appearing in 24h tickets at significantly above-baseline rates. If a ro
   - [#7714](https://tbpro.zendesk.com/agent/tickets/7714) · [closed] · 2026-08-17 · _Unable to Send From Custom Domain in Thundermail Webmail_
 
 ### [#7053](https://tbpro.zendesk.com/agent/tickets/7053) · [hold] · [Tracker] Account refunded and canceled, purge queue
-- 183 incident(s):
+- 184 incident(s):
   - [#7558](https://tbpro.zendesk.com/agent/tickets/7558) · [closed] · 2026-08-10 · _Delete Account and Refund Request_
   - [#7572](https://tbpro.zendesk.com/agent/tickets/7572) · [closed] · 2026-08-10 · _Refund request_
   - [#7580](https://tbpro.zendesk.com/agent/tickets/7580) · [closed] · 2026-08-10 · _Refund and account deletion_
@@ -228,6 +229,7 @@ _Phrases appearing in 24h tickets at significantly above-baseline rates. If a ro
   - [#13125](https://tbpro.zendesk.com/agent/tickets/13125) · [solved] · 2026-12-21 · _Cancellation_
   - [#13169](https://tbpro.zendesk.com/agent/tickets/13169) · [solved] · 2026-12-22 · _Subscription Cancellation and Refund Request_
   - [#13338](https://tbpro.zendesk.com/agent/tickets/13338) · [pending] · 2026-12-28 · _Chiusura abbonamento e account _
+  - [#13486](https://tbpro.zendesk.com/agent/tickets/13486) · [pending] · 2026-12-30 · _Canceling account_
 
 ### [#8686](https://tbpro.zendesk.com/agent/tickets/8686) · [closed] · [stormbox/131] Aliases are not tied to JMAP identities
 - ✅ GitHub: [thunderbird/stormbox#131](https://github.com/thunderbird/stormbox/issues/131) · _Aliases are not tied to JMAP identities_
@@ -527,15 +529,15 @@ _(none in last 24h)_
 ## Status breakdown (cumulative)
 
 - **closed**: 1717
-- **solved**: 54
-- **pending**: 51
+- **pending**: 57
+- **solved**: 55
 - **hold**: 28
-- **open**: 10
+- **open**: 4
 
 ## Service (cumulative)
 
-- **Account Hub**: 1033
-- **Thundermail**: 679
+- **Account Hub**: 1035
+- **Thundermail**: 678
 - **Send**: 45
 - **Appointment**: 25
 
@@ -544,15 +546,15 @@ _(none in last 24h)_
 _How the user arrived (why) and how we resolved it (how) — agent-assigned per ticket._
 
 - **curious** + **explained**: 357
-- **change request** + **actioned**: 246
-- **blocked** + **explained**: 156
+- **change request** + **actioned**: 247
+- **blocked** + **explained**: 157
 - **confused** + **explained**: 155
-- **confused** + **redirected**: 109
+- **confused** + **redirected**: 110
 - **curious** + **informed**: 96
 - **confused** + **informed**: 84
-- **blocked** + **redirected**: 79
+- **blocked** + **redirected**: 80
 - **blocked** + **investigated**: 78
-- **request** + **redirected**: 65
+- **request** + **redirected**: 66
 - **blocked** + **escalated**: 62
 - **concerned** + **explained**: 44
 - **blocked** + **informed**: 36
@@ -606,25 +608,33 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 
 ## Tickets in last 24h — by theme
 
-### Appointment / calendar — 3 tickets
+### Appointment / calendar — 2 tickets
 
-- **[#13466](https://tbpro.zendesk.com/agent/tickets/13466)** · Schedule emails/send later feature
-  > Hi! For years we've been using Gmail as an email manager for our company's emails, but we are now moving away from it and want to use Thunderbird. We love it so far, however, one…
 - **[#13459](https://tbpro.zendesk.com/agent/tickets/13459)** · Appointment "connect calendar" enhancements
   > Hi, just new here and looking at the Appointment feature. Seems very ambitious and nice. The instructions about connecting a calendar were a bit confusing to me. It seemed like I…
 - **[#13458](https://tbpro.zendesk.com/agent/tickets/13458)** · APPOINTMENTS — why: **confused** · how: **explained**
   > Good evening - The Appointments function is a GREAT idea- Thank you, [name] i open my appointment link on the web at the end of the day, say at 18h00, then only the appointment…
 
-### Account access issues — 2 tickets
+### Account access issues — Account Hub trouble — 2 tickets
 
-- **[#13469](https://tbpro.zendesk.com/agent/tickets/13469)** · forgot password
+- **[#13469](https://tbpro.zendesk.com/agent/tickets/13469)** · forgot password — why: **confused** · how: **redirected**
   > I can't remember my password for Thunderbird and need help resetting it. I have been using gmail for sometime but would really like to get back to Thunderbird.
-- **[#13465](https://tbpro.zendesk.com/agent/tickets/13465)** · Can’t access email
+- **[#13465](https://tbpro.zendesk.com/agent/tickets/13465)** · Can’t access email — why: **blocked** · how: **explained**
   > Hello good evening, i am having trouble accessing my email, i am not sure if the password i am entering is the old and forgot to save the new one, also i don’t think i put a…
 
-### Other / uncategorized — 1 tickets
+### Subscription / billing / refund / cancel — 1 tickets
 
-- **[#13463](https://tbpro.zendesk.com/agent/tickets/13463)** · Password 
+- **[#13486](https://tbpro.zendesk.com/agent/tickets/13486)** · Canceling account — why: **change request** · how: **actioned**
+  > Assuming it's possible, I would like to cancel my account and try to get back some of what I paid for my subscription. While the UI is slick and the search seems very good, at the…
+
+### Request or complaint — 1 tickets
+
+- **[#13466](https://tbpro.zendesk.com/agent/tickets/13466)** · Schedule emails/send later feature — why: **request** · how: **redirected**
+  > Hi! For years we've been using Gmail as an email manager for our company's emails, but we are now moving away from it and want to use Thunderbird. We love it so far, however, one…
+
+### Account access issues — wrong product, redirected to SUMO — 1 tickets
+
+- **[#13463](https://tbpro.zendesk.com/agent/tickets/13463)** · Password  — why: **blocked** · how: **redirected**
   > Mistaking
 
 ### Security / hacked — 1 tickets
@@ -637,10 +647,11 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - [13457](https://tbpro.zendesk.com/agent/tickets/13457) · [pending] · 2026-12-29T21:37 · Send encryption keys
 - [13458](https://tbpro.zendesk.com/agent/tickets/13458) · [open] · 2026-12-29T21:55 · APPOINTMENTS
 - [13459](https://tbpro.zendesk.com/agent/tickets/13459) · [open] · 2026-12-29T22:21 · Appointment "connect calendar" enhancements
-- [13463](https://tbpro.zendesk.com/agent/tickets/13463) · [open] · 2026-12-30T02:04 · Password 
-- [13465](https://tbpro.zendesk.com/agent/tickets/13465) · [open] · 2026-12-30T03:42 · Can’t access email
-- [13466](https://tbpro.zendesk.com/agent/tickets/13466) · [open] · 2026-12-30T07:41 · Schedule emails/send later feature
-- [13469](https://tbpro.zendesk.com/agent/tickets/13469) · [open] · 2026-12-30T10:43 · forgot password
+- [13463](https://tbpro.zendesk.com/agent/tickets/13463) · [pending] · 2026-12-30T02:04 · Password 
+- [13465](https://tbpro.zendesk.com/agent/tickets/13465) · [pending] · 2026-12-30T03:42 · Can’t access email
+- [13466](https://tbpro.zendesk.com/agent/tickets/13466) · [pending] · 2026-12-30T07:41 · Schedule emails/send later feature
+- [13469](https://tbpro.zendesk.com/agent/tickets/13469) · [pending] · 2026-12-30T10:43 · forgot password
+- [13486](https://tbpro.zendesk.com/agent/tickets/13486) · [pending] · 2026-12-30T17:21 · Canceling account
 
 ## Solved — last 24h
 
@@ -651,7 +662,9 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - · [13107](https://tbpro.zendesk.com/agent/tickets/13107) · 2026-12-30T01:01 · thundermail not accessible
 - · [12992](https://tbpro.zendesk.com/agent/tickets/12992) · 2026-12-30T01:01 · Custom domain and accounts
 - · [13194](https://tbpro.zendesk.com/agent/tickets/13194) · 2026-12-30T05:01 · adding a new email address to Thundermail
-- · [13172](https://tbpro.zendesk.com/agent/tickets/13172) · 2026-12-30T16:01 · App passwords fail when 4th app password configured
+- · [13238](https://tbpro.zendesk.com/agent/tickets/13238) · 2026-12-30T17:49 · Mail filtering rules
+- 👍 [13172](https://tbpro.zendesk.com/agent/tickets/13172) · 2026-12-30T17:52 · App passwords fail when 4th app password configured
+- · [13142](https://tbpro.zendesk.com/agent/tickets/13142) · 2026-12-30T18:01 · Thunderbird Send Uploads Failing
 
 ---
 _**Legend:** 🔎 emerging pattern · 🔧 open GitHub issue · ✅ closed GitHub issue · 🔗 linked issue · 👍 positive CSAT · 👎 negative CSAT_
