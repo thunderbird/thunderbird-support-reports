@@ -1,16 +1,16 @@
 # Thundermail — Flight 8 Live Report · 2026-12-30
 
-_Updated: **2026-12-30 02:16 ET** · refreshes hourly_  
+_Updated: **2026-12-30 03:19 ET** · refreshes hourly_  
 _24h window: 2026-12-29T16:00 → 2026-12-30T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
 
-Flight 8 is **day 143** of rollout — **35,000 invitees**, **1858 tickets** so far (5.3% contact rate). CSAT since launch: **93%**. Top theme: **Aliases**. **27 known problem(s)** being tracked.
+Flight 8 is **day 143** of rollout — **35,000 invitees**, **1859 tickets** so far (5.3% contact rate). CSAT since launch: **93%**. Top theme: **Aliases**. **27 known problem(s)** being tracked.
 
 ## At a glance
 
-- **5** new tickets in last 24h · **7** solved in last 24h
-- **1858** tickets total since launch · contact rate **5%** of 35000 invitees
+- **6** new tickets in last 24h · **7** solved in last 24h
+- **1859** tickets total since launch · contact rate **5%** of 35000 invitees
 - **CSAT (24h)**: 100%  (2 good / 0 bad)
 - **CSAT (since launch)**: 93%  (321 good / 25 bad)
 - **New FeatureOS ideas (24h)**: 0 · **since launch**: 100
@@ -530,12 +530,12 @@ _(none in last 24h)_
 - **pending**: 53
 - **hold**: 27
 - **open**: 5
-- **new**: 2
+- **new**: 3
 
 ## Service (cumulative)
 
 - **Account Hub**: 1032
-- **Thundermail**: 678
+- **Thundermail**: 679
 - **Send**: 45
 - **Appointment**: 25
 
@@ -606,8 +606,10 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 
 ## Tickets in last 24h — by theme
 
-### Appointment / calendar — 2 tickets
+### Appointment / calendar — 3 tickets
 
+- **[#13466](https://tbpro.zendesk.com/agent/tickets/13466)** · Schedule emails/send later feature
+  > Hi! For years we've been using Gmail as an email manager for our company's emails, but we are now moving away from it and want to use Thunderbird. We love it so far, however, one…
 - **[#13459](https://tbpro.zendesk.com/agent/tickets/13459)** · Appointment "connect calendar" enhancements
   > Hi, just new here and looking at the Appointment feature. Seems very ambitious and nice. The instructions about connecting a calendar were a bit confusing to me. It seemed like I…
 - **[#13458](https://tbpro.zendesk.com/agent/tickets/13458)** · APPOINTMENTS — why: **confused** · how: **explained**
@@ -635,6 +637,7 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - [13459](https://tbpro.zendesk.com/agent/tickets/13459) · [open] · 2026-12-29T22:21 · Appointment "connect calendar" enhancements
 - [13463](https://tbpro.zendesk.com/agent/tickets/13463) · [new] · 2026-12-30T02:04 · Password 
 - [13465](https://tbpro.zendesk.com/agent/tickets/13465) · [new] · 2026-12-30T03:42 · Can’t access email
+- [13466](https://tbpro.zendesk.com/agent/tickets/13466) · [new] · 2026-12-30T07:41 · Schedule emails/send later feature
 
 ## Solved — last 24h
 
