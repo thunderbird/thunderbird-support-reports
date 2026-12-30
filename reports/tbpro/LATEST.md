@@ -1,18 +1,18 @@
 # Thundermail — Flight 8 Live Report · 2026-12-30
 
-_Updated: **2026-12-30 13:17 ET** · refreshes hourly_  
+_Updated: **2026-12-30 14:14 ET** · refreshes hourly_  
 _24h window: 2026-12-29T16:00 → 2026-12-30T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
 
-Flight 8 is **day 143** of rollout — **35,000 invitees**, **1861 tickets** so far (5.3% contact rate). CSAT since launch: **93%**. Top theme: **Aliases**. **27 known problem(s)** being tracked.
+Flight 8 is **day 143** of rollout — **35,000 invitees**, **1863 tickets** so far (5.3% contact rate). CSAT since launch: **93%**. Top theme: **Aliases**. **27 known problem(s)** being tracked.
 
 ## At a glance
 
-- **8** new tickets in last 24h · **10** solved in last 24h
-- **1861** tickets total since launch · contact rate **5%** of 35000 invitees
-- **CSAT (24h)**: 75%  (3 good / 1 bad)
-- **CSAT (since launch)**: 93%  (322 good / 25 bad)
+- **10** new tickets in last 24h · **10** solved in last 24h
+- **1863** tickets total since launch · contact rate **5%** of 35000 invitees
+- **CSAT (24h)**: 80%  (4 good / 1 bad)
+- **CSAT (since launch)**: 93%  (323 good / 25 bad)
 - **New FeatureOS ideas (24h)**: 0 · **since launch**: 100
 - **Median AHT**: 194.8h · mean 216.4h (proxy: updated_at − created_at, 53 solved tickets)
 
@@ -529,15 +529,15 @@ _(none in last 24h)_
 ## Status breakdown (cumulative)
 
 - **closed**: 1717
-- **pending**: 57
+- **pending**: 58
 - **solved**: 55
 - **hold**: 28
-- **open**: 4
+- **open**: 5
 
 ## Service (cumulative)
 
 - **Account Hub**: 1035
-- **Thundermail**: 678
+- **Thundermail**: 680
 - **Send**: 45
 - **Appointment**: 25
 
@@ -622,6 +622,16 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - **[#13465](https://tbpro.zendesk.com/agent/tickets/13465)** · Can’t access email — why: **blocked** · how: **explained**
   > Hello good evening, i am having trouble accessing my email, i am not sure if the password i am entering is the old and forgot to save the new one, also i don’t think i put a…
 
+### Email migration / import — 1 tickets
+
+- **[#13498](https://tbpro.zendesk.com/agent/tickets/13498)** · Access or Migrate email archive from Gmail to Thundermail
+  > Hi! I've switched to Thundermail and added my business email address ([email]) - which is working to send and receive emails - however I would like to have access to my entire…
+
+### Thunderbird for Android + Thundermail — 1 tickets
+
+- **[#13497](https://tbpro.zendesk.com/agent/tickets/13497)** · importing contacts
+  > Tring to use thundermail through thunderbired on a Linux (Zorin) box. Cant figure out how to access the google contacts. I have it working under android.
+
 ### Subscription / billing / refund / cancel — 1 tickets
 
 - **[#13486](https://tbpro.zendesk.com/agent/tickets/13486)** · Canceling account — why: **change request** · how: **actioned**
@@ -652,6 +662,8 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - [13466](https://tbpro.zendesk.com/agent/tickets/13466) · [pending] · 2026-12-30T07:41 · Schedule emails/send later feature
 - [13469](https://tbpro.zendesk.com/agent/tickets/13469) · [pending] · 2026-12-30T10:43 · forgot password
 - [13486](https://tbpro.zendesk.com/agent/tickets/13486) · [pending] · 2026-12-30T17:21 · Canceling account
+- [13497](https://tbpro.zendesk.com/agent/tickets/13497) · [open] · 2026-12-30T18:42 · importing contacts
+- [13498](https://tbpro.zendesk.com/agent/tickets/13498) · [open] · 2026-12-30T19:13 · Access or Migrate email archive from Gmail to Thundermail
 
 ## Solved — last 24h
 
@@ -664,7 +676,7 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - · [13194](https://tbpro.zendesk.com/agent/tickets/13194) · 2026-12-30T05:01 · adding a new email address to Thundermail
 - · [13238](https://tbpro.zendesk.com/agent/tickets/13238) · 2026-12-30T17:49 · Mail filtering rules
 - 👍 [13172](https://tbpro.zendesk.com/agent/tickets/13172) · 2026-12-30T17:52 · App passwords fail when 4th app password configured
-- · [13142](https://tbpro.zendesk.com/agent/tickets/13142) · 2026-12-30T18:01 · Thunderbird Send Uploads Failing
+- 👍 [13142](https://tbpro.zendesk.com/agent/tickets/13142) · 2026-12-30T18:32 · Thunderbird Send Uploads Failing
 
 ---
 _**Legend:** 🔎 emerging pattern · 🔧 open GitHub issue · ✅ closed GitHub issue · 🔗 linked issue · 👍 positive CSAT · 👎 negative CSAT_
