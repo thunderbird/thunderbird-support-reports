@@ -1,6 +1,6 @@
 # Thundermail — Flight 8 Live Report · 2026-12-30
 
-_Updated: **2026-12-30 16:14 ET** · refreshes hourly_  
+_Updated: **2026-12-30 17:14 ET** · refreshes hourly_  
 _24h window: 2026-12-29T16:00 → 2026-12-30T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
@@ -14,14 +14,14 @@ Flight 8 is **day 143** of rollout — **35,000 invitees**, **1863 tickets** so 
 - **CSAT (24h)**: 80%  (4 good / 1 bad)
 - **CSAT (since launch)**: 93%  (323 good / 25 bad)
 - **New FeatureOS ideas (24h)**: 0 · **since launch**: 100
-- **Median AHT**: 190.1h · mean 213.7h (proxy: updated_at − created_at, 54 solved tickets)
+- **Median AHT**: 184.2h · mean 209.1h (proxy: updated_at − created_at, 56 solved tickets)
 
 ## 🔎 Emerging patterns to investigate
 
 _Phrases appearing in 24h tickets at significantly above-baseline rates. If a row points at multiple new tickets and the phrase doesn't match an existing known problem, it's a candidate for a new one._
 
-- **"seems very"** — 2 tickets in 24h (new; baseline 0 cum) — [#13459](https://tbpro.zendesk.com/agent/tickets/13459), [#13486](https://tbpro.zendesk.com/agent/tickets/13486)
 - **"someone access"** — 2 tickets in 24h (new; baseline 0 cum) — [#13457](https://tbpro.zendesk.com/agent/tickets/13457), [#13458](https://tbpro.zendesk.com/agent/tickets/13458)
+- **"seems very"** — 2 tickets in 24h (new; baseline 0 cum) — [#13459](https://tbpro.zendesk.com/agent/tickets/13459), [#13486](https://tbpro.zendesk.com/agent/tickets/13486)
 - **"good evening"** — 2 tickets in 24h (94.7× baseline; baseline 3 cum) — [#13458](https://tbpro.zendesk.com/agent/tickets/13458), [#13465](https://tbpro.zendesk.com/agent/tickets/13465)
 - **"using gmail"** — 2 tickets in 24h (94.7× baseline; baseline 3 cum) — [#13466](https://tbpro.zendesk.com/agent/tickets/13466), [#13469](https://tbpro.zendesk.com/agent/tickets/13469)
 
@@ -229,7 +229,7 @@ _Phrases appearing in 24h tickets at significantly above-baseline rates. If a ro
   - [#13125](https://tbpro.zendesk.com/agent/tickets/13125) · [solved] · 2026-12-21 · _Cancellation_
   - [#13169](https://tbpro.zendesk.com/agent/tickets/13169) · [solved] · 2026-12-22 · _Subscription Cancellation and Refund Request_
   - [#13338](https://tbpro.zendesk.com/agent/tickets/13338) · [pending] · 2026-12-28 · _Chiusura abbonamento e account _
-  - [#13486](https://tbpro.zendesk.com/agent/tickets/13486) · [open] · 2026-12-30 · _Canceling account_
+  - [#13486](https://tbpro.zendesk.com/agent/tickets/13486) · [solved] · 2026-12-30 · _Canceling account_
 
 ### [#8686](https://tbpro.zendesk.com/agent/tickets/8686) · [closed] · [stormbox/131] Aliases are not tied to JMAP identities
 - ✅ GitHub: [thunderbird/stormbox#131](https://github.com/thunderbird/stormbox/issues/131) · _Aliases are not tied to JMAP identities_
@@ -529,10 +529,10 @@ _(none in last 24h)_
 ## Status breakdown (cumulative)
 
 - **closed**: 1717
-- **solved**: 56
-- **pending**: 55
+- **solved**: 58
+- **pending**: 56
 - **hold**: 29
-- **open**: 6
+- **open**: 3
 
 ## Service (cumulative)
 
@@ -582,10 +582,10 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - **telling us** + **n/a**: 5
 - **change request** + **informed**: 5
 - **confused** + **n/a**: 5
+- **change request** + **redirected**: 5
 - **other** + **n/a**: 4
 - **curious** + **redirected**: 4
 - **blocked** + **n/a**: 4
-- **change request** + **redirected**: 4
 - **request** + **escalated**: 3
 - **concerned** + **redirected**: 3
 - **other** + **escalated**: 3
@@ -610,10 +610,10 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 
 ### Appointment / calendar — 2 tickets
 
-- **[#13459](https://tbpro.zendesk.com/agent/tickets/13459)** · Appointment "connect calendar" enhancements
-  > Hi, just new here and looking at the Appointment feature. Seems very ambitious and nice. The instructions about connecting a calendar were a bit confusing to me. It seemed like I…
 - **[#13458](https://tbpro.zendesk.com/agent/tickets/13458)** · APPOINTMENTS — why: **confused** · how: **explained**
   > Good evening - The Appointments function is a GREAT idea- Thank you, [name] i open my appointment link on the web at the end of the day, say at 18h00, then only the appointment…
+- **[#13459](https://tbpro.zendesk.com/agent/tickets/13459)** · Appointment "connect calendar" enhancements — why: **change request** · how: **redirected**
+  > Hi, just new here and looking at the Appointment feature. Seems very ambitious and nice. The instructions about connecting a calendar were a bit confusing to me. It seemed like I…
 
 ### Account access issues — wrong product, redirected to SUMO — 2 tickets
 
@@ -653,12 +653,12 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 
 - [13457](https://tbpro.zendesk.com/agent/tickets/13457) · [pending] · 2026-12-29T21:37 · Send encryption keys
 - [13458](https://tbpro.zendesk.com/agent/tickets/13458) · [open] · 2026-12-29T21:55 · APPOINTMENTS
-- [13459](https://tbpro.zendesk.com/agent/tickets/13459) · [open] · 2026-12-29T22:21 · Appointment "connect calendar" enhancements
+- [13459](https://tbpro.zendesk.com/agent/tickets/13459) · [pending] · 2026-12-29T22:21 · Appointment "connect calendar" enhancements
 - [13463](https://tbpro.zendesk.com/agent/tickets/13463) · [pending] · 2026-12-30T02:04 · Password 
 - [13465](https://tbpro.zendesk.com/agent/tickets/13465) · [hold] · 2026-12-30T03:42 · Can’t access email
 - [13466](https://tbpro.zendesk.com/agent/tickets/13466) · [pending] · 2026-12-30T07:41 · Schedule emails/send later feature
 - [13469](https://tbpro.zendesk.com/agent/tickets/13469) · [pending] · 2026-12-30T10:43 · forgot password
-- [13486](https://tbpro.zendesk.com/agent/tickets/13486) · [open] · 2026-12-30T17:21 · Canceling account
+- [13486](https://tbpro.zendesk.com/agent/tickets/13486) · [solved] · 2026-12-30T17:21 · Canceling account
 - [13497](https://tbpro.zendesk.com/agent/tickets/13497) · [pending] · 2026-12-30T18:42 · importing contacts
 - [13498](https://tbpro.zendesk.com/agent/tickets/13498) · [open] · 2026-12-30T19:13 · Access or Migrate email archive from Gmail to Thundermail
 
