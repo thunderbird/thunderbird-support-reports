@@ -1,6 +1,6 @@
 # Thundermail — Flight 8 Live Report · 2026-12-30
 
-_Updated: **2026-12-30 11:15 ET** · refreshes hourly_  
+_Updated: **2026-12-30 12:13 ET** · refreshes hourly_  
 _24h window: 2026-12-29T16:00 → 2026-12-30T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
@@ -11,7 +11,7 @@ Flight 8 is **day 143** of rollout — **35,000 invitees**, **1860 tickets** so 
 
 - **7** new tickets in last 24h · **8** solved in last 24h
 - **1860** tickets total since launch · contact rate **5%** of 35000 invitees
-- **CSAT (24h)**: 100%  (2 good / 0 bad)
+- **CSAT (24h)**: 67%  (2 good / 1 bad)
 - **CSAT (since launch)**: 93%  (321 good / 25 bad)
 - **New FeatureOS ideas (24h)**: 0 · **since launch**: 100
 - **Median AHT**: 190.1h · mean 217.2h (proxy: updated_at − created_at, 52 solved tickets)
@@ -528,10 +528,9 @@ _(none in last 24h)_
 
 - **closed**: 1717
 - **solved**: 54
-- **pending**: 50
-- **hold**: 27
-- **open**: 8
-- **new**: 4
+- **pending**: 51
+- **hold**: 28
+- **open**: 10
 
 ## Service (cumulative)
 
@@ -544,7 +543,7 @@ _(none in last 24h)_
 
 _How the user arrived (why) and how we resolved it (how) — agent-assigned per ticket._
 
-- **curious** + **explained**: 356
+- **curious** + **explained**: 357
 - **change request** + **actioned**: 246
 - **blocked** + **explained**: 156
 - **confused** + **explained**: 155
@@ -630,18 +629,18 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 
 ### Security / hacked — 1 tickets
 
-- **[#13457](https://tbpro.zendesk.com/agent/tickets/13457)** · Send encryption keys
+- **[#13457](https://tbpro.zendesk.com/agent/tickets/13457)** · Send encryption keys — why: **curious** · how: **explained**
   > I am new here and just setting up Send which prompted me to download the encryption key. I really appreciate being given an encryption key. I wonder in the future if you might…
 
 ## New tickets — last 24h
 
-- [13457](https://tbpro.zendesk.com/agent/tickets/13457) · [open] · 2026-12-29T21:37 · Send encryption keys
+- [13457](https://tbpro.zendesk.com/agent/tickets/13457) · [pending] · 2026-12-29T21:37 · Send encryption keys
 - [13458](https://tbpro.zendesk.com/agent/tickets/13458) · [open] · 2026-12-29T21:55 · APPOINTMENTS
 - [13459](https://tbpro.zendesk.com/agent/tickets/13459) · [open] · 2026-12-29T22:21 · Appointment "connect calendar" enhancements
-- [13463](https://tbpro.zendesk.com/agent/tickets/13463) · [new] · 2026-12-30T02:04 · Password 
-- [13465](https://tbpro.zendesk.com/agent/tickets/13465) · [new] · 2026-12-30T03:42 · Can’t access email
-- [13466](https://tbpro.zendesk.com/agent/tickets/13466) · [new] · 2026-12-30T07:41 · Schedule emails/send later feature
-- [13469](https://tbpro.zendesk.com/agent/tickets/13469) · [new] · 2026-12-30T10:43 · forgot password
+- [13463](https://tbpro.zendesk.com/agent/tickets/13463) · [open] · 2026-12-30T02:04 · Password 
+- [13465](https://tbpro.zendesk.com/agent/tickets/13465) · [open] · 2026-12-30T03:42 · Can’t access email
+- [13466](https://tbpro.zendesk.com/agent/tickets/13466) · [open] · 2026-12-30T07:41 · Schedule emails/send later feature
+- [13469](https://tbpro.zendesk.com/agent/tickets/13469) · [open] · 2026-12-30T10:43 · forgot password
 
 ## Solved — last 24h
 
