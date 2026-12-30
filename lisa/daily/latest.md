@@ -1,6 +1,6 @@
 # Thundermail — Flight 8 Live Report · 2026-12-29
 
-_Updated: **2026-12-29 19:32 ET** · refreshes hourly_  
+_Updated: **2026-12-29 20:15 ET** · refreshes hourly_  
 _24h window: 2026-12-28T16:00 → 2026-12-29T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
@@ -9,12 +9,12 @@ Flight 8 is **day 142** of rollout — **35,000 invitees**, **1856 tickets** so 
 
 ## At a glance
 
-- **11** new tickets in last 24h · **20** solved in last 24h
+- **11** new tickets in last 24h · **18** solved in last 24h
 - **1856** tickets total since launch · contact rate **5%** of 35000 invitees
 - **CSAT (24h)**: 60%  (3 good / 2 bad)
 - **CSAT (since launch)**: 93%  (321 good / 25 bad)
 - **New FeatureOS ideas (24h)**: 0 · **since launch**: 100
-- **Median AHT**: 185.5h · mean 215.3h (proxy: updated_at − created_at, 52 solved tickets)
+- **Median AHT**: 190.1h · mean 216.2h (proxy: updated_at − created_at, 52 solved tickets)
 
 ## 🔎 Emerging patterns to investigate
 
@@ -669,9 +669,7 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - · [13047](https://tbpro.zendesk.com/agent/tickets/13047) · 2026-12-28T21:01 · Thunderbird Pro activation
 - 👍 [13020](https://tbpro.zendesk.com/agent/tickets/13020) · 2026-12-28T22:06 · Wife's Addresss
 - · [13119](https://tbpro.zendesk.com/agent/tickets/13119) · 2026-12-29T00:01 · Price for additional domains
-- · [13107](https://tbpro.zendesk.com/agent/tickets/13107) · 2026-12-29T00:01 · thundermail not accessible
 - · [13097](https://tbpro.zendesk.com/agent/tickets/13097) · 2026-12-29T00:01 · Thundermail login
-- · [12992](https://tbpro.zendesk.com/agent/tickets/12992) · 2026-12-29T00:01 · Custom domain and accounts
 - · [13166](https://tbpro.zendesk.com/agent/tickets/13166) · 2026-12-29T01:01 · Account
 - · [13194](https://tbpro.zendesk.com/agent/tickets/13194) · 2026-12-29T04:01 · adding a new email address to Thundermail
 - · [13159](https://tbpro.zendesk.com/agent/tickets/13159) · 2026-12-29T04:01 · Typo in email address
