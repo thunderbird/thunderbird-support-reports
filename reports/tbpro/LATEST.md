@@ -1,6 +1,6 @@
 # Thundermail — Flight 8 Live Report · 2026-12-30
 
-_Updated: **2026-12-30 10:16 ET** · refreshes hourly_  
+_Updated: **2026-12-30 11:15 ET** · refreshes hourly_  
 _24h window: 2026-12-29T16:00 → 2026-12-30T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
@@ -9,12 +9,12 @@ Flight 8 is **day 143** of rollout — **35,000 invitees**, **1860 tickets** so 
 
 ## At a glance
 
-- **7** new tickets in last 24h · **7** solved in last 24h
+- **7** new tickets in last 24h · **8** solved in last 24h
 - **1860** tickets total since launch · contact rate **5%** of 35000 invitees
 - **CSAT (24h)**: 100%  (2 good / 0 bad)
 - **CSAT (since launch)**: 93%  (321 good / 25 bad)
 - **New FeatureOS ideas (24h)**: 0 · **since launch**: 100
-- **Median AHT**: 190.1h · mean 216.7h (proxy: updated_at − created_at, 52 solved tickets)
+- **Median AHT**: 190.1h · mean 217.2h (proxy: updated_at − created_at, 52 solved tickets)
 
 ## 🔎 Emerging patterns to investigate
 
@@ -528,9 +528,9 @@ _(none in last 24h)_
 
 - **closed**: 1717
 - **solved**: 54
-- **pending**: 52
+- **pending**: 50
 - **hold**: 27
-- **open**: 6
+- **open**: 8
 - **new**: 4
 
 ## Service (cumulative)
@@ -652,6 +652,7 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - · [13107](https://tbpro.zendesk.com/agent/tickets/13107) · 2026-12-30T01:01 · thundermail not accessible
 - · [12992](https://tbpro.zendesk.com/agent/tickets/12992) · 2026-12-30T01:01 · Custom domain and accounts
 - · [13194](https://tbpro.zendesk.com/agent/tickets/13194) · 2026-12-30T05:01 · adding a new email address to Thundermail
+- · [13172](https://tbpro.zendesk.com/agent/tickets/13172) · 2026-12-30T16:01 · App passwords fail when 4th app password configured
 
 ---
 _**Legend:** 🔎 emerging pattern · 🔧 open GitHub issue · ✅ closed GitHub issue · 🔗 linked issue · 👍 positive CSAT · 👎 negative CSAT_
