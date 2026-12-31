@@ -1,6 +1,6 @@
 # Thundermail — Flight 8 Live Report · 2026-12-31
 
-_Updated: **2026-12-31 12:14 ET** · refreshes hourly_  
+_Updated: **2026-12-31 13:16 ET** · refreshes hourly_  
 _24h window: 2026-12-30T16:00 → 2026-12-31T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
@@ -9,12 +9,12 @@ Flight 8 is **day 144** of rollout — **35,000 invitees**, **1869 tickets** so 
 
 ## At a glance
 
-- **6** new tickets in last 24h · **3** solved in last 24h
+- **6** new tickets in last 24h · **4** solved in last 24h
 - **1869** tickets total since launch · contact rate **5%** of 35000 invitees
 - **CSAT (24h)**: 0%  (0 good / 2 bad)
 - **CSAT (since launch)**: 93%  (323 good / 25 bad)
 - **New FeatureOS ideas (24h)**: 2 · **since launch**: 100
-- **Median AHT**: 183.0h · mean 207.5h (proxy: updated_at − created_at, 55 solved tickets)
+- **Median AHT**: 181.5h · mean 202.7h (proxy: updated_at − created_at, 52 solved tickets)
 
 ## Known problems — 27 problem(s), 260 incident(s)
 
@@ -214,7 +214,7 @@ Flight 8 is **day 144** of rollout — **35,000 invitees**, **1869 tickets** so 
   - [#12983](https://tbpro.zendesk.com/agent/tickets/12983) · [closed] · 2026-12-18 · _Refund_
   - [#13090](https://tbpro.zendesk.com/agent/tickets/13090) · [solved] · 2026-12-20 · _Refund request_
   - [#13096](https://tbpro.zendesk.com/agent/tickets/13096) · [solved] · 2026-12-20 · _Cancel and Refund Subscription_
-  - [#13108](https://tbpro.zendesk.com/agent/tickets/13108) · [solved] · 2026-12-21 · _Cancellation of Thunderbird Pro Services and Request for Full Refund (14-Day Withdrawal Period)_
+  - [#13108](https://tbpro.zendesk.com/agent/tickets/13108) · [closed] · 2026-12-21 · _Cancellation of Thunderbird Pro Services and Request for Full Refund (14-Day Withdrawal Period)_
   - [#13113](https://tbpro.zendesk.com/agent/tickets/13113) · [solved] · 2026-12-21 · _Cancel subscription_
   - [#13115](https://tbpro.zendesk.com/agent/tickets/13115) · [pending] · 2026-12-21 · _recording of payement information_
   - [#13125](https://tbpro.zendesk.com/agent/tickets/13125) · [solved] · 2026-12-21 · _Cancellation_
@@ -517,16 +517,16 @@ _(none in last 24h)_
 
 - [General feedback](https://ideas.tb.pro/p/general-feedback) · 1 votes · _untagged_
   > Thundermail looks very promising…but has a long way to go to be competitive with Proton and Fastmail etc. Love that it is using Stalwart! I love Thunderbird! I genuinely want to give my money to…
-- [Disconnect or remove specific connected calendars](https://ideas.tb.pro/p/disconnect-or-remove-specific-connected-calendars) · 1 votes · _Appointment, Improvement_
+- [Disconnect or remove specific connected calendars](https://ideas.tb.pro/p/disconnect-or-remove-specific-connected-calendars) · 2 votes · _Appointment, Improvement_
   > My calDAV connection actually has two calendar associated with it. I had originally set the first calendar as my primary calendar, but when I wanted to change that to the second calendar, I could not…
 
 ## Status breakdown (cumulative)
 
-- **closed**: 1718
-- **solved**: 57
-- **pending**: 54
+- **closed**: 1721
+- **solved**: 54
+- **pending**: 53
 - **hold**: 28
-- **open**: 8
+- **open**: 9
 - **new**: 4
 
 ## Service (cumulative)
@@ -644,6 +644,7 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - · [13212](https://tbpro.zendesk.com/agent/tickets/13212) · 2026-12-30T22:11 · Custom domain question - instructions unclear
 - · [13220](https://tbpro.zendesk.com/agent/tickets/13220) · 2026-12-30T23:01 · Address Book
 - · [13486](https://tbpro.zendesk.com/agent/tickets/13486) · 2026-12-31T02:16 · Canceling account
+- · [13238](https://tbpro.zendesk.com/agent/tickets/13238) · 2026-12-31T18:01 · Mail filtering rules
 
 ---
 _**Legend:** 🔎 emerging pattern · 🔧 open GitHub issue · ✅ closed GitHub issue · 🔗 linked issue · 👍 positive CSAT · 👎 negative CSAT_
