@@ -1,16 +1,16 @@
 # Thundermail — Flight 8 Live Report · 2026-12-31
 
-_Updated: **2026-12-31 00:15 ET** · refreshes hourly_  
+_Updated: **2026-12-31 01:23 ET** · refreshes hourly_  
 _24h window: 2026-12-30T16:00 → 2026-12-31T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
 
-Flight 8 is **day 144** of rollout — **35,000 invitees**, **1866 tickets** so far (5.3% contact rate). CSAT since launch: **93%**. Top theme: **Aliases**. **27 known problem(s)** being tracked.
+Flight 8 is **day 144** of rollout — **35,000 invitees**, **1867 tickets** so far (5.3% contact rate). CSAT since launch: **93%**. Top theme: **Aliases**. **27 known problem(s)** being tracked.
 
 ## At a glance
 
-- **3** new tickets in last 24h · **3** solved in last 24h
-- **1866** tickets total since launch · contact rate **5%** of 35000 invitees
+- **4** new tickets in last 24h · **3** solved in last 24h
+- **1867** tickets total since launch · contact rate **5%** of 35000 invitees
 - **CSAT (24h)**: —  (0 good / 0 bad)
 - **CSAT (since launch)**: 93%  (323 good / 25 bad)
 - **New FeatureOS ideas (24h)**: 1 · **since launch**: 100
@@ -525,11 +525,11 @@ _(none in last 24h)_
 - **pending**: 57
 - **hold**: 28
 - **open**: 5
-- **new**: 1
+- **new**: 2
 
 ## Service (cumulative)
 
-- **Account Hub**: 1036
+- **Account Hub**: 1037
 - **Thundermail**: 682
 - **Send**: 45
 - **Appointment**: 25
@@ -601,6 +601,11 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 
 ## Tickets in last 24h — by theme
 
+### Spam / Junk Filtering — 1 tickets
+
+- **[#13528](https://tbpro.zendesk.com/agent/tickets/13528)** · Verfication email not being received
+  > I signed up and received the invite using [email]. yet i am not receiving the verification email there. nothing in spam. I am trying to sign up for [email]. Please also copy…
+
 ### Account access issues — 1 tickets
 
 - **[#13526](https://tbpro.zendesk.com/agent/tickets/13526)** · Some emails do not appear in the mailbox.
@@ -621,6 +626,7 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - [13507](https://tbpro.zendesk.com/agent/tickets/13507) · [open] · 2026-12-30T22:19 · Have never been able to send email after opening account in October I think
 - [13509](https://tbpro.zendesk.com/agent/tickets/13509) · [pending] · 2026-12-30T22:53 · I'd like to see what the service is before I pay for it
 - [13526](https://tbpro.zendesk.com/agent/tickets/13526) · [new] · 2026-12-31T04:34 · Some emails do not appear in the mailbox.
+- [13528](https://tbpro.zendesk.com/agent/tickets/13528) · [new] · 2026-12-31T05:18 · Verfication email not being received
 
 ## Solved — last 24h
 
