@@ -1,20 +1,20 @@
 # Thundermail — Flight 8 Live Report · 2026-12-31
 
-_Updated: **2026-12-31 10:14 ET** · refreshes hourly_  
+_Updated: **2026-12-31 11:16 ET** · refreshes hourly_  
 _24h window: 2026-12-30T16:00 → 2026-12-31T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
 
-Flight 8 is **day 144** of rollout — **35,000 invitees**, **1868 tickets** so far (5.3% contact rate). CSAT since launch: **93%**. Top theme: **Aliases**. **27 known problem(s)** being tracked.
+Flight 8 is **day 144** of rollout — **35,000 invitees**, **1869 tickets** so far (5.3% contact rate). CSAT since launch: **93%**. Top theme: **Aliases**. **27 known problem(s)** being tracked.
 
 ## At a glance
 
-- **5** new tickets in last 24h · **3** solved in last 24h
-- **1868** tickets total since launch · contact rate **5%** of 35000 invitees
+- **6** new tickets in last 24h · **3** solved in last 24h
+- **1869** tickets total since launch · contact rate **5%** of 35000 invitees
 - **CSAT (24h)**: 0%  (0 good / 1 bad)
 - **CSAT (since launch)**: 93%  (323 good / 25 bad)
 - **New FeatureOS ideas (24h)**: 2 · **since launch**: 100
-- **Median AHT**: 184.2h · mean 209.7h (proxy: updated_at − created_at, 56 solved tickets)
+- **Median AHT**: 183.0h · mean 207.5h (proxy: updated_at − created_at, 55 solved tickets)
 
 ## Known problems — 27 problem(s), 260 incident(s)
 
@@ -522,17 +522,17 @@ _(none in last 24h)_
 
 ## Status breakdown (cumulative)
 
-- **closed**: 1717
-- **solved**: 58
+- **closed**: 1718
+- **solved**: 57
 - **pending**: 55
 - **hold**: 28
 - **open**: 7
-- **new**: 3
+- **new**: 4
 
 ## Service (cumulative)
 
 - **Account Hub**: 1037
-- **Thundermail**: 682
+- **Thundermail**: 683
 - **Send**: 46
 - **Appointment**: 25
 
@@ -603,8 +603,10 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 
 ## Tickets in last 24h — by theme
 
-### Aliases — 1 tickets
+### Aliases — 2 tickets
 
+- **[#13545](https://tbpro.zendesk.com/agent/tickets/13545)** · Cannot set alias jobs@[mydomain]
+  > Hello, I'm trying to set up an alias for job hunting and the service is preventing me from using the alias jobs@[mydomain]. You should not police email addresses for custom…
 - **[#13542](https://tbpro.zendesk.com/agent/tickets/13542)** · Cannot upload files to Thundermail Send
   > I am trying to send some documents related to a mortgage and was so excited to use Send for this purpose -- but no matter what I do, my files do not show up in Send as uploaded. I…
 
@@ -635,6 +637,7 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - [13526](https://tbpro.zendesk.com/agent/tickets/13526) · [new] · 2026-12-31T04:34 · Some emails do not appear in the mailbox.
 - [13528](https://tbpro.zendesk.com/agent/tickets/13528) · [new] · 2026-12-31T05:18 · Verfication email not being received
 - [13542](https://tbpro.zendesk.com/agent/tickets/13542) · [new] · 2026-12-31T14:46 · Cannot upload files to Thundermail Send
+- [13545](https://tbpro.zendesk.com/agent/tickets/13545) · [new] · 2026-12-31T15:52 · Cannot set alias jobs@[mydomain]
 
 ## Solved — last 24h
 
