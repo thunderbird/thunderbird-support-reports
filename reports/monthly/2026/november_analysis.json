@@ -1,64 +1,64 @@
 {
-  "tb_count": 442,
-  "k9_count": 52,
-  "total_count": 494,
-  "beta_count": 40,
-  "tb_avg_rating": 3.9,
-  "k9_avg_rating": 3.87,
-  "overall_avg_rating": 3.89,
+  "tb_count": 454,
+  "k9_count": 55,
+  "total_count": 509,
+  "beta_count": 37,
+  "tb_avg_rating": 3.88,
+  "k9_avg_rating": 3.85,
+  "overall_avg_rating": 3.88,
   "replies_to_low_star": 157,
-  "total_low_star": 153,
-  "unique_languages": 31,
+  "total_low_star": 159,
+  "unique_languages": 32,
   "rating_dist_tb": {
-    "1": 61,
-    "2": 28,
+    "1": 64,
+    "2": 30,
     "3": 47,
-    "4": 66,
-    "5": 240
+    "4": 68,
+    "5": 245
   },
   "rating_dist_k9": {
-    "1": 7,
+    "1": 8,
     "2": 3,
     "3": 7,
     "4": 8,
-    "5": 27
+    "5": 29
   },
   "top_languages": [
     [
       "en",
-      147
+      150
     ],
     [
       "de",
-      93
+      94
     ],
     [
       "fr",
-      33
+      36
     ],
     [
       "it",
-      33
+      34
+    ],
+    [
+      "es",
+      32
     ],
     [
       "ru",
       32
     ],
     [
-      "es",
-      31
+      "pt",
+      21
     ],
     [
       "pl",
-      20
-    ],
-    [
-      "pt",
       19
     ],
     [
       "ja",
-      12
+      13
     ],
     [
       "nl",
@@ -67,17 +67,17 @@
   ],
   "friction": {
     "Push / Notification Sync": {
-      "total": 40,
-      "negative": 25,
-      "avg_rating": 2.95,
-      "tb_count": 36,
+      "total": 42,
+      "negative": 27,
+      "avg_rating": 2.86,
+      "tb_count": 38,
       "k9_count": 4
     },
     "Crashes & Freezes": {
-      "total": 4,
-      "negative": 3,
-      "avg_rating": 2.25,
-      "tb_count": 3,
+      "total": 3,
+      "negative": 2,
+      "avg_rating": 2.67,
+      "tb_count": 2,
       "k9_count": 1
     },
     "Stuck Outbox / Send Failure": {
@@ -124,8 +124,8 @@
     },
     "Crashes & Freezes": {
       "quote": "Reports app crashes or freezes, especially on startup or when deleting mail.",
-      "devices": "mustang (1), j4primelte (1), PD2547 (1)",
-      "languages": "English, Italian"
+      "devices": "mustang (1), j4primelte (1)",
+      "languages": "Italian, English"
     },
     "Stuck Outbox / Send Failure": {
       "quote": "Reports delayed or missing notifications; sync often requires manual refresh.",
@@ -155,10 +155,10 @@
   },
   "wins": {
     "UI / Design Praise": {
-      "total": 12,
+      "total": 13,
       "negative": 0,
-      "avg_rating": 4.75,
-      "tb_count": 10,
+      "avg_rating": 4.77,
+      "tb_count": 11,
       "k9_count": 2
     },
     "Speed / Performance": {
@@ -169,10 +169,10 @@
       "k9_count": 0
     },
     "Privacy / Open Source": {
-      "total": 3,
+      "total": 4,
       "negative": 0,
       "avg_rating": 5.0,
-      "tb_count": 3,
+      "tb_count": 4,
       "k9_count": 0
     },
     "Setup / Ease of Use": {
@@ -193,7 +193,7 @@
   "friction_bands": {
     "Push / Notification Sync": {
       "TB": {
-        "1-2": 15,
+        "1-2": 17,
         "3": 6,
         "4-5": 15
       },
@@ -205,7 +205,7 @@
     },
     "Crashes & Freezes": {
       "TB": {
-        "1-2": 2,
+        "1-2": 1,
         "3": 1,
         "4-5": 0
       },
