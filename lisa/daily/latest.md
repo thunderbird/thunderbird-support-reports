@@ -1,29 +1,20 @@
-# Thundermail — Flight 8 Live Report · 2026-12-30
+# Thundermail — Flight 8 Live Report · 2026-12-31
 
-_Updated: **2026-12-30 23:17 ET** · refreshes hourly_  
-_24h window: 2026-12-29T16:00 → 2026-12-30T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
+_Updated: **2026-12-31 00:15 ET** · refreshes hourly_  
+_24h window: 2026-12-30T16:00 → 2026-12-31T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
 
-Flight 8 is **day 143** of rollout — **35,000 invitees**, **1865 tickets** so far (5.3% contact rate). CSAT since launch: **93%**. Top theme: **Aliases**. **27 known problem(s)** being tracked.
+Flight 8 is **day 144** of rollout — **35,000 invitees**, **1866 tickets** so far (5.3% contact rate). CSAT since launch: **93%**. Top theme: **Aliases**. **27 known problem(s)** being tracked.
 
 ## At a glance
 
-- **10** new tickets in last 24h · **10** solved in last 24h
-- **1865** tickets total since launch · contact rate **5%** of 35000 invitees
-- **CSAT (24h)**: 80%  (4 good / 1 bad)
+- **3** new tickets in last 24h · **3** solved in last 24h
+- **1866** tickets total since launch · contact rate **5%** of 35000 invitees
+- **CSAT (24h)**: —  (0 good / 0 bad)
 - **CSAT (since launch)**: 93%  (323 good / 25 bad)
-- **New FeatureOS ideas (24h)**: 0 · **since launch**: 100
+- **New FeatureOS ideas (24h)**: 1 · **since launch**: 100
 - **Median AHT**: 184.2h · mean 209.7h (proxy: updated_at − created_at, 56 solved tickets)
-
-## 🔎 Emerging patterns to investigate
-
-_Phrases appearing in 24h tickets at significantly above-baseline rates. If a row points at multiple new tickets and the phrase doesn't match an existing known problem, it's a candidate for a new one._
-
-- **"seems very"** — 2 tickets in 24h (new; baseline 0 cum) — [#13459](https://tbpro.zendesk.com/agent/tickets/13459), [#13486](https://tbpro.zendesk.com/agent/tickets/13486)
-- **"someone access"** — 2 tickets in 24h (new; baseline 0 cum) — [#13457](https://tbpro.zendesk.com/agent/tickets/13457), [#13458](https://tbpro.zendesk.com/agent/tickets/13458)
-- **"good evening"** — 2 tickets in 24h (94.7× baseline; baseline 3 cum) — [#13458](https://tbpro.zendesk.com/agent/tickets/13458), [#13465](https://tbpro.zendesk.com/agent/tickets/13465)
-- **"using gmail"** — 2 tickets in 24h (94.7× baseline; baseline 3 cum) — [#13466](https://tbpro.zendesk.com/agent/tickets/13466), [#13469](https://tbpro.zendesk.com/agent/tickets/13469)
 
 ## Known problems — 27 problem(s), 260 incident(s)
 
@@ -522,9 +513,10 @@ _(none in last 24h)_
 
 ## New ideas on FeatureOS
 
-**Last 24h** — 0 new:
+**Last 24h** — 1 new:
 
-- _(none)_
+- [Disconnect or remove specific connected calendars](https://ideas.tb.pro/p/disconnect-or-remove-specific-connected-calendars) · 1 votes · _Appointment, Improvement_
+  > My calDAV connection actually has two calendar associated with it. I had originally set the first calendar as my primary calendar, but when I wanted to change that to the second calendar, I could not…
 
 ## Status breakdown (cumulative)
 
@@ -533,11 +525,12 @@ _(none in last 24h)_
 - **pending**: 57
 - **hold**: 28
 - **open**: 5
+- **new**: 1
 
 ## Service (cumulative)
 
 - **Account Hub**: 1036
-- **Thundermail**: 681
+- **Thundermail**: 682
 - **Send**: 45
 - **Appointment**: 25
 
@@ -608,72 +601,32 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 
 ## Tickets in last 24h — by theme
 
-### Account access issues — Account Hub trouble — 2 tickets
+### Account access issues — 1 tickets
 
-- **[#13465](https://tbpro.zendesk.com/agent/tickets/13465)** · Can’t access email — why: **blocked** · how: **explained**
-  > Hello good evening, i am having trouble accessing my email, i am not sure if the password i am entering is the old and forgot to save the new one, also i don’t think i put a…
-- **[#13469](https://tbpro.zendesk.com/agent/tickets/13469)** · forgot password — why: **confused** · how: **redirected**
-  > I can't remember my password for Thunderbird and need help resetting it. I have been using gmail for sometime but would really like to get back to Thunderbird.
+- **[#13526](https://tbpro.zendesk.com/agent/tickets/13526)** · Some emails do not appear in the mailbox.
+  > Emails sent from The Good Cloud do not appear in my inbox, nor are they in the junk folder. While emails from `[email]` arrive in my inbox as expected, those from `TheGood.Cloud…
 
-### Account access issues — wrong product, redirected to SUMO — 2 tickets
+### Email Protocols (IMAP/SMTP/POP) — 1 tickets
 
-- **[#13497](https://tbpro.zendesk.com/agent/tickets/13497)** · importing contacts — why: **blocked** · how: **redirected**
-  > Tring to use thundermail through thunderbired on a Linux (Zorin) box. Cant figure out how to access the google contacts. I have it working under android.
-- **[#13463](https://tbpro.zendesk.com/agent/tickets/13463)** · Password  — why: **blocked** · how: **redirected**
-  > Mistaking
+- **[#13507](https://tbpro.zendesk.com/agent/tickets/13507)** · Have never been able to send email after opening account in October I think
+  > Sending of the message failed. The message could not be sent because connecting to Outgoing server (SMTP) [domain] failed. The server may be unavailable or is refusing SMTP…
 
-### Appointment / calendar — 2 tickets
+### Pricing — general pricing concern — 1 tickets
 
-- **[#13459](https://tbpro.zendesk.com/agent/tickets/13459)** · Appointment "connect calendar" enhancements — why: **change request** · how: **redirected**
-  > Hi, just new here and looking at the Appointment feature. Seems very ambitious and nice. The instructions about connecting a calendar were a bit confusing to me. It seemed like I…
-- **[#13458](https://tbpro.zendesk.com/agent/tickets/13458)** · APPOINTMENTS — why: **confused** · how: **explained**
-  > Good evening - The Appointments function is a GREAT idea- Thank you, [name] i open my appointment link on the web at the end of the day, say at 18h00, then only the appointment…
-
-### Email migration / import — 1 tickets
-
-- **[#13498](https://tbpro.zendesk.com/agent/tickets/13498)** · Access or Migrate email archive from Gmail to Thundermail — why: **curious** · how: **informed**
-  > Hi! I've switched to Thundermail and added my business email address ([email]) - which is working to send and receive emails - however I would like to have access to my entire…
-
-### Subscription / billing / refund / cancel — 1 tickets
-
-- **[#13486](https://tbpro.zendesk.com/agent/tickets/13486)** · Canceling account — why: **change request** · how: **actioned**
-  > Assuming it's possible, I would like to cancel my account and try to get back some of what I paid for my subscription. While the UI is slick and the search seems very good, at the…
-
-### Request or complaint — 1 tickets
-
-- **[#13466](https://tbpro.zendesk.com/agent/tickets/13466)** · Schedule emails/send later feature — why: **request** · how: **redirected**
-  > Hi! For years we've been using Gmail as an email manager for our company's emails, but we are now moving away from it and want to use Thunderbird. We love it so far, however, one…
-
-### Security / hacked — 1 tickets
-
-- **[#13457](https://tbpro.zendesk.com/agent/tickets/13457)** · Send encryption keys — why: **curious** · how: **explained**
-  > I am new here and just setting up Send which prompted me to download the encryption key. I really appreciate being given an encryption key. I wonder in the future if you might…
+- **[#13509](https://tbpro.zendesk.com/agent/tickets/13509)** · I'd like to see what the service is before I pay for it — why: **curious** · how: **explained**
+  > I'd like to see what the service is before I pay for it. When I log in, I am taken immediately to a credit card screen and I can't seem to get around it.
 
 ## New tickets — last 24h
 
-- [13457](https://tbpro.zendesk.com/agent/tickets/13457) · [pending] · 2026-12-29T21:37 · Send encryption keys
-- [13458](https://tbpro.zendesk.com/agent/tickets/13458) · [pending] · 2026-12-29T21:55 · APPOINTMENTS
-- [13459](https://tbpro.zendesk.com/agent/tickets/13459) · [pending] · 2026-12-29T22:21 · Appointment "connect calendar" enhancements
-- [13463](https://tbpro.zendesk.com/agent/tickets/13463) · [pending] · 2026-12-30T02:04 · Password 
-- [13465](https://tbpro.zendesk.com/agent/tickets/13465) · [open] · 2026-12-30T03:42 · Can’t access email
-- [13466](https://tbpro.zendesk.com/agent/tickets/13466) · [pending] · 2026-12-30T07:41 · Schedule emails/send later feature
-- [13469](https://tbpro.zendesk.com/agent/tickets/13469) · [pending] · 2026-12-30T10:43 · forgot password
-- [13486](https://tbpro.zendesk.com/agent/tickets/13486) · [solved] · 2026-12-30T17:21 · Canceling account
-- [13497](https://tbpro.zendesk.com/agent/tickets/13497) · [pending] · 2026-12-30T18:42 · importing contacts
-- [13498](https://tbpro.zendesk.com/agent/tickets/13498) · [pending] · 2026-12-30T19:13 · Access or Migrate email archive from Gmail to Thundermail
+- [13507](https://tbpro.zendesk.com/agent/tickets/13507) · [open] · 2026-12-30T22:19 · Have never been able to send email after opening account in October I think
+- [13509](https://tbpro.zendesk.com/agent/tickets/13509) · [pending] · 2026-12-30T22:53 · I'd like to see what the service is before I pay for it
+- [13526](https://tbpro.zendesk.com/agent/tickets/13526) · [new] · 2026-12-31T04:34 · Some emails do not appear in the mailbox.
 
 ## Solved — last 24h
 
-- 👍 [13069](https://tbpro.zendesk.com/agent/tickets/13069) · 2026-12-29T21:12 · Alias question
-- · [13376](https://tbpro.zendesk.com/agent/tickets/13376) · 2026-12-29T23:01 · JMAP Software Implementations
-- 👍 [13316](https://tbpro.zendesk.com/agent/tickets/13316) · 2026-12-29T23:02 · Storage expansion or combined storage allocation
-- · [13107](https://tbpro.zendesk.com/agent/tickets/13107) · 2026-12-30T01:01 · thundermail not accessible
-- · [12992](https://tbpro.zendesk.com/agent/tickets/12992) · 2026-12-30T01:01 · Custom domain and accounts
-- · [13194](https://tbpro.zendesk.com/agent/tickets/13194) · 2026-12-30T05:01 · adding a new email address to Thundermail
-- · [13238](https://tbpro.zendesk.com/agent/tickets/13238) · 2026-12-30T17:49 · Mail filtering rules
-- 👍 [13172](https://tbpro.zendesk.com/agent/tickets/13172) · 2026-12-30T17:52 · App passwords fail when 4th app password configured
-- 👍 [13142](https://tbpro.zendesk.com/agent/tickets/13142) · 2026-12-30T18:32 · Thunderbird Send Uploads Failing
-- · [13319](https://tbpro.zendesk.com/agent/tickets/13319) · 2026-12-30T20:53 · passwort vergessen 
+- · [13212](https://tbpro.zendesk.com/agent/tickets/13212) · 2026-12-30T22:11 · Custom domain question - instructions unclear
+- · [13220](https://tbpro.zendesk.com/agent/tickets/13220) · 2026-12-30T23:01 · Address Book
+- · [13486](https://tbpro.zendesk.com/agent/tickets/13486) · 2026-12-31T02:16 · Canceling account
 
 ---
 _**Legend:** 🔎 emerging pattern · 🔧 open GitHub issue · ✅ closed GitHub issue · 🔗 linked issue · 👍 positive CSAT · 👎 negative CSAT_
