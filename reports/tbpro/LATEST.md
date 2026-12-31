@@ -1,6 +1,6 @@
 # Thundermail — Flight 8 Live Report · 2026-12-31
 
-_Updated: **2026-12-31 16:13 ET** · refreshes hourly_  
+_Updated: **2026-12-31 17:14 ET** · refreshes hourly_  
 _24h window: 2026-12-30T16:00 → 2026-12-31T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
@@ -9,12 +9,12 @@ Flight 8 is **day 144** of rollout — **35,000 invitees**, **1872 tickets** so 
 
 ## At a glance
 
-- **9** new tickets in last 24h · **6** solved in last 24h
+- **9** new tickets in last 24h · **5** solved in last 24h
 - **1872** tickets total since launch · contact rate **5%** of 35000 invitees
 - **CSAT (24h)**: 0%  (0 good / 3 bad)
 - **CSAT (since launch)**: 93%  (323 good / 25 bad)
 - **New FeatureOS ideas (24h)**: 3 · **since launch**: 100
-- **Median AHT**: 179.3h · mean 200.5h (proxy: updated_at − created_at, 53 solved tickets)
+- **Median AHT**: 179.6h · mean 201.4h (proxy: updated_at − created_at, 52 solved tickets)
 
 ## Known problems — 27 problem(s), 260 incident(s)
 
@@ -212,7 +212,7 @@ Flight 8 is **day 144** of rollout — **35,000 invitees**, **1872 tickets** so 
   - [#12961](https://tbpro.zendesk.com/agent/tickets/12961) · [closed] · 2026-12-17 · _Account closure_
   - [#12974](https://tbpro.zendesk.com/agent/tickets/12974) · [closed] · 2026-12-17 · _Need to change root name due to recent discovery of extremely negative connotation_
   - [#12983](https://tbpro.zendesk.com/agent/tickets/12983) · [closed] · 2026-12-18 · _Refund_
-  - [#13090](https://tbpro.zendesk.com/agent/tickets/13090) · [solved] · 2026-12-20 · _Refund request_
+  - [#13090](https://tbpro.zendesk.com/agent/tickets/13090) · [closed] · 2026-12-20 · _Refund request_
   - [#13096](https://tbpro.zendesk.com/agent/tickets/13096) · [solved] · 2026-12-20 · _Cancel and Refund Subscription_
   - [#13108](https://tbpro.zendesk.com/agent/tickets/13108) · [closed] · 2026-12-21 · _Cancellation of Thunderbird Pro Services and Request for Full Refund (14-Day Withdrawal Period)_
   - [#13113](https://tbpro.zendesk.com/agent/tickets/13113) · [solved] · 2026-12-21 · _Cancel subscription_
@@ -524,8 +524,8 @@ _(none in last 24h)_
 
 ## Status breakdown (cumulative)
 
-- **closed**: 1722
-- **solved**: 55
+- **closed**: 1723
+- **solved**: 54
 - **pending**: 51
 - **hold**: 28
 - **open**: 10
@@ -660,7 +660,6 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 
 - · [13212](https://tbpro.zendesk.com/agent/tickets/13212) · 2026-12-30T22:11 · Custom domain question - instructions unclear
 - · [13220](https://tbpro.zendesk.com/agent/tickets/13220) · 2026-12-30T23:01 · Address Book
-- · [13486](https://tbpro.zendesk.com/agent/tickets/13486) · 2026-12-31T02:16 · Canceling account
 - · [13238](https://tbpro.zendesk.com/agent/tickets/13238) · 2026-12-31T18:01 · Mail filtering rules
 - · [13262](https://tbpro.zendesk.com/agent/tickets/13262) · 2026-12-31T18:33 · I forgot login data
 - · [13240](https://tbpro.zendesk.com/agent/tickets/13240) · 2026-12-31T18:34 · Thundermail-Adresse
