@@ -1,6 +1,6 @@
 # Thundermail — Flight 8 Live Report · 2026-12-31
 
-_Updated: **2026-12-31 11:16 ET** · refreshes hourly_  
+_Updated: **2026-12-31 12:14 ET** · refreshes hourly_  
 _24h window: 2026-12-30T16:00 → 2026-12-31T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
@@ -11,7 +11,7 @@ Flight 8 is **day 144** of rollout — **35,000 invitees**, **1869 tickets** so 
 
 - **6** new tickets in last 24h · **3** solved in last 24h
 - **1869** tickets total since launch · contact rate **5%** of 35000 invitees
-- **CSAT (24h)**: 0%  (0 good / 1 bad)
+- **CSAT (24h)**: 0%  (0 good / 2 bad)
 - **CSAT (since launch)**: 93%  (323 good / 25 bad)
 - **New FeatureOS ideas (24h)**: 2 · **since launch**: 100
 - **Median AHT**: 183.0h · mean 207.5h (proxy: updated_at − created_at, 55 solved tickets)
@@ -485,12 +485,12 @@ Finally, I have been using FireFox for years because I love the browser.
 
 Herb Lippe
  still need help? …_
+- 👎 [13081](https://tbpro.zendesk.com/agent/tickets/13081) · _mail _  
+  - Reason: **My issue wasn't resolved** · Comment: _thuderbird mail werkt niet  ,is steeds verkeerd_
 - 👎 [13039](https://tbpro.zendesk.com/agent/tickets/13039) · _Re: [Thundermail] Re: login credentials please_  
   - Reason: **The answer I got was unclear or unhelpful** · Comment: _my currently used device has thundermail app and need to migrate to my other devices is that possible_
 - 👎 [13115](https://tbpro.zendesk.com/agent/tickets/13115) · _recording of payement information_  
   - Reason: **My issue wasn't resolved** · Comment: _The fact that thundermail refuse to follow privacy law and bank regulation is something unacceptable. One of the main reason to switch to anew mail is to hope that it would be a respectfull one in the line of mozilla firefow and mozilla thunderbird. if thundermail has no intention to honor this tradition I am not even understanding what it is you do !_
-- 👎 [13081](https://tbpro.zendesk.com/agent/tickets/13081) · _mail _  
-  - Reason: **My issue wasn't resolved** · Comment: _thuderbird mail werkt niet  ,is steeds verkeerd_
 - 👎 [12354](https://tbpro.zendesk.com/agent/tickets/12354) · _new user experience_  
   - Reason: **My issue wasn't resolved** · Comment: _I am told that my "initials" in the mailbox's bubble at the top right of the screen is based on the first two letter of my first name, not my first and last name initials...
 
@@ -524,9 +524,9 @@ _(none in last 24h)_
 
 - **closed**: 1718
 - **solved**: 57
-- **pending**: 55
+- **pending**: 54
 - **hold**: 28
-- **open**: 7
+- **open**: 8
 - **new**: 4
 
 ## Service (cumulative)
