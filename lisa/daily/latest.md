@@ -1,6 +1,6 @@
 # Thundermail — Flight 8 Live Report · 2026-12-30
 
-_Updated: **2026-12-30 22:17 ET** · refreshes hourly_  
+_Updated: **2026-12-30 23:17 ET** · refreshes hourly_  
 _24h window: 2026-12-29T16:00 → 2026-12-30T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
@@ -530,9 +530,9 @@ _(none in last 24h)_
 
 - **closed**: 1717
 - **solved**: 58
-- **pending**: 56
+- **pending**: 57
 - **hold**: 28
-- **open**: 6
+- **open**: 5
 
 ## Service (cumulative)
 
@@ -550,7 +550,7 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - **blocked** + **explained**: 157
 - **confused** + **explained**: 155
 - **confused** + **redirected**: 110
-- **curious** + **informed**: 96
+- **curious** + **informed**: 97
 - **confused** + **informed**: 84
 - **blocked** + **redirected**: 81
 - **blocked** + **investigated**: 78
@@ -631,7 +631,7 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 
 ### Email migration / import — 1 tickets
 
-- **[#13498](https://tbpro.zendesk.com/agent/tickets/13498)** · Access or Migrate email archive from Gmail to Thundermail
+- **[#13498](https://tbpro.zendesk.com/agent/tickets/13498)** · Access or Migrate email archive from Gmail to Thundermail — why: **curious** · how: **informed**
   > Hi! I've switched to Thundermail and added my business email address ([email]) - which is working to send and receive emails - however I would like to have access to my entire…
 
 ### Subscription / billing / refund / cancel — 1 tickets
@@ -660,7 +660,7 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - [13469](https://tbpro.zendesk.com/agent/tickets/13469) · [pending] · 2026-12-30T10:43 · forgot password
 - [13486](https://tbpro.zendesk.com/agent/tickets/13486) · [solved] · 2026-12-30T17:21 · Canceling account
 - [13497](https://tbpro.zendesk.com/agent/tickets/13497) · [pending] · 2026-12-30T18:42 · importing contacts
-- [13498](https://tbpro.zendesk.com/agent/tickets/13498) · [open] · 2026-12-30T19:13 · Access or Migrate email archive from Gmail to Thundermail
+- [13498](https://tbpro.zendesk.com/agent/tickets/13498) · [pending] · 2026-12-30T19:13 · Access or Migrate email archive from Gmail to Thundermail
 
 ## Solved — last 24h
 
