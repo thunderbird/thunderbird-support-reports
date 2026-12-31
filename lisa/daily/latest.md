@@ -1,20 +1,20 @@
 # Thundermail — Flight 8 Live Report · 2026-12-31
 
-_Updated: **2026-12-31 15:15 ET** · refreshes hourly_  
+_Updated: **2026-12-31 16:13 ET** · refreshes hourly_  
 _24h window: 2026-12-30T16:00 → 2026-12-31T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
 
-Flight 8 is **day 144** of rollout — **35,000 invitees**, **1871 tickets** so far (5.3% contact rate). CSAT since launch: **93%**. Top theme: **Aliases**. **27 known problem(s)** being tracked.
+Flight 8 is **day 144** of rollout — **35,000 invitees**, **1872 tickets** so far (5.3% contact rate). CSAT since launch: **93%**. Top theme: **Aliases**. **27 known problem(s)** being tracked.
 
 ## At a glance
 
-- **8** new tickets in last 24h · **6** solved in last 24h
-- **1871** tickets total since launch · contact rate **5%** of 35000 invitees
+- **9** new tickets in last 24h · **6** solved in last 24h
+- **1872** tickets total since launch · contact rate **5%** of 35000 invitees
 - **CSAT (24h)**: 0%  (0 good / 3 bad)
 - **CSAT (since launch)**: 93%  (323 good / 25 bad)
 - **New FeatureOS ideas (24h)**: 3 · **since launch**: 100
-- **Median AHT**: 179.3h · mean 200.0h (proxy: updated_at − created_at, 53 solved tickets)
+- **Median AHT**: 179.3h · mean 200.5h (proxy: updated_at − created_at, 53 solved tickets)
 
 ## Known problems — 27 problem(s), 260 incident(s)
 
@@ -529,7 +529,7 @@ _(none in last 24h)_
 - **pending**: 51
 - **hold**: 28
 - **open**: 10
-- **new**: 5
+- **new**: 6
 
 ## Service (cumulative)
 
@@ -619,6 +619,11 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - **[#13542](https://tbpro.zendesk.com/agent/tickets/13542)** · Cannot upload files to Thundermail Send
   > I am trying to send some documents related to a mortgage and was so excited to use Send for this purpose -- but no matter what I do, my files do not show up in Send as uploaded. I…
 
+### Early bird / invite / waitlist — 1 tickets
+
+- **[#13554](https://tbpro.zendesk.com/agent/tickets/13554)** · Re: Your last chance to support Thunderbird this year.
+  > Dear friends, I'm not rich, but as a monthly ongoing supporter of Thunderbird I donate every month 10 € (see the attachment to this e-mail as a proof of my monthly ongoing…
+
 ### Other / uncategorized — 1 tickets
 
 - **[#13549](https://tbpro.zendesk.com/agent/tickets/13549)** · cant remember my password 
@@ -649,6 +654,7 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - [13545](https://tbpro.zendesk.com/agent/tickets/13545) · [new] · 2026-12-31T15:52 · Cannot set alias jobs@[mydomain]
 - [13549](https://tbpro.zendesk.com/agent/tickets/13549) · [new] · 2026-12-31T18:16 · cant remember my password 
 - [13550](https://tbpro.zendesk.com/agent/tickets/13550) · [open] · 2026-12-31T18:31 · Re: [Thundermail] Re: E-Mail Name
+- [13554](https://tbpro.zendesk.com/agent/tickets/13554) · [new] · 2026-12-31T20:45 · Re: Your last chance to support Thunderbird this year.
 
 ## Solved — last 24h
 
