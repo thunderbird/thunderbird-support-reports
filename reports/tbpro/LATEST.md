@@ -1,20 +1,20 @@
 # Thundermail — Flight 8 Live Report · 2027-01-01
 
-_Updated: **2027-01-01 14:12 ET** · refreshes hourly_  
+_Updated: **2027-01-01 15:14 ET** · refreshes hourly_  
 _24h window: 2026-12-31T16:00 → 2027-01-01T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
 
-Flight 8 is **day 145** of rollout — **35,000 invitees**, **1875 tickets** so far (5.4% contact rate). CSAT since launch: **93%**. Top theme: **Aliases**. **27 known problem(s)** being tracked.
+Flight 8 is **day 145** of rollout — **35,000 invitees**, **1876 tickets** so far (5.4% contact rate). CSAT since launch: **93%**. Top theme: **Aliases**. **27 known problem(s)** being tracked.
 
 ## At a glance
 
-- **4** new tickets in last 24h · **5** solved in last 24h
-- **1875** tickets total since launch · contact rate **5%** of 35000 invitees
+- **5** new tickets in last 24h · **5** solved in last 24h
+- **1876** tickets total since launch · contact rate **5%** of 35000 invitees
 - **CSAT (24h)**: 50%  (2 good / 2 bad)
 - **CSAT (since launch)**: 93%  (323 good / 25 bad)
 - **New FeatureOS ideas (24h)**: 0 · **since launch**: 100
-- **Median AHT**: 188.1h · mean 206.4h (proxy: updated_at − created_at, 38 solved tickets)
+- **Median AHT**: 181.5h · mean 199.7h (proxy: updated_at − created_at, 34 solved tickets)
 
 ## Known problems — 27 problem(s), 260 incident(s)
 
@@ -519,17 +519,17 @@ _(none in last 24h)_
 
 ## Status breakdown (cumulative)
 
-- **closed**: 1737
+- **closed**: 1741
 - **pending**: 47
-- **solved**: 40
+- **solved**: 36
 - **hold**: 28
 - **open**: 14
-- **new**: 9
+- **new**: 10
 
 ## Service (cumulative)
 
 - **Account Hub**: 1039
-- **Thundermail**: 687
+- **Thundermail**: 688
 - **Send**: 46
 - **Appointment**: 25
 
@@ -605,6 +605,11 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - **[#13556](https://tbpro.zendesk.com/agent/tickets/13556)** · Cannot access email
   > I paid for the service 2 days ago, and I still can't access the e-mail. It just shows 'in progress'.
 
+### App setup / configuration — 1 tickets
+
+- **[#13571](https://tbpro.zendesk.com/agent/tickets/13571)** · Error Messages received when using Thundermail
+  > I am on WIN 11 Pro, on a Dell 11th Gen XPS i7-1165G7 processor. I keep receiving various messages from Thundermail, but find no obvious issues as to what is actually happening. If…
+
 ### Other / uncategorized — 1 tickets
 
 - **[#13562](https://tbpro.zendesk.com/agent/tickets/13562)** · change password at Thunderbird
@@ -626,6 +631,7 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - [13558](https://tbpro.zendesk.com/agent/tickets/13558) · [new] · 2027-01-01T05:14 · thundermail account
 - [13559](https://tbpro.zendesk.com/agent/tickets/13559) · [new] · 2027-01-01T07:07 · Billing
 - [13562](https://tbpro.zendesk.com/agent/tickets/13562) · [new] · 2027-01-01T10:15 · change password at Thunderbird
+- [13571](https://tbpro.zendesk.com/agent/tickets/13571) · [new] · 2027-01-01T20:00 · Error Messages received when using Thundermail
 
 ## Solved — last 24h
 
