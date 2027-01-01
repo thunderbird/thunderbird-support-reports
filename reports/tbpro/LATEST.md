@@ -1,16 +1,16 @@
 # Thundermail — Flight 8 Live Report · 2027-01-01
 
-_Updated: **2027-01-01 01:24 ET** · refreshes hourly_  
+_Updated: **2027-01-01 02:16 ET** · refreshes hourly_  
 _24h window: 2026-12-31T16:00 → 2027-01-01T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
 
-Flight 8 is **day 145** of rollout — **35,000 invitees**, **1873 tickets** so far (5.4% contact rate). CSAT since launch: **93%**. Top theme: **Aliases**. **27 known problem(s)** being tracked.
+Flight 8 is **day 145** of rollout — **35,000 invitees**, **1874 tickets** so far (5.4% contact rate). CSAT since launch: **93%**. Top theme: **Aliases**. **27 known problem(s)** being tracked.
 
 ## At a glance
 
-- **2** new tickets in last 24h · **3** solved in last 24h
-- **1873** tickets total since launch · contact rate **5%** of 35000 invitees
+- **3** new tickets in last 24h · **3** solved in last 24h
+- **1874** tickets total since launch · contact rate **5%** of 35000 invitees
 - **CSAT (24h)**: 67%  (2 good / 1 bad)
 - **CSAT (since launch)**: 93%  (323 good / 25 bad)
 - **New FeatureOS ideas (24h)**: 0 · **since launch**: 100
@@ -524,12 +524,12 @@ _(none in last 24h)_
 - **solved**: 45
 - **hold**: 28
 - **open**: 12
-- **new**: 7
+- **new**: 8
 
 ## Service (cumulative)
 
 - **Account Hub**: 1038
-- **Thundermail**: 686
+- **Thundermail**: 687
 - **Send**: 46
 - **Appointment**: 25
 
@@ -605,6 +605,11 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - **[#13556](https://tbpro.zendesk.com/agent/tickets/13556)** · Cannot access email
   > I paid for the service 2 days ago, and I still can't access the e-mail. It just shows 'in progress'.
 
+### Subscription / billing / refund / cancel — 1 tickets
+
+- **[#13559](https://tbpro.zendesk.com/agent/tickets/13559)** · Billing
+  > I paid for a year subscription of $72.00 for this email account and just got a monthly bill for $26.60. What is this charge for?
+
 ### Early bird / invite / waitlist — 1 tickets
 
 - **[#13558](https://tbpro.zendesk.com/agent/tickets/13558)** · thundermail account
@@ -614,6 +619,7 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 
 - [13556](https://tbpro.zendesk.com/agent/tickets/13556) · [new] · 2027-01-01T00:10 · Cannot access email
 - [13558](https://tbpro.zendesk.com/agent/tickets/13558) · [new] · 2027-01-01T05:14 · thundermail account
+- [13559](https://tbpro.zendesk.com/agent/tickets/13559) · [new] · 2027-01-01T07:07 · Billing
 
 ## Solved — last 24h
 
