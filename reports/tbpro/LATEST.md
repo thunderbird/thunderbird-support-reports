@@ -1,19 +1,19 @@
-# Thundermail — Flight 8 Live Report · 2026-12-31
+# Thundermail — Flight 8 Live Report · 2027-01-01
 
-_Updated: **2026-12-31 23:18 ET** · refreshes hourly_  
-_24h window: 2026-12-30T16:00 → 2026-12-31T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
+_Updated: **2027-01-01 00:15 ET** · refreshes hourly_  
+_24h window: 2026-12-31T16:00 → 2027-01-01T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
 
-Flight 8 is **day 144** of rollout — **35,000 invitees**, **1873 tickets** so far (5.4% contact rate). CSAT since launch: **93%**. Top theme: **Aliases**. **27 known problem(s)** being tracked.
+Flight 8 is **day 145** of rollout — **35,000 invitees**, **1873 tickets** so far (5.4% contact rate). CSAT since launch: **93%**. Top theme: **Aliases**. **27 known problem(s)** being tracked.
 
 ## At a glance
 
-- **9** new tickets in last 24h · **4** solved in last 24h
+- **2** new tickets in last 24h · **3** solved in last 24h
 - **1873** tickets total since launch · contact rate **5%** of 35000 invitees
-- **CSAT (24h)**: 0%  (0 good / 2 bad)
+- **CSAT (24h)**: 67%  (2 good / 1 bad)
 - **CSAT (since launch)**: 93%  (323 good / 25 bad)
-- **New FeatureOS ideas (24h)**: 3 · **since launch**: 100
+- **New FeatureOS ideas (24h)**: 0 · **since launch**: 100
 - **Median AHT**: 180.0h · mean 203.3h (proxy: updated_at − created_at, 43 solved tickets)
 
 ## Known problems — 27 problem(s), 260 incident(s)
@@ -513,14 +513,9 @@ _(none in last 24h)_
 
 ## New ideas on FeatureOS
 
-**Last 24h** — 3 new:
+**Last 24h** — 0 new:
 
-- [POP3 support](https://ideas.tb.pro/p/pop3-support) · 1 votes · _untagged_
-  > Thundermail should have POP3 support! This one is such a no-brainer, I cannot believe it is not part of it already. It is just such a natural fit for Thunderbird users to keep their (Thundermail)…
-- [General feedback](https://ideas.tb.pro/p/general-feedback) · 1 votes · _untagged_
-  > Thundermail looks very promising…but has a long way to go to be competitive with Proton and Fastmail etc. Love that it is using Stalwart! I love Thunderbird! I genuinely want to give my money to…
-- [Disconnect or remove specific connected calendars](https://ideas.tb.pro/p/disconnect-or-remove-specific-connected-calendars) · 2 votes · _Appointment, Improvement_
-  > My calDAV connection actually has two calendar associated with it. I had originally set the first calendar as my primary calendar, but when I wanted to change that to the second calendar, I could not…
+- _(none)_
 
 ## Status breakdown (cumulative)
 
@@ -534,7 +529,7 @@ _(none in last 24h)_
 ## Service (cumulative)
 
 - **Account Hub**: 1038
-- **Thundermail**: 685
+- **Thundermail**: 686
 - **Send**: 46
 - **Appointment**: 25
 
@@ -605,63 +600,26 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 
 ## Tickets in last 24h — by theme
 
-### Account access issues — 2 tickets
+### Account access issues — 1 tickets
 
-- **[#13550](https://tbpro.zendesk.com/agent/tickets/13550)** · Re: [Thundermail] Re: E-Mail Name — why: **curious** · how: **explained**
-  > This is a follow-up to your previous request #12224 "E-Mail Name" Ms. Monica: Seemed to be locked out of my Thundermail account. As you know, MacConnect is out of biz as of Dec.…
-- **[#13526](https://tbpro.zendesk.com/agent/tickets/13526)** · Some emails do not appear in the mailbox.
-  > Emails sent from The Good Cloud do not appear in my inbox, nor are they in the junk folder. While emails from `[email]` arrive in my inbox as expected, those from `TheGood.Cloud…
-
-### Aliases — 2 tickets
-
-- **[#13545](https://tbpro.zendesk.com/agent/tickets/13545)** · Cannot set alias jobs@[mydomain]
-  > Hello, I'm trying to set up an alias for job hunting and the service is preventing me from using the alias jobs@[mydomain]. You should not police email addresses for custom…
-- **[#13542](https://tbpro.zendesk.com/agent/tickets/13542)** · Cannot upload files to Thundermail Send
-  > I am trying to send some documents related to a mortgage and was so excited to use Send for this purpose -- but no matter what I do, my files do not show up in Send as uploaded. I…
+- **[#13556](https://tbpro.zendesk.com/agent/tickets/13556)** · Cannot access email
+  > I paid for the service 2 days ago, and I still can't access the e-mail. It just shows 'in progress'.
 
 ### Early bird / invite / waitlist — 1 tickets
 
-- **[#13554](https://tbpro.zendesk.com/agent/tickets/13554)** · Re: Your last chance to support Thunderbird this year.
-  > Dear friends, I'm not rich, but as a monthly ongoing supporter of Thunderbird I donate every month 10 € (see the attachment to this e-mail as a proof of my monthly ongoing…
-
-### Other / uncategorized — 1 tickets
-
-- **[#13549](https://tbpro.zendesk.com/agent/tickets/13549)** · cant remember my password 
-  > i have brought a new laptop and trying to redownload all my emails and folders but i am also having trouble getting password
-
-### Spam / Junk Filtering — 1 tickets
-
-- **[#13528](https://tbpro.zendesk.com/agent/tickets/13528)** · Verfication email not being received
-  > I signed up and received the invite using [email]. yet i am not receiving the verification email there. nothing in spam. I am trying to sign up for [email]. Please also copy…
-
-### Email Protocols (IMAP/SMTP/POP) — 1 tickets
-
-- **[#13507](https://tbpro.zendesk.com/agent/tickets/13507)** · Have never been able to send email after opening account in October I think
-  > Sending of the message failed. The message could not be sent because connecting to Outgoing server (SMTP) [domain] failed. The server may be unavailable or is refusing SMTP…
-
-### Pricing — general pricing concern — 1 tickets
-
-- **[#13509](https://tbpro.zendesk.com/agent/tickets/13509)** · I'd like to see what the service is before I pay for it — why: **curious** · how: **explained**
-  > I'd like to see what the service is before I pay for it. When I log in, I am taken immediately to a credit card screen and I can't seem to get around it.
+- **[#13558](https://tbpro.zendesk.com/agent/tickets/13558)** · thundermail account
+  > hello i signed up for a thundermail account a little while ago, and successfully made it, and hadnt yet purchased the service bc i was waiting to have enough money. i attempted to…
 
 ## New tickets — last 24h
 
-- [13507](https://tbpro.zendesk.com/agent/tickets/13507) · [open] · 2026-12-30T22:19 · Have never been able to send email after opening account in October I think
-- [13509](https://tbpro.zendesk.com/agent/tickets/13509) · [pending] · 2026-12-30T22:53 · I'd like to see what the service is before I pay for it
-- [13526](https://tbpro.zendesk.com/agent/tickets/13526) · [new] · 2026-12-31T04:34 · Some emails do not appear in the mailbox.
-- [13528](https://tbpro.zendesk.com/agent/tickets/13528) · [new] · 2026-12-31T05:18 · Verfication email not being received
-- [13542](https://tbpro.zendesk.com/agent/tickets/13542) · [new] · 2026-12-31T14:46 · Cannot upload files to Thundermail Send
-- [13545](https://tbpro.zendesk.com/agent/tickets/13545) · [new] · 2026-12-31T15:52 · Cannot set alias jobs@[mydomain]
-- [13549](https://tbpro.zendesk.com/agent/tickets/13549) · [new] · 2026-12-31T18:16 · cant remember my password 
-- [13550](https://tbpro.zendesk.com/agent/tickets/13550) · [open] · 2026-12-31T18:31 · Re: [Thundermail] Re: E-Mail Name
-- [13554](https://tbpro.zendesk.com/agent/tickets/13554) · [new] · 2026-12-31T20:45 · Re: Your last chance to support Thunderbird this year.
+- [13556](https://tbpro.zendesk.com/agent/tickets/13556) · [new] · 2027-01-01T00:10 · Cannot access email
+- [13558](https://tbpro.zendesk.com/agent/tickets/13558) · [new] · 2027-01-01T05:14 · thundermail account
 
 ## Solved — last 24h
 
-- · [13220](https://tbpro.zendesk.com/agent/tickets/13220) · 2026-12-30T23:01 · Address Book
-- · [13238](https://tbpro.zendesk.com/agent/tickets/13238) · 2026-12-31T18:01 · Mail filtering rules
-- · [13262](https://tbpro.zendesk.com/agent/tickets/13262) · 2026-12-31T18:33 · I forgot login data
-- · [13240](https://tbpro.zendesk.com/agent/tickets/13240) · 2026-12-31T18:34 · Thundermail-Adresse
+- · [13319](https://tbpro.zendesk.com/agent/tickets/13319) · 2026-12-31T21:01 · passwort vergessen 
+- · [13486](https://tbpro.zendesk.com/agent/tickets/13486) · 2026-12-31T22:01 · Canceling account
+- · [13212](https://tbpro.zendesk.com/agent/tickets/13212) · 2026-12-31T23:01 · Custom domain question - instructions unclear
 
 ---
 _**Legend:** 🔎 emerging pattern · 🔧 open GitHub issue · ✅ closed GitHub issue · 🔗 linked issue · 👍 positive CSAT · 👎 negative CSAT_
