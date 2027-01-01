@@ -1,20 +1,20 @@
 # Thundermail — Flight 8 Live Report · 2026-12-31
 
-_Updated: **2026-12-31 18:13 ET** · refreshes hourly_  
+_Updated: **2026-12-31 19:36 ET** · refreshes hourly_  
 _24h window: 2026-12-30T16:00 → 2026-12-31T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
 
-Flight 8 is **day 144** of rollout — **35,000 invitees**, **1872 tickets** so far (5.3% contact rate). CSAT since launch: **93%**. Top theme: **Aliases**. **27 known problem(s)** being tracked.
+Flight 8 is **day 144** of rollout — **35,000 invitees**, **1873 tickets** so far (5.4% contact rate). CSAT since launch: **93%**. Top theme: **Aliases**. **27 known problem(s)** being tracked.
 
 ## At a glance
 
 - **9** new tickets in last 24h · **4** solved in last 24h
-- **1872** tickets total since launch · contact rate **5%** of 35000 invitees
-- **CSAT (24h)**: 0%  (0 good / 3 bad)
+- **1873** tickets total since launch · contact rate **5%** of 35000 invitees
+- **CSAT (24h)**: 0%  (0 good / 2 bad)
 - **CSAT (since launch)**: 93%  (323 good / 25 bad)
 - **New FeatureOS ideas (24h)**: 3 · **since launch**: 100
-- **Median AHT**: 183.0h · mean 202.7h (proxy: updated_at − created_at, 49 solved tickets)
+- **Median AHT**: 179.3h · mean 201.4h (proxy: updated_at − created_at, 45 solved tickets)
 
 ## Known problems — 27 problem(s), 260 incident(s)
 
@@ -488,7 +488,7 @@ Herb Lippe
 - 👎 [13081](https://tbpro.zendesk.com/agent/tickets/13081) · _mail _  
   - Reason: **My issue wasn't resolved** · Comment: _thuderbird mail werkt niet  ,is steeds verkeerd_
 - 👎 [13039](https://tbpro.zendesk.com/agent/tickets/13039) · _Re: [Thundermail] Re: login credentials please_  
-  - Reason: **The answer I got was unclear or unhelpful** · Comment: _my currently used device has thundermail app and need to migrate to my other devices is that possible_
+  - Reason: **The answer I got was unclear or unhelpful** · Comment: _possible_
 - 👎 [13115](https://tbpro.zendesk.com/agent/tickets/13115) · _recording of payement information_  
   - Reason: **My issue wasn't resolved** · Comment: _The fact that thundermail refuse to follow privacy law and bank regulation is something unacceptable. One of the main reason to switch to anew mail is to hope that it would be a respectfull one in the line of mozilla firefow and mozilla thunderbird. if thundermail has no intention to honor this tradition I am not even understanding what it is you do !_
 - 👎 [12354](https://tbpro.zendesk.com/agent/tickets/12354) · _new user experience_  
@@ -524,17 +524,17 @@ _(none in last 24h)_
 
 ## Status breakdown (cumulative)
 
-- **closed**: 1726
-- **solved**: 51
+- **closed**: 1730
 - **pending**: 49
+- **solved**: 47
 - **hold**: 28
 - **open**: 12
-- **new**: 6
+- **new**: 7
 
 ## Service (cumulative)
 
 - **Account Hub**: 1038
-- **Thundermail**: 684
+- **Thundermail**: 685
 - **Send**: 46
 - **Appointment**: 25
 
