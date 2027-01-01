@@ -1,6 +1,6 @@
 # Thundermail — Flight 8 Live Report · 2026-12-31
 
-_Updated: **2026-12-31 19:36 ET** · refreshes hourly_  
+_Updated: **2026-12-31 20:16 ET** · refreshes hourly_  
 _24h window: 2026-12-30T16:00 → 2026-12-31T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
@@ -14,7 +14,7 @@ Flight 8 is **day 144** of rollout — **35,000 invitees**, **1873 tickets** so 
 - **CSAT (24h)**: 0%  (0 good / 2 bad)
 - **CSAT (since launch)**: 93%  (323 good / 25 bad)
 - **New FeatureOS ideas (24h)**: 3 · **since launch**: 100
-- **Median AHT**: 179.3h · mean 201.4h (proxy: updated_at − created_at, 45 solved tickets)
+- **Median AHT**: 180.0h · mean 203.3h (proxy: updated_at − created_at, 43 solved tickets)
 
 ## Known problems — 27 problem(s), 260 incident(s)
 
@@ -217,7 +217,7 @@ Flight 8 is **day 144** of rollout — **35,000 invitees**, **1873 tickets** so 
   - [#13108](https://tbpro.zendesk.com/agent/tickets/13108) · [closed] · 2026-12-21 · _Cancellation of Thunderbird Pro Services and Request for Full Refund (14-Day Withdrawal Period)_
   - [#13113](https://tbpro.zendesk.com/agent/tickets/13113) · [closed] · 2026-12-21 · _Cancel subscription_
   - [#13115](https://tbpro.zendesk.com/agent/tickets/13115) · [pending] · 2026-12-21 · _recording of payement information_
-  - [#13125](https://tbpro.zendesk.com/agent/tickets/13125) · [solved] · 2026-12-21 · _Cancellation_
+  - [#13125](https://tbpro.zendesk.com/agent/tickets/13125) · [closed] · 2026-12-21 · _Cancellation_
   - [#13169](https://tbpro.zendesk.com/agent/tickets/13169) · [solved] · 2026-12-22 · _Subscription Cancellation and Refund Request_
   - [#13338](https://tbpro.zendesk.com/agent/tickets/13338) · [pending] · 2026-12-28 · _Chiusura abbonamento e account _
   - [#13486](https://tbpro.zendesk.com/agent/tickets/13486) · [solved] · 2026-12-30 · _Canceling account_
@@ -524,9 +524,9 @@ _(none in last 24h)_
 
 ## Status breakdown (cumulative)
 
-- **closed**: 1730
+- **closed**: 1732
 - **pending**: 49
-- **solved**: 47
+- **solved**: 45
 - **hold**: 28
 - **open**: 12
 - **new**: 7
