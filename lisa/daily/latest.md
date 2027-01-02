@@ -1,16 +1,16 @@
 # Thundermail — Flight 8 Live Report · 2027-01-02
 
-_Updated: **2027-01-02 07:17 ET** · refreshes hourly_  
+_Updated: **2027-01-02 08:12 ET** · refreshes hourly_  
 _24h window: 2027-01-01T16:00 → 2027-01-02T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
 
-Flight 8 is **day 146** of rollout — **35,000 invitees**, **1881 tickets** so far (5.4% contact rate). CSAT since launch: **93%**. Top theme: **Aliases**. **27 known problem(s)** being tracked.
+Flight 8 is **day 146** of rollout — **35,000 invitees**, **1882 tickets** so far (5.4% contact rate). CSAT since launch: **93%**. Top theme: **Aliases**. **27 known problem(s)** being tracked.
 
 ## At a glance
 
-- **5** new tickets in last 24h · **1** solved in last 24h
-- **1881** tickets total since launch · contact rate **5%** of 35000 invitees
+- **6** new tickets in last 24h · **1** solved in last 24h
+- **1882** tickets total since launch · contact rate **5%** of 35000 invitees
 - **CSAT (24h)**: 50%  (1 good / 1 bad)
 - **CSAT (since launch)**: 93%  (324 good / 25 bad)
 - **New FeatureOS ideas (24h)**: 1 · **since launch**: 100
@@ -524,13 +524,13 @@ _(none in last 24h)_
 - **pending**: 47
 - **hold**: 28
 - **solved**: 28
-- **new**: 15
+- **new**: 16
 - **open**: 14
 
 ## Service (cumulative)
 
 - **Account Hub**: 1040
-- **Thundermail**: 691
+- **Thundermail**: 692
 - **Send**: 46
 - **Appointment**: 25
 
@@ -601,8 +601,10 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 
 ## Tickets in last 24h — by theme
 
-### Account access issues — 1 tickets
+### Account access issues — 2 tickets
 
+- **[#13583](https://tbpro.zendesk.com/agent/tickets/13583)** · second login
+  > Hi, My assistant that helps me with my website work lives in Kenya. We are trying to get off Outlook email. I made him an alias in Thundermail as [email] but he has to use my…
 - **[#13581](https://tbpro.zendesk.com/agent/tickets/13581)** · lost password entered during registration
   > Can I reset the password?
 
@@ -633,6 +635,7 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 - [13577](https://tbpro.zendesk.com/agent/tickets/13577) · [new] · 2027-01-02T09:19 · I have lost invitation link
 - [13578](https://tbpro.zendesk.com/agent/tickets/13578) · [new] · 2027-01-02T09:32 · Request regarding transaction ID: txn_01m9xxxpp8kv25e1a8w8vpce5t
 - [13581](https://tbpro.zendesk.com/agent/tickets/13581) · [new] · 2027-01-02T11:04 · lost password entered during registration
+- [13583](https://tbpro.zendesk.com/agent/tickets/13583) · [new] · 2027-01-02T12:52 · second login
 
 ## Solved — last 24h
 
