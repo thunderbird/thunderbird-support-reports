@@ -1,19 +1,19 @@
-# Thundermail — Flight 8 Live Report · 2027-01-01
+# Thundermail — Flight 8 Live Report · 2027-01-02
 
-_Updated: **2027-01-01 23:16 ET** · refreshes hourly_  
-_24h window: 2026-12-31T16:00 → 2027-01-01T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
+_Updated: **2027-01-02 00:13 ET** · refreshes hourly_  
+_24h window: 2027-01-01T16:00 → 2027-01-02T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
 
-Flight 8 is **day 145** of rollout — **35,000 invitees**, **1878 tickets** so far (5.4% contact rate). CSAT since launch: **93%**. Top theme: **Aliases**. **27 known problem(s)** being tracked.
+Flight 8 is **day 146** of rollout — **35,000 invitees**, **1878 tickets** so far (5.4% contact rate). CSAT since launch: **93%**. Top theme: **Aliases**. **27 known problem(s)** being tracked.
 
 ## At a glance
 
-- **5** new tickets in last 24h · **5** solved in last 24h
+- **2** new tickets in last 24h · **1** solved in last 24h
 - **1878** tickets total since launch · contact rate **5%** of 35000 invitees
-- **CSAT (24h)**: 50%  (2 good / 2 bad)
+- **CSAT (24h)**: 50%  (1 good / 1 bad)
 - **CSAT (since launch)**: 93%  (324 good / 25 bad)
-- **New FeatureOS ideas (24h)**: 0 · **since launch**: 100
+- **New FeatureOS ideas (24h)**: 1 · **since launch**: 100
 - **Median AHT**: 181.5h · mean 196.3h (proxy: updated_at − created_at, 26 solved tickets)
 
 ## Known problems — 27 problem(s), 260 incident(s)
@@ -507,16 +507,16 @@ Do I need this?  Cost too high.  In nursing home.  0 income._
 - 👎 [12068](https://tbpro.zendesk.com/agent/tickets/12068) · _With out check _  
   - Reason: **I'm still waiting for a response** · Comment: _We clearly ourself ,we have so many requirment,so what I got._
 
-## Refund & cancellation tickets (last 24h) — 1
+## Refund & cancellation tickets (last 24h) — 0
 
-- [13574](https://tbpro.zendesk.com/agent/tickets/13574) · [new] · _can I get a refund I just signed up_
-  > I just signed up the custom domains is what brought me here and the fact I wanted to support you. But, I spent 1.5 hurs of the first domain and it does not verify. I supported 50 website as webmaster for over 15 years…
+_(none in last 24h)_
 
 ## New ideas on FeatureOS
 
-**Last 24h** — 0 new:
+**Last 24h** — 1 new:
 
-- _(none)_
+- [Incoming user controlled PGP encryption](https://ideas.tb.pro/p/incoming-user-controlled-pgp-encryption) · 1 votes · _untagged_
+  > Thundermail needs incoming user controlled PGP encryption, where the user provides the public key only and the user holds their private key in Thunderbird. So mail is encrypted upoon receipt and…
 
 ## Status breakdown (cumulative)
 
@@ -601,46 +601,24 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 
 ## Tickets in last 24h — by theme
 
-### Account access issues — 1 tickets
+### Account creation / signup confusion — 1 tickets
 
-- **[#13556](https://tbpro.zendesk.com/agent/tickets/13556)** · Cannot access email
-  > I paid for the service 2 days ago, and I still can't access the e-mail. It just shows 'in progress'.
-
-### App setup / configuration — 1 tickets
-
-- **[#13571](https://tbpro.zendesk.com/agent/tickets/13571)** · Error Messages received when using Thundermail
-  > I am on WIN 11 Pro, on a Dell 11th Gen XPS i7-1165G7 processor. I keep receiving various messages from Thundermail, but find no obvious issues as to what is actually happening. If…
+- **[#13574](https://tbpro.zendesk.com/agent/tickets/13574)** · can I get a refund I just signed up
+  > I just signed up the custom domains is what brought me here and the fact I wanted to support you. But, I spent 1.5 hurs of the first domain and it does not verify. I supported 50…
 
 ### Other / uncategorized — 1 tickets
 
-- **[#13562](https://tbpro.zendesk.com/agent/tickets/13562)** · change password at Thunderbird
-  > I don't get instructions to change the password of my email ([email]) account
-
-### Subscription / billing / refund / cancel — 1 tickets
-
-- **[#13559](https://tbpro.zendesk.com/agent/tickets/13559)** · Billing
-  > I paid for a year subscription of $72.00 for this email account and just got a monthly bill for $26.60. What is this charge for?
-
-### Early bird / invite / waitlist — 1 tickets
-
-- **[#13558](https://tbpro.zendesk.com/agent/tickets/13558)** · thundermail account
-  > hello i signed up for a thundermail account a little while ago, and successfully made it, and hadnt yet purchased the service bc i was waiting to have enough money. i attempted to…
+- **[#13572](https://tbpro.zendesk.com/agent/tickets/13572)** · Log in
+  > new computer but I forgotten my password
 
 ## New tickets — last 24h
 
-- [13556](https://tbpro.zendesk.com/agent/tickets/13556) · [new] · 2027-01-01T00:10 · Cannot access email
-- [13558](https://tbpro.zendesk.com/agent/tickets/13558) · [new] · 2027-01-01T05:14 · thundermail account
-- [13559](https://tbpro.zendesk.com/agent/tickets/13559) · [new] · 2027-01-01T07:07 · Billing
-- [13562](https://tbpro.zendesk.com/agent/tickets/13562) · [new] · 2027-01-01T10:15 · change password at Thunderbird
-- [13571](https://tbpro.zendesk.com/agent/tickets/13571) · [new] · 2027-01-01T20:00 · Error Messages received when using Thundermail
+- [13572](https://tbpro.zendesk.com/agent/tickets/13572) · [new] · 2027-01-01T21:58 · Log in
+- [13574](https://tbpro.zendesk.com/agent/tickets/13574) · [new] · 2027-01-01T23:21 · can I get a refund I just signed up
 
 ## Solved — last 24h
 
-- · [13319](https://tbpro.zendesk.com/agent/tickets/13319) · 2026-12-31T21:01 · passwort vergessen 
-- · [13486](https://tbpro.zendesk.com/agent/tickets/13486) · 2026-12-31T22:01 · Canceling account
-- · [13212](https://tbpro.zendesk.com/agent/tickets/13212) · 2026-12-31T23:01 · Custom domain question - instructions unclear
-- · [13262](https://tbpro.zendesk.com/agent/tickets/13262) · 2027-01-01T19:01 · I forgot login data
-- · [13240](https://tbpro.zendesk.com/agent/tickets/13240) · 2027-01-01T19:01 · Thundermail-Adresse
+- 👍 [12992](https://tbpro.zendesk.com/agent/tickets/12992) · 2027-01-01T23:10 · Custom domain and accounts
 
 ---
 _**Legend:** 🔎 emerging pattern · 🔧 open GitHub issue · ✅ closed GitHub issue · 🔗 linked issue · 👍 positive CSAT · 👎 negative CSAT_
