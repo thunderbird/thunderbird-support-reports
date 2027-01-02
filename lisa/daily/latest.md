@@ -1,16 +1,16 @@
 # Thundermail — Flight 8 Live Report · 2027-01-02
 
-_Updated: **2027-01-02 04:14 ET** · refreshes hourly_  
+_Updated: **2027-01-02 05:13 ET** · refreshes hourly_  
 _24h window: 2027-01-01T16:00 → 2027-01-02T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
 
-Flight 8 is **day 146** of rollout — **35,000 invitees**, **1878 tickets** so far (5.4% contact rate). CSAT since launch: **93%**. Top theme: **Aliases**. **27 known problem(s)** being tracked.
+Flight 8 is **day 146** of rollout — **35,000 invitees**, **1880 tickets** so far (5.4% contact rate). CSAT since launch: **93%**. Top theme: **Aliases**. **27 known problem(s)** being tracked.
 
 ## At a glance
 
-- **2** new tickets in last 24h · **1** solved in last 24h
-- **1878** tickets total since launch · contact rate **5%** of 35000 invitees
+- **4** new tickets in last 24h · **1** solved in last 24h
+- **1880** tickets total since launch · contact rate **5%** of 35000 invitees
 - **CSAT (24h)**: 50%  (1 good / 1 bad)
 - **CSAT (since launch)**: 93%  (324 good / 25 bad)
 - **New FeatureOS ideas (24h)**: 1 · **since launch**: 100
@@ -524,13 +524,13 @@ _(none in last 24h)_
 - **pending**: 47
 - **hold**: 28
 - **solved**: 28
+- **new**: 14
 - **open**: 14
-- **new**: 12
 
 ## Service (cumulative)
 
 - **Account Hub**: 1040
-- **Thundermail**: 689
+- **Thundermail**: 690
 - **Send**: 46
 - **Appointment**: 25
 
@@ -601,6 +601,16 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 
 ## Tickets in last 24h — by theme
 
+### Subscription / billing / refund / cancel — 1 tickets
+
+- **[#13578](https://tbpro.zendesk.com/agent/tickets/13578)** · Request regarding transaction ID: txn_01m9xxxpp8kv25e1a8w8vpce5t
+  > Hi there, Thank you for your inquiry. Paddle acts as a reseller of this product so for this question, please allow me to refer you directly to them who is bcc'd here. I have…
+
+### Early bird / invite / waitlist — 1 tickets
+
+- **[#13577](https://tbpro.zendesk.com/agent/tickets/13577)** · I have lost invitation link
+  > I have received the waitlist invitation link but i have lost, can you send again for me?
+
 ### Account creation / signup confusion — 1 tickets
 
 - **[#13574](https://tbpro.zendesk.com/agent/tickets/13574)** · can I get a refund I just signed up
@@ -615,6 +625,8 @@ _How the user arrived (why) and how we resolved it (how) — agent-assigned per 
 
 - [13572](https://tbpro.zendesk.com/agent/tickets/13572) · [new] · 2027-01-01T21:58 · Log in
 - [13574](https://tbpro.zendesk.com/agent/tickets/13574) · [new] · 2027-01-01T23:21 · can I get a refund I just signed up
+- [13577](https://tbpro.zendesk.com/agent/tickets/13577) · [new] · 2027-01-02T09:19 · I have lost invitation link
+- [13578](https://tbpro.zendesk.com/agent/tickets/13578) · [new] · 2027-01-02T09:32 · Request regarding transaction ID: txn_01m9xxxpp8kv25e1a8w8vpce5t
 
 ## Solved — last 24h
 
