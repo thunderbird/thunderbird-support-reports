@@ -1,6 +1,6 @@
 # Thundermail — Flight 8 Live Report · 2027-01-02
 
-_Updated: **2027-01-02 06:12 ET** · refreshes hourly_  
+_Updated: **2027-01-02 07:17 ET** · refreshes hourly_  
 _24h window: 2027-01-01T16:00 → 2027-01-02T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
