@@ -1,20 +1,20 @@
 # Thundermail — Flight 8 Live Report · 2027-01-01
 
-_Updated: **2027-01-01 18:13 ET** · refreshes hourly_  
+_Updated: **2027-01-01 19:31 ET** · refreshes hourly_  
 _24h window: 2026-12-31T16:00 → 2027-01-01T16:00 ET · Flight 8 launch: 2026-08-10 · 35000 invitees_
 
 ## TL;DR
 
-Flight 8 is **day 145** of rollout — **35,000 invitees**, **1877 tickets** so far (5.4% contact rate). CSAT since launch: **93%**. Top theme: **Aliases**. **27 known problem(s)** being tracked.
+Flight 8 is **day 145** of rollout — **35,000 invitees**, **1878 tickets** so far (5.4% contact rate). CSAT since launch: **93%**. Top theme: **Aliases**. **27 known problem(s)** being tracked.
 
 ## At a glance
 
 - **5** new tickets in last 24h · **5** solved in last 24h
-- **1877** tickets total since launch · contact rate **5%** of 35000 invitees
+- **1878** tickets total since launch · contact rate **5%** of 35000 invitees
 - **CSAT (24h)**: 50%  (2 good / 2 bad)
 - **CSAT (since launch)**: 93%  (324 good / 25 bad)
 - **New FeatureOS ideas (24h)**: 0 · **since launch**: 100
-- **Median AHT**: 180.0h · mean 201.7h (proxy: updated_at − created_at, 31 solved tickets)
+- **Median AHT**: 181.5h · mean 204.6h (proxy: updated_at − created_at, 28 solved tickets)
 
 ## Known problems — 27 problem(s), 260 incident(s)
 
@@ -507,9 +507,10 @@ Do I need this?  Cost too high.  In nursing home.  0 income._
 - 👎 [12068](https://tbpro.zendesk.com/agent/tickets/12068) · _With out check _  
   - Reason: **I'm still waiting for a response** · Comment: _We clearly ourself ,we have so many requirment,so what I got._
 
-## Refund & cancellation tickets (last 24h) — 0
+## Refund & cancellation tickets (last 24h) — 1
 
-_(none in last 24h)_
+- [13574](https://tbpro.zendesk.com/agent/tickets/13574) · [new] · _can I get a refund I just signed up_
+  > I just signed up the custom domains is what brought me here and the fact I wanted to support you. But, I spent 1.5 hurs of the first domain and it does not verify. I supported 50 website as webmaster for over 15 years…
 
 ## New ideas on FeatureOS
 
@@ -519,16 +520,16 @@ _(none in last 24h)_
 
 ## Status breakdown (cumulative)
 
-- **closed**: 1744
+- **closed**: 1747
 - **pending**: 47
-- **solved**: 33
+- **solved**: 30
 - **hold**: 28
 - **open**: 14
-- **new**: 11
+- **new**: 12
 
 ## Service (cumulative)
 
-- **Account Hub**: 1039
+- **Account Hub**: 1040
 - **Thundermail**: 689
 - **Send**: 46
 - **Appointment**: 25
